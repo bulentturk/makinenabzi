@@ -519,7 +519,7 @@
   },
   {
     "id": "8b14af87f9f4ec80",
-    "status": "candidate",
+    "status": "drafted",
     "title_original": "Plus Pumps, PlusSmart Technology partner to enable global remote monitoring of pumps",
     "source_name": "International Mining",
     "source_url": "https://im-mining.com/2026/11/26/plus-pumps-plussmart-technology-partner-to-enable-global-remote-monitoring-of-pumps/",
@@ -536,14 +536,41 @@
     "editorial_fit_score": 34,
     "summary_source": "Plus Pumps has announced an innovative and what it says is industry-leading strategic partnership with PlusSmart Technology at the Mine Electrical Safety WA 2026 Conference, connecting, for the first time, its pumps and dredging equipment on isolated mining operations to Starlink, enabling remote monitoring of the pumps from anywhere in the world. “This technology partnership The post Plus Pumps, PlusSmart Technology partner to enable global remote monitoring of pumps appeared first on International Mining.",
     "editorial": {
-      "title_tr": "",
-      "dek_tr": "",
-      "summary_tr": "",
-      "why_it_matters_tr": "",
-      "seo_title": "",
-      "meta_description": "",
+      "title_tr": "Plus Pumps ve PlusSmart Technology, maden pompalarında uzaktan izleme için ortaklık kurdu",
+      "dek_tr": "International Mining’in haber özetine göre iş birliği, yalıtılmış maden sahalarındaki pompa ve tarama ekipmanlarının Starlink bağlantısıyla uzaktan izlenmesini hedefliyor. Sistem kapsamına ve teknik uygulamasına dair ayrıntılar paylaşılmadı.",
+      "summary_tr": "International Mining’in aktardığına göre Plus Pumps ile PlusSmart Technology, Mine Electrical Safety WA 2026 Konferansı’nda bir teknoloji ortaklığı duyurdu. Özet, ortaklığın yalıtılmış maden sahalarındaki pompa ve tarama ekipmanlarını Starlink üzerinden bağlantılı hale getirmeyi amaçladığını belirtiyor.\n\nHaberde bu bağlantı sayesinde pompaların dünyanın farklı yerlerinden uzaktan izlenebileceği ifade ediliyor. İzlenen parametreler, bağlantının çalışma koşulları ve sistemin sahadaki doğrulama sonuçları verilen metinde açıklanmıyor.",
+      "why_it_matters_tr": "Uzak maden sahalarında pompa durumunun uzaktan izlenmesi, ekipman yönetimi ve saha dışından teknik takip için potansiyel taşıyor. Bunun operasyonel faydası, izlenen veriler ve bağlantı koşulları gibi ayrıntılarla değerlendirilmelidir.",
+      "seo_title": "Plus Pumps maden pompaları için uzaktan izleme ortaklığı",
+      "meta_description": "Plus Pumps ve PlusSmart Technology’nin ortaklığı, maden sahalarındaki pompa ve tarama ekipmanlarının Starlink üzerinden uzaktan izlenmesini hedefliyor.",
       "hero_image": "",
-      "reviewed": false
+      "reviewed": false,
+      "key_facts": [
+        "Ortaklık Plus Pumps ve PlusSmart Technology arasında duyuruldu.",
+        "International Mining özeti, Starlink bağlantısını yalıtılmış maden sahalarındaki pompa ve tarama ekipmanlarının uzaktan izlenmesiyle ilişkilendiriyor.",
+        "Duyurunun Mine Electrical Safety WA 2026 Konferansı’nda yapıldığı aktarılıyor."
+      ],
+      "suggested_tags": [
+        "Plus Pumps",
+        "PlusSmart Technology",
+        "maden pompaları",
+        "uzaktan izleme",
+        "Starlink"
+      ],
+      "suggested_sector": "madencilik",
+      "editorial_format": "haber",
+      "suggested_technologies": [
+        "elektronik-telematik"
+      ],
+      "source_facts_used": [
+        "International Mining özeti, Plus Pumps ile PlusSmart Technology’nin ortaklık duyurusunu ve Starlink bağlantısıyla uzaktan izleme hedefini aktarıyor.",
+        "Özet, uygulama alanı olarak yalıtılmış maden sahalarındaki pompa ve tarama ekipmanlarını belirtiyor."
+      ],
+      "uncertainty_notes": [
+        "Kaynak sayfasına erişim 403 hatası verdi; değerlendirme yalnızca sağlanan kısa özete dayanıyor.",
+        "Üretici veya teknoloji ortağının birincil açıklaması, teknik mimari, izleme kapsamı ve sahada uygulama durumu doğrulanmalı."
+      ],
+      "generated_at": "2026-11-28T22:06:22.199Z",
+      "generated_by": "github-models"
     }
   },
   {
@@ -2728,7 +2755,7 @@
   },
   {
     "id": "2ca80b4a1b3f0d11",
-    "status": "candidate",
+    "status": "drafted",
     "title_original": "EACON announces significant ORCASTRA upgrades plus new mining AI agent",
     "source_name": "International Mining",
     "source_url": "https://im-mining.com/2026/11/27/eacon-announces-significant-orcastra-upgrades-plus-new-mining-ai-agent/",
@@ -2744,14 +2771,41 @@
     "editorial_fit_score": 32,
     "summary_source": "Autonomous mining has reached an important stage in its development. The industry has established the ability to operate autonomous mining trucks at scale; the next challenge is to make the technology easier to deploy, more adaptable to different site conditions and increasingly cost-effective over the long term. At bauma CHINA 2026, EACON introduced a series The post EACON announces significant ORCASTRA upgrades plus new mining AI agent appeared first on International Mining.",
     "editorial": {
-      "title_tr": "",
-      "dek_tr": "",
-      "summary_tr": "",
-      "why_it_matters_tr": "",
-      "seo_title": "",
-      "meta_description": "",
+      "title_tr": "EACON, ORCASTRA güncellemelerini ve yeni bir madencilik yapay zekâ ajanını duyurdu",
+      "dek_tr": "International Mining’in özetine göre EACON, bauma CHINA 2026’da ORCASTRA için bir dizi güncelleme ve yeni bir madencilik yapay zekâ ajanı tanıttı. Güncellemelerin işlevleri ve ajanın kullanım kapsamı mevcut kaynak metninde açıklanmıyor.",
+      "summary_tr": "International Mining’in kısa özetinde EACON’ın bauma CHINA 2026’da ORCASTRA sistemine yönelik güncellemeler ile yeni bir madencilik yapay zekâ ajanı tanıttığı aktarılıyor.\n\nAynı özet, otonom maden kamyonlarının ölçekli işletiminin ardından teknolojiyi farklı saha koşullarına uyarlama, kurulumu kolaylaştırma ve uzun vadeli maliyeti düşürme konularını sektörün sonraki zorlukları olarak çerçeveliyor. Ancak tanıtılan güncellemelerin ve ajanın bu hedeflerle ilişkisi ya da teknik özellikleri verilen metinde belirtilmiyor.",
+      "why_it_matters_tr": "Maden otomasyonunda farklı saha koşullarına uyum ve uygulama maliyeti, sistemlerin ölçeklenebilirliği açısından önem taşıyor. Duyurunun bu alanlara somut katkısı, ORCASTRA güncellemelerinin ve yapay zekâ ajanının işlevleri açıklanmadan değerlendirilemez.",
+      "seo_title": "EACON, ORCASTRA güncellemelerini ve AI ajanını tanıttı",
+      "meta_description": "EACON, International Mining’in özetine göre bauma CHINA 2026’da ORCASTRA güncellemeleri ve yeni bir madencilik yapay zekâ ajanı duyurdu.",
       "hero_image": "",
-      "reviewed": false
+      "reviewed": false,
+      "key_facts": [
+        "International Mining özeti, EACON’ın bauma CHINA 2026’da duyuru yaptığını belirtiyor.",
+        "Duyuruda ORCASTRA güncellemeleri ve yeni bir madencilik yapay zekâ ajanı yer alıyor.",
+        "Sağlanan özette ürünlerin teknik özellikleri açıklanmıyor."
+      ],
+      "suggested_tags": [
+        "EACON",
+        "ORCASTRA",
+        "madencilik otomasyonu",
+        "yapay zekâ",
+        "otonom madencilik"
+      ],
+      "suggested_sector": "madencilik",
+      "editorial_format": "haber",
+      "suggested_technologies": [
+        "otonomi-ai"
+      ],
+      "source_facts_used": [
+        "International Mining özeti, EACON’ın bauma CHINA 2026’da ORCASTRA güncellemeleri ve yeni bir madencilik yapay zekâ ajanı tanıttığını aktarıyor.",
+        "Özet, otonom kamyon operasyonlarında uyarlanabilirlik, kurulum kolaylığı ve uzun vadeli maliyeti sektörün karşılaştığı zorluklar olarak anıyor."
+      ],
+      "uncertainty_notes": [
+        "Kaynak sayfasına erişim 403 hatası verdi; ayrıntılı makale metni mevcut değil.",
+        "Güncellemelerin ve yapay zekâ ajanının teknik işlevleri, uyumlu sistemleri ve sahadaki uygulama durumu için birincil EACON kaynağından doğrulama gerekiyor."
+      ],
+      "generated_at": "2026-11-28T22:06:22.199Z",
+      "generated_by": "github-models"
     }
   },
   {
@@ -10272,7 +10326,7 @@
   },
   {
     "id": "673bf434c8034434",
-    "status": "candidate",
+    "status": "drafted",
     "title_original": "ASKO GLOB ALL, DEVELON DX225LC-7 ekskavatörleri Türkiye Belediyeler Birliği’ne teslim etti",
     "source_name": "Makina Market",
     "source_url": "https://makina-market.com.tr/asko-glob-all-develon-dx225lc-7-ekskavatorleri-turkiye-belediyeler-birligine-teslim-etti/",
@@ -10286,14 +10340,36 @@
     "editorial_fit_score": 55,
     "summary_source": "İş ve istif makineleri sektörünün güçlü temsilcilerinden ASKO GLOB ALL, Türkiye distribütörlüğünü yürüttüğü DEVELON markasının iş makinelerini kamu… The post ASKO GLOB ALL, DEVELON DX225LC-7 ekskavatörleri Türkiye Belediyeler Birliği’ne teslim etti first appeared on Makina Market.",
     "editorial": {
-      "title_tr": "",
-      "dek_tr": "",
-      "summary_tr": "",
-      "why_it_matters_tr": "",
-      "seo_title": "",
-      "meta_description": "",
+      "title_tr": "ASKO GLOB ALL, DEVELON DX225LC-7 ekskavatörlerini Türkiye Belediyeler Birliği’ne teslim etti",
+      "dek_tr": "Makina Market’in haber başlığına göre ASKO GLOB ALL, DEVELON DX225LC-7 ekskavatörlerini Türkiye Belediyeler Birliği’ne teslim etti. Makine sayısı ve teslimatın kullanım amacı kaynak metinde yer almıyor.",
+      "summary_tr": "Makina Market’in haber başlığı, ASKO GLOB ALL’ın DEVELON DX225LC-7 ekskavatörlerini Türkiye Belediyeler Birliği’ne teslim ettiğini bildiriyor.\n\nKaynak içeriğine erişilemediğinden teslimat adedi, makinelerin hangi belediyelerde veya işlerde kullanılacağı ve teknik donanım ayrıntıları doğrulanamıyor.",
+      "why_it_matters_tr": "Kamu kurumlarına yapılan makine teslimatları, belediye iş makinesi filolarındaki tedarik hareketlerini izlemek açısından önem taşıyabilir. Ancak bu teslimatın saha kullanımına veya filo kapasitesine etkisi mevcut bilgilerle değerlendirilemiyor.",
+      "seo_title": "DEVELON DX225LC-7 ekskavatörler Türkiye Belediyeler Birliği’nde",
+      "meta_description": "ASKO GLOB ALL, DEVELON DX225LC-7 ekskavatörlerini Türkiye Belediyeler Birliği’ne teslim etti. Adet ve kullanım bilgisi kaynakta yer almıyor.",
       "hero_image": "",
-      "reviewed": false
+      "reviewed": false,
+      "key_facts": [
+        "Teslimatın alıcısı olarak Türkiye Belediyeler Birliği belirtiliyor.",
+        "Ürün modeli DEVELON DX225LC-7 ekskavatör olarak veriliyor.",
+        "Teslimatı yapan şirket ASKO GLOB ALL olarak belirtiliyor."
+      ],
+      "suggested_tags": [
+        "DEVELON",
+        "DX225LC-7",
+        "ekskavatör",
+        "belediye iş makineleri"
+      ],
+      "suggested_sector": "is-makinalari",
+      "editorial_format": "haber",
+      "suggested_technologies": [],
+      "source_facts_used": [
+        "Makina Market haber başlığında ASKO GLOB ALL’ın DEVELON DX225LC-7 ekskavatörlerini Türkiye Belediyeler Birliği’ne teslim ettiği belirtiliyor."
+      ],
+      "uncertainty_notes": [
+        "Kaynak sayfasının metni alınamadı; teslimat adedi, tarih ayrıntıları, kullanım senaryosu ve teknik donanım doğrulanamadı."
+      ],
+      "generated_at": "2026-11-28T22:06:22.199Z",
+      "generated_by": "github-models"
     }
   },
   {
