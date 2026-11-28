@@ -119,66 +119,6 @@
     }
   },
   {
-    "id": "73fb4923e9f43759",
-    "status": "published",
-    "title_original": "Faresin unveils Eramix feeding robot at EIMA",
-    "source_name": "iVT International",
-    "source_url": "https://www.ivtinternational.com/news/agriculture/faresin-unveils-eramix-feeding-robot-at-eima.html",
-    "source_feed": "https://www.ivtinternational.com/feed",
-    "published_at": "2026-11-24T14:49:52.000Z",
-    "discovered_at": "2026-11-24T15:26:20.845Z",
-    "sector": "is-makinalari",
-    "subsector": null,
-    "technologies": [
-      "elektrifikasyon",
-      "otonomi-ai"
-    ],
-    "relevance_score": 166,
-    "editorial_fit_score": 79,
-    "summary_source": "Faresin has introduced a prototype of its autonomous livestock feeding mixer wagon, the Eramix, at the EIMA machinery show in Italy. The Italian manufacturer, which presented the first fully electric [...] The post Faresin unveils Eramix feeding robot at EIMA appeared first on Industrial Vehicle Technology International.",
-    "editorial": {
-      "title_tr": "Faresin, otonom hayvan besleme robotu Eramix’i prototip olarak tanıttı",
-      "dek_tr": "Faresin, Eramix adlı otonom yem karma ve dağıtım aracının prototipini EIMA’da sergiledi. Haber açıklaması aracı elektrikli olarak tanımlıyor ve satışların 2028’de başlamasının hedeflendiğini aktarıyor.",
-      "summary_tr": "iVT International’a göre Faresin, Eramix adlı otonom hayvan besleme robotunu EIMA tarım makineleri fuarında prototip olarak tanıttı. Araç, kaynak açıklamasında elektrikli ve hayvan besleme amaçlı bir yem karma aracı olarak tanımlanıyor.\n\nYayın, satışların 2028’de başlamasının hedeflendiğini bildiriyor. Sağlanan metin; batarya kapasitesi, çalışma süresi, yem kapasitesi veya otonom navigasyon sistemi hakkında teknik ayrıntı içermiyor.",
-      "why_it_matters_tr": "Otonom yem karma ve dağıtım araçları, çiftlik içi malzeme akışını ve günlük besleme işlerini otomatikleştirme potansiyeli taşıyor. Eramix’in pratik katkısını değerlendirmek için kapasite, vardiya çalışma süresi ve gerçek çiftlik koşullarındaki performans gibi veriler gerekli.",
-      "seo_title": "Faresin, otonom yemleme robotu Eramix’i tanıttı",
-      "meta_description": "Faresin, elektrikli otonom hayvan besleme aracı Eramix’in prototipini EIMA’da sergiledi. Satışların 2028’de başlaması hedefleniyor.",
-      "hero_image": "",
-      "reviewed": false,
-      "key_facts": [
-        "Faresin, Eramix’i EIMA’da prototip olarak tanıttı.",
-        "Kaynak açıklaması Eramix’i elektrikli ve otonom hayvan besleme robotu olarak tanımlıyor.",
-        "iVT International, satışların 2028’de başlamasının hedeflendiğini bildiriyor."
-      ],
-      "suggested_tags": [
-        "Faresin",
-        "Eramix",
-        "otonom tarım makinesi",
-        "hayvan besleme",
-        "yem karma aracı"
-      ],
-      "suggested_sector": "tarim",
-      "editorial_format": "haber",
-      "suggested_technologies": [
-        "elektrifikasyon",
-        "otonomi-ai"
-      ],
-      "source_facts_used": [
-        "iVT International açıklamasında Eramix’in EIMA’da prototip olarak tanıtıldığı belirtiliyor.",
-        "Yayın, aracı elektrikli otonom hayvan besleme robotu olarak tanımlıyor.",
-        "Satışların 2028’de başlamasının hedeflendiği aktarılıyor."
-      ],
-      "uncertainty_notes": [
-        "Sağlanan kaynak metni kısa ve ikincil bir sektör yayınına ait; üretici duyurusu girdi içinde yer almıyor.",
-        "Teknik özellikler ve 2028 satış hedefi üretici kaynağından doğrulanmalı; bağımsız saha performansı bilgisi bulunmuyor."
-      ],
-      "generated_at": "2026-11-24T15:27:34.819Z",
-      "generated_by": "github-models",
-      "review_result": "auto_published",
-      "reviewed_at": "2026-11-25T17:08:49.315Z"
-    }
-  },
-  {
     "id": "e93b58f38c90a80a",
     "status": "drafted",
     "title_original": "CiDi unveils new cabless battery mining truck plus agentic AI solution at bauma CHINA",
