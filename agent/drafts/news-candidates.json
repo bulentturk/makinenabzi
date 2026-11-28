@@ -2114,7 +2114,7 @@
   },
   {
     "id": "41a700cf266d70c0",
-    "status": "candidate",
+    "status": "drafted",
     "title_original": "Sany unveils autonomous electric construction machinery",
     "source_name": "electrive",
     "source_url": "https://www.electrive.com/2026/11/28/sany-unveils-autonomous-electric-construction-machinery/",
@@ -2131,14 +2131,42 @@
     "editorial_fit_score": 79,
     "summary_source": "At bauma China 2026 in Shanghai, Chinese construction machinery manufacturer Sany is presenting several electric machines specifically developed for autonomous operation. The new products include a battery-electric mining truck in the 100-ton class with 800-volt technology and an electric roller with over 1,000 kWh of battery capacity.",
     "editorial": {
-      "title_tr": "",
-      "dek_tr": "",
-      "summary_tr": "",
-      "why_it_matters_tr": "",
-      "seo_title": "",
-      "meta_description": "",
+      "title_tr": "Sany, otonom çalışmaya yönelik elektrikli makinelerini tanıttı",
+      "dek_tr": "Electrive'ın bauma China 2026 haberine göre Sany, otonom çalışma için geliştirildiği belirtilen elektrikli makineler sergiliyor. Duyurulanlar arasında 800 volt teknolojili, 100 ton sınıfında bir maden kamyonu ve 1.000 kWh'ın üzerinde batarya kapasitesine sahip elektrikli silindir bulunuyor.",
+      "summary_tr": "Electrive'ın aktardığına göre Sany, Şanghay'daki bauma China 2026'da otonom çalışmaya yönelik çeşitli elektrikli makineler sergiliyor. Haberde bunların arasında bataryalı, 100 ton sınıfında bir maden kamyonu yer alıyor; araç için 800 volt teknolojisi belirtiliyor.\n\nAynı kaynak, sergilenen elektrikli silindirin batarya kapasitesini 1.000 kWh'ın üzerinde veriyor. Paylaşılan kaynak metninde çalışma süresi, şarj düzeni, otonomi işlevleri veya makinelerin saha performansına ilişkin ek ayrıntı bulunmuyor.",
+      "why_it_matters_tr": "Elektrikli maden kamyonu ve yüksek batarya kapasiteli silindir, elektrifikasyonun farklı ağır makine sınıflarına uzandığını gösteren bir ürün duyurusu. Ancak kapasite ve otonomi bilgilerinin işletme koşullarındaki karşılığı, mevcut kaynakta değerlendirilemiyor.",
+      "seo_title": "Sany'den otonom çalışmaya yönelik elektrikli makineler",
+      "meta_description": "Sany, bauma China 2026'da 800 volt teknolojili 100 ton sınıfı elektrikli maden kamyonu ve 1.000 kWh üzeri bataryalı silindir sergiliyor.",
       "hero_image": "",
-      "reviewed": false
+      "reviewed": false,
+      "key_facts": [
+        "Sany makinelerini bauma China 2026'da Şanghay'da sergiliyor.",
+        "Haberde bataryalı, 100 ton sınıfında ve 800 volt teknolojili bir maden kamyonu belirtiliyor.",
+        "Elektrikli silindirin batarya kapasitesi 1.000 kWh'ın üzerinde olarak aktarılıyor."
+      ],
+      "suggested_tags": [
+        "Sany",
+        "elektrikli maden kamyonu",
+        "elektrikli silindir",
+        "otonom makineler",
+        "bauma China 2026"
+      ],
+      "suggested_sector": "madencilik",
+      "editorial_format": "haber",
+      "suggested_technologies": [
+        "elektrifikasyon",
+        "otonomi-ai"
+      ],
+      "source_facts_used": [
+        "Electrive haber özeti, Sany'nin bauma China 2026'da otonom çalışmaya yönelik elektrikli makineler sunduğunu belirtiyor.",
+        "Özette maden kamyonu için 100 ton sınıfı ve 800 volt; silindir için 1.000 kWh'ın üzerinde batarya kapasitesi veriliyor."
+      ],
+      "uncertainty_notes": [
+        "Kaynak sayfası alınamadı (HTTP 403); ayrıntılar yalnızca verilen kısa haber özeti ve kaynak metnine dayanıyor.",
+        "Üretici açıklaması veya teknik föy bu girdide bulunmuyor. Teknik özellikler ve makinelerin otonomi kabiliyeti birincil kaynakla doğrulanmalı; bağımsız saha performansı bilgisi mevcut değil."
+      ],
+      "generated_at": "2026-11-28T13:47:57.789Z",
+      "generated_by": "github-models"
     }
   },
   {
@@ -9551,7 +9579,7 @@
   },
   {
     "id": "0db0f9b67952a8a2",
-    "status": "candidate",
+    "status": "drafted",
     "title_original": "Agromek: Front rake for cleaner grass",
     "source_name": "profi",
     "source_url": "https://www.profi.co.uk/news/agromek-front-rake-for-cleaner-grass/",
@@ -9565,19 +9593,44 @@
     "editorial_fit_score": 55,
     "summary_source": "he FR-2 front rake from Danish manufacturer JVL diverts grass away from the tractor wheels The post Agromek: Front rake for cleaner grass appeared first on Profi.",
     "editorial": {
-      "title_tr": "",
-      "dek_tr": "",
-      "summary_tr": "",
-      "why_it_matters_tr": "",
-      "seo_title": "",
-      "meta_description": "",
+      "title_tr": "JVL FR-2 ön tırmık otu traktör tekerleklerinden uzaklaştırıyor",
+      "dek_tr": "Profi'nin Agromek haberine göre Danimarkalı JVL'nin FR-2 ön tırmığı, otu traktör tekerleklerinden uzağa yönlendiriyor. Kaynak metni ürünün çalışma ayrıntılarını veya ölçülmüş sonuçlarını vermiyor.",
+      "summary_tr": "Profi, Agromek kapsamında JVL'nin FR-2 adlı ön tırmığını tanıttı. Haberde ekipmanın temel işlevi, otu traktör tekerleklerinden uzağa yönlendirmek olarak açıklanıyor.\n\nPaylaşılan kısa metinde tırmığın genişliği, çalışma hızı, ayar seçenekleri veya farklı makinelerle uyumluluğu hakkında bilgi yok. Bu nedenle ürünün hasat kalitesi ya da verim üzerindeki etkisine dair bir sonuç çıkarmak mümkün değil.",
+      "why_it_matters_tr": "Traktör tekerleklerinin otla temasını azaltmaya yönelik bu düzenek, tarla çalışmalarında ürün akışını ve ekipman yerleşimini ilgilendiriyor. Ancak uygulamadaki faydayı değerlendirmek için teknik özellikler ve saha verileri gerekli.",
+      "seo_title": "JVL FR-2 ön tırmık: Otu traktör tekerleklerinden uzaklaştırma",
+      "meta_description": "Profi'nin Agromek haberinde tanıtılan JVL FR-2 ön tırmık, otu traktör tekerleklerinden uzağa yönlendiriyor; teknik ayrıntılar paylaşılmadı.",
       "hero_image": "",
-      "reviewed": false
+      "reviewed": false,
+      "key_facts": [
+        "Ürünün adı JVL FR-2 ön tırmık olarak veriliyor.",
+        "Kaynağa göre ekipman otu traktör tekerleklerinden uzağa yönlendiriyor.",
+        "Haber, Agromek kapsamında yayımlanmış."
+      ],
+      "suggested_tags": [
+        "JVL",
+        "FR-2",
+        "ön tırmık",
+        "tarım ekipmanları",
+        "Agromek"
+      ],
+      "suggested_sector": "tarim",
+      "editorial_format": "haber",
+      "suggested_technologies": [],
+      "source_facts_used": [
+        "Profi haber özeti, JVL FR-2'nin Danimarkalı üretici JVL tarafından geliştirilen bir ön tırmık olduğunu belirtiyor.",
+        "Özette tırmığın otu traktör tekerleklerinden uzağa yönlendirdiği ifade ediliyor."
+      ],
+      "uncertainty_notes": [
+        "Kaynak sayfası alınamadı (HTTP 403); değerlendirme verilen kısa metinle sınırlı.",
+        "Üreticiye ait birincil ürün açıklaması veya teknik veri girdide bulunmuyor; çalışma biçimi ve performans iddiaları doğrulanmış değil."
+      ],
+      "generated_at": "2026-11-28T13:47:57.789Z",
+      "generated_by": "github-models"
     }
   },
   {
     "id": "22006e354d1f4007",
-    "status": "candidate",
+    "status": "drafted",
     "title_original": "Avant Tecno factory tour: BIG IN SMALL LOADERS",
     "source_name": "profi",
     "source_url": "https://www.profi.co.uk/test-centre/avant-tecno-factory-tour-big-in-small-loaders/",
@@ -9591,14 +9644,39 @@
     "editorial_fit_score": 55,
     "summary_source": "REPORT: Avant is a big player in the compact articulated loader market, but many will know little about how and where its machines are made. We travel to Finland to find out more about the 35-year-old business. The post Avant Tecno factory tour: BIG IN SMALL LOADERS appeared first on Profi.",
     "editorial": {
-      "title_tr": "",
-      "dek_tr": "",
-      "summary_tr": "",
-      "why_it_matters_tr": "",
-      "seo_title": "",
-      "meta_description": "",
+      "title_tr": "Profi, Avant Tecno'nun kompakt yükleyici üretimini inceliyor",
+      "dek_tr": "Profi'nin fabrika turu haberi, Finlandiya'daki Avant Tecno tesisine ve şirketin kompakt mafsallı yükleyicilerine odaklanıyor. Verilen kısa kaynak metni üretim süreçleri veya makine özelliklerine dair teknik ayrıntı içermiyor.",
+      "summary_tr": "Profi, Avant Tecno'nun Finlandiya'daki fabrikasına yaptığı ziyareti bir fabrika turu haberinde aktarıyor. Haberde şirket, kompakt mafsallı yükleyici pazarında faaliyet gösteren ve 35 yıllık bir işletme olarak tanımlanıyor.\n\nPaylaşılan metin, tesisin üretim kapasitesi, imalat yöntemleri veya yükleyicilerin teknik özellikleri hakkında bilgi vermiyor. Bu nedenle fabrika turundan ürün ya da üretim performansına ilişkin daha kapsamlı sonuç çıkarmak mümkün değil.",
+      "why_it_matters_tr": "Kompakt mafsallı yükleyiciler, boyutları ve kullanım alanları nedeniyle çeşitli iş sahalarında değerlendirilebilen makinelerdir. Bu haberin teknik değeri ise kaynakta üretim yöntemi veya makine performansına dair ayrıntı bulunmadığından sınırlı kalıyor.",
+      "seo_title": "Avant Tecno kompakt yükleyici fabrikasına fabrika turu",
+      "meta_description": "Profi, Avant Tecno'nun Finlandiya'daki fabrikasını ve kompakt mafsallı yükleyici faaliyetlerini konu alan bir fabrika turu yayımladı.",
       "hero_image": "",
-      "reviewed": false
+      "reviewed": false,
+      "key_facts": [
+        "Profi, Avant Tecno'nun Finlandiya'daki fabrikasını ziyaret ettiğini bildiriyor.",
+        "Kaynak, Avant'ı kompakt mafsallı yükleyici pazarında faaliyet gösteren bir şirket olarak tanımlıyor.",
+        "Haberde şirketin 35 yıllık geçmişi olduğu belirtiliyor."
+      ],
+      "suggested_tags": [
+        "Avant Tecno",
+        "kompakt yükleyici",
+        "mafsallı yükleyici",
+        "fabrika turu",
+        "Finlandiya"
+      ],
+      "suggested_sector": "is-makinalari",
+      "editorial_format": "haber",
+      "suggested_technologies": [],
+      "source_facts_used": [
+        "Profi'nin kısa açıklaması, Finlandiya'daki Avant Tecno fabrikasına yapılan ziyareti aktarıyor.",
+        "Açıklama şirketi kompakt mafsallı yükleyici pazarında konumlandırıyor ve 35 yıllık işletme olarak tanımlıyor."
+      ],
+      "uncertainty_notes": [
+        "Kaynak sayfası alınamadı (HTTP 403); yalnızca verilen kısa haber açıklaması kullanılabildi.",
+        "Üretim süreci, kapasite ve makine teknik özellikleri hakkında birincil kaynak veya ayrıntılı bilgi bu girdide yer almıyor."
+      ],
+      "generated_at": "2026-11-28T13:47:57.789Z",
+      "generated_by": "github-models"
     }
   },
   {
