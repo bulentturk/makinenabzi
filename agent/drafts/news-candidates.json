@@ -2113,6 +2113,35 @@
     }
   },
   {
+    "id": "41a700cf266d70c0",
+    "status": "candidate",
+    "title_original": "Sany unveils autonomous electric construction machinery",
+    "source_name": "electrive",
+    "source_url": "https://www.electrive.com/2026/11/28/sany-unveils-autonomous-electric-construction-machinery/",
+    "source_feed": "https://www.electrive.com/feed/",
+    "published_at": "2026-11-28T11:00:00.000Z",
+    "discovered_at": "2026-11-28T13:47:02.948Z",
+    "sector": "madencilik",
+    "subsector": null,
+    "technologies": [
+      "elektrifikasyon",
+      "otonomi-ai"
+    ],
+    "relevance_score": 156,
+    "editorial_fit_score": 79,
+    "summary_source": "At bauma China 2026 in Shanghai, Chinese construction machinery manufacturer Sany is presenting several electric machines specifically developed for autonomous operation. The new products include a battery-electric mining truck in the 100-ton class with 800-volt technology and an electric roller with over 1,000 kWh of battery capacity.",
+    "editorial": {
+      "title_tr": "",
+      "dek_tr": "",
+      "summary_tr": "",
+      "why_it_matters_tr": "",
+      "seo_title": "",
+      "meta_description": "",
+      "hero_image": "",
+      "reviewed": false
+    }
+  },
+  {
     "id": "4e9bf15cfed9b8db",
     "status": "drafted",
     "title_original": "Mercedes-Benz GLA test drive: compact SUV with 800-volt architecture and two-tonne towing capacity",
@@ -2222,67 +2251,6 @@
       ],
       "generated_at": "2026-11-25T15:12:30.787Z",
       "generated_by": "github-models"
-    }
-  },
-  {
-    "id": "667c5c27377d6334",
-    "status": "published",
-    "title_original": "Škoda Group restructures its rail, bus and drivetrain businesses",
-    "source_name": "electrive",
-    "source_url": "https://www.electrive.com/2026/11/24/skoda-group-restructures-its-rail-bus-and-drivetrain-businesses/",
-    "source_feed": "https://www.electrive.com/feed/",
-    "published_at": "2026-11-24T11:45:00.000Z",
-    "discovered_at": "2026-11-24T15:26:20.261Z",
-    "sector": "elektrifikasyon",
-    "subsector": null,
-    "technologies": [
-      "elektrifikasyon",
-      "yuruyus-guc-aktarma"
-    ],
-    "relevance_score": 156,
-    "editorial_fit_score": 79,
-    "summary_source": "Škoda Group is reorganising its business to improve efficiency and place greater emphasis on its products and services. As part of the changes, Škoda Vagonka will be integrated into existing subsidiary Škoda Transportation, while Škoda Electric will be split into two joint-stock companies. Further changes are planned for 2027.",
-    "editorial": {
-      "title_tr": "Škoda Group'ta Raylı Sistem ve Güç Aktarma Yapılanması Yeniden Düzenleniyor",
-      "dek_tr": "Škoda Group, verimliliği artırmak ve ürün-hizmet odağını güçlendirmek amacıyla demiryolu, otobüs ve güç aktarma faaliyetlerinde kurumsal bir yeniden yapılanma başlatıyor.",
-      "summary_tr": "Škoda Vagonka, mevcut bağlı kuruluş Škoda Transportation bünyesine entegre edilecek. Škoda Electric ise iki ayrı anonim şirkete bölünecek.\n\nGrupların açıklamasına göre değişiklikler 2027'ye kadar sürecek ek düzenlemeleri de kapsayacak. Kaynak, yeni organizasyonun operasyonel etki veya teknik ürün değişikliklerine ilişkin ayrıntı vermiyor.",
-      "why_it_matters_tr": "Bu değişiklik, raylı taşıma ve elektrikli güç aktarma altyapılarının daha bütüncül yönetilmesine olanak sağlayabilir; ancak somut teknik ve pazar etkisi ancak sonraki duyurularla doğrulanabilecek.",
-      "seo_title": "Škoda Group'ta İkiye Ayrılan Şirket Yapısı",
-      "meta_description": "Škoda Group, raylı taşıma ve elektrikli güç aktarma birimlerini yeniden organize ediyor; Škoda Vagonka ve Škoda Electric için yapılanma değişiyor.",
-      "hero_image": "",
-      "reviewed": false,
-      "key_facts": [
-        "Škoda Vagonka, Škoda Transportation bünyesine entegre edilecek",
-        "Škoda Electric iki ayrı anonim şirkete bölünecek",
-        "2027 için ek düzenlemeler planlanıyor",
-        "Amaç verimliliği artırmak ve ürün-hizmet odağını güçlendirmek"
-      ],
-      "suggested_tags": [
-        "Škoda Group",
-        "Škoda Vagonka",
-        "Škoda Electric",
-        "raylı sistem",
-        "güç aktarma"
-      ],
-      "suggested_sector": "elektrifikasyon",
-      "editorial_format": "haber",
-      "suggested_technologies": [
-        "elektrifikasyon",
-        "yuruyus-guc-aktarma"
-      ],
-      "source_facts_used": [
-        "Škoda Group'un verimlilik ve ürün-hizmet odaklı yeniden yapılanma yaptığı",
-        "Škoda Vagonka'nın Škoda Transportation'a entegre edilmesi",
-        "Škoda Electric'in iki anonim şirkete bölünmesi",
-        "2027 için ek değişikliklerin planlanması"
-      ],
-      "uncertainty_notes": [
-        "Girdide ve mevcut kaynak metninde ürün teknikleri, organizasyon yapısının operasyonel etkileri ve 2027 değişikliklerinin kapsamı doğrulanmamış."
-      ],
-      "generated_at": "2026-11-24T23:51:02.006Z",
-      "generated_by": "github-models",
-      "review_result": "auto_published",
-      "reviewed_at": "2026-11-26T16:49:38.396Z"
     }
   },
   {
