@@ -2080,6 +2080,35 @@
     }
   },
   {
+    "id": "dd024d2098be1016",
+    "status": "candidate",
+    "title_original": "Danfoss and Proterra to integrate electric drive components",
+    "source_name": "electrive",
+    "source_url": "https://www.electrive.com/2026/11/30/danfoss-and-proterra-to-integrate-electric-drive-components/",
+    "source_feed": "https://www.electrive.com/feed/",
+    "published_at": "2026-11-30T13:33:42.000Z",
+    "discovered_at": "2026-11-30T16:25:32.443Z",
+    "sector": "elektrifikasyon",
+    "subsector": null,
+    "technologies": [
+      "elektrifikasyon",
+      "yuruyus-guc-aktarma"
+    ],
+    "relevance_score": 156,
+    "editorial_fit_score": 79,
+    "summary_source": "US battery system manufacturer Proterra and the Danish technology group Danfoss' Editron drivetrain division have announced a collaboration. Together, the companies aim to offer pre-validated and integrated electrification solutions for specialty vehicle original equipment manufacturers (OEMs).",
+    "editorial": {
+      "title_tr": "",
+      "dek_tr": "",
+      "summary_tr": "",
+      "why_it_matters_tr": "",
+      "seo_title": "",
+      "meta_description": "",
+      "hero_image": "",
+      "reviewed": false
+    }
+  },
+  {
     "id": "41a700cf266d70c0",
     "status": "drafted",
     "title_original": "Sany unveils autonomous electric construction machinery",
@@ -3911,6 +3940,62 @@
       ],
       "generated_at": "2026-10-25T09:31:26.861Z",
       "generated_by": "github-models"
+    }
+  },
+  {
+    "id": "491f8b81d0677b8e",
+    "status": "candidate",
+    "title_original": "Global Battery Materials tests a 22-tonne battery-electric haul truck at Canadian graphite mine",
+    "source_name": "Charged EVs",
+    "source_url": "https://chargedevs.com/newswire/global-battery-materials-tests-a-22-tonne-battery-electric-haul-truck-at-canadian-graphite-mine/",
+    "source_feed": "https://chargedevs.com/feed/",
+    "published_at": "2026-11-30T15:30:00.000Z",
+    "discovered_at": "2026-11-30T16:25:32.329Z",
+    "sector": "madencilik",
+    "subsector": null,
+    "technologies": [
+      "elektrifikasyon"
+    ],
+    "relevance_score": 148,
+    "editorial_fit_score": 67,
+    "summary_source": "Global Battery Materials is a vertically integrated critical minerals and battery technology company. The firm has mineral assets in Canada, a battery materials laboratory in Québec, and patented anode processing... Read more »",
+    "editorial": {
+      "title_tr": "",
+      "dek_tr": "",
+      "summary_tr": "",
+      "why_it_matters_tr": "",
+      "seo_title": "",
+      "meta_description": "",
+      "hero_image": "",
+      "reviewed": false
+    }
+  },
+  {
+    "id": "ee2992dab41670ed",
+    "status": "candidate",
+    "title_original": "LGMG unveils haul truck with electric wheel drive",
+    "source_name": "electrive",
+    "source_url": "https://www.electrive.com/2026/11/30/lgmg-unveils-haul-truck-with-electric-wheel-drive/",
+    "source_feed": "https://www.electrive.com/feed/",
+    "published_at": "2026-11-30T14:00:00.000Z",
+    "discovered_at": "2026-11-30T16:25:32.441Z",
+    "sector": "madencilik",
+    "subsector": null,
+    "technologies": [
+      "elektrifikasyon"
+    ],
+    "relevance_score": 148,
+    "editorial_fit_score": 67,
+    "summary_source": "Chinese construction machinery manufacturer LGMG unveiled the new VTH150 dump truck for mining at bauma China 2026 in Shanghai. The vehicle features an electric wheel drive with permanent magnet synchronous motors and was specifically developed for heavy-duty transport in large open-pit mines.",
+    "editorial": {
+      "title_tr": "",
+      "dek_tr": "",
+      "summary_tr": "",
+      "why_it_matters_tr": "",
+      "seo_title": "",
+      "meta_description": "",
+      "hero_image": "",
+      "reviewed": false
     }
   },
   {
@@ -9264,6 +9349,32 @@
       ],
       "generated_at": "2026-10-24T18:02:30.035Z",
       "generated_by": "github-models"
+    }
+  },
+  {
+    "id": "7240185f6d734552",
+    "status": "candidate",
+    "title_original": "TERRATEC TBM Rosalia passes factory test for Palermo rail link",
+    "source_name": "Tunnels & Tunnelling",
+    "source_url": "https://www.tunnelsandtunnelling.com/news/terratec-tbm-rosalia-factory-test-palermo/",
+    "source_feed": "https://www.tunnelsandtunnelling.com/feed/",
+    "published_at": "2026-11-30T13:03:35.000Z",
+    "discovered_at": "2026-11-30T16:25:32.375Z",
+    "sector": "is-makinalari",
+    "subsector": null,
+    "technologies": [],
+    "relevance_score": 116,
+    "editorial_fit_score": 55,
+    "summary_source": "TERRATEC’s EPB TBM Rosalia completed factory acceptance testing in Japan before shipment to Palermo for excavation on the final link. The post TERRATEC TBM Rosalia passes factory test for Palermo rail link appeared first on Tunnels and Tunnelling.",
+    "editorial": {
+      "title_tr": "",
+      "dek_tr": "",
+      "summary_tr": "",
+      "why_it_matters_tr": "",
+      "seo_title": "",
+      "meta_description": "",
+      "hero_image": "",
+      "reviewed": false
     }
   },
   {
