@@ -2081,7 +2081,7 @@
   },
   {
     "id": "dd024d2098be1016",
-    "status": "candidate",
+    "status": "drafted",
     "title_original": "Danfoss and Proterra to integrate electric drive components",
     "source_name": "electrive",
     "source_url": "https://www.electrive.com/2026/11/30/danfoss-and-proterra-to-integrate-electric-drive-components/",
@@ -2098,14 +2098,40 @@
     "editorial_fit_score": 79,
     "summary_source": "US battery system manufacturer Proterra and the Danish technology group Danfoss' Editron drivetrain division have announced a collaboration. Together, the companies aim to offer pre-validated and integrated electrification solutions for specialty vehicle original equipment manufacturers (OEMs).",
     "editorial": {
-      "title_tr": "",
-      "dek_tr": "",
-      "summary_tr": "",
-      "why_it_matters_tr": "",
-      "seo_title": "",
-      "meta_description": "",
+      "title_tr": "Danfoss Editron ve Proterra elektrikli tahrik çözümlerini entegre edecek",
+      "dek_tr": "İki şirket, özel amaçlı araç üreticilerine yönelik ön doğrulanmış ve entegre elektrifikasyon çözümleri sunmak için iş birliği duyurdu. Bileşenler ve entegrasyon kapsamı hakkında kaynakta teknik ayrıntı bulunmuyor.",
+      "summary_tr": "Electrive’ın aktardığına göre ABD merkezli batarya sistemi üreticisi Proterra ile Danfoss’un Editron tahrik bölümü, özel amaçlı araç üreticilerine yönelik entegre elektrifikasyon çözümleri geliştirmek üzere iş birliği yapacak.\n\nDuyuruda çözümlerin ön doğrulamadan geçirilmiş olarak sunulmasının hedeflendiği belirtiliyor. Kullanılacak batarya ve tahrik bileşenleri, güç değerleri veya belirli araç uygulamaları açıklanmıyor.",
+      "why_it_matters_tr": "Entegre batarya ve tahrik çözümleri, özel amaçlı mobil makinelerde elektrifikasyon projelerinin sistem uyumunu ele alabilir. Ancak iş birliğinin hangi makine sınıflarına ve teknik konfigürasyonlara yönelik olduğu henüz net değil.",
+      "seo_title": "Danfoss Editron ve Proterra’dan elektrikli tahrik iş birliği",
+      "meta_description": "Danfoss Editron ve Proterra, özel amaçlı araç üreticilerine yönelik ön doğrulanmış entegre elektrifikasyon çözümleri sunmak için iş birliği duyurdu.",
       "hero_image": "",
-      "reviewed": false
+      "reviewed": false,
+      "key_facts": [
+        "Proterra ile Danfoss Editron bir iş birliği duyurdu.",
+        "Hedef, özel amaçlı araç OEM'lerine ön doğrulanmış ve entegre elektrifikasyon çözümleri sunmak."
+      ],
+      "suggested_tags": [
+        "Danfoss Editron",
+        "Proterra",
+        "elektrikli tahrik",
+        "özel amaçlı araçlar"
+      ],
+      "suggested_sector": "elektrifikasyon",
+      "editorial_format": "haber",
+      "suggested_technologies": [
+        "elektrifikasyon",
+        "yuruyus-guc-aktarma"
+      ],
+      "source_facts_used": [
+        "Kaynak metin, Proterra ile Danfoss Editron arasında iş birliği duyurulduğunu bildiriyor.",
+        "Kaynak metin, özel amaçlı araç OEM'leri için ön doğrulanmış entegre elektrifikasyon çözümlerinin hedeflendiğini belirtiyor."
+      ],
+      "uncertainty_notes": [
+        "Kaynak sayfasına erişim uyarısı bulunuyor; kapsam yalnızca iletilen kısa özete dayanıyor.",
+        "Bileşenler, teknik özellikler, uygulama alanları ve birincil şirket duyurusu kaynak girdisinde yer almıyor; ayrıntılı teknik haber için doğrulanmaları gerekir."
+      ],
+      "generated_at": "2026-11-30T16:26:36.478Z",
+      "generated_by": "github-models"
     }
   },
   {
@@ -3944,7 +3970,7 @@
   },
   {
     "id": "491f8b81d0677b8e",
-    "status": "candidate",
+    "status": "drafted",
     "title_original": "Global Battery Materials tests a 22-tonne battery-electric haul truck at Canadian graphite mine",
     "source_name": "Charged EVs",
     "source_url": "https://chargedevs.com/newswire/global-battery-materials-tests-a-22-tonne-battery-electric-haul-truck-at-canadian-graphite-mine/",
@@ -3960,19 +3986,49 @@
     "editorial_fit_score": 67,
     "summary_source": "Global Battery Materials is a vertically integrated critical minerals and battery technology company. The firm has mineral assets in Canada, a battery materials laboratory in Québec, and patented anode processing... Read more »",
     "editorial": {
-      "title_tr": "",
-      "dek_tr": "",
-      "summary_tr": "",
-      "why_it_matters_tr": "",
-      "seo_title": "",
-      "meta_description": "",
+      "title_tr": "Kearney grafit madeninde 22 ton taşıma kapasiteli elektrikli kamyon deneniyor",
+      "dek_tr": "Global Battery Materials, Ontario’daki Kearney Grafit Madeni’nde MEDATech’in bataryalı elektrikli kamyonuyla bir haftalık saha denemesi başlattı. Deneme verileri, dijital modelleri gerçek çalışma döngüleriyle karşılaştırmak için kullanılacak.",
+      "summary_tr": "Global Battery Materials, Kearney Grafit Madeni’nde MEDATech tarafından geliştirilen, 22 ton taşıma kapasiteli bataryalı elektrikli kamyonu deniyor. Kaynakta çalışmanın Natural Resources Canada tarafından finanse edildiği, MEDATech Engineering tarafından yürütüldüğü ve Green Graphite Technologies’in destek verdiği belirtiliyor.\n\nBir haftalık gerçek saha denemesinde kamyonun maden içi taşıma döngülerinden veri toplanıyor. Bu veriler dijital modellemeyle karşılaştırılacak; deneme sonrasında çalışma koşullarına göre performans, enerji tüketimi ve şarj gereksinimlerini ele alan bir vaka çalışmasının yayımlanması planlanıyor.\n\nOrtakların sonuçları Nisan 2027’de bir webinarda sunmayı planladığı bildiriliyor. Kaynakta batarya kapasitesi, şarj altyapısı veya denemenin ölçülmüş sonuçları henüz verilmemiş.",
+      "why_it_matters_tr": "Gerçek maden taşıma döngülerinden toplanan veriler, elektrikli kamyonların enerji ve şarj gereksinimlerini işletme koşullarıyla birlikte değerlendirmeye yardımcı olabilir. Sonuçlar henüz yayımlanmadığından, denemenin performans veya maliyet açısından ne gösterdiği konusunda çıkarım yapılamaz.",
+      "seo_title": "Kearney madeninde 22 tonluk elektrikli kamyon denemesi",
+      "meta_description": "Global Battery Materials, Kearney Grafit Madeni’nde MEDATech’in 22 ton taşıma kapasiteli elektrikli kamyonunu gerçek saha döngülerinde test ediyor.",
       "hero_image": "",
-      "reviewed": false
+      "reviewed": false,
+      "key_facts": [
+        "Deneme Ontario’daki Kearney Grafit Madeni’nde yürütülüyor.",
+        "MEDATech kamyonunun belirtilen taşıma kapasitesi 22 ton.",
+        "Saha denemesi bir hafta sürüyor ve dijital modellemeyle karşılaştırma için veri topluyor.",
+        "Ortaklar sonuçları Nisan 2027’de sunmayı planlıyor."
+      ],
+      "suggested_tags": [
+        "yerüstü madenciliği",
+        "elektrikli maden kamyonu",
+        "MEDATech",
+        "Kearney Grafit Madeni",
+        "maden elektrifikasyonu"
+      ],
+      "suggested_sector": "madencilik",
+      "editorial_format": "haber",
+      "suggested_technologies": [
+        "elektrifikasyon"
+      ],
+      "source_facts_used": [
+        "Kaynak metin, Kearney Grafit Madeni’nde MEDATech’in 22 ton taşıma kapasiteli bataryalı kamyonuyla bir haftalık saha denemesi yapıldığını bildiriyor.",
+        "Kaynak metin, saha verilerinin dijital modelleri doğrulamak için kullanılacağını ve performans, enerji tüketimi ile şarj gereksinimlerini kapsayan bir vaka çalışmasının planlandığını belirtiyor.",
+        "Kaynak metin, çalışmanın Natural Resources Canada tarafından finanse edildiğini ve sonuçların Nisan 2027’de sunulmasının planlandığını aktarıyor."
+      ],
+      "uncertainty_notes": [
+        "Performans, enerji tüketimi ve şarj gereksinimlerine ilişkin ölçülmüş sonuçlar henüz kaynakta bulunmuyor.",
+        "Batarya kapasitesi, şarj yöntemi ve kamyonun teknik konfigürasyonu açıklanmamış.",
+        "Bilgiler sektör yayınına dayalı; üretici veya kurum kaynaklı birincil duyuru girdide yer almıyor. Teknik sonuçlar yayımlandığında birincil kaynakla doğrulanmalı."
+      ],
+      "generated_at": "2026-11-30T16:26:36.478Z",
+      "generated_by": "github-models"
     }
   },
   {
     "id": "ee2992dab41670ed",
-    "status": "candidate",
+    "status": "drafted",
     "title_original": "LGMG unveils haul truck with electric wheel drive",
     "source_name": "electrive",
     "source_url": "https://www.electrive.com/2026/11/30/lgmg-unveils-haul-truck-with-electric-wheel-drive/",
@@ -3988,14 +4044,44 @@
     "editorial_fit_score": 67,
     "summary_source": "Chinese construction machinery manufacturer LGMG unveiled the new VTH150 dump truck for mining at bauma China 2026 in Shanghai. The vehicle features an electric wheel drive with permanent magnet synchronous motors and was specifically developed for heavy-duty transport in large open-pit mines.",
     "editorial": {
-      "title_tr": "",
-      "dek_tr": "",
-      "summary_tr": "",
-      "why_it_matters_tr": "",
-      "seo_title": "",
-      "meta_description": "",
+      "title_tr": "LGMG, VTH150 elektrikli tekerlek tahrikli maden kamyonunu tanıttı",
+      "dek_tr": "LGMG’nin bauma China 2026’da tanıttığı bildirilen VTH150, açık ocaklarda ağır hizmet taşımacılığı için geliştirildi. Kaynak özeti, kamyonda kalıcı mıknatıslı senkron motorlar kullanan elektrikli tekerlek tahriki bulunduğunu aktarıyor.",
+      "summary_tr": "Electrive’ın kısa haber özetine göre Çinli iş makinesi üreticisi LGMG, VTH150 maden kamyonunu Şanghay’daki bauma China 2026’da tanıttı. Araç, büyük açık ocak madenlerinde ağır hizmet taşımacılığı için geliştirildi.\n\nÖzette VTH150’nin kalıcı mıknatıslı senkron motorlarla çalışan elektrikli tekerlek tahrikine sahip olduğu belirtiliyor. Taşıma kapasitesi, motor gücü, batarya sistemi ve aracın çalışma performansına ilişkin başka teknik veri verilmemiş.",
+      "why_it_matters_tr": "Elektrikli tekerlek tahriki, büyük açık ocak kamyonlarında güç aktarım mimarisini elektrifikasyon açısından gündeme getiriyor. Ancak teknik farkı ve işletme etkisini değerlendirmek için tahrik sistemi, enerji depolama ve kapasite verilerinin açıklanması gerekiyor.",
+      "seo_title": "LGMG VTH150 elektrikli tekerlek tahrikli maden kamyonu",
+      "meta_description": "LGMG’nin VTH150 maden kamyonu, kaynak özetine göre kalıcı mıknatıslı senkron motorlu elektrikli tekerlek tahrikiyle tanıtıldı.",
       "hero_image": "",
-      "reviewed": false
+      "reviewed": false,
+      "key_facts": [
+        "Kaynak özeti, LGMG VTH150’nin bauma China 2026’da tanıtıldığını bildiriyor.",
+        "Kamyonun büyük açık ocaklarda ağır hizmet taşımacılığı için geliştirildiği belirtiliyor.",
+        "Özete göre elektrikli tekerlek tahrikinde kalıcı mıknatıslı senkron motorlar kullanılıyor."
+      ],
+      "suggested_tags": [
+        "LGMG",
+        "VTH150",
+        "maden kamyonu",
+        "elektrikli tekerlek tahriki",
+        "açık ocak madenciliği"
+      ],
+      "suggested_sector": "madencilik",
+      "editorial_format": "haber",
+      "suggested_technologies": [
+        "elektrifikasyon",
+        "yuruyus-guc-aktarma"
+      ],
+      "source_facts_used": [
+        "Kaynak özeti, LGMG’nin VTH150’yi bauma China 2026’da tanıttığını aktarıyor.",
+        "Kaynak özeti, kamyonun büyük açık ocaklarda ağır hizmet taşımacılığına yönelik olduğunu belirtiyor.",
+        "Kaynak özeti, elektrikli tekerlek tahrikinde kalıcı mıknatıslı senkron motorlar bulunduğunu bildiriyor."
+      ],
+      "uncertainty_notes": [
+        "Kaynak sayfasına erişim uyarısı bulunuyor; içerik yalnızca iletilen kısa özete dayanıyor.",
+        "Taşıma kapasitesi, güç, batarya ve tahrik sisteminin ayrıntıları verilmemiş.",
+        "Üretici kaynaklı birincil duyuru girdide yer almıyor; teknik özellikler yayımlanmadan önce doğrulanmalı."
+      ],
+      "generated_at": "2026-11-30T16:26:36.478Z",
+      "generated_by": "github-models"
     }
   },
   {
