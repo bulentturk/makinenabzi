@@ -2081,7 +2081,7 @@
   },
   {
     "id": "dd024d2098be1016",
-    "status": "drafted",
+    "status": "published",
     "title_original": "Danfoss and Proterra to integrate electric drive components",
     "source_name": "electrive",
     "source_url": "https://www.electrive.com/2026/11/30/danfoss-and-proterra-to-integrate-electric-drive-components/",
@@ -2131,7 +2131,9 @@
         "Bileşenler, teknik özellikler, uygulama alanları ve birincil şirket duyurusu kaynak girdisinde yer almıyor; ayrıntılı teknik haber için doğrulanmaları gerekir."
       ],
       "generated_at": "2026-11-30T16:26:36.478Z",
-      "generated_by": "github-models"
+      "generated_by": "github-models",
+      "review_result": "auto_published",
+      "reviewed_at": "2026-11-30T19:03:51.482Z"
     }
   },
   {
