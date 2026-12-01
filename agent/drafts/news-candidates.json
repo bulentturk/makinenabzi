@@ -62,6 +62,35 @@
     "subsector": null
   },
   {
+    "id": "b0cd8ab295d2ff0e",
+    "status": "candidate",
+    "title_original": "Chitian Motor displays world class battery electric truck line up at bauma CHINA",
+    "source_name": "International Mining",
+    "source_url": "https://im-mining.com/2026/12/01/chitian-motor-displays-world-class-battery-electric-truck-line-up-at-bauma-china/",
+    "source_feed": "https://im-mining.com/feed/",
+    "published_at": "2026-12-01T16:57:00.000Z",
+    "discovered_at": "2026-12-01T23:21:00.619Z",
+    "sector": "madencilik",
+    "subsector": null,
+    "technologies": [
+      "elektrifikasyon",
+      "otonomi-ai"
+    ],
+    "relevance_score": 166,
+    "editorial_fit_score": 89,
+    "summary_source": "One of the best things about attending bauma CHINA is that it is a chance to see major Chinese companies and brands that are not yet on the global radar but have many interesting technology innovations already available and developed. One of these is Chitian Motor Corporation and its CRATTON brand. Based in Shiyan City, The post Chitian Motor displays world class battery electric truck line up at bauma CHINA appeared first on International Mining.",
+    "editorial": {
+      "title_tr": "",
+      "dek_tr": "",
+      "summary_tr": "",
+      "why_it_matters_tr": "",
+      "seo_title": "",
+      "meta_description": "",
+      "hero_image": "",
+      "reviewed": false
+    }
+  },
+  {
     "id": "c1224d51883f63f6",
     "status": "drafted",
     "title_original": "Boonray deepens electric mining truck cooperation with Vale Indonesia",
@@ -461,6 +490,34 @@
     }
   },
   {
+    "id": "5c8a76ca3a443b0d",
+    "status": "candidate",
+    "title_original": "DEUTZ @ bauma China 2026: TCD 11.5 L6",
+    "source_name": "Powertrain International Off-Highway",
+    "source_url": "https://www.powertraininternationalweb.com/events/deutz-tcd-11-5-l6-bauma-china/",
+    "source_feed": "https://www.powertraininternationalweb.com/category/off-highway/feed/",
+    "published_at": "2026-12-01T08:13:53.000Z",
+    "discovered_at": "2026-12-01T23:21:01.145Z",
+    "sector": "is-makinalari",
+    "subsector": null,
+    "technologies": [
+      "yuruyus-guc-aktarma"
+    ],
+    "relevance_score": 161,
+    "editorial_fit_score": 67,
+    "summary_source": "In world premiere DEUTZ unveiled at bauma China 2026 the new TCD 11.5 L6 for demanding off-highway applications The post DEUTZ @ bauma China 2026: TCD 11.5 L6 appeared first on Powertrain International.",
+    "editorial": {
+      "title_tr": "",
+      "dek_tr": "",
+      "summary_tr": "",
+      "why_it_matters_tr": "",
+      "seo_title": "",
+      "meta_description": "",
+      "hero_image": "",
+      "reviewed": false
+    }
+  },
+  {
     "id": "d7efc2176ed80985",
     "status": "drafted",
     "title_original": "Cummins F4.5 for the CLAAS ARION 4 CMATIC TotY 2027",
@@ -629,6 +686,34 @@
       ],
       "generated_at": "2026-11-08T11:38:02.185Z",
       "generated_by": "github-models"
+    }
+  },
+  {
+    "id": "058614d0bcbf2f8a",
+    "status": "candidate",
+    "title_original": "Develon adds to wide body mining truck range with the DWT90",
+    "source_name": "International Mining",
+    "source_url": "https://im-mining.com/2026/12/01/develon-adds-to-wide-body-mining-truck-range-with-the-dwt90/",
+    "source_feed": "https://im-mining.com/feed/",
+    "published_at": "2026-12-01T09:34:22.000Z",
+    "discovered_at": "2026-12-01T23:21:00.624Z",
+    "sector": "madencilik",
+    "subsector": null,
+    "technologies": [
+      "elektrifikasyon"
+    ],
+    "relevance_score": 158,
+    "editorial_fit_score": 67,
+    "summary_source": "Chinese OEMs are far ahead in terms of wide body truck development and supply to the mining industry – in fact it was Tonly Heavy Industries that invented the concept. Today large numbers of conventional diesel as well as hybrid and battery models are operating in China and increasingly overseas. As a result other large The post Develon adds to wide body mining truck range with the DWT90 appeared first on International Mining.",
+    "editorial": {
+      "title_tr": "",
+      "dek_tr": "",
+      "summary_tr": "",
+      "why_it_matters_tr": "",
+      "seo_title": "",
+      "meta_description": "",
+      "hero_image": "",
+      "reviewed": false
     }
   },
   {
@@ -2077,6 +2162,35 @@
       ],
       "generated_at": "2026-10-22T19:08:36.421Z",
       "generated_by": "github-models"
+    }
+  },
+  {
+    "id": "a4a3c44b9e464571",
+    "status": "candidate",
+    "title_original": "Prevost unveils battery-electric coach for North America",
+    "source_name": "electrive",
+    "source_url": "https://www.electrive.com/2026/12/01/prevost-unveils-battery-electric-coach-for-north-america/",
+    "source_feed": "https://www.electrive.com/feed/",
+    "published_at": "2026-12-01T13:30:00.000Z",
+    "discovered_at": "2026-12-01T23:21:00.256Z",
+    "sector": "elektrifikasyon",
+    "subsector": null,
+    "technologies": [
+      "elektrifikasyon",
+      "yuruyus-guc-aktarma"
+    ],
+    "relevance_score": 156,
+    "editorial_fit_score": 79,
+    "summary_source": "Prevost, a Canadian bus manufacturer owned by the Volvo Group, is introducing its first electric coach for the North American market with the H3-45 Electric. The vehicle is based on the diesel H3-45 but features a complete electric drivetrain from Volvo Buses - and MCS charging functionality.",
+    "editorial": {
+      "title_tr": "",
+      "dek_tr": "",
+      "summary_tr": "",
+      "why_it_matters_tr": "",
+      "seo_title": "",
+      "meta_description": "",
+      "hero_image": "",
+      "reviewed": false
     }
   },
   {
@@ -7621,6 +7735,32 @@
     }
   },
   {
+    "id": "943adf192be3a422",
+    "status": "candidate",
+    "title_original": "Yanmar Strengthens Alabama Dealer Network with Pittman Tractor",
+    "source_name": "Construction Equipment Guide",
+    "source_url": "https://www.constructionequipmentguide.com/yanmar-strengthens-alabama-dealer-network-with-pittman-tractor/72892",
+    "source_feed": "https://feeds.feedburner.com/ceg",
+    "published_at": "2026-12-01T05:00:00.000Z",
+    "discovered_at": "2026-12-01T23:21:00.166Z",
+    "sector": "tarim",
+    "subsector": null,
+    "technologies": [],
+    "relevance_score": 130,
+    "editorial_fit_score": 55,
+    "summary_source": "Yanmar Compact Equipment is strengthening its dealer network in southern Alabama through a new partnership with Pittman Tractor Company....",
+    "editorial": {
+      "title_tr": "",
+      "dek_tr": "",
+      "summary_tr": "",
+      "why_it_matters_tr": "",
+      "seo_title": "",
+      "meta_description": "",
+      "hero_image": "",
+      "reviewed": false
+    }
+  },
+  {
     "id": "7903da2f57593833",
     "status": "drafted",
     "title_original": "Manitowoc Launches Largest Potain Luffing Jib Crane",
@@ -8743,6 +8883,32 @@
     }
   },
   {
+    "id": "8a7bf646d9607e05",
+    "status": "candidate",
+    "title_original": "Serious money paid for John Deere 8530",
+    "source_name": "profi",
+    "source_url": "https://www.profi.co.uk/news/serious-money-paid-for-john-deere-8530/",
+    "source_feed": "https://www.profi.co.uk/feed/",
+    "published_at": "2026-12-01T09:00:00.000Z",
+    "discovered_at": "2026-12-01T23:21:01.513Z",
+    "sector": "tarim",
+    "subsector": null,
+    "technologies": [],
+    "relevance_score": 125,
+    "editorial_fit_score": 55,
+    "summary_source": "A 2009 John Deere 8530 with 2,367 hours on its clock sold for an eye-watering £153,174 at a Cheffins’ sale. One of 152 lots of agricultural and plant machinery auctioned on behalf of Gollins agricultural contractors in Aylesbury, Buckinghamshire, the tractor was originally purchased new for £90,000. Bought by a farmer in Kent, it will […] The post Serious money paid for John Deere 8530 appeared first on Profi.",
+    "editorial": {
+      "title_tr": "",
+      "dek_tr": "",
+      "summary_tr": "",
+      "why_it_matters_tr": "",
+      "seo_title": "",
+      "meta_description": "",
+      "hero_image": "",
+      "reviewed": false
+    }
+  },
+  {
     "id": "b1ca6a249b7bd252",
     "status": "drafted",
     "title_original": "Stoneless shows new stone collector",
@@ -9588,6 +9754,58 @@
       ],
       "generated_at": "2026-10-24T18:02:30.035Z",
       "generated_by": "github-models"
+    }
+  },
+  {
+    "id": "4c9ca49149afe7e9",
+    "status": "candidate",
+    "title_original": "Metrolinx’s Corkie completes tunnel breakthrough at Toronto’s King West Station",
+    "source_name": "Tunnels & Tunnelling",
+    "source_url": "https://www.tunnelsandtunnelling.com/news/metrolinxs-corkie-tunnel-breakthrough/",
+    "source_feed": "https://www.tunnelsandtunnelling.com/feed/",
+    "published_at": "2026-12-01T11:25:56.000Z",
+    "discovered_at": "2026-12-01T23:21:00.147Z",
+    "sector": "is-makinalari",
+    "subsector": null,
+    "technologies": [],
+    "relevance_score": 116,
+    "editorial_fit_score": 55,
+    "summary_source": "Metrolinx's second TBM on the Ontario Line, known as Corkie, broke through into the future King West Station on 24 November. The post Metrolinx’s Corkie completes tunnel breakthrough at Toronto’s King West Station appeared first on Tunnels and Tunnelling.",
+    "editorial": {
+      "title_tr": "",
+      "dek_tr": "",
+      "summary_tr": "",
+      "why_it_matters_tr": "",
+      "seo_title": "",
+      "meta_description": "",
+      "hero_image": "",
+      "reviewed": false
+    }
+  },
+  {
+    "id": "b4416c138355cdd2",
+    "status": "candidate",
+    "title_original": "TBM Siruvani completes 888m tunnel on Chennai Metro Corridor 3",
+    "source_name": "Tunnels & Tunnelling",
+    "source_url": "https://www.tunnelsandtunnelling.com/news/tbm-siruvani-chennai-metro-corridor-3-breakthrough/",
+    "source_feed": "https://www.tunnelsandtunnelling.com/feed/",
+    "published_at": "2026-12-01T10:27:35.000Z",
+    "discovered_at": "2026-12-01T23:21:00.149Z",
+    "sector": "is-makinalari",
+    "subsector": null,
+    "technologies": [],
+    "relevance_score": 116,
+    "editorial_fit_score": 55,
+    "summary_source": "TBM Siruvani has broken through at Thousand Lights Metro Station on Chennai Metro Rail Limited's (CMRL) Phase II project in Tamil Nadu, India. The post TBM Siruvani completes 888m tunnel on Chennai Metro Corridor 3 appeared first on Tunnels and Tunnelling.",
+    "editorial": {
+      "title_tr": "",
+      "dek_tr": "",
+      "summary_tr": "",
+      "why_it_matters_tr": "",
+      "seo_title": "",
+      "meta_description": "",
+      "hero_image": "",
+      "reviewed": false
     }
   },
   {
@@ -10724,6 +10942,32 @@
       ],
       "generated_at": "2026-10-25T09:31:26.861Z",
       "generated_by": "github-models"
+    }
+  },
+  {
+    "id": "909b68080a2bb65d",
+    "status": "candidate",
+    "title_original": "bauma CHINA 2026, küresel iş makineleri sektörünü Şanghay’da buluşturdu",
+    "source_name": "Makina Market",
+    "source_url": "https://makina-market.com.tr/bauma-china-2026-kuresel-is-makineleri-sektorunu-sanghayda-bulusturdu/",
+    "source_feed": "https://makina-market.com.tr/feed/",
+    "published_at": "2026-12-01T08:00:37.000Z",
+    "discovered_at": "2026-12-01T23:21:02.986Z",
+    "sector": "is-makinalari",
+    "subsector": null,
+    "technologies": [],
+    "relevance_score": 106,
+    "editorial_fit_score": 55,
+    "summary_source": "İlk kez iki ayrı fuar merkezinde düzenlenen bauma CHINA 2026, toplam 400 bin metrekarelik fuar alanında 37 ülke… The post bauma CHINA 2026, küresel iş makineleri sektörünü Şanghay’da buluşturdu first appeared on Makina Market.",
+    "editorial": {
+      "title_tr": "",
+      "dek_tr": "",
+      "summary_tr": "",
+      "why_it_matters_tr": "",
+      "seo_title": "",
+      "meta_description": "",
+      "hero_image": "",
+      "reviewed": false
     }
   },
   {
