@@ -5847,6 +5847,32 @@
     }
   },
   {
+    "id": "3ca1189a0464b562",
+    "status": "candidate",
+    "title_original": "Cat R1300 LHD finds its way underground thanks to Redpath USA, Resolution Copper collaboration",
+    "source_name": "International Mining",
+    "source_url": "https://im-mining.com/2026/11/30/cat-r1300-lhd-finds-its-way-underground-thanks-to-redpath-usa-resolution-copper-collaboration/",
+    "source_feed": "https://im-mining.com/feed/",
+    "published_at": "2026-11-30T19:52:15.000Z",
+    "discovered_at": "2026-12-01T05:38:47.556Z",
+    "sector": "madencilik",
+    "subsector": "yeraltı-madenciliği",
+    "technologies": [],
+    "relevance_score": 140,
+    "editorial_fit_score": 77,
+    "summary_source": "Moving a 52,000-pound (23,587 kg) loader is a big job, but getting it nearly 7,000 ft (2,134 m) underground takes a little more planning. That’s what crews from Redpath USA and Resolution Copper recently accomplished, lowering a Caterpillar R1300 underground loader through No. 10 Shaft to support ongoing development work on 68 Level. The Cat The post Cat R1300 LHD finds its way underground thanks to Redpath USA, Resolution Copper collaboration appeared first on International Mining.",
+    "editorial": {
+      "title_tr": "",
+      "dek_tr": "",
+      "summary_tr": "",
+      "why_it_matters_tr": "",
+      "seo_title": "",
+      "meta_description": "",
+      "hero_image": "",
+      "reviewed": false
+    }
+  },
+  {
     "id": "6416a1584c03b1e8",
     "status": "drafted",
     "title_original": "China’s REBIO Group develops advanced crusher wear solutions for Sijiaying & Simandou mines",
@@ -6615,6 +6641,32 @@
       ],
       "generated_at": "2026-11-09T23:45:09.768Z",
       "generated_by": "github-models"
+    }
+  },
+  {
+    "id": "98927cfa2be44081",
+    "status": "candidate",
+    "title_original": "Liebherr’s Hydrogen-Powered L566 H Wheel Loader Begins Field Testing",
+    "source_name": "Equipment World",
+    "source_url": "https://www.equipmentworld.com/alternative-power/hydrogen/article/16542662/liebherr-tests-hydrogenpowered-l-566-h-wheel-loader",
+    "source_feed": "https://www.equipmentworld.com/feed/",
+    "published_at": "2026-11-30T17:00:00.000Z",
+    "discovered_at": "2026-12-01T05:38:47.490Z",
+    "sector": "is-makinalari",
+    "subsector": null,
+    "technologies": [],
+    "relevance_score": 135,
+    "editorial_fit_score": 55,
+    "summary_source": "A multi-year pilot project in Germany is testing whether hydrogen can deliver reliable, low-emission performance in demanding...",
+    "editorial": {
+      "title_tr": "",
+      "dek_tr": "",
+      "summary_tr": "",
+      "why_it_matters_tr": "",
+      "seo_title": "",
+      "meta_description": "",
+      "hero_image": "",
+      "reviewed": false
     }
   },
   {
@@ -9228,6 +9280,32 @@
       ],
       "generated_at": "2026-11-23T15:34:30.184Z",
       "generated_by": "github-models"
+    }
+  },
+  {
+    "id": "6096c42a4f6d89d1",
+    "status": "candidate",
+    "title_original": "Recycling Ceramic Tile in Valencia",
+    "source_name": "Construction Equipment Guide",
+    "source_url": "https://www.constructionequipmentguide.com/recycling-ceramic-tile-in-valencia/72883",
+    "source_feed": "https://feeds.feedburner.com/ceg",
+    "published_at": "2026-11-30T05:00:00.000Z",
+    "discovered_at": "2026-12-01T05:38:47.233Z",
+    "sector": "is-makinalari",
+    "subsector": null,
+    "technologies": [],
+    "relevance_score": 120,
+    "editorial_fit_score": 55,
+    "summary_source": "An impact crusher and a screening plant from Kleemann are helping to recycle ceramics in Valencia....",
+    "editorial": {
+      "title_tr": "",
+      "dek_tr": "",
+      "summary_tr": "",
+      "why_it_matters_tr": "",
+      "seo_title": "",
+      "meta_description": "",
+      "hero_image": "",
+      "reviewed": false
     }
   },
   {
