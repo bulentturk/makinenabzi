@@ -63,7 +63,7 @@
   },
   {
     "id": "b0cd8ab295d2ff0e",
-    "status": "candidate",
+    "status": "drafted",
     "title_original": "Chitian Motor displays world class battery electric truck line up at bauma CHINA",
     "source_name": "International Mining",
     "source_url": "https://im-mining.com/2026/12/01/chitian-motor-displays-world-class-battery-electric-truck-line-up-at-bauma-china/",
@@ -80,14 +80,44 @@
     "editorial_fit_score": 89,
     "summary_source": "One of the best things about attending bauma CHINA is that it is a chance to see major Chinese companies and brands that are not yet on the global radar but have many interesting technology innovations already available and developed. One of these is Chitian Motor Corporation and its CRATTON brand. Based in Shiyan City, The post Chitian Motor displays world class battery electric truck line up at bauma CHINA appeared first on International Mining.",
     "editorial": {
-      "title_tr": "",
-      "dek_tr": "",
-      "summary_tr": "",
-      "why_it_matters_tr": "",
-      "seo_title": "",
-      "meta_description": "",
+      "title_tr": "Chitian Motor, CRATTON Bataryalı Kamyon Serisini bauma CHINA'da Sergiliyor",
+      "dek_tr": "Chitian Motor Corporation, CRATTON marka bataryalı elektrikli kamyon ürünlerini bauma CHINA fuarında tanıtıyor. Kaynak, ürün serisine ait ayrıntılı teknik veriler vermiyor.",
+      "summary_tr": "Uluslararası Madencilik, Chitian Motor Corporation'ın CRATTON markasıyla bataryalı elektrikli kamyon serisini bauma CHINA kapsamında sergilediğini bildiriyor.\n\nŞirketin Şiyan City merkezli olduğu belirtilirken, kaynak metninde modellerin taşıma kapasitesi, batarya sistemleri, menzil veya sahadaki kullanım senaryosu gibi teknik ayrıntılara yer verilmemiştir.",
+      "why_it_matters_tr": "Bataryalı kamyonların madencilikte kullanım potansiyeli yüksek olsa da bu duyurunun teknik kapsamı yalnızca sergi bilgisinin ötesine geçmediği için değerlendirme sınırlı kalıyor.",
+      "seo_title": "Chitian Motor CRATTON Bataryalı Kamyon Serisini Tanıtıyor",
+      "meta_description": "Chitian Motor Corporation, CRATTON bataryalı elektrikli kamyon serisini bauma CHINA'da sergiliyor. Ayrıntılı teknik bilgiler henüz doğrulanmadı.",
       "hero_image": "",
-      "reviewed": false
+      "reviewed": false,
+      "key_facts": [
+        "Chitian Motor Corporation CRATTON markasıyla bataryalı elektrikli kamyon serisini bauma CHINA'da sergiliyor.",
+        "Şirketin merkezi Shiyan City olarak belirtiliyor.",
+        "Kaynak metninde model veya teknik özellik ayrıntısı bulunmuyor."
+      ],
+      "suggested_tags": [
+        "Chitian Motor",
+        "CRATTON",
+        "bataryalı kamyon",
+        "madencilik",
+        "bauma CHINA"
+      ],
+      "suggested_sector": "madencilik",
+      "editorial_format": "haber",
+      "suggested_technologies": [
+        "elektrifikasyon",
+        "otonomi-ai"
+      ],
+      "source_facts_used": [
+        "Chitian Motor Corporation'ın CRATTON marka bataryalı elektrikli kamyon serisini bauma CHINA'da sergilediği",
+        "Şirketin Shiyan City merkezli olduğu",
+        "Kaynak metninin model ve teknik özellik ayrıntısı içermediği"
+      ],
+      "uncertainty_notes": [
+        "Kaynak metni 403 yanıtı nedeniyle kısıtlı kalmıştır.",
+        "Model isimleri, batarya kapasitesi, menzil, yükleme taşıma kapasitesi ve yeraltı madenciliğine uygunluk birincil kaynak üzerinden doğrulanmalıdır.",
+        "Ürün serisi ve saha uygulamalarına ilişkin bağımsız teknik doğrulama bulunmamaktadır."
+      ],
+      "generated_at": "2026-12-01T23:22:16.874Z",
+      "generated_by": "github-models"
     }
   },
   {
@@ -491,7 +521,7 @@
   },
   {
     "id": "5c8a76ca3a443b0d",
-    "status": "candidate",
+    "status": "drafted",
     "title_original": "DEUTZ @ bauma China 2026: TCD 11.5 L6",
     "source_name": "Powertrain International Off-Highway",
     "source_url": "https://www.powertraininternationalweb.com/events/deutz-tcd-11-5-l6-bauma-china/",
@@ -507,14 +537,50 @@
     "editorial_fit_score": 67,
     "summary_source": "In world premiere DEUTZ unveiled at bauma China 2026 the new TCD 11.5 L6 for demanding off-highway applications The post DEUTZ @ bauma China 2026: TCD 11.5 L6 appeared first on Powertrain International.",
     "editorial": {
-      "title_tr": "",
-      "dek_tr": "",
-      "summary_tr": "",
-      "why_it_matters_tr": "",
-      "seo_title": "",
-      "meta_description": "",
+      "title_tr": "DEUTZ TCD 11.5 L6: Ağır Off-Highway Motorları İçin Yeni Üst Segment",
+      "dek_tr": "DEUTZ, bauma China 2026'da 11,5 litrelik TCD 11.5 L6 motorunu dünya prömiyeriyle tanıttı. Motor dört güç seviyesiyle 250-410 kW arasında sunuluyor.",
+      "summary_tr": "DEUTZ, bauma China 2026 kapsamında su soğutmalı, 11,5 litrelik altı silindirli TCD 11.5 L6 motorunun dünya prömiyerini gerçekleştirdi. DEUTZ'e göre motor yüksek güç yoğunluğu ve çekme kuvveti hedefliyor; 250-410 kW arasında dört güç seviyesine ve 2.400 Nm maksimum torka sahip.\n\nŞirket, motorun kompakt tasarım ve esnek güç aktarımı noktalarıyla farklı iş makinesi konseptlerine entegre edilebileceğini söylüyor. Motor Stage V, US Tier 4 ve China V emisyon gerekliliklerini karşılıyor; Stage IIIA yapılandırması ayrıca talep üzerine sunulabiliyor.\n\nDEUTZ ayrıca Çin pazarına yönelik 2,9-12,8 litrelik motor portföyünü ve HJS akışlı egzoz arıtma sistemlerini sergiliyor. 264 kW/330 kVA maksimum standby çıkışına sahip DPS 300S jeneratör seti de fuar duyurusundaki diğer gelişmeler arasında.",
+      "why_it_matters_tr": "11,5 litrelik motor segmenti, yüksek çekiş gücü ve emisyon uyumu gerektiren iş makineleri, madencilik ekipmanları, liman araçları ve tarımsal uygulamalar için güç aktarma seçeneği sunabilir. Güç, tork ve kompakt entegrasyon verileri, bu motorun farklı mobil makine sınıflarındaki potansiyelini gösterirken gerçek saha performansı bağımsız testlerle doğrulanmalıdır.",
+      "seo_title": "DEUTZ TCD 11.5 L6 Off-Highway Motorunu Duyurdu",
+      "meta_description": "DEUTZ, bauma China 2026'da 250-410 kW gücündeki TCD 11.5 L6 motorunu ve emisyon uyumlu güç aktarma seçeneklerini tanıttı.",
       "hero_image": "",
-      "reviewed": false
+      "reviewed": false,
+      "key_facts": [
+        "DEUTZ, bauma China 2026'da TCD 11.5 L6 dünya prömiyerini yaptı.",
+        "Su soğutmalı 11,5 litrelik altı silindirli motor 250-410 kW arasında dört güç seviyesinde sunuluyor.",
+        "Maksimum tork 2.400 Nm olarak belirtiliyor.",
+        "Motor Stage V, US Tier 4 ve China V emisyon gerekliliklerini karşılıyor.",
+        "DEUTZ DPS 300S jeneratör seti standby modda 264 kW/330 kVA çıkış verebiliyor."
+      ],
+      "suggested_tags": [
+        "DEUTZ",
+        "TCD 11.5 L6",
+        "off-highway",
+        "iş makineleri",
+        "emisyon",
+        "güç aktarma"
+      ],
+      "suggested_sector": "is-makinalari",
+      "editorial_format": "haber",
+      "suggested_technologies": [
+        "yuruyus-guc-aktarma",
+        "emisyon-stage-v",
+        "termal-yonetim"
+      ],
+      "source_facts_used": [
+        "DEUTZ'in bauma China 2026'da TCD 11.5 L6 motorunu dünya prömiyeriyle sunduğu",
+        "11,5 litrelik su soğutmalı altı silindirli motorun 250-410 kW ve 2.400 Nm verilerine sahip olduğu",
+        "Motorun Stage V, US Tier 4 ve China V gerekliliklerini karşıladığı",
+        "DPS 300S jeneratörün standby ve sürekli çalışma çıkışlarının açıklanan değerleri",
+        "TCD 5.2 ve TCD 12.8 modellerinin sürdürülebilir yakıt ve HVO/GTL uyumluluk bilgileri"
+      ],
+      "uncertainty_notes": [
+        "Güç, tork, emisyon uyumu ve saha performansına ilişkin değerler üretici duyurusuna dayanmaktadır; bağımsız saha testi verilmemiştir.",
+        "Motorun HVO ve GTL yakıt uyumluluk kapsamı model konfigürasyonlarına göre değişebilir.",
+        "HJS egzoz arıtma sistemlerinin gerçek uygulama uyumluluğu ilgili OEM entegrasyonuna bağlıdır."
+      ],
+      "generated_at": "2026-12-01T23:22:16.874Z",
+      "generated_by": "github-models"
     }
   },
   {
@@ -2166,7 +2232,7 @@
   },
   {
     "id": "a4a3c44b9e464571",
-    "status": "candidate",
+    "status": "drafted",
     "title_original": "Prevost unveils battery-electric coach for North America",
     "source_name": "electrive",
     "source_url": "https://www.electrive.com/2026/12/01/prevost-unveils-battery-electric-coach-for-north-america/",
@@ -2183,14 +2249,46 @@
     "editorial_fit_score": 79,
     "summary_source": "Prevost, a Canadian bus manufacturer owned by the Volvo Group, is introducing its first electric coach for the North American market with the H3-45 Electric. The vehicle is based on the diesel H3-45 but features a complete electric drivetrain from Volvo Buses - and MCS charging functionality.",
     "editorial": {
-      "title_tr": "",
-      "dek_tr": "",
-      "summary_tr": "",
-      "why_it_matters_tr": "",
-      "seo_title": "",
-      "meta_description": "",
+      "title_tr": "Prevost'tan Kuzey Amerika Pazarına H3-45 Electric Bataryalı Otobüs",
+      "dek_tr": "Prevost, ilk Kuzey Amerika bataryalı elektrikli otobüsünü H3-45 Electric ile tanıtıyor. Araç Volvo Buses'tan komple elektrikli aktarma organı ve MCS şarj işlevi kullanıyor.",
+      "summary_tr": "Kanada otobüs üreticisi Prevost, Kuzey Amerika pazarına yönelik ilk bataryalı elektrikli otobüsünü H3-45 Electric adıyla duyurdu.\n\nAraç, dizel H3-45 platformundan temelleniyor. Elektrikli aktarma organının Volvo Buses tarafından sağlandığı ve Megawatt Charging System (MCS) uyumlu şarj işlevinin bulunduğu belirtiliyor.",
+      "why_it_matters_tr": "Tam elektrikli aktarma organı ve MCS şarj desteği, ağır yolcu taşıma araçlarında bataryalı güç aktarma ve hızlı şarj entegrasyonunun önemini güçlendiren teknik bir gelişmedir. Otobüsün mobil makine bileşenleriyle araç üreticileri için uygulanabilirlik potansiyeli taşıyabilir.",
+      "seo_title": "Prevost H3-45 Electric Bataryalı Otobüsünü Tanıtıyor",
+      "meta_description": "Prevost, Kuzey Amerika için H3-45 Electric bataryalı otobüsünü duyurdu; Volvo Buses aktarma organı ve MCS şarj işlevi sunuyor.",
       "hero_image": "",
-      "reviewed": false
+      "reviewed": false,
+      "key_facts": [
+        "Prevost, Kuzey Amerika için ilk elektrikli otobüsünü H3-45 Electric adıyla duyurdu.",
+        "Araç dizel H3-45 modelini taban alıyor.",
+        "Volvo Buses komple elektrikli aktarma organı sağlıyor.",
+        "Araç MCS şarj işlevine sahip."
+      ],
+      "suggested_tags": [
+        "Prevost",
+        "H3-45 Electric",
+        "Volvo Buses",
+        "MCS",
+        "bataryalı otobüs",
+        "elektrifikasyon"
+      ],
+      "suggested_sector": "elektrifikasyon",
+      "editorial_format": "haber",
+      "suggested_technologies": [
+        "elektrifikasyon",
+        "yuruyus-guc-aktarma"
+      ],
+      "source_facts_used": [
+        "Prevost'un Kuzey Amerika pazarına yönelik ilk elektrikli otobüsü olarak H3-45 Electric'i duyurduğu",
+        "Araçların dizel H3-45 bazlı olduğu",
+        "Volvo Buses'tan komple elektrikli aktarma organı ve MCS şarj işlevi kullanıldığı"
+      ],
+      "uncertainty_notes": [
+        "Kaynak metni 403 yanıtı nedeniyle kısa sürüm niteliğindedir.",
+        "Batarya kapasitesi, menzil, şarj gücü, üretim tarihi ve pazar kullanılabilirliği birincil üretici duyurusu üzerinden doğrulanmalıdır.",
+        "H3-45 Electric'ın bağımsız saha testlerine ilişkin veri bulunmamaktadır."
+      ],
+      "generated_at": "2026-12-01T23:22:16.874Z",
+      "generated_by": "github-models"
     }
   },
   {
