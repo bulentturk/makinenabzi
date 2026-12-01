@@ -5848,7 +5848,7 @@
   },
   {
     "id": "3ca1189a0464b562",
-    "status": "candidate",
+    "status": "drafted",
     "title_original": "Cat R1300 LHD finds its way underground thanks to Redpath USA, Resolution Copper collaboration",
     "source_name": "International Mining",
     "source_url": "https://im-mining.com/2026/11/30/cat-r1300-lhd-finds-its-way-underground-thanks-to-redpath-usa-resolution-copper-collaboration/",
@@ -5862,14 +5862,40 @@
     "editorial_fit_score": 77,
     "summary_source": "Moving a 52,000-pound (23,587 kg) loader is a big job, but getting it nearly 7,000 ft (2,134 m) underground takes a little more planning. That’s what crews from Redpath USA and Resolution Copper recently accomplished, lowering a Caterpillar R1300 underground loader through No. 10 Shaft to support ongoing development work on 68 Level. The Cat The post Cat R1300 LHD finds its way underground thanks to Redpath USA, Resolution Copper collaboration appeared first on International Mining.",
     "editorial": {
-      "title_tr": "",
-      "dek_tr": "",
-      "summary_tr": "",
-      "why_it_matters_tr": "",
-      "seo_title": "",
-      "meta_description": "",
+      "title_tr": "Cat R1300 LHD, Resolution Copper sahasına 2.134 metre derinlikte indirildi",
+      "dek_tr": "Redpath USA ve Resolution Copper ekipleri, Caterpillar R1300 yükleyiciyi 10 No'lu kuyudan 68 Level'a indirdi. Makine, sahadaki geliştirme çalışmalarını destekleyecek.",
+      "summary_tr": "International Mining'in aktardığına göre 23.587 kg ağırlığındaki Caterpillar R1300 yeraltı yükleyicisi, Redpath USA ve Resolution Copper ekiplerinin çalışmasıyla 10 No'lu kuyudan yeraltına indirildi.\n\nMakinenin yaklaşık 2.134 metre derinlikteki 68 Level'da devam eden geliştirme çalışmalarını desteklemesi planlanıyor. Kaynak, indirme operasyonunun ayrıntılarını veya makinenin sahadaki teknik konfigürasyonunu vermiyor.",
+      "why_it_matters_tr": "Ağır bir LHD'nin kuyu üzerinden yeraltına ulaştırılması, maden geliştirme sahalarında lojistik planlamanın ekipman kullanımını nasıl etkilediğini gösteriyor. Operasyonun ayrıntıları paylaşılmadığından, çıkarılabilecek teknik sonuçlar sınırlı.",
+      "seo_title": "Cat R1300, Resolution Copper sahasında yeraltına indirildi",
+      "meta_description": "Redpath USA ve Resolution Copper ekipleri, 23.587 kg'lık Cat R1300 LHD'yi 10 No'lu kuyudan yaklaşık 2.134 metre derindeki 68 Level'a indirdi.",
       "hero_image": "",
-      "reviewed": false
+      "reviewed": false,
+      "key_facts": [
+        "Ekipman Caterpillar R1300 yeraltı yükleyicisi.",
+        "Kaynakta verilen ağırlık 23.587 kg.",
+        "Makine 10 No'lu kuyudan yaklaşık 2.134 metre derinlikteki 68 Level'a indirildi.",
+        "Çalışmaya Redpath USA ve Resolution Copper ekipleri katıldı."
+      ],
+      "suggested_tags": [
+        "Caterpillar R1300",
+        "LHD",
+        "yeraltı madenciliği",
+        "maden lojistiği"
+      ],
+      "suggested_sector": "madencilik",
+      "editorial_format": "haber",
+      "suggested_technologies": [],
+      "source_facts_used": [
+        "International Mining'in verdiği R1300 modeli ve 23.587 kg ağırlık bilgisi.",
+        "Makinenin 10 No'lu kuyudan yaklaşık 2.134 metre derindeki 68 Level'a indirildiği bilgisi.",
+        "Operasyona Redpath USA ve Resolution Copper ekiplerinin katıldığı bilgisi."
+      ],
+      "uncertainty_notes": [
+        "Kaynak içeriğine erişim 403 hatasıyla sınırlı; haber yalnızca sağlanan başlık ve kısa metne dayanıyor.",
+        "İndirme yöntemi, makinenin konfigürasyonu ve saha performansı hakkında ayrıntı yok; önemli teknik bilgiler birincil kaynakla doğrulanmalı."
+      ],
+      "generated_at": "2026-12-01T05:39:48.375Z",
+      "generated_by": "github-models"
     }
   },
   {
@@ -6645,7 +6671,7 @@
   },
   {
     "id": "98927cfa2be44081",
-    "status": "candidate",
+    "status": "drafted",
     "title_original": "Liebherr’s Hydrogen-Powered L566 H Wheel Loader Begins Field Testing",
     "source_name": "Equipment World",
     "source_url": "https://www.equipmentworld.com/alternative-power/hydrogen/article/16542662/liebherr-tests-hydrogenpowered-l-566-h-wheel-loader",
@@ -6659,14 +6685,38 @@
     "editorial_fit_score": 55,
     "summary_source": "A multi-year pilot project in Germany is testing whether hydrogen can deliver reliable, low-emission performance in demanding...",
     "editorial": {
-      "title_tr": "",
-      "dek_tr": "",
-      "summary_tr": "",
-      "why_it_matters_tr": "",
-      "seo_title": "",
-      "meta_description": "",
+      "title_tr": "Liebherr L 566 H tekerlekli yükleyici Almanya'da saha testine başladı",
+      "dek_tr": "Equipment World, hidrojenle çalışan L 566 H'nin Almanya'da çok yıllı bir pilot proje kapsamında test edildiğini bildiriyor. Proje, zorlu koşullarda hidrojenin güvenilir ve düşük emisyonlu performans sağlayıp sağlayamayacağını inceliyor.",
+      "summary_tr": "Equipment World'ün haber başlığı, Liebherr'in hidrojenle çalışan L 566 H tekerlekli yükleyicisinin saha testlerine başladığını belirtiyor. Sağlanan kısa açıklamaya göre Almanya'daki çok yıllı pilot proje, hidrojenin zorlu çalışma koşullarında güvenilir ve düşük emisyonlu performans sunup sunamayacağını değerlendirmeyi amaçlıyor.\n\nPaylaşılan kaynak metni, test sahasını, güç sistemi mimarisini, performans ölçütlerini veya projenin takvimini açıklamıyor.",
+      "why_it_matters_tr": "Tekerlekli yükleyicilerde hidrojenin saha koşullarında sınanması, ağır iş makinelerinde alternatif enerji taşıyıcılarının uygulanabilirliğine ilişkin teknik bir gösterge olabilir. Sonuçlar ve sistem ayrıntıları paylaşılmadığından, projenin emisyon veya işletme performansına etkisi hakkında çıkarım yapılamıyor.",
+      "seo_title": "Liebherr L 566 H hidrojenli yükleyici saha testinde",
+      "meta_description": "Equipment World'e göre Liebherr L 566 H, Almanya'daki çok yıllı pilot projede hidrojenin zorlu koşullardaki performansı için test ediliyor.",
       "hero_image": "",
-      "reviewed": false
+      "reviewed": false,
+      "key_facts": [
+        "Haber başlığı test edilen modeli Liebherr L 566 H olarak tanımlıyor.",
+        "Kaynak özeti, Almanya'da çok yıllı bir pilot projeden söz ediyor.",
+        "Projenin zorlu koşullarda hidrojenin güvenilir ve düşük emisyonlu performansını sınadığı belirtiliyor."
+      ],
+      "suggested_tags": [
+        "Liebherr L 566 H",
+        "hidrojen",
+        "tekerlekli yükleyici",
+        "alternatif enerji"
+      ],
+      "suggested_sector": "is-makinalari",
+      "editorial_format": "haber",
+      "suggested_technologies": [],
+      "source_facts_used": [
+        "Başlıkta yer alan Liebherr L 566 H modeli ve saha testi bilgisi.",
+        "Kısa kaynak özetindeki Almanya'da yürütülen çok yıllı pilot proje ve test amacı."
+      ],
+      "uncertainty_notes": [
+        "Kaynak içeriğine erişim 403 hatasıyla sınırlı; yalnızca başlık ve tamamlanmamış kısa özet mevcut.",
+        "Hidrojen güç sisteminin türü, teknik özellikler, test sonuçları ve uygulama koşulları belirtilmiyor; üretici açıklamasıyla doğrulama gerekli."
+      ],
+      "generated_at": "2026-12-01T05:39:48.375Z",
+      "generated_by": "github-models"
     }
   },
   {
@@ -9284,7 +9334,7 @@
   },
   {
     "id": "6096c42a4f6d89d1",
-    "status": "candidate",
+    "status": "drafted",
     "title_original": "Recycling Ceramic Tile in Valencia",
     "source_name": "Construction Equipment Guide",
     "source_url": "https://www.constructionequipmentguide.com/recycling-ceramic-tile-in-valencia/72883",
@@ -9298,14 +9348,37 @@
     "editorial_fit_score": 55,
     "summary_source": "An impact crusher and a screening plant from Kleemann are helping to recycle ceramics in Valencia....",
     "editorial": {
-      "title_tr": "",
-      "dek_tr": "",
-      "summary_tr": "",
-      "why_it_matters_tr": "",
-      "seo_title": "",
-      "meta_description": "",
+      "title_tr": "Kleemann kırıcı ve eleme tesisi Valencia'da seramik karoların geri dönüşümünde kullanılıyor",
+      "dek_tr": "Construction Equipment Guide'ın kısa özetine göre Kleemann'a ait bir darbeli kırıcı ve eleme tesisi, Valencia'da seramik atıkların geri dönüşümüne katkı sağlıyor. Kaynakta ekipman modelleri veya proses çıktıları belirtilmiyor.",
+      "summary_tr": "Construction Equipment Guide, Valencia'da seramik karoların geri dönüşümünde Kleemann marka bir darbeli kırıcı ve eleme tesisinin kullanıldığını bildiriyor.\n\nSağlanan kısa metin; ekipman modelleri, işlenen malzemenin özellikleri, kapasite veya geri kazanılan ürün hakkında ayrıntı içermiyor. Bu nedenle uygulamanın teknik performansına ilişkin ek sonuç çıkarmak mümkün değil.",
+      "why_it_matters_tr": "Seramik atıkların kırma ve eleme ekipmanlarıyla işlenmesi, inşaat ve yıkım kaynaklı malzemelerin yeniden değerlendirilmesinde mobil ve sabit makine çözümlerinin rolünü gündeme getiriyor. Uygulamanın ölçeği ve geri kazanım sonuçları bilinmediğinden sektörel etkisi ölçülemiyor.",
+      "seo_title": "Kleemann ekipmanları Valencia'da seramik geri dönüştürüyor",
+      "meta_description": "Valencia'da seramik karo geri dönüşümü için Kleemann darbeli kırıcı ve eleme tesisi kullanılıyor; ekipman modelleri ve proses sonuçları açıklanmadı.",
       "hero_image": "",
-      "reviewed": false
+      "reviewed": false,
+      "key_facts": [
+        "Uygulama Valencia'da gerçekleştiriliyor.",
+        "Kaynak özeti, seramik karo geri dönüşümünde bir Kleemann darbeli kırıcı ve eleme tesisinden söz ediyor."
+      ],
+      "suggested_tags": [
+        "Kleemann",
+        "seramik geri dönüşümü",
+        "darbeli kırıcı",
+        "eleme tesisi"
+      ],
+      "suggested_sector": "is-makinalari",
+      "editorial_format": "haber",
+      "suggested_technologies": [],
+      "source_facts_used": [
+        "Construction Equipment Guide'ın kısa özetindeki Valencia'da seramik geri dönüşümü bilgisi.",
+        "Uygulamada Kleemann darbeli kırıcı ve eleme tesisi kullanıldığı bilgisi."
+      ],
+      "uncertainty_notes": [
+        "Kaynak içeriğine erişim 403 hatasıyla sınırlı; taslak yalnızca başlık ve kısa özete dayanıyor.",
+        "Ekipman modelleri, kapasite, malzeme akışı ve geri kazanım sonuçları verilmemiş; teknik iddialar birincil kaynakla doğrulanmalı."
+      ],
+      "generated_at": "2026-12-01T05:39:48.375Z",
+      "generated_by": "github-models"
     }
   },
   {
