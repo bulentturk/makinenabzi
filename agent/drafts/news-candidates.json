@@ -894,7 +894,7 @@
   },
   {
     "id": "af9a47e5b13d2af0",
-    "status": "drafted",
+    "status": "published",
     "title_original": "Jungheinrich and Vector develop electronics platform",
     "source_name": "iVT International",
     "source_url": "https://www.ivtinternational.com/news/materials-handling/jungheinrich-and-vector-develop-electronics-platform.html",
@@ -945,7 +945,9 @@
         "Ana sayfa erişiminin sınırı nedeniyle birincil üretici duyurusu üzerinden teknik kapsam doğrulanmalıdır."
       ],
       "generated_at": "2026-11-24T23:51:02.006Z",
-      "generated_by": "github-models"
+      "generated_by": "github-models",
+      "review_result": "auto_published",
+      "reviewed_at": "2026-12-02T02:14:41.497Z"
     }
   },
   {

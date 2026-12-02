@@ -1,5 +1,37 @@
 [
   {
+    "id": "af9a47e5b13d2af0",
+    "slug": "jungheinrich-ve-vector-den-baglantili-forklift-elektronik-platformu",
+    "title": "Jungheinrich ve Vector'den Bağlantılı Forklift Elektronik Platformu",
+    "dek": "Jungheinrich ve Vector, gelecek nesil bağlantılı ve yazılım tanımlı forkliftler için ortak bir elektronik platform geliştiriyor.",
+    "summary": "Geliştirme, elektrik ve elektronik (E/E) mimarisi ile modüler, yeniden kullanılabilir yapı bileşenlerini bir araya getirmeyi hedefleyen ortak bir elektronik platforma odaklanıyor.\n\nKaynak, hedeflenen platformun Jungheinrich'in gelecekteki forklift nesillerinde kullanılacağını belirtse de teknik kapsam ve zaman çizelgesi ayrıntısını sağlamıyor.",
+    "why_it_matters": "Malzeme elleçleme ekipmanlarında ortak E/E mimarisi, bağlantı özellikleri ve yazılım güncellemeleri bakımından daha tutarlı bir altyapı potansiyeli taşıyor. Somut bileşenler ve saha uygulamaları henüz doğrulanmamış.",
+    "key_facts": [
+      "Jungheinrich ve Vector elektronik platformu ortak geliştiriyor",
+      "Platform, gelecek nesil bağlantılı ve yazılım tanımlı forkliftler için hedefleniyor",
+      "Kaynak, elektrik ve elektronik mimarisi ile modüler bileşenlerden söz ediyor"
+    ],
+    "format": "haber",
+    "sector": "is-makinalari",
+    "subsector": null,
+    "technologies": [
+      "elektronik-telematik"
+    ],
+    "tags": [
+      "Jungheinrich",
+      "Vector",
+      "forklift",
+      "elektronik mimari",
+      "malzeme elleçleme"
+    ],
+    "source_name": "iVT International",
+    "source_url": "https://www.ivtinternational.com/news/materials-handling/jungheinrich-and-vector-develop-electronics-platform.html",
+    "source_published_at": "2026-11-24T15:33:06.000Z",
+    "site_published_at": "2026-12-02T02:14:41.497Z",
+    "hero_image": "",
+    "publish_mode": "automatic"
+  },
+  {
     "id": "dd024d2098be1016",
     "slug": "danfoss-editron-ve-proterra-elektrikli-tahrik-cozumlerini-entegre-edecek",
     "title": "Danfoss Editron ve Proterra elektrikli tahrik çözümlerini entegre edecek",
