@@ -893,64 +893,6 @@
     }
   },
   {
-    "id": "af9a47e5b13d2af0",
-    "status": "published",
-    "title_original": "Jungheinrich and Vector develop electronics platform",
-    "source_name": "iVT International",
-    "source_url": "https://www.ivtinternational.com/news/materials-handling/jungheinrich-and-vector-develop-electronics-platform.html",
-    "source_feed": "https://www.ivtinternational.com/feed",
-    "published_at": "2026-11-24T15:33:06.000Z",
-    "discovered_at": "2026-11-24T23:49:44.267Z",
-    "sector": "is-makinalari",
-    "subsector": null,
-    "technologies": [
-      "elektronik-telematik"
-    ],
-    "relevance_score": 158,
-    "editorial_fit_score": 77,
-    "summary_source": "Jungheinrich and Vector are jointly developing an electronics platform for future generations of connected, software-defined forklift trucks. The platform brings together an electrical and electronic (E/E) architecture, a modular, reusable [...] The post Jungheinrich and Vector develop electronics platform appeared first on Industrial Vehicle Technology International.",
-    "editorial": {
-      "title_tr": "Jungheinrich ve Vector'den Bağlantılı Forklift Elektronik Platformu",
-      "dek_tr": "Jungheinrich ve Vector, gelecek nesil bağlantılı ve yazılım tanımlı forkliftler için ortak bir elektronik platform geliştiriyor.",
-      "summary_tr": "Geliştirme, elektrik ve elektronik (E/E) mimarisi ile modüler, yeniden kullanılabilir yapı bileşenlerini bir araya getirmeyi hedefleyen ortak bir elektronik platforma odaklanıyor.\n\nKaynak, hedeflenen platformun Jungheinrich'in gelecekteki forklift nesillerinde kullanılacağını belirtse de teknik kapsam ve zaman çizelgesi ayrıntısını sağlamıyor.",
-      "why_it_matters_tr": "Malzeme elleçleme ekipmanlarında ortak E/E mimarisi, bağlantı özellikleri ve yazılım güncellemeleri bakımından daha tutarlı bir altyapı potansiyeli taşıyor. Somut bileşenler ve saha uygulamaları henüz doğrulanmamış.",
-      "seo_title": "Jungheinrich ve Vector Forklift Platformu Geliştiriyor",
-      "meta_description": "Jungheinrich ve Vector, bağlantılı ve yazılım tanımlı forkliftler için ortak elektrik-elektronik mimarisi geliştirme çalışmaları yürütüyor.",
-      "hero_image": "",
-      "reviewed": false,
-      "key_facts": [
-        "Jungheinrich ve Vector elektronik platformu ortak geliştiriyor",
-        "Platform, gelecek nesil bağlantılı ve yazılım tanımlı forkliftler için hedefleniyor",
-        "Kaynak, elektrik ve elektronik mimarisi ile modüler bileşenlerden söz ediyor"
-      ],
-      "suggested_tags": [
-        "Jungheinrich",
-        "Vector",
-        "forklift",
-        "elektronik mimari",
-        "malzeme elleçleme"
-      ],
-      "suggested_sector": "is-makinalari",
-      "editorial_format": "haber",
-      "suggested_technologies": [
-        "elektronik-telematik"
-      ],
-      "source_facts_used": [
-        "Jungheinrich ve Vector'un ortak elektronik platform geliştirdiği",
-        "Platformun gelecek nesil bağlantılı ve yazılım tanımlı forkliftler için olduğu",
-        "Elektrik-elektronik mimarisi ile modüler, yeniden kullanılabilir bileşenler içermesi"
-      ],
-      "uncertainty_notes": [
-        "Girdi, ayrıntılı platform bileşenleri, üretime geçiş tarihi veya doğrulanmış saha uygulaması vermiyor.",
-        "Ana sayfa erişiminin sınırı nedeniyle birincil üretici duyurusu üzerinden teknik kapsam doğrulanmalıdır."
-      ],
-      "generated_at": "2026-11-24T23:51:02.006Z",
-      "generated_by": "github-models",
-      "review_result": "auto_published",
-      "reviewed_at": "2026-12-02T02:14:41.497Z"
-    }
-  },
-  {
     "id": "c66ee386dae03e4e",
     "status": "drafted",
     "title_original": "Danfoss Power Solutions expands Editron low-voltage electrification portfolio",
@@ -2751,6 +2693,35 @@
       ],
       "generated_at": "2026-11-11T12:20:05.475Z",
       "generated_by": "github-models"
+    }
+  },
+  {
+    "id": "b1551ca3d6259a8d",
+    "status": "candidate",
+    "title_original": "Komatsu D175AX-10 Dozer Powered by Komatsu DBA127 Engine",
+    "source_name": "Powertrain International Off-Highway",
+    "source_url": "https://www.powertraininternationalweb.com/off-highway/komatsu-engine-dozer/",
+    "source_feed": "https://www.powertraininternationalweb.com/category/off-highway/feed/",
+    "published_at": "2026-12-02T09:16:03.000Z",
+    "discovered_at": "2026-12-02T13:01:16.632Z",
+    "sector": "is-makinalari",
+    "subsector": null,
+    "technologies": [
+      "elektronik-telematik",
+      "yuruyus-guc-aktarma"
+    ],
+    "relevance_score": 154,
+    "editorial_fit_score": 79,
+    "summary_source": "Powered by the 12.7-liter Komatsu DBA127, the new Komatsu D175AX-10 dozer combines increased power, optimized fuel consumption, and intelligent technologies to deliver exceptional productivity levels. The machine is engineered to provide superior operator comfort and integrate seamlessly into connected digital jobsites The post Komatsu D175AX-10 Dozer Powered by Komatsu DBA127 Engine appeared first on Powertrain International.",
+    "editorial": {
+      "title_tr": "",
+      "dek_tr": "",
+      "summary_tr": "",
+      "why_it_matters_tr": "",
+      "seo_title": "",
+      "meta_description": "",
+      "hero_image": "",
+      "reviewed": false
     }
   },
   {
@@ -6763,6 +6734,34 @@
     }
   },
   {
+    "id": "67f0378cdb679749",
+    "status": "candidate",
+    "title_original": "dnata boosts UK cargo operations with GBP 5 million investment at East Midlands Airport",
+    "source_name": "Airport Suppliers",
+    "source_url": "https://www.airport-suppliers.com/dnata-boosts-uk-cargo-operations-with-gbp-5-million-investment-at-east-midlands-airport/",
+    "source_feed": "https://www.airport-suppliers.com/feed/",
+    "published_at": "2026-12-02T10:30:05.000Z",
+    "discovered_at": "2026-12-02T13:01:16.335Z",
+    "sector": "havaalani-gse",
+    "subsector": null,
+    "technologies": [
+      "elektrifikasyon"
+    ],
+    "relevance_score": 136,
+    "editorial_fit_score": 67,
+    "summary_source": "Expanded cargo facility to handle up to 16,000 tonnes of cargo annually New fully electric forklift fleet to enhance operational efficiency and sustainability dnata’s UK cargo network to comprise 14 facilities with combined annual capacity of 1 million tonnes dnata, a leading global air and travel services provider, has announced a GBP 5 million investment in […] The post dnata boosts UK cargo operations with GBP 5 million investment at East Midlands Airport appeared first on Airport Suppliers.",
+    "editorial": {
+      "title_tr": "",
+      "dek_tr": "",
+      "summary_tr": "",
+      "why_it_matters_tr": "",
+      "seo_title": "",
+      "meta_description": "",
+      "hero_image": "",
+      "reviewed": false
+    }
+  },
+  {
     "id": "0bee4aa0a2f433b3",
     "status": "drafted",
     "title_original": "FPT @ bauma China 2026",
@@ -10292,6 +10291,32 @@
     }
   },
   {
+    "id": "4505803aa40d405e",
+    "status": "candidate",
+    "title_original": "Tadano, Snake 20 personel yükseltici platformunu yeniledi",
+    "source_name": "LHT",
+    "source_url": "https://www.lht.com.tr/tadano-snake-20-personel-yukseltici-platformunu-yeniledi/",
+    "source_feed": "https://www.lht.com.tr/feed/",
+    "published_at": "2026-12-02T07:37:05.000Z",
+    "discovered_at": "2026-12-02T13:01:19.286Z",
+    "sector": "arac-ustu-ekipman",
+    "subsector": null,
+    "technologies": [],
+    "relevance_score": 115,
+    "editorial_fit_score": 55,
+    "summary_source": "Tadano, 20 metre çalışma yüksekliğine sahip Snake 20 kamyona monteli personel yükseltici platformunun yeni neslini tanıttı. Sepet kapasitesi ve yatay erişim mesafesi artırılan model, standart elektrohidrolik kumanda sistemi ve yeni teknolojik donanımlarıyla kullanım kolaylığına odaklanıyor. Tadano Oil & Steel Serisi Ar-Ge Müdürü Rocco Stipo, yeni nesil platformlarda standartlaştırma, kolay bakım ve sezgisel kumanda sistemlerinin öncelikli […]",
+    "editorial": {
+      "title_tr": "",
+      "dek_tr": "",
+      "summary_tr": "",
+      "why_it_matters_tr": "",
+      "seo_title": "",
+      "meta_description": "",
+      "hero_image": "",
+      "reviewed": false
+    }
+  },
+  {
     "id": "0db0f9b67952a8a2",
     "status": "drafted",
     "title_original": "Agromek: Front rake for cleaner grass",
@@ -11042,6 +11067,58 @@
       ],
       "generated_at": "2026-10-25T09:31:26.861Z",
       "generated_by": "github-models"
+    }
+  },
+  {
+    "id": "caa6edcc4a5f8147",
+    "status": "candidate",
+    "title_original": "Türkiye iş makineleri sektörü 8 milyar dolarlık hacmiyle makine ihracatında üçüncü sırada yer aldı",
+    "source_name": "Makina Market",
+    "source_url": "https://makina-market.com.tr/turkiye-is-makineleri-sektoru-8-milyar-dolarlik-hacmiyle-makine-ihracatinda-ucuncu-sirada-yer-aldi/",
+    "source_feed": "https://makina-market.com.tr/feed/",
+    "published_at": "2026-12-02T08:12:37.000Z",
+    "discovered_at": "2026-12-02T13:01:18.644Z",
+    "sector": "is-makinalari",
+    "subsector": null,
+    "technologies": [],
+    "relevance_score": 106,
+    "editorial_fit_score": 55,
+    "summary_source": "İMDER Yönetim Kurulu Başkanı Özer Şahin, yaklaşık 8 milyar dolarlık ticaret hacmine sahip Türkiye iş makineleri sektörünün, Türkiye’nin… The post Türkiye iş makineleri sektörü 8 milyar dolarlık hacmiyle makine ihracatında üçüncü sırada yer aldı first appeared on Makina Market.",
+    "editorial": {
+      "title_tr": "",
+      "dek_tr": "",
+      "summary_tr": "",
+      "why_it_matters_tr": "",
+      "seo_title": "",
+      "meta_description": "",
+      "hero_image": "",
+      "reviewed": false
+    }
+  },
+  {
+    "id": "f5590b7faaa35285",
+    "status": "candidate",
+    "title_original": "HASTAŞ Hafriyat, projelerindeki kazı gücünü Hitachi ile artırıyor",
+    "source_name": "Makina Market",
+    "source_url": "https://makina-market.com.tr/hastas-hafriyat-projelerindeki-kazi-gucunu-hitachi-ile-artiriyor/",
+    "source_feed": "https://makina-market.com.tr/feed/",
+    "published_at": "2026-12-02T06:45:48.000Z",
+    "discovered_at": "2026-12-02T13:01:18.646Z",
+    "sector": "is-makinalari",
+    "subsector": null,
+    "technologies": [],
+    "relevance_score": 106,
+    "editorial_fit_score": 55,
+    "summary_source": "İzmir merkezli HASTAŞ Hafriyat, farklı ölçeklerdeki projelerinde 12 adet Hitachi ekskavatör kullanıyor. HASTAŞ Genel Müdürü Bülent Gazi, “Bir… The post HASTAŞ Hafriyat, projelerindeki kazı gücünü Hitachi ile artırıyor first appeared on Makina Market.",
+    "editorial": {
+      "title_tr": "",
+      "dek_tr": "",
+      "summary_tr": "",
+      "why_it_matters_tr": "",
+      "seo_title": "",
+      "meta_description": "",
+      "hero_image": "",
+      "reviewed": false
     }
   },
   {
