@@ -756,7 +756,7 @@
   },
   {
     "id": "058614d0bcbf2f8a",
-    "status": "candidate",
+    "status": "drafted",
     "title_original": "Develon adds to wide body mining truck range with the DWT90",
     "source_name": "International Mining",
     "source_url": "https://im-mining.com/2026/12/01/develon-adds-to-wide-body-mining-truck-range-with-the-dwt90/",
@@ -772,14 +772,45 @@
     "editorial_fit_score": 67,
     "summary_source": "Chinese OEMs are far ahead in terms of wide body truck development and supply to the mining industry – in fact it was Tonly Heavy Industries that invented the concept. Today large numbers of conventional diesel as well as hybrid and battery models are operating in China and increasingly overseas. As a result other large The post Develon adds to wide body mining truck range with the DWT90 appeared first on International Mining.",
     "editorial": {
-      "title_tr": "",
-      "dek_tr": "",
-      "summary_tr": "",
-      "why_it_matters_tr": "",
-      "seo_title": "",
-      "meta_description": "",
+      "title_tr": "Develon DWT90 İnceleyici Notu: Teknik Detaylar Doğrulama Bekliyor",
+      "dek_tr": "Develon’un geniş gövdeli madencilik kamyonu DWT90’ı duyurulsa da verilen haber verisi modelin kapasite ve sürüş sistemine ilişkin somut teknik bilgi içermiyor.",
+      "summary_tr": "Develon’un DWT90 adlı yeni geniş gövdeli madencilik kamyonunu duyurduğu belirtilen haber adayında, kaynak metni yalnızca OEM’lerin geniş gövdeli kamyon geliştirme ve tedarik alanındaki durumunu özetliyor. Metinde DWT90’ın taşıma kapasitesi, motor veya batarya sistemi, güç aktarımı, gövde ölçüleri veya saha uygulamasına ilişkin doğrulanabilir bir bilgi bulunmuyor.\n\nAyrıca kaynak, Çin kökenli OEM’lerin geniş gövdeli kamyon teknolojisinde öne çıktığını ve pazarın geleneksel dizel, hibrit ve bataryalı modellerden oluştuğunu ifade ediyor. Tonly Heavy Industries’ın bu kamyon konseptini geliştirdiği de kaynağın aktardığı olgulardan biri.",
+      "why_it_matters_tr": "DWT90, madencilik kamyonları pazarında yeni bir geniş gövdeli model olabilir; ancak taşıma kapasitesi, tahrik sistemi ve görev profiline dair teknik verilere ulaşılmadan gerçek kullanım etkisi değerlendirilemez.",
+      "seo_title": "Develon DWT90: Madencilik Kamyonunda Teknik Detaylar Bekleniyor",
+      "meta_description": "Develon DWT90 hakkında sınırlı kaynak verisi bulunuyor; modelin kapasite ve tahrik ayrıntıları için birincil duyuru doğrulaması gerekiyor.",
       "hero_image": "",
-      "reviewed": false
+      "reviewed": false,
+      "key_facts": [
+        "Haber başlığı Develon DWT90 geniş gövdeli madencilik kamyonunu duyuruyor.",
+        "Kaynak metni Çin kökenli OEM’lerin geniş gövdeli kamyon geliştirmede önde olduğunu aktarıyor.",
+        "Kaynak, dizel, hibrit ve bataryalı geniş gövdeli kamyonların kullanıldığını söylüyor."
+      ],
+      "suggested_tags": [
+        "Develon",
+        "DWT90",
+        "Madencilik kamyonu",
+        "Geniş gövdeli kamyon",
+        "Madencilik"
+      ],
+      "suggested_sector": "madencilik",
+      "editorial_format": "haber",
+      "suggested_technologies": [
+        "elektrifikasyon",
+        "yuruyus-guc-aktarma"
+      ],
+      "source_facts_used": [
+        "Develon DWT90’ın geniş gövdeli madencilik kamyonu serisine eklenmesi başlıkta duyuruluyor.",
+        "Kaynak metninde Çin kökenli OEM’lerin geniş gövdeli kamyon alanında önde olduğu aktarılıyor.",
+        "Kaynak metninde geleneksel dizel, hibrit ve bataryalı modellerden söz ediliyor."
+      ],
+      "uncertainty_notes": [
+        "RSS özeti ve 403 hata nedeniyle tam kaynak metni erişilemiyor.",
+        "DWT90’ın model yılı, nominal kapasitesi, motor veya batarya sistemi, tahrik tipi ve ölçüleri doğrulanamamıştır.",
+        "Resmî Develon duyurusu veya birincil teknik kaynak doğrulanmadan teknik haber yazılmamalıdır.",
+        "Tonly Heavy Industries’ın konsepti geliştirdiğine ilişkin veri yalnızca verilen ikincil kaynak metninde yer almaktadır."
+      ],
+      "generated_at": "2026-12-02T13:02:52.254Z",
+      "generated_by": "github-models"
     }
   },
   {
@@ -2697,7 +2728,7 @@
   },
   {
     "id": "b1551ca3d6259a8d",
-    "status": "candidate",
+    "status": "drafted",
     "title_original": "Komatsu D175AX-10 Dozer Powered by Komatsu DBA127 Engine",
     "source_name": "Powertrain International Off-Highway",
     "source_url": "https://www.powertraininternationalweb.com/off-highway/komatsu-engine-dozer/",
@@ -2714,14 +2745,49 @@
     "editorial_fit_score": 79,
     "summary_source": "Powered by the 12.7-liter Komatsu DBA127, the new Komatsu D175AX-10 dozer combines increased power, optimized fuel consumption, and intelligent technologies to deliver exceptional productivity levels. The machine is engineered to provide superior operator comfort and integrate seamlessly into connected digital jobsites The post Komatsu D175AX-10 Dozer Powered by Komatsu DBA127 Engine appeared first on Powertrain International.",
     "editorial": {
-      "title_tr": "",
-      "dek_tr": "",
-      "summary_tr": "",
-      "why_it_matters_tr": "",
-      "seo_title": "",
-      "meta_description": "",
+      "title_tr": "Komatsu D175AX-10 Paletli Dozer: DBA127 Motor ve TORQFLOW Gücü",
+      "dek_tr": "Komatsu’nun yeni büyük paletli dozeri, 337 kW çıkışlı 12,7 litrelik DBA127 motoru ile önceki nesile göre daha yüksek çekiş gücü ve daha düşük yakıt tüketimi hedefliyor.",
+      "summary_tr": "Komatsu, D175AX-10 paletli dozerini 12,7 litrelik DBA127 motoruyla birlikte yeni nesil büyük dozer serisinin parçası olarak tanıtıyor. Motor, 337 kW maksimum çıkışını 1.900 dev/dakikada sunuyor ve Komatsu’nun su soğutmalı üç elemanlı, tek kademe ve iki fazlı tork konvertörlü, kilitlemeli TORQFLOW otomatik şanzımanıyla eşleştiriliyor.\n\nKaynak verilerine göre D175AX-10, D155AX-8 ile kıyaslandığında yüzde 27’ye kadar daha yüksek net motor gücü, yüzde 18’e kadar artmış çekme gücü ve yüzde 25’e kadar daha yüksek üretkenlik sunuyor. Aynı karşılaştırmada yakıt verimliliğinin yüzde 15’e kadar iyileştiği belirtiliyor.\n\nYeni dozerde Blade Auto Pitch bıçağı otomatik konumlandırıyor; otomatik riper fonksiyonları, Neutral Auto Brake sistemi, kademesiz seyir hızı ayarı ve programlanabilir hız ayarları operatörün tekrarlayan müdahalelerini azaltmayı hedefliyor.",
+      "why_it_matters_tr": "Motor, şanzıman ve otomasyon bileşenlerinin bir arada ele alınması, D175AX-10’un yalnızca çıkış artışı değil; sürüş, kazı ve riper görevlerinde iş döngüsü verimliliği açısından da daha kapsamlı bir geliştirme sunduğunu gösteriyor.",
+      "seo_title": "Komatsu D175AX-10: DBA127 Motorlu Yeni Paletli Dozer",
+      "meta_description": "Komatsu’nun DBA127 motorlu D175AX-10 dozeri; 337 kW çıkış, otomatik şanzıman ve iş döngüsü otomasyonlarıyla tanıtıldı.",
       "hero_image": "",
-      "reviewed": false
+      "reviewed": false,
+      "key_facts": [
+        "Komatsu DBA127 motoru 12,7 litrelik hacme sahip.",
+        "Motorun maksimum çıkışı 1.900 dev/dakikada 337 kW.",
+        "D155AX-8’e göre yüzde 27’ye kadar daha yüksek net motor gücü.",
+        "D155AX-8’e göre yüzde 18’e kadar daha yüksek çekme gücü.",
+        "Üretkenlikte yüzde 25’e, yakıt verimliliğinde yüzde 15’e kadar artış iddia ediliyor.",
+        "Blade Auto Pitch ve otomatik riper fonksiyonları iş döngüsünü destekliyor."
+      ],
+      "suggested_tags": [
+        "Komatsu",
+        "D175AX-10",
+        "DBA127",
+        "Paletli dozer",
+        "TORQFLOW",
+        "İş makineleri",
+        "Güç aktarımı"
+      ],
+      "suggested_sector": "is-makinalari",
+      "editorial_format": "haber",
+      "suggested_technologies": [
+        "yuruyus-guc-aktarma",
+        "elektronik-telematik"
+      ],
+      "source_facts_used": [
+        "DBA127 motorunun 12,7 litrelik hacmi ve 337 kW maksimum çıkışı.",
+        "TORQFLOW şanzımanın tork konvertörü, kilitlemeli kavrama ve planetary vites bileşenleri.",
+        "D155AX-8 karşılaştırmasıyla verilen güç, çekiş, üretkenlik ve yakıt verimliliği oranları.",
+        "Blade Auto Pitch, otomatik riper, Neutral Auto Brake ve seyir hız ayarı özellikleri."
+      ],
+      "uncertainty_notes": [
+        "Veriler üretici ürün duyurusu veya ticari yayın üzerinden aktarılan iddialardır; bağımsız saha testleri kaynak metninde bulunmuyor.",
+        "Komatsu’nun in-house motor üretimine ilişkin değerlendirme, kaynağın genel yorumuna dayanıyor."
+      ],
+      "generated_at": "2026-12-02T13:02:52.254Z",
+      "generated_by": "github-models"
     }
   },
   {
@@ -6735,7 +6801,7 @@
   },
   {
     "id": "67f0378cdb679749",
-    "status": "candidate",
+    "status": "drafted",
     "title_original": "dnata boosts UK cargo operations with GBP 5 million investment at East Midlands Airport",
     "source_name": "Airport Suppliers",
     "source_url": "https://www.airport-suppliers.com/dnata-boosts-uk-cargo-operations-with-gbp-5-million-investment-at-east-midlands-airport/",
@@ -6751,14 +6817,51 @@
     "editorial_fit_score": 67,
     "summary_source": "Expanded cargo facility to handle up to 16,000 tonnes of cargo annually New fully electric forklift fleet to enhance operational efficiency and sustainability dnata’s UK cargo network to comprise 14 facilities with combined annual capacity of 1 million tonnes dnata, a leading global air and travel services provider, has announced a GBP 5 million investment in […] The post dnata boosts UK cargo operations with GBP 5 million investment at East Midlands Airport appeared first on Airport Suppliers.",
     "editorial": {
-      "title_tr": "",
-      "dek_tr": "",
-      "summary_tr": "",
-      "why_it_matters_tr": "",
-      "seo_title": "",
-      "meta_description": "",
+      "title_tr": "dnata, East Midlands Havalimanı’nda 5 Milyon Sterlinlik GSE Yatırımı",
+      "dek_tr": "dnata, East Midlands Havalimanı’ndaki yeni kargo merkezini ve tamamen elektrikli forklift ile elektrikli bagaj traktörü filosunu genişletmek için 5 milyon sterlin yatırım yapıyor.",
+      "summary_tr": "dnata, East Midlands Havalimanı’ndaki kargo ve yer hizmetleri operasyonları için 5 milyon sterlinlik bir yatırım duyurdu. Yatırımın kapsamına 11.000 fit karelik yeni kargo merkezinin kapasite ve altyapı genişletmesi ile gelişmiş yer hizmetleri ekipmanları dahildir.\n\nKargo tesisi yaz 2027’de faaliyete geçmesi planlanıyor ve yıllık 16.000 ton yük elleçleme kapasitesine ulaşacak. Yatırım kapsamındaki tam elektrikli forklift filosu ile elektrikli bagaj traktörleri operasyonel verimlilik ve sürdürülebilirliği hedefliyor. Tesiste elektrikli ekipmanların şarj altyapısı ve LED aydınlatma da bulunacak.\n\nYeni altyapı; dar gövdeli uçaklardan geniş gövdeli freighter’lara ve özel büyük hacimli kargo uçaklarına ramp hizmeti verebilmek üzere planlanıyor. Bu kapsamda Boeing 747, 767 ve 777; Airbus A330 ve A350F gibi uçak modelleri açık olarak anılıyor.",
+      "why_it_matters_tr": "Tam elektrikli forklift ve bagaj traktörlerinin şarj altyapısıyla birlikte devreye alınması, havalimanı GSE’nin yalnızca araç parkını değil; tesis planlamasını, enerji yönetimini ve kargo operasyonlarının sürekliliğini birlikte dönüştüren bir yatırım oluşturuyor.",
+      "seo_title": "dnata East Midlands Havalimanı GSE Yatırımını Duyurdu",
+      "meta_description": "dnata, East Midlands Havalimanı kargo altyapısına 5 milyon sterlin yatırım yapıyor ve tam elektrikli GSE filosu kurulmasını planlıyor.",
       "hero_image": "",
-      "reviewed": false
+      "reviewed": false,
+      "key_facts": [
+        "Yatırım tutarı 5 milyon sterlin.",
+        "Kargo tesisi yaz 2027’de tamamlanması planlanıyor.",
+        "Yeni tesisin yıllık kapasitesi 16.000 ton.",
+        "Tam elektrikli forklift ve elektrikli bagaj traktörü filosu kurulacak.",
+        "Tesiste elektrikli ekipmanlar için şarj altyapısı ve LED aydınlatma bulunacak.",
+        "dnata’nın Birleşik Krallık’taki 14 kargo merkezinin toplam yıllık kapasitesi yaklaşık 1 milyon ton."
+      ],
+      "suggested_tags": [
+        "dnata",
+        "East Midlands Havalimanı",
+        "GSE",
+        "Elektrikli forklift",
+        "Bagaj traktörü",
+        "Kargo",
+        "Havalimanı altyapısı"
+      ],
+      "suggested_sector": "havaalani-gse",
+      "editorial_format": "haber",
+      "suggested_technologies": [
+        "elektrifikasyon",
+        "termal-yonetim"
+      ],
+      "source_facts_used": [
+        "dnata’nın East Midlands Havalimanı operasyonlarına 5 milyon sterlin yatırım yapması.",
+        "11.000 fit karelik tesisin yıllık 16.000 ton taşıma kapasitesi ve yaz 2027’de faaliyete geçme planı.",
+        "Tam elektrikli forklift ve elektrikli bagaj traktörü kullanımı.",
+        "Şarj altyapısı ve LED aydınlatma dahil tesis enerji özellikleri.",
+        "dnata’nın geniş uçaklara ramp hizmeti verebilmesi ve Birleşik Krallık’taki 14 tesis toplam kapasitesi."
+      ],
+      "uncertainty_notes": [
+        "Elektrikli GSE modellerinin markası, batarya kapasitesi, şarj standardı veya filo adetleri kaynak metninde belirtilmiyor.",
+        "Yatırımın oluşturacağı enerji talebi ve araçların gerçek operasyonel menzili hakkında bağımsız veri bulunmuyor.",
+        "Duyurulan tesis ve GSE yatırımının tamamlanma tarihi ile araç devreye alma takvimi henüz plan aşamasında."
+      ],
+      "generated_at": "2026-12-02T13:02:52.254Z",
+      "generated_by": "github-models"
     }
   },
   {
