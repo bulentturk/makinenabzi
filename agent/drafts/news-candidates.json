@@ -7997,7 +7997,7 @@
   },
   {
     "id": "943adf192be3a422",
-    "status": "candidate",
+    "status": "drafted",
     "title_original": "Yanmar Strengthens Alabama Dealer Network with Pittman Tractor",
     "source_name": "Construction Equipment Guide",
     "source_url": "https://www.constructionequipmentguide.com/yanmar-strengthens-alabama-dealer-network-with-pittman-tractor/72892",
@@ -8011,14 +8011,36 @@
     "editorial_fit_score": 55,
     "summary_source": "Yanmar Compact Equipment is strengthening its dealer network in southern Alabama through a new partnership with Pittman Tractor Company....",
     "editorial": {
-      "title_tr": "",
-      "dek_tr": "",
-      "summary_tr": "",
-      "why_it_matters_tr": "",
-      "seo_title": "",
-      "meta_description": "",
+      "title_tr": "Yanmar Compact Equipment, Alabama’da Pittman Tractor ile anlaştı",
+      "dek_tr": "Yanmar Compact Equipment, güney Alabama’daki bayi ağını Pittman Tractor Company ile yaptığı yeni iş ortaklığıyla genişletiyor. Paylaşılan bilgiler bayi kapsamı veya sunulacak ürün ve hizmetleri belirtmiyor.",
+      "summary_tr": "Construction Equipment Guide’ın haber özetine göre Yanmar Compact Equipment, güney Alabama’da Pittman Tractor Company ile yeni bir iş ortaklığı kurdu. Duyurunun bayi ağını güçlendirmeye yönelik olduğu aktarılıyor.\n\nMevcut girdide ortaklığın hangi ürün gruplarını kapsadığı, satış veya servis noktalarının konumu ve faaliyete başlama tarihi yer almıyor. Bu nedenle anlaşmanın bölgedeki makine sahiplerine sağlayacağı hizmet kapsamı hakkında daha ileri bir değerlendirme yapılamıyor.",
+      "why_it_matters_tr": "Bayi yapılanması kompakt iş makinelerinde satış sonrası erişimi etkileyebilir; ancak bu ortaklığın servis kapasitesine veya müşteri erişimine somut etkisi verilen bilgilerle ölçülemiyor.",
+      "seo_title": "Yanmar, Alabama’da Pittman Tractor ile İş Ortaklığı Kurdu",
+      "meta_description": "Yanmar Compact Equipment, güney Alabama’daki bayi ağını Pittman Tractor Company ile yaptığı yeni iş ortaklığıyla genişletiyor.",
       "hero_image": "",
-      "reviewed": false
+      "reviewed": false,
+      "key_facts": [
+        "Yanmar Compact Equipment, Pittman Tractor Company ile yeni bir iş ortaklığı kurdu.",
+        "Ortaklık güney Alabama’daki bayi ağını güçlendirmeye yönelik olarak tanımlandı."
+      ],
+      "suggested_tags": [
+        "Yanmar",
+        "kompakt iş makineleri",
+        "bayi ağı",
+        "satış sonrası"
+      ],
+      "suggested_sector": "is-makinalari",
+      "editorial_format": "haber",
+      "suggested_technologies": [],
+      "source_facts_used": [
+        "Yanmar Compact Equipment ile Pittman Tractor Company arasında yeni iş ortaklığı kurulduğu bilgisi",
+        "Ortaklığın güney Alabama’daki bayi ağını güçlendirme amacı"
+      ],
+      "uncertainty_notes": [
+        "Kaynak sayfası alınamadı ve girdide yalnızca kısa haber özeti bulunuyor; ürün kapsamı, lokasyonlar, servis hizmetleri ve yürürlük tarihi birincil kaynakla doğrulanmalı."
+      ],
+      "generated_at": "2026-12-03T04:29:46.958Z",
+      "generated_by": "github-models"
     }
   },
   {
@@ -8749,7 +8771,7 @@
   },
   {
     "id": "3cf80e57bc57681a",
-    "status": "candidate",
+    "status": "drafted",
     "title_original": "Sagami Railway prepares to launch TBM at Tsurugamine Station, Yokohama",
     "source_name": "Tunnels & Tunnelling",
     "source_url": "https://www.tunnelsandtunnelling.com/news/yokohama-sagami-railway-tsurugamine-tunnel/",
@@ -8763,14 +8785,38 @@
     "editorial_fit_score": 65,
     "summary_source": "Yokohama City and Sagami Railway will deploy a shield machine for the Continuous Grade Separation Project on the Sotetsu Main Line. The post Sagami Railway prepares to launch TBM at Tsurugamine Station, Yokohama appeared first on Tunnels and Tunnelling.",
     "editorial": {
-      "title_tr": "",
-      "dek_tr": "",
-      "summary_tr": "",
-      "why_it_matters_tr": "",
-      "seo_title": "",
-      "meta_description": "",
+      "title_tr": "Yokohama’da Tsurugamine tüneli için kalkan makinesi hazırlanıyor",
+      "dek_tr": "Yokohama City ve Sagami Railway, Sotetsu Ana Hattı’ndaki sürekli hemzemin geçitleri kaldırma projesinde bir kalkan makinesi kullanacak. Paylaşılan bilgiler makinenin teknik özelliklerini açıklamıyor.",
+      "summary_tr": "Yokohama City ve Sagami Railway, Tsurugamine İstasyonu yakınındaki Sotetsu Ana Hattı projesi kapsamında bir kalkan makinesi devreye almayı planlıyor. Proje, hat üzerindeki hemzemin geçitlerin kaldırılmasını hedefliyor.\n\nKaynakta makinenin çapı, tahrik sistemi, kazı yöntemi veya çalışma takvimi gibi teknik ayrıntılar yer almıyor. Bu nedenle ekipmanın teknik yeniliği ya da proje performansı hakkında çıkarım yapmak mümkün değil.",
+      "why_it_matters_tr": "Tünel açma makineleri büyük ölçekli altyapı projelerinde kullanılan ağır ekipmanlar arasında yer alıyor; ancak mevcut bilgiler bu makinenin sektöre özgü teknik bir yenilik sunduğunu göstermiyor.",
+      "seo_title": "Yokohama Tsurugamine Projesinde Kalkan Makinesi",
+      "meta_description": "Yokohama City ve Sagami Railway, Sotetsu Ana Hattı’ndaki hemzemin geçitleri kaldırma projesinde kalkan makinesi kullanmayı planlıyor.",
       "hero_image": "",
-      "reviewed": false
+      "reviewed": false,
+      "key_facts": [
+        "Yokohama City ve Sagami Railway projede bir kalkan makinesi kullanacak.",
+        "Proje, Sotetsu Ana Hattı’ndaki hemzemin geçitlerin kaldırılmasını kapsıyor.",
+        "Çalışma Tsurugamine İstasyonu, Yokohama ile ilişkilendiriliyor."
+      ],
+      "suggested_tags": [
+        "kalkan makinesi",
+        "tünel açma",
+        "altyapı",
+        "Yokohama"
+      ],
+      "suggested_sector": "is-makinalari",
+      "editorial_format": "haber",
+      "suggested_technologies": [],
+      "source_facts_used": [
+        "Yokohama City ve Sagami Railway’in projede kalkan makinesi kullanacağı bilgisi",
+        "Projenin Sotetsu Ana Hattı’ndaki hemzemin geçitlerin kaldırılmasını amaçlaması",
+        "Tsurugamine İstasyonu ve Yokohama konumu"
+      ],
+      "uncertainty_notes": [
+        "Kaynak girdisinde üretici veya resmi proje açıklaması ve makinenin teknik özellikleri bulunmuyor; teknik iddialar ile uygulama takvimi birincil kaynaklardan doğrulanmalı."
+      ],
+      "generated_at": "2026-12-03T04:29:46.958Z",
+      "generated_by": "github-models"
     }
   },
   {
@@ -9171,7 +9217,7 @@
   },
   {
     "id": "8a7bf646d9607e05",
-    "status": "candidate",
+    "status": "drafted",
     "title_original": "Serious money paid for John Deere 8530",
     "source_name": "profi",
     "source_url": "https://www.profi.co.uk/news/serious-money-paid-for-john-deere-8530/",
@@ -9185,14 +9231,42 @@
     "editorial_fit_score": 55,
     "summary_source": "A 2009 John Deere 8530 with 2,367 hours on its clock sold for an eye-watering £153,174 at a Cheffins’ sale. One of 152 lots of agricultural and plant machinery auctioned on behalf of Gollins agricultural contractors in Aylesbury, Buckinghamshire, the tractor was originally purchased new for £90,000. Bought by a farmer in Kent, it will […] The post Serious money paid for John Deere 8530 appeared first on Profi.",
     "editorial": {
-      "title_tr": "",
-      "dek_tr": "",
-      "summary_tr": "",
-      "why_it_matters_tr": "",
-      "seo_title": "",
-      "meta_description": "",
+      "title_tr": "2009 model John Deere 8530, açık artırmada 153.174 sterline satıldı",
+      "dek_tr": "Profi’nin aktardığına göre 2.367 çalışma saatindeki John Deere 8530, Cheffins’in düzenlediği açık artırmada 153.174 sterline alıcı buldu. Tek bir satış, traktör piyasasının geneli için fiyat göstergesi olarak değerlendirilmemeli.",
+      "summary_tr": "Profi’nin haberine göre 2009 model John Deere 8530, Cheffins’in Aylesbury’de düzenlediği açık artırmada 153.174 sterline satıldı. Traktörün sayaç değeri 2.367 saatti; makine, Gollins tarım müteahhitliği adına açık artırmaya çıkarılan 152 tarım ve iş makinesi lotundan biriydi.\n\nHaberde traktörün yeni alındığında 90.000 sterline mal olduğu ve satışın ardından Kent’teki bir çiftçi tarafından satın alındığı belirtiliyor. Bu tekil işlem, makinenin kondisyonu veya satış koşullarına dair ek bilgi olmadan genel ikinci el değer eğilimini göstermez.",
+      "why_it_matters_tr": "İkinci el traktör satışları ekipman değerlemesi ve makine yenileme kararları açısından ilgi çekebilir; ancak tek bir açık artırma sonucu piyasa geneline ilişkin güvenilir bir eğilim oluşturmaz.",
+      "seo_title": "John Deere 8530 Açık Artırmada 153.174 Sterline Satıldı",
+      "meta_description": "Profi’ye göre 2.367 saatlik 2009 model John Deere 8530, Cheffins’in Aylesbury açık artırmasında 153.174 sterline satıldı.",
       "hero_image": "",
-      "reviewed": false
+      "reviewed": false,
+      "key_facts": [
+        "Satılan traktör 2009 model John Deere 8530’du.",
+        "Traktörün çalışma saati 2.367 olarak bildirildi.",
+        "Cheffins açık artırmasındaki satış fiyatı 153.174 sterlindi.",
+        "Makine yeni alındığında 90.000 sterline mal olmuştu.",
+        "Açık artırmada Gollins adına toplam 152 tarım ve iş makinesi lotu yer aldı."
+      ],
+      "suggested_tags": [
+        "John Deere 8530",
+        "tarım traktörü",
+        "ikinci el makine",
+        "açık artırma"
+      ],
+      "suggested_sector": "tarim",
+      "editorial_format": "haber",
+      "suggested_technologies": [],
+      "source_facts_used": [
+        "Traktörün 2009 model John Deere 8530 olduğu ve 2.367 çalışma saatinde bulunduğu bilgisi",
+        "Cheffins satışında 153.174 sterline alıcı bulduğu bilgisi",
+        "Yeni alım fiyatının 90.000 sterlin olduğu bilgisi",
+        "Açık artırmanın Gollins adına 152 makine lotunu kapsadığı bilgisi"
+      ],
+      "uncertainty_notes": [
+        "Bilgiler ikincil sektör yayınının haber metnine dayanıyor; orijinal açık artırma kaydı girdide yok.",
+        "Tek bir satış fiyatından traktörün genel piyasa değeri veya ikinci el pazarındaki eğilim çıkarılamaz; kondisyon ve satış koşulları belirtilmemiş."
+      ],
+      "generated_at": "2026-12-03T04:29:46.958Z",
+      "generated_by": "github-models"
     }
   },
   {
