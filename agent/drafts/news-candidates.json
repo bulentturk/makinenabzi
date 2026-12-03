@@ -92,6 +92,35 @@
     }
   },
   {
+    "id": "55ade4a00e505f44",
+    "status": "candidate",
+    "title_original": "ZF at bauma CHINA 2026",
+    "source_name": "Powertrain International Off-Highway",
+    "source_url": "https://www.powertraininternationalweb.com/events/zf-at-bauma-china-2026/",
+    "source_feed": "https://www.powertraininternationalweb.com/category/off-highway/feed/",
+    "published_at": "2026-12-03T16:02:42.000Z",
+    "discovered_at": "2026-12-03T17:08:04.169Z",
+    "sector": "madencilik",
+    "subsector": null,
+    "technologies": [
+      "elektrifikasyon",
+      "yuruyus-guc-aktarma"
+    ],
+    "relevance_score": 169,
+    "editorial_fit_score": 79,
+    "summary_source": "From multi-platform wheel loader drivelines to electric telehandler concepts and heavy-duty mining gearboxes, ZF showcases tailored propulsion technologies in Shanghai to boost efficiency and uptime The post ZF at bauma CHINA 2026 appeared first on Powertrain International.",
+    "editorial": {
+      "title_tr": "",
+      "dek_tr": "",
+      "summary_tr": "",
+      "why_it_matters_tr": "",
+      "seo_title": "",
+      "meta_description": "",
+      "hero_image": "",
+      "reviewed": false
+    }
+  },
+  {
     "id": "b0cd8ab295d2ff0e",
     "status": "drafted",
     "title_original": "Chitian Motor displays world class battery electric truck line up at bauma CHINA",
@@ -671,6 +700,35 @@
     }
   },
   {
+    "id": "c88ce2875ecd179b",
+    "status": "candidate",
+    "title_original": "XCMG’s cabless, electric wide body truck fleet at Yimin hits 300 mark",
+    "source_name": "International Mining",
+    "source_url": "https://im-mining.com/2026/12/03/xcmgs-cabless-electric-wide-body-truck-fleet-at-yimin-hits-300-mark/",
+    "source_feed": "https://im-mining.com/feed/",
+    "published_at": "2026-12-03T14:58:22.000Z",
+    "discovered_at": "2026-12-03T17:08:03.948Z",
+    "sector": "madencilik",
+    "subsector": null,
+    "technologies": [
+      "elektrifikasyon",
+      "otonomi-ai"
+    ],
+    "relevance_score": 160,
+    "editorial_fit_score": 34,
+    "summary_source": "During bauma CHINA, XCMG announced that it has now officially delivered 300 jointly developed Huaneng Ruichi ZNK95 90 t payload cabless, driverless electric wide-body trucks to the China Huaneng Group-operated Yimin open-pit coal mine in Inner Mongolia, China. On December 1，the third fleet of 100 trucks was put into large-scale operation, the first 100 trucks The post XCMG’s cabless, electric wide body truck fleet at Yimin hits 300 mark appeared first on International Mining.",
+    "editorial": {
+      "title_tr": "",
+      "dek_tr": "",
+      "summary_tr": "",
+      "why_it_matters_tr": "",
+      "seo_title": "",
+      "meta_description": "",
+      "hero_image": "",
+      "reviewed": false
+    }
+  },
+  {
     "id": "fd19288f41500465",
     "status": "candidate",
     "title_original": "ABB helps scale industrial AI with world’s first motor featuring built-in intelligence",
@@ -811,6 +869,34 @@
       ],
       "generated_at": "2026-11-08T11:38:02.185Z",
       "generated_by": "github-models"
+    }
+  },
+  {
+    "id": "a73974fc4e746a09",
+    "status": "candidate",
+    "title_original": "Liebherr T 264 Battery Electric truck goes operational at Fortescue Eliwana",
+    "source_name": "International Mining",
+    "source_url": "https://im-mining.com/2026/12/03/liebherr-t-264-battery-electric-truck-goes-operational-at-fortescue-eliwana/",
+    "source_feed": "https://im-mining.com/feed/",
+    "published_at": "2026-12-03T09:32:23.000Z",
+    "discovered_at": "2026-12-03T17:08:03.952Z",
+    "sector": "madencilik",
+    "subsector": null,
+    "technologies": [
+      "elektrifikasyon"
+    ],
+    "relevance_score": 158,
+    "editorial_fit_score": 77,
+    "summary_source": "Liebherr has announced that the T 264 Battery Electric truck has officially entered operational deployment. This deployment at Fortescue’s Eliwana mine in Western Australia comes after comprehensive testing at Liebherr facilities in Germany and the US. By mid-2027, a total of 10 of these battery-electric haul trucks are expected to be operational within Fortescue’s Australian The post Liebherr T 264 Battery Electric truck goes operational at Fortescue Eliwana appeared first on International Mining.",
+    "editorial": {
+      "title_tr": "",
+      "dek_tr": "",
+      "summary_tr": "",
+      "why_it_matters_tr": "",
+      "seo_title": "",
+      "meta_description": "",
+      "hero_image": "",
+      "reviewed": false
     }
   },
   {
@@ -3068,6 +3154,32 @@
     }
   },
   {
+    "id": "b5ac138752a528cd",
+    "status": "candidate",
+    "title_original": "Volvo CE EC300 high reach brings 20m demolition to a compact platform",
+    "source_name": "iVT International",
+    "source_url": "https://www.ivtinternational.com/news/construction/volvo-ce-ec300-high-reach-brings-20m-demolition-to-a-compact-platform.html",
+    "source_feed": "https://www.ivtinternational.com/feed",
+    "published_at": "2026-12-03T15:51:08.000Z",
+    "discovered_at": "2026-12-03T17:08:03.074Z",
+    "sector": "is-makinalari",
+    "subsector": null,
+    "technologies": [],
+    "relevance_score": 150,
+    "editorial_fit_score": 65,
+    "summary_source": "Volvo Construction Equipment has introduced the Volvo EC300 High Reach excavator, a machine designed to bring high-reach demolition capability to a more compact, easy-to-transport platform. The EC300 High Reach is [...] The post Volvo CE EC300 high reach brings 20m demolition to a compact platform appeared first on Industrial Vehicle Technology International.",
+    "editorial": {
+      "title_tr": "",
+      "dek_tr": "",
+      "summary_tr": "",
+      "why_it_matters_tr": "",
+      "seo_title": "",
+      "meta_description": "",
+      "hero_image": "",
+      "reviewed": false
+    }
+  },
+  {
     "id": "2ca827943c894fa3",
     "status": "drafted",
     "title_original": "SDHI’s LOVOL, Shantui & Weichai mining capabilities come together at bauma CHINA",
@@ -4902,6 +5014,62 @@
       ],
       "generated_at": "2026-10-23T19:03:05.099Z",
       "generated_by": "github-models"
+    }
+  },
+  {
+    "id": "3cab51564462e606",
+    "status": "candidate",
+    "title_original": "Perkins 3200 Series at bauma CHINA",
+    "source_name": "Powertrain International Off-Highway",
+    "source_url": "https://www.powertraininternationalweb.com/events/perkins-series-3200-bauma-china/",
+    "source_feed": "https://www.powertraininternationalweb.com/category/off-highway/feed/",
+    "published_at": "2026-12-03T16:42:52.000Z",
+    "discovered_at": "2026-12-03T17:08:04.168Z",
+    "sector": "madencilik",
+    "subsector": null,
+    "technologies": [
+      "yuruyus-guc-aktarma"
+    ],
+    "relevance_score": 146,
+    "editorial_fit_score": 67,
+    "summary_source": "Perkins lands in China with two big guns for construction and mining: the new 27- and 32-liter 3200 Series engines deliver the high-power performance required by heavy-duty machinery The post Perkins 3200 Series at bauma CHINA appeared first on Powertrain International.",
+    "editorial": {
+      "title_tr": "",
+      "dek_tr": "",
+      "summary_tr": "",
+      "why_it_matters_tr": "",
+      "seo_title": "",
+      "meta_description": "",
+      "hero_image": "",
+      "reviewed": false
+    }
+  },
+  {
+    "id": "14a0ae917f33ba11",
+    "status": "candidate",
+    "title_original": "SUMEC and YTO join forces at EIMA. Perkins under the hood",
+    "source_name": "Powertrain International Off-Highway",
+    "source_url": "https://www.powertraininternationalweb.com/off-highway/sumec-yto-perkins-eima/",
+    "source_feed": "https://www.powertraininternationalweb.com/category/off-highway/feed/",
+    "published_at": "2026-12-03T15:21:37.000Z",
+    "discovered_at": "2026-12-03T17:08:04.170Z",
+    "sector": "tarim",
+    "subsector": null,
+    "technologies": [
+      "yuruyus-guc-aktarma"
+    ],
+    "relevance_score": 146,
+    "editorial_fit_score": 67,
+    "summary_source": "The two Chinese companies launched a partnership at EIMA to strengthen their presence in the European agricultural machinery market. Perkins powers the NST254H compact tractor The post SUMEC and YTO join forces at EIMA. Perkins under the hood appeared first on Powertrain International.",
+    "editorial": {
+      "title_tr": "",
+      "dek_tr": "",
+      "summary_tr": "",
+      "why_it_matters_tr": "",
+      "seo_title": "",
+      "meta_description": "",
+      "hero_image": "",
+      "reviewed": false
     }
   },
   {
@@ -7543,6 +7711,34 @@
       ],
       "generated_at": "2026-10-22T09:46:05.296Z",
       "generated_by": "github-models"
+    }
+  },
+  {
+    "id": "1fecd2289bdfc9d7",
+    "status": "candidate",
+    "title_original": "Bobcat tests autonomous skid steer",
+    "source_name": "profi",
+    "source_url": "https://www.profi.co.uk/news/bobcat-tests-autonomous-skid-steer/",
+    "source_feed": "https://www.profi.co.uk/feed/",
+    "published_at": "2026-12-03T09:48:09.000Z",
+    "discovered_at": "2026-12-03T17:08:04.241Z",
+    "sector": "is-makinalari",
+    "subsector": null,
+    "technologies": [
+      "otonomi-ai"
+    ],
+    "relevance_score": 133,
+    "editorial_fit_score": 67,
+    "summary_source": "An autonomous version of the Bobcat S76 skid-steer loader has completed a demonstration shifting manure in a livestock barn. Developed in collaboration with Korean AI solutions company Maum AI, the driverless machine used cameras and other sensors to recognize its environment, make decisions and act accordingly. In the first demo, the autonomous loader repeatedly performed […] The post Bobcat tests autonomous skid steer appeared first on Profi.",
+    "editorial": {
+      "title_tr": "",
+      "dek_tr": "",
+      "summary_tr": "",
+      "why_it_matters_tr": "",
+      "seo_title": "",
+      "meta_description": "",
+      "hero_image": "",
+      "reviewed": false
     }
   },
   {
@@ -10198,6 +10394,58 @@
     }
   },
   {
+    "id": "523eea1104ac5755",
+    "status": "candidate",
+    "title_original": "Twin TBMs to bore 3.5km Singapore TEL extension under $334.5m STECS deal",
+    "source_name": "Tunnels & Tunnelling",
+    "source_url": "https://www.tunnelsandtunnelling.com/news/twin-tbms-singapore-tel-extension/",
+    "source_feed": "https://www.tunnelsandtunnelling.com/feed/",
+    "published_at": "2026-12-03T13:37:28.000Z",
+    "discovered_at": "2026-12-03T17:08:02.585Z",
+    "sector": "is-makinalari",
+    "subsector": null,
+    "technologies": [],
+    "relevance_score": 116,
+    "editorial_fit_score": 55,
+    "summary_source": "Singapore's LTA has awarded a $334.52m contract to STECS for twin TBM-driven tunnels on the Thomson-East Coast Line Extension (TELe). The post Twin TBMs to bore 3.5km Singapore TEL extension under $334.5m STECS deal appeared first on Tunnels and Tunnelling.",
+    "editorial": {
+      "title_tr": "",
+      "dek_tr": "",
+      "summary_tr": "",
+      "why_it_matters_tr": "",
+      "seo_title": "",
+      "meta_description": "",
+      "hero_image": "",
+      "reviewed": false
+    }
+  },
+  {
+    "id": "65b10427bddd8b24",
+    "status": "candidate",
+    "title_original": "Haimo TBM completes first 1,000m at Tyrol hydropower project",
+    "source_name": "Tunnels & Tunnelling",
+    "source_url": "https://www.tunnelsandtunnelling.com/news/haimo-tbm-tyrol-project/",
+    "source_feed": "https://www.tunnelsandtunnelling.com/feed/",
+    "published_at": "2026-12-03T13:08:35.000Z",
+    "discovered_at": "2026-12-03T17:08:02.587Z",
+    "sector": "is-makinalari",
+    "subsector": null,
+    "technologies": [],
+    "relevance_score": 116,
+    "editorial_fit_score": 55,
+    "summary_source": "The Haimo TBM has completed its first 1,000m of excavation through the Tyrolean mountains for the Innstufe Imst-Haiming hydropower expansion. The post Haimo TBM completes first 1,000m at Tyrol hydropower project appeared first on Tunnels and Tunnelling.",
+    "editorial": {
+      "title_tr": "",
+      "dek_tr": "",
+      "summary_tr": "",
+      "why_it_matters_tr": "",
+      "seo_title": "",
+      "meta_description": "",
+      "hero_image": "",
+      "reviewed": false
+    }
+  },
+  {
     "id": "4c9ca49149afe7e9",
     "status": "candidate",
     "title_original": "Metrolinx’s Corkie completes tunnel breakthrough at Toronto’s King West Station",
@@ -11692,6 +11940,32 @@
       ],
       "generated_at": "2026-11-07T19:20:39.364Z",
       "generated_by": "github-models"
+    }
+  },
+  {
+    "id": "6f6d50dee252e335",
+    "status": "candidate",
+    "title_original": "MEKALIFT, Avrasya Cam Fuarı’nda SMARTLIFT modellerini ziyaretçilerle buluşturdu",
+    "source_name": "LHT",
+    "source_url": "https://www.lht.com.tr/mekalift-avrasya-cam-fuarinda-smartlift-modellerini-ziyaretcilerle-bulusturdu/",
+    "source_feed": "https://www.lht.com.tr/feed/",
+    "published_at": "2026-12-03T06:37:49.000Z",
+    "discovered_at": "2026-12-03T17:08:05.333Z",
+    "sector": "liman",
+    "subsector": null,
+    "technologies": [],
+    "relevance_score": 105,
+    "editorial_fit_score": 55,
+    "summary_source": "MEKALIFT, 21–24 Kasım 2026 tarihleri arasında İstanbul Tüyap Fuar ve Kongre Merkezi’nde düzenlenen Avrasya Cam Fuarı’na SMARTLIFT’in SLX 2000 ve SL 409 HL modelleriyle katıldı. SMARTLIFT Türkiye Direktörü Ahmet Faruk Karainci, fuarda yoğun ilgi gören SLX 2000’in 6 metre erişim mesafesi, 1 ton kaldırma kapasitesi ve vinç işleviyle cam montajı ve taşıma uygulamalarında çok yönlü […]",
+    "editorial": {
+      "title_tr": "",
+      "dek_tr": "",
+      "summary_tr": "",
+      "why_it_matters_tr": "",
+      "seo_title": "",
+      "meta_description": "",
+      "hero_image": "",
+      "reviewed": false
     }
   },
   {
