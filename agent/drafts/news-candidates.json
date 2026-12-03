@@ -62,6 +62,36 @@
     "subsector": null
   },
   {
+    "id": "05ced78f36de0e87",
+    "status": "candidate",
+    "title_original": "Yokogawa releases CENTUM R7.02 with AI Control and AI Estimation",
+    "source_name": "International Mining",
+    "source_url": "https://im-mining.com/2026/12/02/yokogawa-releases-centum-r7-02-with-ai-control-and-ai-estimation/",
+    "source_feed": "https://im-mining.com/feed/",
+    "published_at": "2026-12-02T20:21:21.000Z",
+    "discovered_at": "2026-12-03T04:28:58.026Z",
+    "sector": "madencilik",
+    "subsector": null,
+    "technologies": [
+      "elektrifikasyon",
+      "otonomi-ai",
+      "fonksiyonel-guvenlik"
+    ],
+    "relevance_score": 170,
+    "editorial_fit_score": 36,
+    "summary_source": "Yokogawa Electric Corporation announced the release on November 19 of CENTUM R7.02, a new version of the CENTUM integrated production control system that will now come standard with AI capabilities. A core product in the OpreX™ Control and Safety System lineup, CENTUM R7.02 provides support for AI Control, and is equipped with the AI Estimation The post Yokogawa releases CENTUM R7.02 with AI Control and AI Estimation appeared first on International Mining.",
+    "editorial": {
+      "title_tr": "",
+      "dek_tr": "",
+      "summary_tr": "",
+      "why_it_matters_tr": "",
+      "seo_title": "",
+      "meta_description": "",
+      "hero_image": "",
+      "reviewed": false
+    }
+  },
+  {
     "id": "b0cd8ab295d2ff0e",
     "status": "drafted",
     "title_original": "Chitian Motor displays world class battery electric truck line up at bauma CHINA",
@@ -638,6 +668,35 @@
       ],
       "generated_at": "2026-11-25T23:32:53.143Z",
       "generated_by": "github-models"
+    }
+  },
+  {
+    "id": "fd19288f41500465",
+    "status": "candidate",
+    "title_original": "ABB helps scale industrial AI with world’s first motor featuring built-in intelligence",
+    "source_name": "International Mining",
+    "source_url": "https://im-mining.com/2026/12/02/abb-helps-scale-industrial-ai-with-worlds-first-motor-featuring-built-in-intelligence/",
+    "source_feed": "https://im-mining.com/feed/",
+    "published_at": "2026-12-02T19:35:33.000Z",
+    "discovered_at": "2026-12-03T04:28:58.029Z",
+    "sector": "madencilik",
+    "subsector": null,
+    "technologies": [
+      "otonomi-ai",
+      "elektronik-telematik"
+    ],
+    "relevance_score": 160,
+    "editorial_fit_score": 34,
+    "summary_source": "ABB has launched Intelleqt™, the world’s first low-voltage motor with intelligence integrated at the factory, designed to deliver real-time operational insights from its first rotation. Its open architecture enables customers across industries to connect motor data to their existing digital platforms while retaining full ownership of their data. By delivering equipment-level intelligence through a plug-and-play The post ABB helps scale industrial AI with world’s first motor featuring built-in intelligence appeared first on International Mining.",
+    "editorial": {
+      "title_tr": "",
+      "dek_tr": "",
+      "summary_tr": "",
+      "why_it_matters_tr": "",
+      "seo_title": "",
+      "meta_description": "",
+      "hero_image": "",
+      "reviewed": false
     }
   },
   {
@@ -8689,6 +8748,32 @@
     }
   },
   {
+    "id": "3cf80e57bc57681a",
+    "status": "candidate",
+    "title_original": "Sagami Railway prepares to launch TBM at Tsurugamine Station, Yokohama",
+    "source_name": "Tunnels & Tunnelling",
+    "source_url": "https://www.tunnelsandtunnelling.com/news/yokohama-sagami-railway-tsurugamine-tunnel/",
+    "source_feed": "https://www.tunnelsandtunnelling.com/feed/",
+    "published_at": "2026-12-02T12:48:29.000Z",
+    "discovered_at": "2026-12-03T04:28:57.491Z",
+    "sector": "is-makinalari",
+    "subsector": null,
+    "technologies": [],
+    "relevance_score": 126,
+    "editorial_fit_score": 65,
+    "summary_source": "Yokohama City and Sagami Railway will deploy a shield machine for the Continuous Grade Separation Project on the Sotetsu Main Line. The post Sagami Railway prepares to launch TBM at Tsurugamine Station, Yokohama appeared first on Tunnels and Tunnelling.",
+    "editorial": {
+      "title_tr": "",
+      "dek_tr": "",
+      "summary_tr": "",
+      "why_it_matters_tr": "",
+      "seo_title": "",
+      "meta_description": "",
+      "hero_image": "",
+      "reviewed": false
+    }
+  },
+  {
     "id": "89f95e648ed27c70",
     "status": "drafted",
     "title_original": "Poland railway TBM passes FAT",
@@ -9418,6 +9503,32 @@
     }
   },
   {
+    "id": "246a0da3dc5ce157",
+    "status": "candidate",
+    "title_original": "HASEL ve Linde Material Handling Arasındaki Güçlü İş Birliğinin 30. Yılı Kutlanıyor",
+    "source_name": "Vinç & Platform",
+    "source_url": "https://vincveplatform.com/hasel-ve-linde-material-handling-arasindaki-guclu-is-birliginin-30-yili-kutlaniyor/",
+    "source_feed": "https://vincveplatform.com/feed/",
+    "published_at": "2026-12-02T16:23:28.000Z",
+    "discovered_at": "2026-12-03T04:28:59.633Z",
+    "sector": "is-makinalari",
+    "subsector": null,
+    "technologies": [],
+    "relevance_score": 124,
+    "editorial_fit_score": 55,
+    "summary_source": "Türkiye istif ve iş makineleri sektörünün köklü kuruluşlarından HASEL İstif Makinaları, Linde Material Handling ile 1996 yılında başlayan distribütörlük iş birliğinin 30. yılını geride bıraktı. Karşılıklı güven ve ortak hedefler üzerine kurulan bu iş birliği, Türkiye’de lojistik, üretim ve depolama operasyonlarının gelişimine önemli katkılar sağladı. Linde Material Handling EMEA Merkez Ofisi’nin üst yönetimi 30.yıl kutlamaları […]",
+    "editorial": {
+      "title_tr": "",
+      "dek_tr": "",
+      "summary_tr": "",
+      "why_it_matters_tr": "",
+      "seo_title": "",
+      "meta_description": "",
+      "hero_image": "",
+      "reviewed": false
+    }
+  },
+  {
     "id": "086cf351e72e1d12",
     "status": "drafted",
     "title_original": "Terex, Genie’yi Skyjack’in sahibi Linamar’a 1,4 milyar dolara satıyor",
@@ -9698,6 +9809,58 @@
       ],
       "generated_at": "2026-11-23T15:34:30.184Z",
       "generated_by": "github-models"
+    }
+  },
+  {
+    "id": "143830470eb7fbdb",
+    "status": "candidate",
+    "title_original": "Thompson Tractor Opens First Cat Compact Branch",
+    "source_name": "Construction Equipment Guide",
+    "source_url": "https://www.constructionequipmentguide.com/thompson-tractor-opens-first-cat-compact-branch/72910",
+    "source_feed": "https://feeds.feedburner.com/ceg",
+    "published_at": "2026-12-02T05:00:00.000Z",
+    "discovered_at": "2026-12-03T04:28:57.519Z",
+    "sector": "tarim",
+    "subsector": null,
+    "technologies": [],
+    "relevance_score": 120,
+    "editorial_fit_score": 55,
+    "summary_source": "Thompson Tractor hosted an open house for the opening of its first Cat Compact location on Nov. 10, 2026, at its Hanceville, Ala....",
+    "editorial": {
+      "title_tr": "",
+      "dek_tr": "",
+      "summary_tr": "",
+      "why_it_matters_tr": "",
+      "seo_title": "",
+      "meta_description": "",
+      "hero_image": "",
+      "reviewed": false
+    }
+  },
+  {
+    "id": "3a49a62924c58f65",
+    "status": "candidate",
+    "title_original": "Thompson Tractor Co. Announces Executive Leadership Promotions",
+    "source_name": "Construction Equipment Guide",
+    "source_url": "https://www.constructionequipmentguide.com/thompson-tractor-co-announces-executive-leadership-promotions/72909",
+    "source_feed": "https://feeds.feedburner.com/ceg",
+    "published_at": "2026-12-02T05:00:00.000Z",
+    "discovered_at": "2026-12-03T04:28:57.520Z",
+    "sector": "tarim",
+    "subsector": null,
+    "technologies": [],
+    "relevance_score": 120,
+    "editorial_fit_score": 55,
+    "summary_source": "Thompson Tractor Co., Inc. has announced several leadership promotions....",
+    "editorial": {
+      "title_tr": "",
+      "dek_tr": "",
+      "summary_tr": "",
+      "why_it_matters_tr": "",
+      "seo_title": "",
+      "meta_description": "",
+      "hero_image": "",
+      "reviewed": false
     }
   },
   {
