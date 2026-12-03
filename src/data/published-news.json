@@ -1,5 +1,43 @@
 [
   {
+    "id": "b1551ca3d6259a8d",
+    "slug": "komatsu-d175ax-10-paletli-dozer-dba127-motor-ve-torqflow-gucu",
+    "title": "Komatsu D175AX-10 Paletli Dozer: DBA127 Motor ve TORQFLOW Gücü",
+    "dek": "Komatsu’nun yeni büyük paletli dozeri, 337 kW çıkışlı 12,7 litrelik DBA127 motoru ile önceki nesile göre daha yüksek çekiş gücü ve daha düşük yakıt tüketimi hedefliyor.",
+    "summary": "Komatsu, D175AX-10 paletli dozerini 12,7 litrelik DBA127 motoruyla birlikte yeni nesil büyük dozer serisinin parçası olarak tanıtıyor. Motor, 337 kW maksimum çıkışını 1.900 dev/dakikada sunuyor ve Komatsu’nun su soğutmalı üç elemanlı, tek kademe ve iki fazlı tork konvertörlü, kilitlemeli TORQFLOW otomatik şanzımanıyla eşleştiriliyor.\n\nKaynak verilerine göre D175AX-10, D155AX-8 ile kıyaslandığında yüzde 27’ye kadar daha yüksek net motor gücü, yüzde 18’e kadar artmış çekme gücü ve yüzde 25’e kadar daha yüksek üretkenlik sunuyor. Aynı karşılaştırmada yakıt verimliliğinin yüzde 15’e kadar iyileştiği belirtiliyor.\n\nYeni dozerde Blade Auto Pitch bıçağı otomatik konumlandırıyor; otomatik riper fonksiyonları, Neutral Auto Brake sistemi, kademesiz seyir hızı ayarı ve programlanabilir hız ayarları operatörün tekrarlayan müdahalelerini azaltmayı hedefliyor.",
+    "why_it_matters": "Motor, şanzıman ve otomasyon bileşenlerinin bir arada ele alınması, D175AX-10’un yalnızca çıkış artışı değil; sürüş, kazı ve riper görevlerinde iş döngüsü verimliliği açısından da daha kapsamlı bir geliştirme sunduğunu gösteriyor.",
+    "key_facts": [
+      "Komatsu DBA127 motoru 12,7 litrelik hacme sahip.",
+      "Motorun maksimum çıkışı 1.900 dev/dakikada 337 kW.",
+      "D155AX-8’e göre yüzde 27’ye kadar daha yüksek net motor gücü.",
+      "D155AX-8’e göre yüzde 18’e kadar daha yüksek çekme gücü.",
+      "Üretkenlikte yüzde 25’e, yakıt verimliliğinde yüzde 15’e kadar artış iddia ediliyor.",
+      "Blade Auto Pitch ve otomatik riper fonksiyonları iş döngüsünü destekliyor."
+    ],
+    "format": "haber",
+    "sector": "is-makinalari",
+    "subsector": null,
+    "technologies": [
+      "yuruyus-guc-aktarma",
+      "elektronik-telematik"
+    ],
+    "tags": [
+      "Komatsu",
+      "D175AX-10",
+      "DBA127",
+      "Paletli dozer",
+      "TORQFLOW",
+      "İş makineleri",
+      "Güç aktarımı"
+    ],
+    "source_name": "Powertrain International Off-Highway",
+    "source_url": "https://www.powertraininternationalweb.com/off-highway/komatsu-engine-dozer/",
+    "source_published_at": "2026-12-02T09:16:03.000Z",
+    "site_published_at": "2026-12-03T07:06:54.895Z",
+    "hero_image": "",
+    "publish_mode": "automatic"
+  },
+  {
     "id": "af9a47e5b13d2af0",
     "slug": "jungheinrich-ve-vector-den-baglantili-forklift-elektronik-platformu",
     "title": "Jungheinrich ve Vector'den Bağlantılı Forklift Elektronik Platformu",

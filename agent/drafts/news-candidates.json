@@ -2787,7 +2787,7 @@
   },
   {
     "id": "b1551ca3d6259a8d",
-    "status": "drafted",
+    "status": "published",
     "title_original": "Komatsu D175AX-10 Dozer Powered by Komatsu DBA127 Engine",
     "source_name": "Powertrain International Off-Highway",
     "source_url": "https://www.powertraininternationalweb.com/off-highway/komatsu-engine-dozer/",
@@ -2846,7 +2846,9 @@
         "Komatsu’nun in-house motor üretimine ilişkin değerlendirme, kaynağın genel yorumuna dayanıyor."
       ],
       "generated_at": "2026-12-02T13:02:52.254Z",
-      "generated_by": "github-models"
+      "generated_by": "github-models",
+      "review_result": "auto_published",
+      "reviewed_at": "2026-12-03T07:06:54.895Z"
     }
   },
   {
