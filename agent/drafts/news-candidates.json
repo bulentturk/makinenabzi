@@ -908,7 +908,7 @@
   },
   {
     "id": "b914861cb882cbb6",
-    "status": "candidate",
+    "status": "drafted",
     "title_original": "Zijin Longking ships fleet of ZL150E battery trucks to Akyem gold mine in Ghana",
     "source_name": "International Mining",
     "source_url": "https://im-mining.com/2026/12/04/zijin-longking-ships-fleet-of-zl150e-battery-trucks-to-akyem-gold-mine-in-ghana/",
@@ -924,14 +924,43 @@
     "editorial_fit_score": 87,
     "summary_source": "Recently a fleet of ZL150E battery electric mining trucks, independently developed by Zijin Mining-owned Zijin Longking, was shipped to Zijin’s Akyem gold mine in Ghana, West Africa, marking a new stage for the company’s pure electric mining trucks from large-scale domestic application to overseas market deployment. The Zijin Longking ZL150E (formerly known as the LK220E) The post Zijin Longking ships fleet of ZL150E battery trucks to Akyem gold mine in Ghana appeared first on International Mining.",
     "editorial": {
-      "title_tr": "",
-      "dek_tr": "",
-      "summary_tr": "",
-      "why_it_matters_tr": "",
-      "seo_title": "",
-      "meta_description": "",
+      "title_tr": "Zijin Longking, ZL150E elektrikli maden kamyonlarını Gana’ya sevk etti",
+      "dek_tr": "Zijin Mining’e bağlı Zijin Longking, ZL150E bataryalı maden kamyonlarından oluşan bir filoyu Gana’daki Akyem altın madenine gönderdi. Kaynak, sevkiyatı şirketin elektrikli kamyonları için yurt dışı pazara açılım adımı olarak tanımlıyor.",
+      "summary_tr": "Zijin Longking’in kendi geliştirdiği ZL150E bataryalı elektrikli maden kamyonlarından oluşan filo, Gana’daki Akyem altın madenine sevk edildi. Model, daha önce LK220E adıyla biliniyordu.\n\nKaynak, bu sevkiyatı şirketin yurt içindeki büyük ölçekli uygulamalardan yurt dışı pazara geçişi olarak nitelendiriyor. Kamyon sayısı, kapasite, batarya özellikleri ve madendeki devreye alma takvimi paylaşılmıyor.",
+      "why_it_matters_tr": "Elektrikli maden kamyonlarının yeni bir ülkedeki uygulaması, bataryalı ağır ekipmanların farklı saha ve işletme koşullarında kullanımını izlemek açısından önemli. Ancak operasyonel performans veya kullanım sonuçları bu kaynakta yer almıyor.",
+      "seo_title": "Zijin Longking ZL150E elektrikli maden kamyonları Gana’da",
+      "meta_description": "Zijin Longking, ZL150E bataryalı maden kamyonlarından oluşan bir filoyu Gana’daki Akyem altın madenine sevk etti. Teknik ve saha verileri paylaşılmadı.",
       "hero_image": "",
-      "reviewed": false
+      "reviewed": false,
+      "key_facts": [
+        "ZL150E kamyonlarından oluşan bir filo Akyem altın madenine sevk edildi.",
+        "Akyem madeni Gana’dadır ve Zijin Mining tarafından işletilmektedir.",
+        "ZL150E modeli daha önce LK220E adıyla biliniyordu.",
+        "Zijin Longking, Zijin Mining’e bağlı ve modelin geliştiricisi olarak tanımlanıyor."
+      ],
+      "suggested_tags": [
+        "Zijin Longking",
+        "ZL150E",
+        "elektrikli maden kamyonu",
+        "Akyem altın madeni"
+      ],
+      "suggested_sector": "madencilik",
+      "editorial_format": "haber",
+      "suggested_technologies": [
+        "elektrifikasyon"
+      ],
+      "source_facts_used": [
+        "ZL150E bataryalı elektrikli kamyonlardan oluşan bir filonun Akyem altın madenine sevk edildiği bilgisi",
+        "Modelin Zijin Longking tarafından geliştirildiği ve eski adının LK220E olduğu bilgisi",
+        "Sevkiyatın şirketin yurt dışı pazarına açılım adımı olarak sunulması"
+      ],
+      "uncertainty_notes": [
+        "Kaynak sayfası HTTP 403 nedeniyle alınamadı; mevcut haber özeti dışında ayrıntı yok.",
+        "Kamyon adedi, taşıma kapasitesi, batarya ve şarj sistemi, devreye alma tarihi ve saha performansı belirtilmemiş.",
+        "Teknik iddialar için üreticinin birincil açıklaması ve saha verileri gerekir."
+      ],
+      "generated_at": "2026-12-04T22:26:25.000Z",
+      "generated_by": "github-models"
     }
   },
   {
@@ -3244,7 +3273,7 @@
   },
   {
     "id": "b5ac138752a528cd",
-    "status": "candidate",
+    "status": "drafted",
     "title_original": "Volvo CE EC300 high reach brings 20m demolition to a compact platform",
     "source_name": "iVT International",
     "source_url": "https://www.ivtinternational.com/news/construction/volvo-ce-ec300-high-reach-brings-20m-demolition-to-a-compact-platform.html",
@@ -3258,14 +3287,41 @@
     "editorial_fit_score": 65,
     "summary_source": "Volvo Construction Equipment has introduced the Volvo EC300 High Reach excavator, a machine designed to bring high-reach demolition capability to a more compact, easy-to-transport platform. The EC300 High Reach is [...] The post Volvo CE EC300 high reach brings 20m demolition to a compact platform appeared first on Industrial Vehicle Technology International.",
     "editorial": {
-      "title_tr": "",
-      "dek_tr": "",
-      "summary_tr": "",
-      "why_it_matters_tr": "",
-      "seo_title": "",
-      "meta_description": "",
+      "title_tr": "Volvo CE EC300 High Reach, 20 metrelik yıkım işlerini daha kompakt platforma taşıyor",
+      "dek_tr": "Volvo CE, EC300 High Reach ekskavatörüyle yüksek erişimli yıkım kabiliyetini daha kompakt ve taşınması kolay bir platformda sunmayı hedefliyor. Modelin Avrupa’da Şubat 2027’den itibaren sunulması planlanıyor.",
+      "summary_tr": "Volvo Construction Equipment’ın tanıttığı EC300 High Reach, 20 metrelik yüksek erişimli yıkım uygulamalarına yönelik bir ekskavatör olarak duyuruldu. Kaynak açıklaması, makineyi daha kompakt ve taşınması kolay bir platform olarak konumlandırıyor.\n\nModel, daha kısa süreli ve daha sık tekrarlanan projeleri hedefliyor. Avrupa’da Şubat 2027’den itibaren sunulacağı belirtilmiş; bom yapılandırması, çalışma ağırlığı, nakliye ölçüleri ve yıkım ataşmanlarıyla uyumluluk gibi teknik ayrıntılar mevcut girdide yer almıyor.",
+      "why_it_matters_tr": "Yüksek erişimli yıkım ekipmanının daha kolay taşınabilen bir platformda sunulması, sık saha değiştirilen projelerde lojistik ve ekipman planlamasını etkileyebilir. Bu avantajın kapsamını değerlendirmek için makinenin ölçüleri ve saha verileri gerekir.",
+      "seo_title": "Volvo CE EC300 High Reach: 20 metrelik yıkım ekskavatörü",
+      "meta_description": "Volvo CE EC300 High Reach, 20 metrelik yüksek erişimli yıkım işleri için tanıtıldı. Avrupa’da Şubat 2027’den itibaren sunulması planlanıyor.",
       "hero_image": "",
-      "reviewed": false
+      "reviewed": false,
+      "key_facts": [
+        "Volvo CE, EC300 High Reach ekskavatörünü tanıttı.",
+        "Model 20 metrelik yüksek erişimli yıkım uygulamaları için konumlandırılıyor.",
+        "Kaynak, platformu kompakt ve taşınması kolay olarak tanımlıyor.",
+        "Avrupa’da Şubat 2027’den itibaren sunulması planlanıyor."
+      ],
+      "suggested_tags": [
+        "Volvo CE",
+        "EC300 High Reach",
+        "yıkım ekskavatörü",
+        "yüksek erişimli yıkım"
+      ],
+      "suggested_sector": "is-makinalari",
+      "editorial_format": "haber",
+      "suggested_technologies": [],
+      "source_facts_used": [
+        "EC300 High Reach modelinin tanıtıldığı ve yüksek erişimli yıkım için geliştirildiği bilgisi",
+        "20 metrelik uygulama, kompakt ve taşınması kolay platform nitelemeleri",
+        "Avrupa’da Şubat 2027’den itibaren sunulacağı bilgisi"
+      ],
+      "uncertainty_notes": [
+        "Girdi içindeki kaynak metni ayrıntılı ürün açıklamasını içermiyor; taslak RSS özeti ve sayfa açıklamasındaki bilgilerle sınırlı.",
+        "Bom konfigürasyonu, çalışma ve nakliye ölçüleri, makine ağırlığı, uyumlu ataşmanlar ve performans verileri belirtilmemiş.",
+        "Üreticinin birincil teknik duyurusu veya bağımsız saha değerlendirmesi girdi içinde bulunmuyor."
+      ],
+      "generated_at": "2026-12-04T22:26:25.000Z",
+      "generated_by": "github-models"
     }
   },
   {
@@ -7672,7 +7728,7 @@
   },
   {
     "id": "4df6ea33e9383393",
-    "status": "candidate",
+    "status": "drafted",
     "title_original": "Dräger equips Doncaster Sheffield Airport firefighters ahead of reopening",
     "source_name": "Airport Suppliers",
     "source_url": "https://www.airport-suppliers.com/drager-equips-doncaster-sheffield-airport-firefighters-ahead-of-reopening/",
@@ -7689,14 +7745,46 @@
     "editorial_fit_score": 79,
     "summary_source": "Dräger is supporting Doncaster Sheffield Airport (DSA) as it rebuilds its Fire & Rescue Service ahead of the airport’s planned return to operations, supplying advanced breathing apparatus, telemetry and communications equipment to strengthen firefighter safety and emergency response capabilities. The contract will see the airport’s firefighters equipped with Dräger’s self-contained breathing apparatus (SCBA), supported by […] The post Dräger equips Doncaster Sheffield Airport firefighters ahead of reopening appeared first on Airport Suppliers.",
     "editorial": {
-      "title_tr": "",
-      "dek_tr": "",
-      "summary_tr": "",
-      "why_it_matters_tr": "",
-      "seo_title": "",
-      "meta_description": "",
+      "title_tr": "Dräger, Doncaster Sheffield Havalimanı itfaiyesine solunum ve telemetri ekipmanı sağlayacak",
+      "dek_tr": "Dräger, Doncaster Sheffield Havalimanı’nın yeniden yapılanan itfaiye ve kurtarma servisini solunum cihazları, telemetri ve haberleşme ekipmanıyla donatacak. Sistem, olay sırasında ekiplerin durum bilgilerinin giriş kontrol personeline iletilmesini sağlayacak.",
+      "summary_tr": "Ekipman paketi PSS AirBoss Connect bağımsız solunum cihazları, Type 4 Nano tüpler, telemetri giriş kontrol ekipmanı ve FPS-COM sesli haberleşme ünitelerini kapsıyor. Kaynakta aktarıldığı üzere telemetri, tüp basıncı dahil solunum cihazı verilerini 20 saniyede bir iletecek; ses üniteleri ise itfaiyecilerle giriş kontrol ekipleri arasında eller serbest iletişim sunacak.\n\nHavalimanı itfaiyesi uçak olayları, bina yangınları ve tehlikeli madde acil durumlarından sorumlu. Dräger’in TotalCare paketi kapsamında yüz uyum testi, yerinde eğitim ve bakım desteği de verilecek. Havalimanının yeniden açılış takvimi kaynakta plan olarak belirtiliyor.",
+      "why_it_matters_tr": "Telemetriyle ekip ve solunum cihazı durumunun izlenmesi, havalimanı acil müdahale ekiplerinin tehlikeli alanlardaki koordinasyonunu ve emniyet yönetimini destekleyebilir. Haberdeki ürün özellikleri ve faydalar tedarikçi yayınının aktardığı bilgilerdir; bağımsız performans değerlendirmesi sunulmuyor.",
+      "seo_title": "Dräger, Doncaster Sheffield itfaiyesine telemetri sağlayacak",
+      "meta_description": "Doncaster Sheffield Havalimanı itfaiyesi, Dräger solunum cihazları, 20 saniyelik telemetri aktarımı ve sesli haberleşme ekipmanlarıyla donatılacak.",
       "hero_image": "",
-      "reviewed": false
+      "reviewed": false,
+      "key_facts": [
+        "Doncaster Sheffield Havalimanı itfaiyesi Dräger ekipmanlarıyla donatılacak.",
+        "Paket PSS AirBoss Connect SCBA, Type 4 Nano tüpler, telemetri ekipmanı ve FPS-COM haberleşme ünitelerini içeriyor.",
+        "Telemetri verilerinin 20 saniyede bir iletileceği, kaynakta belirtiliyor.",
+        "Dräger’in desteği yüz uyum testi, eğitim ve bakım hizmetlerini kapsıyor."
+      ],
+      "suggested_tags": [
+        "Dräger",
+        "Doncaster Sheffield Havalimanı",
+        "havalimanı itfaiyesi",
+        "solunum cihazı",
+        "telemetri"
+      ],
+      "suggested_sector": "havaalani-gse",
+      "editorial_format": "haber",
+      "suggested_technologies": [
+        "elektronik-telematik",
+        "fonksiyonel-guvenlik"
+      ],
+      "source_facts_used": [
+        "Havalimanı itfaiyesine sağlanacak solunum cihazı, telemetri ve haberleşme ekipmanlarının listesi",
+        "Telemetri verilerinin 20 saniyede bir, tüp basıncı dahil aktarılacağı bilgisi",
+        "Hizmet kapsamındaki yüz uyum testi, eğitim ve bakım desteği",
+        "İtfaiye servisinin sorumlu olduğu acil durum türleri"
+      ],
+      "uncertainty_notes": [
+        "Ürün özellikleri ve seçim gerekçeleri sektör yayınının aktardığı bilgilere dayanıyor; üreticinin birincil duyurusu girdi içinde yok.",
+        "Ekipmanın gerçek olaylardaki performansına ilişkin bağımsız test veya saha sonucu paylaşılmamış.",
+        "Havalimanının yeniden açılış tarihleri kesinleşmiş sonuç değil, kaynakta belirtilen planlardır."
+      ],
+      "generated_at": "2026-12-04T22:26:25.000Z",
+      "generated_by": "github-models"
     }
   },
   {
