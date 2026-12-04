@@ -3219,7 +3219,7 @@
   },
   {
     "id": "69e879c83b5cded8",
-    "status": "candidate",
+    "status": "drafted",
     "title_original": "ContiTech’s new IronExtreme conveyor belt cover compound for demanding iron ore applications",
     "source_name": "International Mining",
     "source_url": "https://im-mining.com/2026/12/03/contitechs-new-ironextreme-conveyor-belt-cover-compound-for-demanding-iron-ore-applications/",
@@ -3233,14 +3233,40 @@
     "editorial_fit_score": 65,
     "summary_source": "ContiTech has announced the launch of IronExtreme, a next-generation conveyor belt cover compound engineered specifically for the extreme demands of iron ore conveying. Developed in partnership with leading iron ore producers and validated in real-world operating conditions, IronExtreme is designed to help mining operators reduce downtime, extend belt life and lower total cost of ownership. The post ContiTech’s new IronExtreme conveyor belt cover compound for demanding iron ore applications appeared first on International Mining.",
     "editorial": {
-      "title_tr": "",
-      "dek_tr": "",
-      "summary_tr": "",
-      "why_it_matters_tr": "",
-      "seo_title": "",
-      "meta_description": "",
+      "title_tr": "ContiTech, demir cevheri konveyörleri için IronExtreme kaplama bileşiğini duyurdu",
+      "dek_tr": "International Mining'in haberine göre IronExtreme, demir cevheri taşımadaki ağır koşullar için geliştirilen yeni bir konveyör bant kaplama bileşiği. Ürünün performansına ilişkin bağımsız test verisi sağlanan kaynakta yer almıyor.",
+      "summary_tr": "International Mining, ContiTech'in demir cevheri uygulamalarına yönelik IronExtreme adlı konveyör bant kaplama bileşiğini duyurduğunu bildiriyor. Haberde ürünün, cevher taşımacılığının zorlu çalışma koşullarına göre tasarlandığı belirtiliyor.\n\nKaynak özeti, bileşiğin demir cevheri üreticileriyle birlikte geliştirildiğini ve gerçek çalışma koşullarında doğrulandığını aktarıyor; ancak test yöntemi, ölçülebilir sonuçlar veya karşılaştırma verisi sunmuyor. Aşınma ömrü ve işletme maliyetine ilişkin ifadeler bu nedenle bağımsız olarak doğrulanmış performans sonucu şeklinde değerlendirilemez.",
+      "why_it_matters_tr": "Konveyör bant kaplama malzemesindeki bir yenilik, aşındırıcı cevher taşımacılığında bakım planlaması ve bant değişim sıklığı açısından önem taşıyabilir. Etkinin değerlendirilebilmesi için IronExtreme'in çalışma koşulları, ömür verileri ve mevcut bileşiklerle karşılaştırmalı sonuçları gerekir.",
+      "seo_title": "ContiTech IronExtreme konveyör bant bileşiğini duyurdu",
+      "meta_description": "ContiTech'in IronExtreme bileşiği, demir cevheri konveyör bantlarının ağır çalışma koşullarına yönelik olarak duyuruldu; ölçülebilir performans verisi paylaşılmadı.",
       "hero_image": "",
-      "reviewed": false
+      "reviewed": false,
+      "key_facts": [
+        "International Mining, ContiTech'in IronExtreme adlı bant kaplama bileşiğini duyurduğunu aktarıyor.",
+        "Ürün, kaynakta demir cevheri taşıma uygulamalarına yönelik olarak tanımlanıyor.",
+        "Sağlanan özette sayısal performans veya karşılaştırma verisi bulunmuyor."
+      ],
+      "suggested_tags": [
+        "ContiTech",
+        "IronExtreme",
+        "konveyör bant",
+        "demir cevheri",
+        "madencilik"
+      ],
+      "suggested_sector": "madencilik",
+      "editorial_format": "haber",
+      "suggested_technologies": [],
+      "source_facts_used": [
+        "International Mining'in sağlanan metni IronExtreme'i ContiTech'in demir cevheri taşımaya yönelik yeni bant kaplama bileşiği olarak tanımlıyor.",
+        "Kaynak özeti, üreticinin ortak geliştirme ve saha koşullarında doğrulama iddiasını aktarıyor."
+      ],
+      "uncertainty_notes": [
+        "Kaynak sayfası 403 hatası nedeniyle alınamamış; girdi yalnızca kısa haber özeti içeriyor.",
+        "Üretici veya resmi teknik doküman bu girdide bulunmadığından ürün özellikleri ve saha doğrulaması birincil kaynaktan teyit edilmelidir.",
+        "Bant ömrü, duruş süresi ve toplam sahip olma maliyeti üzerindeki etkiyi destekleyen bağımsız ya da sayısal veri verilmemiştir."
+      ],
+      "generated_at": "2026-12-04T05:40:49.127Z",
+      "generated_by": "github-models"
     }
   },
   {
@@ -5169,7 +5195,7 @@
   },
   {
     "id": "14a0ae917f33ba11",
-    "status": "candidate",
+    "status": "drafted",
     "title_original": "SUMEC and YTO join forces at EIMA. Perkins under the hood",
     "source_name": "Powertrain International Off-Highway",
     "source_url": "https://www.powertraininternationalweb.com/off-highway/sumec-yto-perkins-eima/",
@@ -5185,14 +5211,44 @@
     "editorial_fit_score": 67,
     "summary_source": "The two Chinese companies launched a partnership at EIMA to strengthen their presence in the European agricultural machinery market. Perkins powers the NST254H compact tractor The post SUMEC and YTO join forces at EIMA. Perkins under the hood appeared first on Powertrain International.",
     "editorial": {
-      "title_tr": "",
-      "dek_tr": "",
-      "summary_tr": "",
-      "why_it_matters_tr": "",
-      "seo_title": "",
-      "meta_description": "",
+      "title_tr": "SUMEC, YTO traktörlerini Avrupa pazarında birlikte tanıtacak",
+      "dek_tr": "EIMA 2026'da duyurulan iş birliği kapsamında SUMEC, YTO traktörlerinin Avrupa'daki tanıtım ve dağıtımını destekleyecek. Sergilenen beş model 25-95 hp aralığını kapsıyor.",
+      "summary_tr": "Kaynağa göre SUMEC ile YTO, Avrupa'da bayi ağı kurma, teknik ve satış sonrası destek sağlama ve pazara yönelik mekanizasyon çözümleri geliştirme amacıyla iş birliği başlattı. İki şirket EIMA 2026'da beş traktör modeli sergiledi.\n\nÖne çıkarılan NST254H, 25 hp gücünde ve 1.180 mm genişliğinde kompakt bir traktör. Kaynakta; 1,13 litrelik Perkins 403J-11 dizel motor, üç kademeli hidrostatik şanzıman, 25 km/sa azami hız ve 2,8 m asgari dönüş yarıçapı bilgileri veriliyor. Diğer modellerin güçleri 40,5-70 kW aralığında.",
+      "why_it_matters_tr": "Avrupa'da yeni bir dağıtım ve servis yapılanması, kompakt traktörlerin satış sonrası desteğini ve pazara erişimini etkileyebilir. NST254H'nin hidrostatik aktarımı ve dar ölçüleri, manevra alanının kısıtlı olduğu bahçe, sera ve benzeri işlerde kullanımına yönelik teknik özellikler sunuyor.",
+      "seo_title": "SUMEC ve YTO'dan Avrupa pazarı için traktör iş birliği",
+      "meta_description": "SUMEC, YTO traktörlerinin Avrupa'da tanıtım ve dağıtımını destekleyecek. EIMA'da sergilenen beş model 25-95 hp güç aralığını kapsıyor.",
       "hero_image": "",
-      "reviewed": false
+      "reviewed": false,
+      "key_facts": [
+        "SUMEC, YTO traktörlerinin Avrupa'daki tanıtım ve dağıtımını destekleyecek.",
+        "EIMA'da 25-95 hp aralığını kapsayan beş model sergilendi.",
+        "NST254H, kaynakta 25 hp, 1.180 mm genişlik ve 1.240 kg ağırlıkla tanımlanıyor.",
+        "NST254H'de Perkins 403J-11 motor ve üç kademeli hidrostatik şanzıman bulunuyor."
+      ],
+      "suggested_tags": [
+        "YTO",
+        "SUMEC",
+        "traktör",
+        "Perkins",
+        "hidrostatik şanzıman"
+      ],
+      "suggested_sector": "tarim",
+      "editorial_format": "haber",
+      "suggested_technologies": [
+        "yuruyus-guc-aktarma",
+        "hidrolik"
+      ],
+      "source_facts_used": [
+        "Kaynak, SUMEC ile YTO'nun Avrupa tanıtım, dağıtım ve bayi desteği için iş birliği duyurduğunu bildiriyor.",
+        "Kaynak, EIMA'da sergilenen beş modeli ve 25-95 hp aralığını listeliyor.",
+        "NST254H için motor, şanzıman, ölçü, ağırlık ve dönüş yarıçapı bilgileri kaynak metinden alınmıştır."
+      ],
+      "uncertainty_notes": [
+        "Teknik özellikler sektör yayınının aktardığı bilgilerdir; üreticilerin birincil teknik dokümanları bu girdide yer almıyor.",
+        "İş birliğinin kapsamı ve model özellikleri için üretici doğrulaması gerekir."
+      ],
+      "generated_at": "2026-12-04T05:40:49.127Z",
+      "generated_by": "github-models"
     }
   },
   {
@@ -7838,7 +7894,7 @@
   },
   {
     "id": "1fecd2289bdfc9d7",
-    "status": "candidate",
+    "status": "drafted",
     "title_original": "Bobcat tests autonomous skid steer",
     "source_name": "profi",
     "source_url": "https://www.profi.co.uk/news/bobcat-tests-autonomous-skid-steer/",
@@ -7854,14 +7910,42 @@
     "editorial_fit_score": 67,
     "summary_source": "An autonomous version of the Bobcat S76 skid-steer loader has completed a demonstration shifting manure in a livestock barn. Developed in collaboration with Korean AI solutions company Maum AI, the driverless machine used cameras and other sensors to recognize its environment, make decisions and act accordingly. In the first demo, the autonomous loader repeatedly performed […] The post Bobcat tests autonomous skid steer appeared first on Profi.",
     "editorial": {
-      "title_tr": "",
-      "dek_tr": "",
-      "summary_tr": "",
-      "why_it_matters_tr": "",
-      "seo_title": "",
-      "meta_description": "",
+      "title_tr": "Bobcat S76 otonom yükleyici ahırda gübre taşıma demonstrasyonu yaptı",
+      "dek_tr": "Profi'nin aktardığına göre Bobcat S76'nın sürücüsüz bir versiyonu, Maum AI iş birliğiyle hayvancılık işletmesinde gübre taşıma görevini tekrarladı. Kaynakta denemenin teknik ayrıntıları sınırlı.",
+      "summary_tr": "Profi, Bobcat S76 skid-steer yükleyicinin otonom bir versiyonunun hayvancılık işletmesindeki demonstrasyonda gübre taşıma görevini yerine getirdiğini bildiriyor. Projenin Kore merkezli yapay zekâ çözümleri şirketi Maum AI ile geliştirildiği belirtiliyor.\n\nHabere göre makine, çevresini algılamak ve görev sırasında karar verip hareket etmek için kamera ve başka sensörlerden yararlandı. Kaynak metin, demonstrasyonun kapsamı veya sistemin performans ölçümleri hakkında ayrıntı sunmuyor.",
+      "why_it_matters_tr": "Tekrarlı yük taşıma işlerinin otonomlaştırılması, kapalı tarımsal işletmelerde mobil makine otomasyonu için olası bir kullanım alanı gösteriyor. Ancak çalışma alanı güvenliği, operatör müdahalesi ve gerçek işletme performansı hakkında verilen bilgiler, uygulamanın sahadaki hazır olma düzeyini değerlendirmeye yetmiyor.",
+      "seo_title": "Bobcat S76 için otonom yükleyici demonstrasyonu",
+      "meta_description": "Profi'nin haberine göre Bobcat S76'nın otonom versiyonu, Maum AI iş birliğiyle ahırda gübre taşıma görevini demonstrasyon kapsamında gerçekleştirdi.",
       "hero_image": "",
-      "reviewed": false
+      "reviewed": false,
+      "key_facts": [
+        "Profi, otonom Bobcat S76'nın ahırda gübre taşıma demonstrasyonu yaptığını aktarıyor.",
+        "Haberde geliştirme iş birliğinin Maum AI ile yürütüldüğü belirtiliyor.",
+        "Kaynakta kamera ve diğer sensörlerin çevre algısı için kullanıldığı ifade ediliyor."
+      ],
+      "suggested_tags": [
+        "Bobcat S76",
+        "otonom yükleyici",
+        "Maum AI",
+        "tarımsal otomasyon"
+      ],
+      "suggested_sector": "is-makinalari",
+      "editorial_format": "haber",
+      "suggested_technologies": [
+        "otonomi-ai",
+        "elektronik-telematik"
+      ],
+      "source_facts_used": [
+        "Profi'nin sağlanan özetinde S76'nın ahırda gübre taşıma demonstrasyonu yaptığı aktarılıyor.",
+        "Özette Maum AI iş birliği ile kamera ve diğer sensörlerin kullanıldığı belirtiliyor."
+      ],
+      "uncertainty_notes": [
+        "Kaynak sayfası 403 hatası nedeniyle alınamamış; yalnızca sağlanan kısa özet kullanılabilmiştir.",
+        "Demonstrasyonun tarihi, tekrar sayısı, otonomi seviyesi, güvenlik yaklaşımı ve performans ölçümleri doğrulanamıyor.",
+        "Önemli teknik ayrıntılar için Bobcat veya Maum AI birincil açıklaması gerekir."
+      ],
+      "generated_at": "2026-12-04T05:40:49.127Z",
+      "generated_by": "github-models"
     }
   },
   {
