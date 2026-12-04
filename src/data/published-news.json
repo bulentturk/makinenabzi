@@ -1,5 +1,41 @@
 [
   {
+    "id": "55ade4a00e505f44",
+    "slug": "zf-bauma-china-da-tekerlekli-yukleyici-ve-madencilik-aktarma-sistemlerini-tanitiyor",
+    "title": "ZF, bauma CHINA'da tekerlekli yükleyici ve madencilik aktarma sistemlerini tanıtıyor",
+    "dek": "ZF, Bauma CHINA 2026'da BASICPOWER, cPOWER ve eTRAC platformlarıyla tekerlekli yükleyiciler için farklı tahrik çözümleri sunarken, yeraltı madenciliği için de ağır hizmet aktarma sistemlerini öne çıkarıyor.",
+    "summary": "ZF, bauma CHINA 2026 kapsamında tekerlekli yükleyiciler ve madencilik ekipmanları için geliştirdiği aktarma organı çözümlerini sergiledi. Şirket, makinelerin çalışma profillerine göre geleneksel, sürekli değişken transmisyonlu veya bataryalı elektrikli platformları sunan üç ayrı tekerlekli yükleyici yaklaşımı açıkladı.\n\nBASICPOWER adını taşıyan güç aktarma sistemi 22 tona kadar makineler için tasarlanmış powershift transmisyonu olarak sunuluyor. cPOWER, dinamik yükleme döngüleri için hidrostatik-mekanik sürekli değişken transmisyon seçeneği sağlayıyor; eTRAC ise orta boy bataryalı yükleyiciler için eCD110-230 elektrikli merkez tahrik sunuyor.\n\nZF, GFC 315 pompa aktarma kutusunun 100-200 tonluk tek aktarma gruplu ekskavatörlerde kullanılabildiğini, paralel düzenlemede üst sınırın 400 tona çıktığını belirtiyor. Şirket ayrıca saha servisi, kutu muayene ve değişimi, onarım, yeniden imalat ve yedek parça hizmetlerini kapsayan bir servis paketi sunuyor.",
+    "why_it_matters": "Farklı yükleme profillerine uygun transmisyon, e-tahrik ve ağır hizmet aktarma seçeneklerinin birlikte ele alınması, iş makinalarında motordan tekerleğe kadar sistem entegrasyonunu ve devre dışı kalma süresini doğrudan etkiliyor.",
+    "key_facts": [
+      "ZF, bauma CHINA 2026'da tekerlekli yükleyiciler için BASICPOWER, cPOWER ve eTRAC platformlarını sundu.",
+      "BASICPOWER 22 tona kadar makineler için konvansiyonel powershift transmisyondur.",
+      "eTRAC eCD110-230, bataryalı orta boy tekerlekli yükleyiciler için elektrikli merkez tahriktir.",
+      "GFC 315 pompa aktarma kutusu tek aktarma gruplu 100-200 tonluk ekskavatörlerde, paralel kullanımda 400 tona kadar kullanılabilir.",
+      "ZF; saha servisi, aktarma kutusu muayene ve değişimi, onarım, yeniden imalat ve yedek parça hizmetleri sunuyor."
+    ],
+    "format": "haber",
+    "sector": "madencilik",
+    "subsector": null,
+    "technologies": [
+      "elektrifikasyon",
+      "yuruyus-guc-aktarma"
+    ],
+    "tags": [
+      "ZF",
+      "bauma CHINA",
+      "tekerlekli yükleyici",
+      "madencilik",
+      "e-tahrik",
+      "aktarma sistemi"
+    ],
+    "source_name": "Powertrain International Off-Highway",
+    "source_url": "https://www.powertraininternationalweb.com/events/zf-at-bauma-china-2026/",
+    "source_published_at": "2026-12-03T16:02:42.000Z",
+    "site_published_at": "2026-12-04T14:45:10.975Z",
+    "hero_image": "",
+    "publish_mode": "automatic"
+  },
+  {
     "id": "b1551ca3d6259a8d",
     "slug": "komatsu-d175ax-10-paletli-dozer-dba127-motor-ve-torqflow-gucu",
     "title": "Komatsu D175AX-10 Paletli Dozer: DBA127 Motor ve TORQFLOW Gücü",

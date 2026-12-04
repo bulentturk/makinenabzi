@@ -93,7 +93,7 @@
   },
   {
     "id": "55ade4a00e505f44",
-    "status": "drafted",
+    "status": "published",
     "title_original": "ZF at bauma CHINA 2026",
     "source_name": "Powertrain International Off-Highway",
     "source_url": "https://www.powertraininternationalweb.com/events/zf-at-bauma-china-2026/",
@@ -150,7 +150,9 @@
         "Kaynak metni saha performansı veya bağımsız test verisi içermiyor."
       ],
       "generated_at": "2026-12-03T17:10:01.671Z",
-      "generated_by": "github-models"
+      "generated_by": "github-models",
+      "review_result": "auto_published",
+      "reviewed_at": "2026-12-04T14:45:10.975Z"
     }
   },
   {
