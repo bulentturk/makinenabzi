@@ -3218,6 +3218,32 @@
     }
   },
   {
+    "id": "69e879c83b5cded8",
+    "status": "candidate",
+    "title_original": "ContiTech’s new IronExtreme conveyor belt cover compound for demanding iron ore applications",
+    "source_name": "International Mining",
+    "source_url": "https://im-mining.com/2026/12/03/contitechs-new-ironextreme-conveyor-belt-cover-compound-for-demanding-iron-ore-applications/",
+    "source_feed": "https://im-mining.com/feed/",
+    "published_at": "2026-12-03T18:37:04.000Z",
+    "discovered_at": "2026-12-04T05:39:54.127Z",
+    "sector": "madencilik",
+    "subsector": null,
+    "technologies": [],
+    "relevance_score": 150,
+    "editorial_fit_score": 65,
+    "summary_source": "ContiTech has announced the launch of IronExtreme, a next-generation conveyor belt cover compound engineered specifically for the extreme demands of iron ore conveying. Developed in partnership with leading iron ore producers and validated in real-world operating conditions, IronExtreme is designed to help mining operators reduce downtime, extend belt life and lower total cost of ownership. The post ContiTech’s new IronExtreme conveyor belt cover compound for demanding iron ore applications appeared first on International Mining.",
+    "editorial": {
+      "title_tr": "",
+      "dek_tr": "",
+      "summary_tr": "",
+      "why_it_matters_tr": "",
+      "seo_title": "",
+      "meta_description": "",
+      "hero_image": "",
+      "reviewed": false
+    }
+  },
+  {
     "id": "b5ac138752a528cd",
     "status": "candidate",
     "title_original": "Volvo CE EC300 high reach brings 20m demolition to a compact platform",
@@ -8291,6 +8317,32 @@
     }
   },
   {
+    "id": "449177a6836dc24a",
+    "status": "candidate",
+    "title_original": "Trimble Announces Earthworks Autos Integration",
+    "source_name": "Construction Equipment Guide",
+    "source_url": "https://www.constructionequipmentguide.com/trimble-announces-earthworks-autos-integration/72921",
+    "source_feed": "https://feeds.feedburner.com/ceg",
+    "published_at": "2026-12-03T05:00:00.000Z",
+    "discovered_at": "2026-12-04T05:39:53.765Z",
+    "sector": "is-makinalari",
+    "subsector": null,
+    "technologies": [],
+    "relevance_score": 130,
+    "editorial_fit_score": 55,
+    "summary_source": "New Trimble Earthworks autos integration delivers up to 50 percent improvement in speed and accuracy for Liebherr generation eight crawler excavator operators worldwide....",
+    "editorial": {
+      "title_tr": "",
+      "dek_tr": "",
+      "summary_tr": "",
+      "why_it_matters_tr": "",
+      "seo_title": "",
+      "meta_description": "",
+      "hero_image": "",
+      "reviewed": false
+    }
+  },
+  {
     "id": "943adf192be3a422",
     "status": "drafted",
     "title_original": "Yanmar Strengthens Alabama Dealer Network with Pittman Tractor",
@@ -10178,6 +10230,58 @@
       ],
       "generated_at": "2026-11-23T15:34:30.184Z",
       "generated_by": "github-models"
+    }
+  },
+  {
+    "id": "f1c97323cf154e73",
+    "status": "candidate",
+    "title_original": "Manitowoc Expands Extended Service Coverage",
+    "source_name": "Construction Equipment Guide",
+    "source_url": "https://www.constructionequipmentguide.com/manitowoc-expands-extended-service-coverage/72925",
+    "source_feed": "https://feeds.feedburner.com/ceg",
+    "published_at": "2026-12-03T05:00:00.000Z",
+    "discovered_at": "2026-12-04T05:39:53.763Z",
+    "sector": "is-makinalari",
+    "subsector": null,
+    "technologies": [],
+    "relevance_score": 120,
+    "editorial_fit_score": 55,
+    "summary_source": "Manitowoc is expanding its Extended Service Coverage program to more crane lines and additional markets; the program is now available for Grove rough-terrain cranes and Manitowoc crawler cranes. ...",
+    "editorial": {
+      "title_tr": "",
+      "dek_tr": "",
+      "summary_tr": "",
+      "why_it_matters_tr": "",
+      "seo_title": "",
+      "meta_description": "",
+      "hero_image": "",
+      "reviewed": false
+    }
+  },
+  {
+    "id": "30d497b0431ab301",
+    "status": "candidate",
+    "title_original": "Stop Paying Tipping Fees: MB Crusher Brings Job Site Action to World of Concrete 2027",
+    "source_name": "Construction Equipment Guide",
+    "source_url": "https://www.constructionequipmentguide.com/stop-paying-tipping-fees-mb-crusher-brings-job-site-action-to-world-of-concrete-2027/72918",
+    "source_feed": "https://feeds.feedburner.com/ceg",
+    "published_at": "2026-12-03T05:00:00.000Z",
+    "discovered_at": "2026-12-04T05:39:53.767Z",
+    "sector": "is-makinalari",
+    "subsector": null,
+    "technologies": [],
+    "relevance_score": 120,
+    "editorial_fit_score": 55,
+    "summary_source": "MB Crusher is challenging American contractors to take a hard look at their bottom line and ask themselves how much profit they are throwing away on haulage, disposal and third-party crushing crews. ...",
+    "editorial": {
+      "title_tr": "",
+      "dek_tr": "",
+      "summary_tr": "",
+      "why_it_matters_tr": "",
+      "seo_title": "",
+      "meta_description": "",
+      "hero_image": "",
+      "reviewed": false
     }
   },
   {
