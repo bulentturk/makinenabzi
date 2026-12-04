@@ -907,6 +907,34 @@
     }
   },
   {
+    "id": "b914861cb882cbb6",
+    "status": "candidate",
+    "title_original": "Zijin Longking ships fleet of ZL150E battery trucks to Akyem gold mine in Ghana",
+    "source_name": "International Mining",
+    "source_url": "https://im-mining.com/2026/12/04/zijin-longking-ships-fleet-of-zl150e-battery-trucks-to-akyem-gold-mine-in-ghana/",
+    "source_feed": "https://im-mining.com/feed/",
+    "published_at": "2026-12-04T09:41:54.000Z",
+    "discovered_at": "2026-12-04T22:25:28.287Z",
+    "sector": "madencilik",
+    "subsector": null,
+    "technologies": [
+      "elektrifikasyon"
+    ],
+    "relevance_score": 158,
+    "editorial_fit_score": 87,
+    "summary_source": "Recently a fleet of ZL150E battery electric mining trucks, independently developed by Zijin Mining-owned Zijin Longking, was shipped to Zijin’s Akyem gold mine in Ghana, West Africa, marking a new stage for the company’s pure electric mining trucks from large-scale domestic application to overseas market deployment. The Zijin Longking ZL150E (formerly known as the LK220E) The post Zijin Longking ships fleet of ZL150E battery trucks to Akyem gold mine in Ghana appeared first on International Mining.",
+    "editorial": {
+      "title_tr": "",
+      "dek_tr": "",
+      "summary_tr": "",
+      "why_it_matters_tr": "",
+      "seo_title": "",
+      "meta_description": "",
+      "hero_image": "",
+      "reviewed": false
+    }
+  },
+  {
     "id": "a73974fc4e746a09",
     "status": "drafted",
     "title_original": "Liebherr T 264 Battery Electric truck goes operational at Fortescue Eliwana",
@@ -2475,63 +2503,6 @@
       ],
       "generated_at": "2026-12-01T23:22:16.874Z",
       "generated_by": "github-models"
-    }
-  },
-  {
-    "id": "dd024d2098be1016",
-    "status": "published",
-    "title_original": "Danfoss and Proterra to integrate electric drive components",
-    "source_name": "electrive",
-    "source_url": "https://www.electrive.com/2026/11/30/danfoss-and-proterra-to-integrate-electric-drive-components/",
-    "source_feed": "https://www.electrive.com/feed/",
-    "published_at": "2026-11-30T13:33:42.000Z",
-    "discovered_at": "2026-11-30T16:25:32.443Z",
-    "sector": "elektrifikasyon",
-    "subsector": null,
-    "technologies": [
-      "elektrifikasyon",
-      "yuruyus-guc-aktarma"
-    ],
-    "relevance_score": 156,
-    "editorial_fit_score": 79,
-    "summary_source": "US battery system manufacturer Proterra and the Danish technology group Danfoss' Editron drivetrain division have announced a collaboration. Together, the companies aim to offer pre-validated and integrated electrification solutions for specialty vehicle original equipment manufacturers (OEMs).",
-    "editorial": {
-      "title_tr": "Danfoss Editron ve Proterra elektrikli tahrik çözümlerini entegre edecek",
-      "dek_tr": "İki şirket, özel amaçlı araç üreticilerine yönelik ön doğrulanmış ve entegre elektrifikasyon çözümleri sunmak için iş birliği duyurdu. Bileşenler ve entegrasyon kapsamı hakkında kaynakta teknik ayrıntı bulunmuyor.",
-      "summary_tr": "Electrive’ın aktardığına göre ABD merkezli batarya sistemi üreticisi Proterra ile Danfoss’un Editron tahrik bölümü, özel amaçlı araç üreticilerine yönelik entegre elektrifikasyon çözümleri geliştirmek üzere iş birliği yapacak.\n\nDuyuruda çözümlerin ön doğrulamadan geçirilmiş olarak sunulmasının hedeflendiği belirtiliyor. Kullanılacak batarya ve tahrik bileşenleri, güç değerleri veya belirli araç uygulamaları açıklanmıyor.",
-      "why_it_matters_tr": "Entegre batarya ve tahrik çözümleri, özel amaçlı mobil makinelerde elektrifikasyon projelerinin sistem uyumunu ele alabilir. Ancak iş birliğinin hangi makine sınıflarına ve teknik konfigürasyonlara yönelik olduğu henüz net değil.",
-      "seo_title": "Danfoss Editron ve Proterra’dan elektrikli tahrik iş birliği",
-      "meta_description": "Danfoss Editron ve Proterra, özel amaçlı araç üreticilerine yönelik ön doğrulanmış entegre elektrifikasyon çözümleri sunmak için iş birliği duyurdu.",
-      "hero_image": "",
-      "reviewed": false,
-      "key_facts": [
-        "Proterra ile Danfoss Editron bir iş birliği duyurdu.",
-        "Hedef, özel amaçlı araç OEM'lerine ön doğrulanmış ve entegre elektrifikasyon çözümleri sunmak."
-      ],
-      "suggested_tags": [
-        "Danfoss Editron",
-        "Proterra",
-        "elektrikli tahrik",
-        "özel amaçlı araçlar"
-      ],
-      "suggested_sector": "elektrifikasyon",
-      "editorial_format": "haber",
-      "suggested_technologies": [
-        "elektrifikasyon",
-        "yuruyus-guc-aktarma"
-      ],
-      "source_facts_used": [
-        "Kaynak metin, Proterra ile Danfoss Editron arasında iş birliği duyurulduğunu bildiriyor.",
-        "Kaynak metin, özel amaçlı araç OEM'leri için ön doğrulanmış entegre elektrifikasyon çözümlerinin hedeflendiğini belirtiyor."
-      ],
-      "uncertainty_notes": [
-        "Kaynak sayfasına erişim uyarısı bulunuyor; kapsam yalnızca iletilen kısa özete dayanıyor.",
-        "Bileşenler, teknik özellikler, uygulama alanları ve birincil şirket duyurusu kaynak girdisinde yer almıyor; ayrıntılı teknik haber için doğrulanmaları gerekir."
-      ],
-      "generated_at": "2026-11-30T16:26:36.478Z",
-      "generated_by": "github-models",
-      "review_result": "auto_published",
-      "reviewed_at": "2026-11-30T19:03:51.482Z"
     }
   },
   {
@@ -7396,6 +7367,58 @@
     }
   },
   {
+    "id": "f31031761e85c13c",
+    "status": "candidate",
+    "title_original": "Rare, Original 150-Ton GM Terex 33-15 Dump Truck Saved From the Scrapyard",
+    "source_name": "Equipment World",
+    "source_url": "https://www.equipmentworld.com/vintage-equipment/article/16580008/early-1970s-150ton-gm-terex-3315-dump-truck-gets-a-home",
+    "source_feed": "https://www.equipmentworld.com/feed/",
+    "published_at": "2026-12-04T17:00:00.000Z",
+    "discovered_at": "2026-12-04T22:25:28.803Z",
+    "sector": "madencilik",
+    "subsector": null,
+    "technologies": [],
+    "relevance_score": 135,
+    "editorial_fit_score": 55,
+    "summary_source": "Thanks to the Historical Construction Equipment Association, the world can now still see the 50-year-old big green mining machine...",
+    "editorial": {
+      "title_tr": "",
+      "dek_tr": "",
+      "summary_tr": "",
+      "why_it_matters_tr": "",
+      "seo_title": "",
+      "meta_description": "",
+      "hero_image": "",
+      "reviewed": false
+    }
+  },
+  {
+    "id": "11bf6f7c4aa36cb8",
+    "status": "candidate",
+    "title_original": "Contractor Faces $1.6M Fines After Crane Load Hits Power Line, Electrocutes Worker",
+    "source_name": "Equipment World",
+    "source_url": "https://www.equipmentworld.com/regulations/safety-compliance/article/16579966/bridge-contractor-faces-16m-fine-after-worker-electrocuted",
+    "source_feed": "https://www.equipmentworld.com/feed/",
+    "published_at": "2026-12-04T17:00:00.000Z",
+    "discovered_at": "2026-12-04T22:25:28.805Z",
+    "sector": "is-makinalari",
+    "subsector": null,
+    "technologies": [],
+    "relevance_score": 135,
+    "editorial_fit_score": 55,
+    "summary_source": "The contractor working on a bridge replacement project in South Dakota was issued 26 OSHA violations.",
+    "editorial": {
+      "title_tr": "",
+      "dek_tr": "",
+      "summary_tr": "",
+      "why_it_matters_tr": "",
+      "seo_title": "",
+      "meta_description": "",
+      "hero_image": "",
+      "reviewed": false
+    }
+  },
+  {
     "id": "98927cfa2be44081",
     "status": "drafted",
     "title_original": "Liebherr’s Hydrogen-Powered L566 H Wheel Loader Begins Field Testing",
@@ -7645,6 +7668,35 @@
       ],
       "generated_at": "2026-10-24T09:14:35.409Z",
       "generated_by": "github-models"
+    }
+  },
+  {
+    "id": "4df6ea33e9383393",
+    "status": "candidate",
+    "title_original": "Dräger equips Doncaster Sheffield Airport firefighters ahead of reopening",
+    "source_name": "Airport Suppliers",
+    "source_url": "https://www.airport-suppliers.com/drager-equips-doncaster-sheffield-airport-firefighters-ahead-of-reopening/",
+    "source_feed": "https://www.airport-suppliers.com/feed/",
+    "published_at": "2026-12-04T09:18:14.000Z",
+    "discovered_at": "2026-12-04T22:25:29.393Z",
+    "sector": "havaalani-gse",
+    "subsector": null,
+    "technologies": [
+      "elektronik-telematik",
+      "fonksiyonel-guvenlik"
+    ],
+    "relevance_score": 134,
+    "editorial_fit_score": 79,
+    "summary_source": "Dräger is supporting Doncaster Sheffield Airport (DSA) as it rebuilds its Fire & Rescue Service ahead of the airport’s planned return to operations, supplying advanced breathing apparatus, telemetry and communications equipment to strengthen firefighter safety and emergency response capabilities. The contract will see the airport’s firefighters equipped with Dräger’s self-contained breathing apparatus (SCBA), supported by […] The post Dräger equips Doncaster Sheffield Airport firefighters ahead of reopening appeared first on Airport Suppliers.",
+    "editorial": {
+      "title_tr": "",
+      "dek_tr": "",
+      "summary_tr": "",
+      "why_it_matters_tr": "",
+      "seo_title": "",
+      "meta_description": "",
+      "hero_image": "",
+      "reviewed": false
     }
   },
   {
@@ -8989,6 +9041,32 @@
     }
   },
   {
+    "id": "6620b666c3af18f7",
+    "status": "candidate",
+    "title_original": "Rushlift invests £1m in short-term rental fleet expansion",
+    "source_name": "Airport Suppliers",
+    "source_url": "https://www.airport-suppliers.com/rushlift-invests-1m-in-short-term-rent/",
+    "source_feed": "https://www.airport-suppliers.com/feed/",
+    "published_at": "2026-12-04T11:11:25.000Z",
+    "discovered_at": "2026-12-04T22:25:29.391Z",
+    "sector": "havaalani-gse",
+    "subsector": null,
+    "technologies": [],
+    "relevance_score": 128,
+    "editorial_fit_score": 65,
+    "summary_source": "Pictured: Left – Richard Moseley, Head of Assets and Short-term Rental. Right – Adam Starkey, General Manager, Rushlift MHE Rushlift, the national full-service provider of materials handling equipment, has taken delivery of the first tranche of new Bobcat forklift trucks in a planned £1m expansion of its short-term rental (STR) fleet. The investment will […] The post Rushlift invests £1m in short-term rental fleet expansion appeared first on Airport Suppliers.",
+    "editorial": {
+      "title_tr": "",
+      "dek_tr": "",
+      "summary_tr": "",
+      "why_it_matters_tr": "",
+      "seo_title": "",
+      "meta_description": "",
+      "hero_image": "",
+      "reviewed": false
+    }
+  },
+  {
     "id": "5949a98b40eba614",
     "status": "drafted",
     "title_original": "Liebherr at World of Concrete 2027",
@@ -9646,6 +9724,32 @@
       ],
       "generated_at": "2026-10-28T20:12:20.826Z",
       "generated_by": "github-models"
+    }
+  },
+  {
+    "id": "190720abe3a6c812",
+    "status": "candidate",
+    "title_original": "Curtain up for the new ARION 4 CMATIC",
+    "source_name": "profi",
+    "source_url": "https://www.profi.co.uk/news/sponsored/curtain-up-for-the-new-arion-4-cmatic/",
+    "source_feed": "https://www.profi.co.uk/feed/",
+    "published_at": "2026-12-04T14:34:00.000Z",
+    "discovered_at": "2026-12-04T22:25:29.914Z",
+    "sector": "tarim",
+    "subsector": null,
+    "technologies": [],
+    "relevance_score": 125,
+    "editorial_fit_score": 65,
+    "summary_source": "The new ARION 4 CMATIC was unveiled 10th November 2026 at EIMA in Bologna. This compact tractor, in the 120–160 HP class, is a completely new development that benefits from the latest technology from the AXION series. Built for versatile farms, this compact all-rounder handles day-to-day tasks with ease – whether it’s front-loader work, field […] The post Curtain up for the new ARION 4 CMATIC appeared first on Profi.",
+    "editorial": {
+      "title_tr": "",
+      "dek_tr": "",
+      "summary_tr": "",
+      "why_it_matters_tr": "",
+      "seo_title": "",
+      "meta_description": "",
+      "hero_image": "",
+      "reviewed": false
     }
   },
   {
@@ -10681,6 +10785,58 @@
     }
   },
   {
+    "id": "5e933a769d868521",
+    "status": "candidate",
+    "title_original": "New Holland B110D, yerli üretim gücüyle sahada",
+    "source_name": "Makina Market",
+    "source_url": "https://makina-market.com.tr/new-holland-b110d-yerli-uretim-gucuyle-sahada/",
+    "source_feed": "https://makina-market.com.tr/feed/",
+    "published_at": "2026-12-04T12:58:14.000Z",
+    "discovered_at": "2026-12-04T22:25:32.100Z",
+    "sector": "is-makinalari",
+    "subsector": null,
+    "technologies": [],
+    "relevance_score": 116,
+    "editorial_fit_score": 65,
+    "summary_source": "TürkTraktör’ün üstün üretim tecrübesini iş makineleri alanına taşımasıyla birlikte, New Holland B110D Kazıcı Yükleyici 2020 yılı itibarıyla TürkTraktör’ün… The post New Holland B110D, yerli üretim gücüyle sahada first appeared on Makina Market.",
+    "editorial": {
+      "title_tr": "",
+      "dek_tr": "",
+      "summary_tr": "",
+      "why_it_matters_tr": "",
+      "seo_title": "",
+      "meta_description": "",
+      "hero_image": "",
+      "reviewed": false
+    }
+  },
+  {
+    "id": "1672a65fa46cead7",
+    "status": "candidate",
+    "title_original": "CREG’s slurry TBM passes factory acceptance for South Korean cable tunnel",
+    "source_name": "Tunnels & Tunnelling",
+    "source_url": "https://www.tunnelsandtunnelling.com/news/cregs-slurry-tbm-acceptance-cable-tunnel/",
+    "source_feed": "https://www.tunnelsandtunnelling.com/feed/",
+    "published_at": "2026-12-04T12:20:17.000Z",
+    "discovered_at": "2026-12-04T22:25:27.775Z",
+    "sector": "is-makinalari",
+    "subsector": null,
+    "technologies": [],
+    "relevance_score": 116,
+    "editorial_fit_score": 55,
+    "summary_source": "CREG’s 3.6m slurry TBM has passed factory acceptance ahead of deployment on a cable tunnel project in Gyeonggi-do, South Korea. The post CREG’s slurry TBM passes factory acceptance for South Korean cable tunnel appeared first on Tunnels and Tunnelling.",
+    "editorial": {
+      "title_tr": "",
+      "dek_tr": "",
+      "summary_tr": "",
+      "why_it_matters_tr": "",
+      "seo_title": "",
+      "meta_description": "",
+      "hero_image": "",
+      "reviewed": false
+    }
+  },
+  {
     "id": "523eea1104ac5755",
     "status": "candidate",
     "title_original": "Twin TBMs to bore 3.5km Singapore TEL extension under $334.5m STECS deal",
@@ -10773,32 +10929,6 @@
     "relevance_score": 116,
     "editorial_fit_score": 55,
     "summary_source": "TBM Siruvani has broken through at Thousand Lights Metro Station on Chennai Metro Rail Limited's (CMRL) Phase II project in Tamil Nadu, India. The post TBM Siruvani completes 888m tunnel on Chennai Metro Corridor 3 appeared first on Tunnels and Tunnelling.",
-    "editorial": {
-      "title_tr": "",
-      "dek_tr": "",
-      "summary_tr": "",
-      "why_it_matters_tr": "",
-      "seo_title": "",
-      "meta_description": "",
-      "hero_image": "",
-      "reviewed": false
-    }
-  },
-  {
-    "id": "7240185f6d734552",
-    "status": "candidate",
-    "title_original": "TERRATEC TBM Rosalia passes factory test for Palermo rail link",
-    "source_name": "Tunnels & Tunnelling",
-    "source_url": "https://www.tunnelsandtunnelling.com/news/terratec-tbm-rosalia-factory-test-palermo/",
-    "source_feed": "https://www.tunnelsandtunnelling.com/feed/",
-    "published_at": "2026-11-30T13:03:35.000Z",
-    "discovered_at": "2026-11-30T16:25:32.375Z",
-    "sector": "is-makinalari",
-    "subsector": null,
-    "technologies": [],
-    "relevance_score": 116,
-    "editorial_fit_score": 55,
-    "summary_source": "TERRATEC’s EPB TBM Rosalia completed factory acceptance testing in Japan before shipment to Palermo for excavation on the final link. The post TERRATEC TBM Rosalia passes factory test for Palermo rail link appeared first on Tunnels and Tunnelling.",
     "editorial": {
       "title_tr": "",
       "dek_tr": "",
@@ -12227,6 +12357,32 @@
       ],
       "generated_at": "2026-11-07T19:20:39.364Z",
       "generated_by": "github-models"
+    }
+  },
+  {
+    "id": "3c91dd245624db6a",
+    "status": "candidate",
+    "title_original": "HASEL ve Linde MH, Türkiye’deki iş ortaklığında 30. yılı kutladı",
+    "source_name": "LHT",
+    "source_url": "https://www.lht.com.tr/hasel-ve-linde-mh-turkiyedeki-is-ortakliginda-30-yili-kutladi/",
+    "source_feed": "https://www.lht.com.tr/feed/",
+    "published_at": "2026-12-04T06:12:02.000Z",
+    "discovered_at": "2026-12-04T22:25:32.305Z",
+    "sector": "is-makinalari",
+    "subsector": null,
+    "technologies": [],
+    "relevance_score": 105,
+    "editorial_fit_score": 55,
+    "summary_source": "Linde Material Handling (MH) EMEA Merkez Ofisi’nin üst yönetimi, Türkiye distribütörlüğü iş ortaklığının 30. yılını kutlamak amacıyla HASEL İstif Makinaları’nı ziyaret etti. Ziyarette Linde MH yönetimi, uzun soluklu iş birliği için HASEL’e özel bir plaket takdim etti. Türkiye istif ve iş makineleri sektörünün köklü kuruluşlarından HASEL İstif Makinaları, iç lojistik alanında küresel lider konumundaki Linde […]",
+    "editorial": {
+      "title_tr": "",
+      "dek_tr": "",
+      "summary_tr": "",
+      "why_it_matters_tr": "",
+      "seo_title": "",
+      "meta_description": "",
+      "hero_image": "",
+      "reviewed": false
     }
   },
   {
