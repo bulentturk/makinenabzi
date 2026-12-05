@@ -9130,7 +9130,7 @@
   },
   {
     "id": "6620b666c3af18f7",
-    "status": "candidate",
+    "status": "drafted",
     "title_original": "Rushlift invests £1m in short-term rental fleet expansion",
     "source_name": "Airport Suppliers",
     "source_url": "https://www.airport-suppliers.com/rushlift-invests-1m-in-short-term-rent/",
@@ -9144,14 +9144,39 @@
     "editorial_fit_score": 65,
     "summary_source": "Pictured: Left – Richard Moseley, Head of Assets and Short-term Rental. Right – Adam Starkey, General Manager, Rushlift MHE Rushlift, the national full-service provider of materials handling equipment, has taken delivery of the first tranche of new Bobcat forklift trucks in a planned £1m expansion of its short-term rental (STR) fleet. The investment will […] The post Rushlift invests £1m in short-term rental fleet expansion appeared first on Airport Suppliers.",
     "editorial": {
-      "title_tr": "",
-      "dek_tr": "",
-      "summary_tr": "",
-      "why_it_matters_tr": "",
-      "seo_title": "",
-      "meta_description": "",
+      "title_tr": "Rushlift, Bobcat forklift filosunu 1 milyon sterlinlik yatırımla genişletiyor",
+      "dek_tr": "Rushlift, kısa dönem kiralama filosunu büyütmek için planlanan 1 milyon sterlinlik yatırım kapsamında yeni Bobcat forkliftlerin ilk bölümünü teslim aldı. Kaynakta modeller ve teknik özellikler belirtilmiyor.",
+      "summary_tr": "Malzeme elleçleme ekipmanı sağlayıcısı Rushlift, kısa dönem kiralama filosuna yönelik planlanan 1 milyon sterlinlik genişleme kapsamında yeni Bobcat forkliftlerin ilk bölümünü teslim aldığını duyurdu.\n\nKaynak, teslim edilen forkliftlerin modelini, kapasitesini veya kullanım alanlarını açıklamıyor. Haberin içeriği de daha fazla ayrıntıya erişilemediği için sınırlı.",
+      "why_it_matters_tr": "Kiralama filosuna yapılan yatırım, malzeme elleçleme ekipmanının kısa süreli kullanımına yönelik arzı artırabilir. Ancak yatırımın operasyonel etkisini değerlendirmek için filo büyüklüğü ve ekipman özellikleri gibi bilgiler gerekir.",
+      "seo_title": "Rushlift’ten Bobcat forklift kiralama filosuna yatırım",
+      "meta_description": "Rushlift, kısa dönem kiralama filosunu genişletmek için planlanan 1 milyon sterlinlik yatırım kapsamında yeni Bobcat forkliftlerin ilk bölümünü teslim aldı.",
       "hero_image": "",
-      "reviewed": false
+      "reviewed": false,
+      "key_facts": [
+        "Rushlift, kısa dönem kiralama filosu için 1 milyon sterlinlik yatırım planlıyor.",
+        "Yeni Bobcat forkliftlerin ilk bölümü teslim alındı.",
+        "Kaynak forkliftlerin model veya teknik özelliklerini vermiyor."
+      ],
+      "suggested_tags": [
+        "Rushlift",
+        "Bobcat",
+        "forklift",
+        "kısa dönem kiralama",
+        "malzeme elleçleme"
+      ],
+      "suggested_sector": "is-makinalari",
+      "editorial_format": "haber",
+      "suggested_technologies": [],
+      "source_facts_used": [
+        "Rushlift'in kısa dönem kiralama filosunu 1 milyon sterlinlik planla genişletmesi",
+        "Yeni Bobcat forkliftlerin ilk bölümünün teslim alınması"
+      ],
+      "uncertainty_notes": [
+        "Kaynak sayfası zaman aşımı nedeniyle tam alınamadı; forklift modelleri, teknik özellikler ve filo artış miktarı doğrulanamıyor.",
+        "Yayın kaynağının adı havalimanı ekipmanlarına işaret etse de metindeki forkliftlerin GSE olarak kullanıldığı belirtilmiyor."
+      ],
+      "generated_at": "2026-12-05T13:57:22.550Z",
+      "generated_by": "github-models"
     }
   },
   {
@@ -9816,7 +9841,7 @@
   },
   {
     "id": "190720abe3a6c812",
-    "status": "candidate",
+    "status": "drafted",
     "title_original": "Curtain up for the new ARION 4 CMATIC",
     "source_name": "profi",
     "source_url": "https://www.profi.co.uk/news/sponsored/curtain-up-for-the-new-arion-4-cmatic/",
@@ -9830,14 +9855,41 @@
     "editorial_fit_score": 65,
     "summary_source": "The new ARION 4 CMATIC was unveiled 10th November 2026 at EIMA in Bologna. This compact tractor, in the 120–160 HP class, is a completely new development that benefits from the latest technology from the AXION series. Built for versatile farms, this compact all-rounder handles day-to-day tasks with ease – whether it’s front-loader work, field […] The post Curtain up for the new ARION 4 CMATIC appeared first on Profi.",
     "editorial": {
-      "title_tr": "",
-      "dek_tr": "",
-      "summary_tr": "",
-      "why_it_matters_tr": "",
-      "seo_title": "",
-      "meta_description": "",
+      "title_tr": "CLAAS ARION 4 CMATIC, EIMA 2026’da tanıtıldı",
+      "dek_tr": "profi’nin sponsorlu içeriğine göre yeni ARION 4 CMATIC, 10 Kasım 2026’da EIMA’da tanıtıldı. Kompakt traktör, 120–160 HP sınıfında konumlandırılıyor.",
+      "summary_tr": "profi’nin sponsorlu içeriği, CLAAS ARION 4 CMATIC’in 10 Kasım 2026’da Bologna’daki EIMA fuarında tanıtıldığını bildiriyor. Traktör, 120–160 HP sınıfında kompakt bir model olarak tanımlanıyor.\n\nİçerikte modelin AXION serisinden teknolojilerden yararlanan yeni bir geliştirme olduğu belirtiliyor. Ön yükleyici işleri ve tarla çalışmaları olası kullanım alanları arasında sayılıyor; ancak daha ayrıntılı teknik veriler sunulmuyor.",
+      "why_it_matters_tr": "Kompakt traktör sınıfındaki bir model, hem tarla işlerinde hem de ön yükleyici uygulamalarında kullanılabilir. Teknik farkları ve kullanım kabiliyetini değerlendirmek için aktarma organları, ölçüler ve performans verileri gerekir.",
+      "seo_title": "CLAAS ARION 4 CMATIC: EIMA’da tanıtılan yeni traktör",
+      "meta_description": "CLAAS ARION 4 CMATIC, sponsorlu profi içeriğine göre EIMA 2026’da tanıtıldı. Kompakt model 120–160 HP sınıfında konumlandırılıyor.",
       "hero_image": "",
-      "reviewed": false
+      "reviewed": false,
+      "key_facts": [
+        "İçeriğe göre ARION 4 CMATIC, 10 Kasım 2026’da EIMA’da tanıtıldı.",
+        "Model 120–160 HP sınıfında tanımlanıyor.",
+        "Kaynak, AXION serisinden teknolojiler kullanıldığını belirtiyor."
+      ],
+      "suggested_tags": [
+        "CLAAS",
+        "ARION 4 CMATIC",
+        "traktör",
+        "EIMA 2026",
+        "tarım makineleri"
+      ],
+      "suggested_sector": "tarim",
+      "editorial_format": "haber",
+      "suggested_technologies": [],
+      "source_facts_used": [
+        "ARION 4 CMATIC'in EIMA’da tanıtıldığına dair kaynak bilgisi",
+        "Modelin 120–160 HP sınıfında olduğu",
+        "AXION serisi teknolojilerinden yararlandığı iddiası ve belirtilen kullanım alanları"
+      ],
+      "uncertainty_notes": [
+        "Kaynak sayfası HTTP 403 nedeniyle alınamadı; ayrıntılar yalnızca sponsorlu içerik özetiyle sınırlı.",
+        "Motor, şanzıman, ölçüler ve diğer teknik özellikler üretici kaynaklarından doğrulanmalı.",
+        "AXION serisi teknolojilerinin hangi sistemleri kapsadığı açıklanmıyor."
+      ],
+      "generated_at": "2026-12-05T13:57:22.550Z",
+      "generated_by": "github-models"
     }
   },
   {
@@ -10874,7 +10926,7 @@
   },
   {
     "id": "5e933a769d868521",
-    "status": "candidate",
+    "status": "drafted",
     "title_original": "New Holland B110D, yerli üretim gücüyle sahada",
     "source_name": "Makina Market",
     "source_url": "https://makina-market.com.tr/new-holland-b110d-yerli-uretim-gucuyle-sahada/",
@@ -10888,14 +10940,41 @@
     "editorial_fit_score": 65,
     "summary_source": "TürkTraktör’ün üstün üretim tecrübesini iş makineleri alanına taşımasıyla birlikte, New Holland B110D Kazıcı Yükleyici 2020 yılı itibarıyla TürkTraktör’ün… The post New Holland B110D, yerli üretim gücüyle sahada first appeared on Makina Market.",
     "editorial": {
-      "title_tr": "",
-      "dek_tr": "",
-      "summary_tr": "",
-      "why_it_matters_tr": "",
-      "seo_title": "",
-      "meta_description": "",
+      "title_tr": "New Holland B110D kazıcı yükleyici Ankara’da üretiliyor",
+      "dek_tr": "Makina Market’in haberine göre New Holland B110D kazıcı yükleyicinin üretimi 2020’de TürkTraktör’ün Ankara fabrikasında başladı. Paylaşılan metinde teknik özellikler ve güncel üretim durumu hakkında sınırlı bilgi bulunuyor.",
+      "summary_tr": "Makina Market, New Holland B110D kazıcı yükleyicinin 2020 itibarıyla TürkTraktör’ün Ankara fabrikasında üretilmeye başlandığını aktarıyor. Haberde model, D Serisi içinde anılıyor.\n\nKaynağın ürün açıklaması güçlü motor, düşük yakıt tüketimi ve dayanıklı aktarma ifadelerini kullanıyor; ancak bunları destekleyen ölçülebilir teknik veri sunmuyor. Bu nitelikler bağımsız olarak doğrulanmış performans bilgisi olarak değerlendirilemez.",
+      "why_it_matters_tr": "Ankara’daki üretim bilgisi, modelin Türkiye’deki üretim geçmişi açısından önem taşıyabilir. Ancak üretimin güncel durumu veya makinenin teknik farkları kaynakta ortaya konmadığından, yeni bir gelişme olarak değerlendirmek için ek doğrulama gerekir.",
+      "seo_title": "New Holland B110D kazıcı yükleyici Ankara’da üretiliyor",
+      "meta_description": "Makina Market’e göre New Holland B110D kazıcı yükleyicinin üretimi 2020’de TürkTraktör’ün Ankara fabrikasında başladı; teknik veriler sınırlı.",
       "hero_image": "",
-      "reviewed": false
+      "reviewed": false,
+      "key_facts": [
+        "Kaynağa göre B110D kazıcı yükleyicinin üretimi 2020’de TürkTraktör’ün Ankara fabrikasında başladı.",
+        "Model, New Holland D Serisi kazıcı yükleyiciler arasında gösteriliyor.",
+        "Kaynak teknik ölçüm veya ayrıntılı ürün özellikleri sunmuyor."
+      ],
+      "suggested_tags": [
+        "New Holland",
+        "B110D",
+        "kazıcı yükleyici",
+        "TürkTraktör",
+        "Ankara üretimi"
+      ],
+      "suggested_sector": "is-makinalari",
+      "editorial_format": "haber",
+      "suggested_technologies": [],
+      "source_facts_used": [
+        "B110D üretiminin 2020’de TürkTraktör’ün Ankara fabrikasında başladığı bilgisi",
+        "Modelin D Serisi kazıcı yükleyici olarak anılması",
+        "Kaynakta motor, yakıt tüketimi ve aktarma dayanıklılığı hakkında kullanılan nitel ifadeler"
+      ],
+      "uncertainty_notes": [
+        "Girdi yalnızca ikincil sektör yayınının içeriğini içeriyor; üretici açıklaması veya resmi teknik doküman sunulmuyor.",
+        "Üretim başlangıç tarihi, güncel üretim durumu ve teknik iddialar birincil kaynakla doğrulanmalı.",
+        "Kaynak metni eksik olduğundan modelin teknik özellikleri hakkında kapsamlı değerlendirme yapılamıyor."
+      ],
+      "generated_at": "2026-12-05T13:57:22.550Z",
+      "generated_by": "github-models"
     }
   },
   {
