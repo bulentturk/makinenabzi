@@ -62,36 +62,6 @@
     "subsector": null
   },
   {
-    "id": "05ced78f36de0e87",
-    "status": "candidate",
-    "title_original": "Yokogawa releases CENTUM R7.02 with AI Control and AI Estimation",
-    "source_name": "International Mining",
-    "source_url": "https://im-mining.com/2026/12/02/yokogawa-releases-centum-r7-02-with-ai-control-and-ai-estimation/",
-    "source_feed": "https://im-mining.com/feed/",
-    "published_at": "2026-12-02T20:21:21.000Z",
-    "discovered_at": "2026-12-03T04:28:58.026Z",
-    "sector": "madencilik",
-    "subsector": null,
-    "technologies": [
-      "elektrifikasyon",
-      "otonomi-ai",
-      "fonksiyonel-guvenlik"
-    ],
-    "relevance_score": 170,
-    "editorial_fit_score": 36,
-    "summary_source": "Yokogawa Electric Corporation announced the release on November 19 of CENTUM R7.02, a new version of the CENTUM integrated production control system that will now come standard with AI capabilities. A core product in the OpreX™ Control and Safety System lineup, CENTUM R7.02 provides support for AI Control, and is equipped with the AI Estimation The post Yokogawa releases CENTUM R7.02 with AI Control and AI Estimation appeared first on International Mining.",
-    "editorial": {
-      "title_tr": "",
-      "dek_tr": "",
-      "summary_tr": "",
-      "why_it_matters_tr": "",
-      "seo_title": "",
-      "meta_description": "",
-      "hero_image": "",
-      "reviewed": false
-    }
-  },
-  {
     "id": "55ade4a00e505f44",
     "status": "published",
     "title_original": "ZF at bauma CHINA 2026",
@@ -764,35 +734,6 @@
     }
   },
   {
-    "id": "fd19288f41500465",
-    "status": "candidate",
-    "title_original": "ABB helps scale industrial AI with world’s first motor featuring built-in intelligence",
-    "source_name": "International Mining",
-    "source_url": "https://im-mining.com/2026/12/02/abb-helps-scale-industrial-ai-with-worlds-first-motor-featuring-built-in-intelligence/",
-    "source_feed": "https://im-mining.com/feed/",
-    "published_at": "2026-12-02T19:35:33.000Z",
-    "discovered_at": "2026-12-03T04:28:58.029Z",
-    "sector": "madencilik",
-    "subsector": null,
-    "technologies": [
-      "otonomi-ai",
-      "elektronik-telematik"
-    ],
-    "relevance_score": 160,
-    "editorial_fit_score": 34,
-    "summary_source": "ABB has launched Intelleqt™, the world’s first low-voltage motor with intelligence integrated at the factory, designed to deliver real-time operational insights from its first rotation. Its open architecture enables customers across industries to connect motor data to their existing digital platforms while retaining full ownership of their data. By delivering equipment-level intelligence through a plug-and-play The post ABB helps scale industrial AI with world’s first motor featuring built-in intelligence appeared first on International Mining.",
-    "editorial": {
-      "title_tr": "",
-      "dek_tr": "",
-      "summary_tr": "",
-      "why_it_matters_tr": "",
-      "seo_title": "",
-      "meta_description": "",
-      "hero_image": "",
-      "reviewed": false
-    }
-  },
-  {
     "id": "8b14af87f9f4ec80",
     "status": "drafted",
     "title_original": "Plus Pumps, PlusSmart Technology partner to enable global remote monitoring of pumps",
@@ -904,6 +845,34 @@
       ],
       "generated_at": "2026-11-08T11:38:02.185Z",
       "generated_by": "github-models"
+    }
+  },
+  {
+    "id": "ef309703edc7792c",
+    "status": "candidate",
+    "title_original": "Chinese AHS newcomer RoboNets aims to accelerate growth",
+    "source_name": "International Mining",
+    "source_url": "https://im-mining.com/2026/12/06/chinese-ahs-newcomer-robonets-aims-to-accelerate-growth/",
+    "source_feed": "https://im-mining.com/feed/",
+    "published_at": "2026-12-06T20:14:55.000Z",
+    "discovered_at": "2026-12-06T22:19:09.162Z",
+    "sector": "madencilik",
+    "subsector": null,
+    "technologies": [
+      "otonomi-ai"
+    ],
+    "relevance_score": 158,
+    "editorial_fit_score": 77,
+    "summary_source": "Hangzhou-based Luobo Wanglian, better known by its brand RoboNets – is an emerging autonomous haulage company in China, aiming to join the ranks of well known established players such as EACON, CiDi, TAGE Idriver and Boonray. IM Editorial Director Paul Moore met with the company during bauma CHINA 2026 to learn more about its differentiators. The post Chinese AHS newcomer RoboNets aims to accelerate growth appeared first on International Mining.",
+    "editorial": {
+      "title_tr": "",
+      "dek_tr": "",
+      "summary_tr": "",
+      "why_it_matters_tr": "",
+      "seo_title": "",
+      "meta_description": "",
+      "hero_image": "",
+      "reviewed": false
     }
   },
   {
