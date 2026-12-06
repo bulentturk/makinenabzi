@@ -10265,7 +10265,7 @@
   },
   {
     "id": "17714786e747d315",
-    "status": "candidate",
+    "status": "drafted",
     "title_original": "Doğru Vinç Seçimi Yalnızca Tonajla Değil, Projenin İhtiyaçlarıyla Belirlenmeli",
     "source_name": "Vinç & Platform",
     "source_url": "https://vincveplatform.com/dogru-vinc-secimi-yalnizca-tonajla-degil-projenin-ihtiyaclariyla-belirlenmeli/",
@@ -10279,19 +10279,49 @@
     "editorial_fit_score": 55,
     "summary_source": "İş ve inşaat makineleri sektörünün küresel üreticilerinden ZOOMLION, Türkiye’deki altyapı, enerji, endüstri ve inşaat projelerinde doğru vinç seçiminin önemine dikkat çekiyor. Geniş vinç ürün gamıyla farklı çalışma koşullarına yönelik çözümler sunan ZOOMLION Türkiye, vinç yatırımlarında kaldırma kapasitesinin yanı sıra zemin koşulları, mobilizasyon, nakliye maliyetleri ve operasyonel verimliliğin birlikte değerlendirilmesi gerektiğini vurguluyor. Türkiye’de altyapı yatırımları, enerji […]",
     "editorial": {
-      "title_tr": "",
-      "dek_tr": "",
-      "summary_tr": "",
-      "why_it_matters_tr": "",
-      "seo_title": "",
-      "meta_description": "",
+      "title_tr": "ZOOMLION Vinç Seçiminde Tonajın Ötesinde Dört Kriteri Vurguluyor",
+      "dek_tr": "ZOOMLION Türkiye, vinç yatırımlarında zemin, mobilizasyon, nakliye ve şantiye hareket kabiliyetinin kaldırma kapasitesi kadar değerlendirilmesi gerektiğini belirtiyor.",
+      "summary_tr": "ZOOMLION Türkiye, vinç seçiminde yalnızca kaldırma kapasitesine odaklanmanın proje maliyeti ve operasyonel verimlilik açısından eksik kalabileceğini söylüyor. Şirket, zemin koşullarını, mobilizasyonu, nakliye gereksinimlerini ve şantiye içindeki hareket kabiliyetini birlikte değerlendirmek gerektiğini belirtiyor.\n\nKaynakta paletli vinçlerin ağırlığı geniş palet yüzeylerine dağıtma avantajına; tekerlekli mobil vinçlerin ise destek ayakları üzerinde hızlı kurulum ve mobilizasyon avantajına sahip olduğu anlatılıyor. Her iki sınıfta da zemin taşıma kapasitesinin mühendislik hesaplarıyla doğrulanması gerektiği ve uygun modele ilişkin yük çizelgelerinin kullanılmasının zorunlu olduğu belirtiliyor.\n\nZOOMLION ürün gamında tüm arazi vinçleri, arazi tipi vinçler, kafes bomlu paletli vinçler ve teleskopik paletli vinçler bulunuyor. Büyük çaplı kaldırma, sık konum değişikliği ve derin temel uygulamaları için farklı vinç sınıfları değerlendirilebiliyor.",
+      "why_it_matters_tr": "Vinç seçiminde çalışma koşulları ve toplam operasyon maliyetini birlikte ele almak, nakliye, montaj, kurulum ve şantiye verimliliğini etkileyebilecek yanlış yatırımları önleyebilir.",
+      "seo_title": "ZOOMLION Vinç Seçiminde Tonajın Ötesini Ele Alıyor",
+      "meta_description": "ZOOMLION Türkiye, vinç seçiminde zemin, nakliye, montaj, mobilizasyon ve hareket kabiliyetini kaldırma kapasitesiyle birlikte değerlendirmeyi öneriyor.",
       "hero_image": "",
-      "reviewed": false
+      "reviewed": false,
+      "key_facts": [
+        "Vinç seçiminde dört temel kriter zemin koşulları, mobilizasyon, karayolu nakliyesi ve şantiye hareket kabiliyetidir.",
+        "Paletli vinçler geniş palet yüzeyi; tekerlekli vinçler hızlı kurulum avantajına vurgu yapılıyor.",
+        "Zemin taşıma kapasitesinin mühendislik hesaplarıyla doğrulanması gerekiyor.",
+        "Nakliye, montaj, demontaj ve projenin çeşitli noktalarına taşıma toplam maliyete dahildir.",
+        "Teleskopik paletli vinçler derin temel ve sık konum değişikliği gerektiren uygulamalarda değerlendiriliyor."
+      ],
+      "suggested_tags": [
+        "ZOOMLION",
+        "vinç",
+        "paletli vinç",
+        "tekerlekli vinç",
+        "şantiye",
+        "kaldırma operasyonu"
+      ],
+      "suggested_sector": "is-makinalari",
+      "editorial_format": "haber",
+      "suggested_technologies": [],
+      "source_facts_used": [
+        "ZOOMLION Türkiye, vinç yatırımlarında kaldırma kapasitesi dışında zemin, mobilizasyon, nakliye ve operasyonel verimlilik faktörlerini önceliklendiriyor.",
+        "Kaynak, paletli ve tekerlekli vinçlerin farklı kurulum ve çalışma avantajlarına işaret ediyor.",
+        "Tüm arazi, arazi tipi, kafes bomlu paletli ve teleskopik paletli vinç sınıfları ve ZAT, ZRT, ZCC, ZCT seri grupları kaynakta anılıyor.",
+        "Toplam operasyon maliyetinde nakliye, montaj, demontaj, ulaşım ve ekipman taşıma süreçleri dikkate alınmalı."
+      ],
+      "uncertainty_notes": [
+        "Kaynak, somut model kapasiteleri veya karşılaştırmalı saha performansı vermiyor.",
+        "Üretici açıklamalarına dayalı fiyat, verimlilik veya güvenilirlik karşılaştırması bulunmuyor."
+      ],
+      "generated_at": "2026-12-06T14:06:48.209Z",
+      "generated_by": "github-models"
     }
   },
   {
     "id": "246a0da3dc5ce157",
-    "status": "candidate",
+    "status": "drafted",
     "title_original": "HASEL ve Linde Material Handling Arasındaki Güçlü İş Birliğinin 30. Yılı Kutlanıyor",
     "source_name": "Vinç & Platform",
     "source_url": "https://vincveplatform.com/hasel-ve-linde-material-handling-arasindaki-guclu-is-birliginin-30-yili-kutlaniyor/",
@@ -10305,14 +10335,49 @@
     "editorial_fit_score": 55,
     "summary_source": "Türkiye istif ve iş makineleri sektörünün köklü kuruluşlarından HASEL İstif Makinaları, Linde Material Handling ile 1996 yılında başlayan distribütörlük iş birliğinin 30. yılını geride bıraktı. Karşılıklı güven ve ortak hedefler üzerine kurulan bu iş birliği, Türkiye’de lojistik, üretim ve depolama operasyonlarının gelişimine önemli katkılar sağladı. Linde Material Handling EMEA Merkez Ofisi’nin üst yönetimi 30.yıl kutlamaları […]",
     "editorial": {
-      "title_tr": "",
-      "dek_tr": "",
-      "summary_tr": "",
-      "why_it_matters_tr": "",
-      "seo_title": "",
-      "meta_description": "",
+      "title_tr": "HASEL ve Linde Material Handling 30 Yıllık İş Birliğini Kutladı",
+      "dek_tr": "1996’da başlayan distribütörlük ortaklığında geleceğe yönelik lityum-iyon, yakıt hücreli sistemler, otonom depo çözümleri ve dijitalleşme öncelikleri öne çıkıyor.",
+      "summary_tr": "HASEL İstif Makinaları ile Linde Material Handling arasındaki distribütörlük iş birliği 30. yılını kutladı. Linde’nin EMEA yönetiminden üst düzey yetkililerin katıldığı ziyaretin ardından Türkiye pazarındaki ortaklık ve gelecek dönem hedefleri masaya alındı.\n\nKaynakta 30 yıl boyunca dizel ve elektrikli forkliftlerden depo ekipmanlarına, dar koridor sistemlerinden güvenlik çözümlerine, otomasyon ve filo yönetimi yazılımlarına kadar çeşitli ürünlerin Türkiye’de sunulduğu belirtiliyor. HASEL, gelecekte lityum-iyon teknolojileri, yakıt hücreli sistemler ve otonom depo çözümleriyle enerji ve dijital dönüşüm hedeflerini sürdüreceğini söylüyor.\n\nKutlama kapsamında Türkiye iç lojistik pazarının geleceği, büyüme fırsatları ve iki şirketin gelecekteki öncelikleri görüşüldü. Otomasyon, dijitalleşme, enerji verimliliği ve yeni nesil depo teknolojileri ortak gündemdeki başlıklar olarak aktarılıyor.",
+      "why_it_matters_tr": "Uzun soluklu distribütörlük ilişkileri, bataryalı tahrik, yakıt hücreleri, depo otomasyonu ve filo yazılımlarının Türkiye iç lojistik pazarına girişi için satış, servis ve kullanıcı deneyimi altyapısını belirleyebilir.",
+      "seo_title": "HASEL ve Linde Material Handling 30 Yılını Kutladı",
+      "meta_description": "HASEL ile Linde Material Handling arasındaki 30 yıllık iş birliği kutlandı; gelecek hedefleri arasında batarya, yakıt hücresi ve depo otomasyonu bulunuyor.",
       "hero_image": "",
-      "reviewed": false
+      "reviewed": false,
+      "key_facts": [
+        "HASEL ile Linde Material Handling arasındaki iş birliği 1996’da başladı.",
+        "Linde EMEA yönetimi 23 Kasım’da HASEL’i ziyaret etti.",
+        "Gelecek öncelikleri arasında lityum-iyon, yakıt hücreleri, otonom depo çözümleri ve dijitalleşme bulunuyor.",
+        "İş birliği süresince forklift, depo ekipmanı, dar koridor, güvenlik ve filo yönetimi çözümleri sunuldu."
+      ],
+      "suggested_tags": [
+        "HASEL",
+        "Linde Material Handling",
+        "forklift",
+        "depo otomasyonu",
+        "lityum-iyon",
+        "yakıt hücresi"
+      ],
+      "suggested_sector": "is-makinalari",
+      "editorial_format": "haber",
+      "suggested_technologies": [
+        "elektrifikasyon",
+        "yuruyus-guc-aktarma",
+        "otonomi-ai",
+        "elektronik-telematik"
+      ],
+      "source_facts_used": [
+        "HASEL ile Linde’nin distribütörlük iş birliği 1996’da başlamış ve 30. yıl kutlanmış.",
+        "Ziyarette Linde EMEA üst yönetimi ve HASEL yöneticileri bir araya gelmiş.",
+        "Lityum-iyon, yakıt hücreli sistemler, otonom depo çözümleri, otomasyon ve filo yönetimi gelecek öncelikleri olarak aktarılmış.",
+        "30 yıl boyunca farklı forklift, depo ekipmanı, güvenlik ve dijital çözüm grupları Türkiye pazarına sunulmuş."
+      ],
+      "uncertainty_notes": [
+        "Ziyaretin günü kaynakta belirtilmiş olsa da ziyaret yılı metinde açıkça doğrulanmamış.",
+        "Yeni bir ürün modeli, teknik özellik veya ölçülebilir performans verisi kaynakta bulunmuyor.",
+        "Gelecek teknolojilere yönelik ifadeler üretici ve distribütör yönetiminin hedefleri olarak değerlendirilmelidir."
+      ],
+      "generated_at": "2026-12-06T14:06:48.209Z",
+      "generated_by": "github-models"
     }
   },
   {
@@ -10600,7 +10665,7 @@
   },
   {
     "id": "f1c97323cf154e73",
-    "status": "candidate",
+    "status": "drafted",
     "title_original": "Manitowoc Expands Extended Service Coverage",
     "source_name": "Construction Equipment Guide",
     "source_url": "https://www.constructionequipmentguide.com/manitowoc-expands-extended-service-coverage/72925",
@@ -10614,14 +10679,41 @@
     "editorial_fit_score": 55,
     "summary_source": "Manitowoc is expanding its Extended Service Coverage program to more crane lines and additional markets; the program is now available for Grove rough-terrain cranes and Manitowoc crawler cranes. ...",
     "editorial": {
-      "title_tr": "",
-      "dek_tr": "",
-      "summary_tr": "",
-      "why_it_matters_tr": "",
-      "seo_title": "",
-      "meta_description": "",
+      "title_tr": "Manitowoc, Grove ve Paletli Vinçler İçin Hizmet Kapsamını Genişletiyor",
+      "dek_tr": "Manitowoc’un genişletilmiş servis kapsamı Grove arazi vinçleri ile Manitowoc paletli vinçlerini de içeriyor.",
+      "summary_tr": "Manitowoc, Extended Service Coverage adlı genişletilmiş servis kapsamını daha fazla vinç hattına ve ek pazarlara taşıyor. Kaynakta programın artık Grove arazi vinçleri ile Manitowoc paletli vinçlerinde kullanılabildiği belirtiliyor.\n\nSunulan metin, kapsamın hangi ülkelerde geçerli olduğu, hangi servisleri içerdiği veya kontrat süresini doğrulayan ayrıntıları paylaşmıyor.",
+      "why_it_matters_tr": "Vinç kullanıcıları için genişletilmiş servis kapsamı; bakım planlaması ve uzun dönem işletme desteği açısından önemli olabilir, ancak teklif şartlarının teknik ve ticari ayrıntıları kaynakla doğrulanmalıdır.",
+      "seo_title": "Manitowoc Genişletilmiş Servis Kapsamını Artırıyor",
+      "meta_description": "Manitowoc, Extended Service Coverage programını Grove arazi vinçleri ve Manitowoc paletli vinçlerini kapsayacak şekilde genişletiyor.",
       "hero_image": "",
-      "reviewed": false
+      "reviewed": false,
+      "key_facts": [
+        "Extended Service Coverage programı daha fazla vinç hattına ve ek pazarlara genişletiliyor.",
+        "Program Grove arazi vinçleri için kullanılabiliyor.",
+        "Program Manitowoc paletli vinçleri için kullanılabiliyor."
+      ],
+      "suggested_tags": [
+        "Manitowoc",
+        "Grove",
+        "vinç",
+        "paletli vinç",
+        "servis",
+        "satış sonrası hizmet"
+      ],
+      "suggested_sector": "is-makinalari",
+      "editorial_format": "haber",
+      "suggested_technologies": [],
+      "source_facts_used": [
+        "Manitowoc Extended Service Coverage programını daha fazla vinç hattına ve ek pazarlara genişletiyor.",
+        "Program, Grove arazi vinçleri ve Manitowoc paletli vinçleri için kullanılabiliyor."
+      ],
+      "uncertainty_notes": [
+        "Kaynak metni yalnızca tek cümlelik özet içeriyor.",
+        "Kapsamın geçerli olduğu pazarlar, servis kapsamı, süreler ve ücretlendirme bu girdide doğrulanmamış.",
+        "Bağlantı HTTP 403 nedeniyle ayrıntılı sayfa içeriği alınamamış."
+      ],
+      "generated_at": "2026-12-06T14:06:48.209Z",
+      "generated_by": "github-models"
     }
   },
   {
