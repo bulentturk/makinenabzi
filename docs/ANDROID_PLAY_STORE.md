@@ -41,11 +41,15 @@ Renk bayrakları `--flag=#0b1722` biçiminde yazılmalı: tırnaklı yazım Powe
 ```bash
 cd app
 npm install
-npm run build            # dist/ üretir
-npx cap sync android     # dist'i android/assets'e kopyalar + Cordova eklenti klasörünü üretir
+npm run android:build    # web build (üretim Convex'e sabit) + cap sync
 cd android
 ./gradlew assembleDebug  # APK: android/app/build/outputs/apk/debug/app-debug.apk
 ```
+
+`android:build`, `.env.local` içindeki geliştirme Convex adresini yok sayar ve
+`VITE_CONVEX_URL` değerini üretim dağıtımına sabitler; derleme sonunda pakette
+üretim adresinin bulunduğunu doğrular. APK üretmek için hâlâ `gradlew` adımı
+gerekir.
 
 > **Önemli:** `npx cap sync android` atlanırsa derleme
 > `Could not read script .../capacitor-cordova-android-plugins/cordova.variables.gradle`
