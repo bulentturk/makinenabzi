@@ -2938,72 +2938,6 @@
     }
   },
   {
-    "id": "b1551ca3d6259a8d",
-    "status": "published",
-    "title_original": "Komatsu D175AX-10 Dozer Powered by Komatsu DBA127 Engine",
-    "source_name": "Powertrain International Off-Highway",
-    "source_url": "https://www.powertraininternationalweb.com/off-highway/komatsu-engine-dozer/",
-    "source_feed": "https://www.powertraininternationalweb.com/category/off-highway/feed/",
-    "published_at": "2026-12-02T09:16:03.000Z",
-    "discovered_at": "2026-12-02T13:01:16.632Z",
-    "sector": "is-makinalari",
-    "subsector": null,
-    "technologies": [
-      "elektronik-telematik",
-      "yuruyus-guc-aktarma"
-    ],
-    "relevance_score": 154,
-    "editorial_fit_score": 79,
-    "summary_source": "Powered by the 12.7-liter Komatsu DBA127, the new Komatsu D175AX-10 dozer combines increased power, optimized fuel consumption, and intelligent technologies to deliver exceptional productivity levels. The machine is engineered to provide superior operator comfort and integrate seamlessly into connected digital jobsites The post Komatsu D175AX-10 Dozer Powered by Komatsu DBA127 Engine appeared first on Powertrain International.",
-    "editorial": {
-      "title_tr": "Komatsu D175AX-10 Paletli Dozer: DBA127 Motor ve TORQFLOW Gücü",
-      "dek_tr": "Komatsu’nun yeni büyük paletli dozeri, 337 kW çıkışlı 12,7 litrelik DBA127 motoru ile önceki nesile göre daha yüksek çekiş gücü ve daha düşük yakıt tüketimi hedefliyor.",
-      "summary_tr": "Komatsu, D175AX-10 paletli dozerini 12,7 litrelik DBA127 motoruyla birlikte yeni nesil büyük dozer serisinin parçası olarak tanıtıyor. Motor, 337 kW maksimum çıkışını 1.900 dev/dakikada sunuyor ve Komatsu’nun su soğutmalı üç elemanlı, tek kademe ve iki fazlı tork konvertörlü, kilitlemeli TORQFLOW otomatik şanzımanıyla eşleştiriliyor.\n\nKaynak verilerine göre D175AX-10, D155AX-8 ile kıyaslandığında yüzde 27’ye kadar daha yüksek net motor gücü, yüzde 18’e kadar artmış çekme gücü ve yüzde 25’e kadar daha yüksek üretkenlik sunuyor. Aynı karşılaştırmada yakıt verimliliğinin yüzde 15’e kadar iyileştiği belirtiliyor.\n\nYeni dozerde Blade Auto Pitch bıçağı otomatik konumlandırıyor; otomatik riper fonksiyonları, Neutral Auto Brake sistemi, kademesiz seyir hızı ayarı ve programlanabilir hız ayarları operatörün tekrarlayan müdahalelerini azaltmayı hedefliyor.",
-      "why_it_matters_tr": "Motor, şanzıman ve otomasyon bileşenlerinin bir arada ele alınması, D175AX-10’un yalnızca çıkış artışı değil; sürüş, kazı ve riper görevlerinde iş döngüsü verimliliği açısından da daha kapsamlı bir geliştirme sunduğunu gösteriyor.",
-      "seo_title": "Komatsu D175AX-10: DBA127 Motorlu Yeni Paletli Dozer",
-      "meta_description": "Komatsu’nun DBA127 motorlu D175AX-10 dozeri; 337 kW çıkış, otomatik şanzıman ve iş döngüsü otomasyonlarıyla tanıtıldı.",
-      "hero_image": "",
-      "reviewed": false,
-      "key_facts": [
-        "Komatsu DBA127 motoru 12,7 litrelik hacme sahip.",
-        "Motorun maksimum çıkışı 1.900 dev/dakikada 337 kW.",
-        "D155AX-8’e göre yüzde 27’ye kadar daha yüksek net motor gücü.",
-        "D155AX-8’e göre yüzde 18’e kadar daha yüksek çekme gücü.",
-        "Üretkenlikte yüzde 25’e, yakıt verimliliğinde yüzde 15’e kadar artış iddia ediliyor.",
-        "Blade Auto Pitch ve otomatik riper fonksiyonları iş döngüsünü destekliyor."
-      ],
-      "suggested_tags": [
-        "Komatsu",
-        "D175AX-10",
-        "DBA127",
-        "Paletli dozer",
-        "TORQFLOW",
-        "İş makineleri",
-        "Güç aktarımı"
-      ],
-      "suggested_sector": "is-makinalari",
-      "editorial_format": "haber",
-      "suggested_technologies": [
-        "yuruyus-guc-aktarma",
-        "elektronik-telematik"
-      ],
-      "source_facts_used": [
-        "DBA127 motorunun 12,7 litrelik hacmi ve 337 kW maksimum çıkışı.",
-        "TORQFLOW şanzımanın tork konvertörü, kilitlemeli kavrama ve planetary vites bileşenleri.",
-        "D155AX-8 karşılaştırmasıyla verilen güç, çekiş, üretkenlik ve yakıt verimliliği oranları.",
-        "Blade Auto Pitch, otomatik riper, Neutral Auto Brake ve seyir hız ayarı özellikleri."
-      ],
-      "uncertainty_notes": [
-        "Veriler üretici ürün duyurusu veya ticari yayın üzerinden aktarılan iddialardır; bağımsız saha testleri kaynak metninde bulunmuyor.",
-        "Komatsu’nun in-house motor üretimine ilişkin değerlendirme, kaynağın genel yorumuna dayanıyor."
-      ],
-      "generated_at": "2026-12-02T13:02:52.254Z",
-      "generated_by": "github-models",
-      "review_result": "auto_published",
-      "reviewed_at": "2026-12-03T07:06:54.895Z"
-    }
-  },
-  {
     "id": "e6eac96346115b87",
     "status": "drafted",
     "title_original": "HCSS, Verizon Connect Team Up on Telematics for Mixed-Fleet Management",
@@ -10330,6 +10264,32 @@
     }
   },
   {
+    "id": "17714786e747d315",
+    "status": "candidate",
+    "title_original": "Doğru Vinç Seçimi Yalnızca Tonajla Değil, Projenin İhtiyaçlarıyla Belirlenmeli",
+    "source_name": "Vinç & Platform",
+    "source_url": "https://vincveplatform.com/dogru-vinc-secimi-yalnizca-tonajla-degil-projenin-ihtiyaclariyla-belirlenmeli/",
+    "source_feed": "https://vincveplatform.com/feed/",
+    "published_at": "2026-12-06T11:30:46.000Z",
+    "discovered_at": "2026-12-06T14:05:25.162Z",
+    "sector": "liman",
+    "subsector": null,
+    "technologies": [],
+    "relevance_score": 124,
+    "editorial_fit_score": 55,
+    "summary_source": "İş ve inşaat makineleri sektörünün küresel üreticilerinden ZOOMLION, Türkiye’deki altyapı, enerji, endüstri ve inşaat projelerinde doğru vinç seçiminin önemine dikkat çekiyor. Geniş vinç ürün gamıyla farklı çalışma koşullarına yönelik çözümler sunan ZOOMLION Türkiye, vinç yatırımlarında kaldırma kapasitesinin yanı sıra zemin koşulları, mobilizasyon, nakliye maliyetleri ve operasyonel verimliliğin birlikte değerlendirilmesi gerektiğini vurguluyor. Türkiye’de altyapı yatırımları, enerji […]",
+    "editorial": {
+      "title_tr": "",
+      "dek_tr": "",
+      "summary_tr": "",
+      "why_it_matters_tr": "",
+      "seo_title": "",
+      "meta_description": "",
+      "hero_image": "",
+      "reviewed": false
+    }
+  },
+  {
     "id": "246a0da3dc5ce157",
     "status": "candidate",
     "title_original": "HASEL ve Linde Material Handling Arasındaki Güçlü İş Birliğinin 30. Yılı Kutlanıyor",
@@ -10679,58 +10639,6 @@
     "relevance_score": 120,
     "editorial_fit_score": 55,
     "summary_source": "MB Crusher is challenging American contractors to take a hard look at their bottom line and ask themselves how much profit they are throwing away on haulage, disposal and third-party crushing crews. ...",
-    "editorial": {
-      "title_tr": "",
-      "dek_tr": "",
-      "summary_tr": "",
-      "why_it_matters_tr": "",
-      "seo_title": "",
-      "meta_description": "",
-      "hero_image": "",
-      "reviewed": false
-    }
-  },
-  {
-    "id": "143830470eb7fbdb",
-    "status": "candidate",
-    "title_original": "Thompson Tractor Opens First Cat Compact Branch",
-    "source_name": "Construction Equipment Guide",
-    "source_url": "https://www.constructionequipmentguide.com/thompson-tractor-opens-first-cat-compact-branch/72910",
-    "source_feed": "https://feeds.feedburner.com/ceg",
-    "published_at": "2026-12-02T05:00:00.000Z",
-    "discovered_at": "2026-12-03T04:28:57.519Z",
-    "sector": "tarim",
-    "subsector": null,
-    "technologies": [],
-    "relevance_score": 120,
-    "editorial_fit_score": 55,
-    "summary_source": "Thompson Tractor hosted an open house for the opening of its first Cat Compact location on Nov. 10, 2026, at its Hanceville, Ala....",
-    "editorial": {
-      "title_tr": "",
-      "dek_tr": "",
-      "summary_tr": "",
-      "why_it_matters_tr": "",
-      "seo_title": "",
-      "meta_description": "",
-      "hero_image": "",
-      "reviewed": false
-    }
-  },
-  {
-    "id": "3a49a62924c58f65",
-    "status": "candidate",
-    "title_original": "Thompson Tractor Co. Announces Executive Leadership Promotions",
-    "source_name": "Construction Equipment Guide",
-    "source_url": "https://www.constructionequipmentguide.com/thompson-tractor-co-announces-executive-leadership-promotions/72909",
-    "source_feed": "https://feeds.feedburner.com/ceg",
-    "published_at": "2026-12-02T05:00:00.000Z",
-    "discovered_at": "2026-12-03T04:28:57.520Z",
-    "sector": "tarim",
-    "subsector": null,
-    "technologies": [],
-    "relevance_score": 120,
-    "editorial_fit_score": 55,
-    "summary_source": "Thompson Tractor Co., Inc. has announced several leadership promotions....",
     "editorial": {
       "title_tr": "",
       "dek_tr": "",
@@ -11489,32 +11397,6 @@
     }
   },
   {
-    "id": "4505803aa40d405e",
-    "status": "candidate",
-    "title_original": "Tadano, Snake 20 personel yükseltici platformunu yeniledi",
-    "source_name": "LHT",
-    "source_url": "https://www.lht.com.tr/tadano-snake-20-personel-yukseltici-platformunu-yeniledi/",
-    "source_feed": "https://www.lht.com.tr/feed/",
-    "published_at": "2026-12-02T07:37:05.000Z",
-    "discovered_at": "2026-12-02T13:01:19.286Z",
-    "sector": "arac-ustu-ekipman",
-    "subsector": null,
-    "technologies": [],
-    "relevance_score": 115,
-    "editorial_fit_score": 55,
-    "summary_source": "Tadano, 20 metre çalışma yüksekliğine sahip Snake 20 kamyona monteli personel yükseltici platformunun yeni neslini tanıttı. Sepet kapasitesi ve yatay erişim mesafesi artırılan model, standart elektrohidrolik kumanda sistemi ve yeni teknolojik donanımlarıyla kullanım kolaylığına odaklanıyor. Tadano Oil & Steel Serisi Ar-Ge Müdürü Rocco Stipo, yeni nesil platformlarda standartlaştırma, kolay bakım ve sezgisel kumanda sistemlerinin öncelikli […]",
-    "editorial": {
-      "title_tr": "",
-      "dek_tr": "",
-      "summary_tr": "",
-      "why_it_matters_tr": "",
-      "seo_title": "",
-      "meta_description": "",
-      "hero_image": "",
-      "reviewed": false
-    }
-  },
-  {
     "id": "0db0f9b67952a8a2",
     "status": "drafted",
     "title_original": "Agromek: Front rake for cleaner grass",
@@ -12265,58 +12147,6 @@
       ],
       "generated_at": "2026-10-25T09:31:26.861Z",
       "generated_by": "github-models"
-    }
-  },
-  {
-    "id": "caa6edcc4a5f8147",
-    "status": "candidate",
-    "title_original": "Türkiye iş makineleri sektörü 8 milyar dolarlık hacmiyle makine ihracatında üçüncü sırada yer aldı",
-    "source_name": "Makina Market",
-    "source_url": "https://makina-market.com.tr/turkiye-is-makineleri-sektoru-8-milyar-dolarlik-hacmiyle-makine-ihracatinda-ucuncu-sirada-yer-aldi/",
-    "source_feed": "https://makina-market.com.tr/feed/",
-    "published_at": "2026-12-02T08:12:37.000Z",
-    "discovered_at": "2026-12-02T13:01:18.644Z",
-    "sector": "is-makinalari",
-    "subsector": null,
-    "technologies": [],
-    "relevance_score": 106,
-    "editorial_fit_score": 55,
-    "summary_source": "İMDER Yönetim Kurulu Başkanı Özer Şahin, yaklaşık 8 milyar dolarlık ticaret hacmine sahip Türkiye iş makineleri sektörünün, Türkiye’nin… The post Türkiye iş makineleri sektörü 8 milyar dolarlık hacmiyle makine ihracatında üçüncü sırada yer aldı first appeared on Makina Market.",
-    "editorial": {
-      "title_tr": "",
-      "dek_tr": "",
-      "summary_tr": "",
-      "why_it_matters_tr": "",
-      "seo_title": "",
-      "meta_description": "",
-      "hero_image": "",
-      "reviewed": false
-    }
-  },
-  {
-    "id": "f5590b7faaa35285",
-    "status": "candidate",
-    "title_original": "HASTAŞ Hafriyat, projelerindeki kazı gücünü Hitachi ile artırıyor",
-    "source_name": "Makina Market",
-    "source_url": "https://makina-market.com.tr/hastas-hafriyat-projelerindeki-kazi-gucunu-hitachi-ile-artiriyor/",
-    "source_feed": "https://makina-market.com.tr/feed/",
-    "published_at": "2026-12-02T06:45:48.000Z",
-    "discovered_at": "2026-12-02T13:01:18.646Z",
-    "sector": "is-makinalari",
-    "subsector": null,
-    "technologies": [],
-    "relevance_score": 106,
-    "editorial_fit_score": 55,
-    "summary_source": "İzmir merkezli HASTAŞ Hafriyat, farklı ölçeklerdeki projelerinde 12 adet Hitachi ekskavatör kullanıyor. HASTAŞ Genel Müdürü Bülent Gazi, “Bir… The post HASTAŞ Hafriyat, projelerindeki kazı gücünü Hitachi ile artırıyor first appeared on Makina Market.",
-    "editorial": {
-      "title_tr": "",
-      "dek_tr": "",
-      "summary_tr": "",
-      "why_it_matters_tr": "",
-      "seo_title": "",
-      "meta_description": "",
-      "hero_image": "",
-      "reviewed": false
     }
   },
   {
