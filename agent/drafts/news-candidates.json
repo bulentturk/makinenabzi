@@ -849,7 +849,7 @@
   },
   {
     "id": "ef309703edc7792c",
-    "status": "candidate",
+    "status": "drafted",
     "title_original": "Chinese AHS newcomer RoboNets aims to accelerate growth",
     "source_name": "International Mining",
     "source_url": "https://im-mining.com/2026/12/06/chinese-ahs-newcomer-robonets-aims-to-accelerate-growth/",
@@ -865,14 +865,39 @@
     "editorial_fit_score": 77,
     "summary_source": "Hangzhou-based Luobo Wanglian, better known by its brand RoboNets – is an emerging autonomous haulage company in China, aiming to join the ranks of well known established players such as EACON, CiDi, TAGE Idriver and Boonray. IM Editorial Director Paul Moore met with the company during bauma CHINA 2026 to learn more about its differentiators. The post Chinese AHS newcomer RoboNets aims to accelerate growth appeared first on International Mining.",
     "editorial": {
-      "title_tr": "",
-      "dek_tr": "",
-      "summary_tr": "",
-      "why_it_matters_tr": "",
-      "seo_title": "",
-      "meta_description": "",
+      "title_tr": "RoboNets, Çin’de otonom maden taşımacılığı pazarına giriyor",
+      "dek_tr": "Hangzhou merkezli Luobo Wanglian, RoboNets markasıyla otonom taşıma sistemleri alanında büyümeyi hedefliyor. Mevcut kaynak, şirketin teknik farklılıklarına ilişkin ayrıntı sunmuyor.",
+      "summary_tr": "International Mining’in haber özetine göre Hangzhou merkezli Luobo Wanglian, RoboNets markasıyla Çin’de otonom taşıma sistemleri pazarında yeni bir oyuncu olarak konumlanıyor. Şirketin EACON, CiDi, TAGE Idriver ve Boonray gibi yerleşik isimlerle aynı pazarda büyümeyi hedeflediği aktarılıyor.\n\nYayın editörünün şirketle bauma CHINA 2026 kapsamında görüştüğü belirtilse de, sağlanan içerikte sistem mimarisi, kullanılan araçlar, saha uygulamaları veya performans verileri yer almıyor. Bu nedenle RoboNets’in teknik farklarına ilişkin değerlendirme yapmak için kaynak yeterli değil.",
+      "why_it_matters_tr": "Otonom maden taşımacılığı, özellikle büyük ölçekli saha operasyonlarında araç yönetimi ve iş akışları açısından önemli bir teknoloji alanı. Ancak bu adayın mevcut içeriği, RoboNets’in sahadaki uygulamasını veya teknik katkısını ortaya koymuyor.",
+      "seo_title": "RoboNets Çin’de otonom maden taşımacılığı pazarında",
+      "meta_description": "Hangzhou merkezli Luobo Wanglian, RoboNets markasıyla Çin’de otonom maden taşımacılığı pazarında büyümeyi hedefliyor; teknik ayrıntılar paylaşılmadı.",
       "hero_image": "",
-      "reviewed": false
+      "reviewed": false,
+      "key_facts": [
+        "Luobo Wanglian, RoboNets markasını kullanıyor.",
+        "Şirket Hangzhou merkezli olarak tanımlanıyor.",
+        "International Mining, şirketle bauma CHINA 2026 kapsamında görüşüldüğünü belirtiyor."
+      ],
+      "suggested_tags": [
+        "RoboNets",
+        "otonom taşıma",
+        "madencilik"
+      ],
+      "suggested_sector": "madencilik",
+      "editorial_format": "haber",
+      "suggested_technologies": [
+        "otonomi-ai"
+      ],
+      "source_facts_used": [
+        "International Mining özetindeki şirket merkezi, marka adı ve otonom taşıma alanındaki konum bilgisi",
+        "Haberde bauma CHINA 2026 kapsamında görüşme yapıldığı bilgisi"
+      ],
+      "uncertainty_notes": [
+        "Kaynak sayfasına erişim uyarısı bulunuyor; içerik yalnızca haber özetiyle sınırlı.",
+        "RoboNets’in teknik farklılıkları, ürünleri, saha uygulamaları ve performansı hakkında birincil kaynak doğrulaması gerekli."
+      ],
+      "generated_at": "2026-12-06T22:20:02.258Z",
+      "generated_by": "github-models"
     }
   },
   {
@@ -10687,7 +10712,7 @@
   },
   {
     "id": "30d497b0431ab301",
-    "status": "candidate",
+    "status": "drafted",
     "title_original": "Stop Paying Tipping Fees: MB Crusher Brings Job Site Action to World of Concrete 2027",
     "source_name": "Construction Equipment Guide",
     "source_url": "https://www.constructionequipmentguide.com/stop-paying-tipping-fees-mb-crusher-brings-job-site-action-to-world-of-concrete-2027/72918",
@@ -10701,14 +10726,37 @@
     "editorial_fit_score": 55,
     "summary_source": "MB Crusher is challenging American contractors to take a hard look at their bottom line and ask themselves how much profit they are throwing away on haulage, disposal and third-party crushing crews. ...",
     "editorial": {
-      "title_tr": "",
-      "dek_tr": "",
-      "summary_tr": "",
-      "why_it_matters_tr": "",
-      "seo_title": "",
-      "meta_description": "",
+      "title_tr": "MB Crusher, World of Concrete 2027 için saha gösterimleri duyurdu",
+      "dek_tr": "MB Crusher’ın World of Concrete 2027’de şantiye uygulamalarına yönelik faaliyetler sunacağı aktarılıyor. Sağlanan içerik, sergilenecek ekipman veya teknik özellikleri açıklamıyor.",
+      "summary_tr": "Construction Equipment Guide başlığı, MB Crusher’ın World of Concrete 2027’de şantiye odaklı bir tanıtım faaliyeti planladığını belirtiyor. Kaynak özetinde şirketin taşıma, bertaraf ve üçüncü taraf kırma hizmetleri maliyetlerine dikkat çeken bir mesajı yer alıyor.\n\nAncak sağlanan metinde sergilenecek ürünler, uygulama yöntemleri veya ölçülebilir teknik ve ekonomik sonuçlar açıklanmıyor. Bu nedenle maliyet tasarrufu ifadesi doğrulanmış bir performans sonucu olarak değerlendirilemez.",
+      "why_it_matters_tr": "Şantiyede malzeme işleme ve bertaraf süreçleri iş makinesi kullanıcılarının operasyonlarını etkileyebilir. Fakat aday içerik, MB Crusher çözümlerinin hangi makine veya iş akışında somut fark yaratacağını değerlendirmek için teknik bilgi sunmuyor.",
+      "seo_title": "MB Crusher, World of Concrete 2027’ye hazırlanıyor",
+      "meta_description": "MB Crusher’ın World of Concrete 2027’de şantiye uygulamalarına odaklanacağı belirtiliyor. Kaynakta ürün ve teknik performans ayrıntıları paylaşılmadı.",
       "hero_image": "",
-      "reviewed": false
+      "reviewed": false,
+      "key_facts": [
+        "Başlıkta MB Crusher’ın World of Concrete 2027’ye katılımı duyuruluyor.",
+        "Kaynak özeti taşıma, bertaraf ve dışarıdan kırma hizmetlerinin maliyetlerine odaklanıyor.",
+        "Sağlanan içerikte ürün modeli veya teknik veri bulunmuyor."
+      ],
+      "suggested_tags": [
+        "MB Crusher",
+        "şantiye ekipmanları",
+        "kırma ve eleme"
+      ],
+      "suggested_sector": "is-makinalari",
+      "editorial_format": "haber",
+      "suggested_technologies": [],
+      "source_facts_used": [
+        "Başlıktaki MB Crusher ve World of Concrete 2027 bilgisi",
+        "Kaynak özetinde yer alan taşıma, bertaraf ve üçüncü taraf kırma hizmetleri maliyetlerine ilişkin mesaj"
+      ],
+      "uncertainty_notes": [
+        "Kaynak sayfasına erişim uyarısı bulunuyor; içerik başlık ve kısa özetle sınırlı.",
+        "Sergilenecek ekipman, teknik özellikler ve maliyet tasarrufu iddiasını destekleyecek ölçümler verilmemiş."
+      ],
+      "generated_at": "2026-12-06T22:20:02.258Z",
+      "generated_by": "github-models"
     }
   },
   {
@@ -11024,7 +11072,7 @@
   },
   {
     "id": "1672a65fa46cead7",
-    "status": "candidate",
+    "status": "drafted",
     "title_original": "CREG’s slurry TBM passes factory acceptance for South Korean cable tunnel",
     "source_name": "Tunnels & Tunnelling",
     "source_url": "https://www.tunnelsandtunnelling.com/news/cregs-slurry-tbm-acceptance-cable-tunnel/",
@@ -11038,14 +11086,38 @@
     "editorial_fit_score": 55,
     "summary_source": "CREG’s 3.6m slurry TBM has passed factory acceptance ahead of deployment on a cable tunnel project in Gyeonggi-do, South Korea. The post CREG’s slurry TBM passes factory acceptance for South Korean cable tunnel appeared first on Tunnels and Tunnelling.",
     "editorial": {
-      "title_tr": "",
-      "dek_tr": "",
-      "summary_tr": "",
-      "why_it_matters_tr": "",
-      "seo_title": "",
-      "meta_description": "",
+      "title_tr": "CREG’in 3,6 metrelik slurry TBM’i Güney Kore projesi için fabrika kabulünü geçti",
+      "dek_tr": "CREG’in 3,6 metre çapındaki slurry TBM’i, Gyeonggi-do’daki kablo tüneli projesine gönderilmeden önce fabrika kabulünü geçti. Sağlanan özet, makinenin diğer teknik özelliklerini açıklamıyor.",
+      "summary_tr": "Tunnels & Tunnelling’in haber özetine göre CREG tarafından üretilen 3,6 metre çapındaki slurry TBM, Güney Kore’nin Gyeonggi-do bölgesindeki bir kablo tüneli projesinde kullanılmak üzere fabrika kabulünü geçti. Makinenin projeye sevk edilmesinin kabul sürecinin ardından planlandığı aktarılıyor.\n\nÖzet, fabrika kabulünün kapsamı, makinenin ilerleme veya kazı performansı, zemin koşulları ve proje takvimi hakkında bilgi içermiyor. Bu nedenle haber, doğrulanabilir biçimde yalnızca makine çapı, kabul aşaması ve kullanım yeriyle sınırlı tutulmalı.",
+      "why_it_matters_tr": "Kablo tünelleri için kullanılan TBM’ler, altyapı projelerinde yeraltı kazı ekipmanlarının önemli bir uygulama alanını oluşturuyor. Projedeki zemin ve makine konfigürasyonu bilinmediğinden, bu duyurunun teknik yeniliği veya saha etkisi mevcut bilgilerle değerlendirilemiyor.",
+      "seo_title": "CREG’in 3,6 m slurry TBM’i fabrika kabulünü geçti",
+      "meta_description": "CREG’in 3,6 metre çapındaki slurry TBM’i, Güney Kore Gyeonggi-do’daki kablo tüneli projesine gönderilmeden önce fabrika kabulünü geçti.",
       "hero_image": "",
-      "reviewed": false
+      "reviewed": false,
+      "key_facts": [
+        "CREG’in slurry TBM’inin çapı 3,6 metre olarak veriliyor.",
+        "Makine fabrika kabulünü geçti.",
+        "Makinenin Gyeonggi-do, Güney Kore’deki bir kablo tüneli projesinde kullanılması planlanıyor."
+      ],
+      "suggested_tags": [
+        "CREG",
+        "TBM",
+        "tünel açma",
+        "altyapı"
+      ],
+      "suggested_sector": "is-makinalari",
+      "editorial_format": "haber",
+      "suggested_technologies": [],
+      "source_facts_used": [
+        "Tunnels & Tunnelling haber özetindeki 3,6 metre çap bilgisi",
+        "Fabrika kabulünün geçildiği ve Güney Kore’deki kablo tüneli projesinde kullanım planı"
+      ],
+      "uncertainty_notes": [
+        "Sağlanan kaynak metninde yalnızca “APROTEK” ifadesi bulunuyor; teknik ayrıntılar haber özetinden ibaret.",
+        "Fabrika kabulünün kapsamı, makine konfigürasyonu, zemin koşulları ve performans verileri için üretici veya proje kaynağından doğrulama gerekli."
+      ],
+      "generated_at": "2026-12-06T22:20:02.258Z",
+      "generated_by": "github-models"
     }
   },
   {
