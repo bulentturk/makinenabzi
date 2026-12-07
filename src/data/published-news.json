@@ -1,5 +1,39 @@
 [
   {
+    "id": "4df6ea33e9383393",
+    "slug": "drager-doncaster-sheffield-havalimani-itfaiyesine-solunum-ve-telemetri-ekipmani-saglayacak",
+    "title": "Dräger, Doncaster Sheffield Havalimanı itfaiyesine solunum ve telemetri ekipmanı sağlayacak",
+    "dek": "Dräger, Doncaster Sheffield Havalimanı’nın yeniden yapılanan itfaiye ve kurtarma servisini solunum cihazları, telemetri ve haberleşme ekipmanıyla donatacak. Sistem, olay sırasında ekiplerin durum bilgilerinin giriş kontrol personeline iletilmesini sağlayacak.",
+    "summary": "Ekipman paketi PSS AirBoss Connect bağımsız solunum cihazları, Type 4 Nano tüpler, telemetri giriş kontrol ekipmanı ve FPS-COM sesli haberleşme ünitelerini kapsıyor. Kaynakta aktarıldığı üzere telemetri, tüp basıncı dahil solunum cihazı verilerini 20 saniyede bir iletecek; ses üniteleri ise itfaiyecilerle giriş kontrol ekipleri arasında eller serbest iletişim sunacak.\n\nHavalimanı itfaiyesi uçak olayları, bina yangınları ve tehlikeli madde acil durumlarından sorumlu. Dräger’in TotalCare paketi kapsamında yüz uyum testi, yerinde eğitim ve bakım desteği de verilecek. Havalimanının yeniden açılış takvimi kaynakta plan olarak belirtiliyor.",
+    "why_it_matters": "Telemetriyle ekip ve solunum cihazı durumunun izlenmesi, havalimanı acil müdahale ekiplerinin tehlikeli alanlardaki koordinasyonunu ve emniyet yönetimini destekleyebilir. Haberdeki ürün özellikleri ve faydalar tedarikçi yayınının aktardığı bilgilerdir; bağımsız performans değerlendirmesi sunulmuyor.",
+    "key_facts": [
+      "Doncaster Sheffield Havalimanı itfaiyesi Dräger ekipmanlarıyla donatılacak.",
+      "Paket PSS AirBoss Connect SCBA, Type 4 Nano tüpler, telemetri ekipmanı ve FPS-COM haberleşme ünitelerini içeriyor.",
+      "Telemetri verilerinin 20 saniyede bir iletileceği, kaynakta belirtiliyor.",
+      "Dräger’in desteği yüz uyum testi, eğitim ve bakım hizmetlerini kapsıyor."
+    ],
+    "format": "haber",
+    "sector": "havaalani-gse",
+    "subsector": null,
+    "technologies": [
+      "elektronik-telematik",
+      "fonksiyonel-guvenlik"
+    ],
+    "tags": [
+      "Dräger",
+      "Doncaster Sheffield Havalimanı",
+      "havalimanı itfaiyesi",
+      "solunum cihazı",
+      "telemetri"
+    ],
+    "source_name": "Airport Suppliers",
+    "source_url": "https://www.airport-suppliers.com/drager-equips-doncaster-sheffield-airport-firefighters-ahead-of-reopening/",
+    "source_published_at": "2026-12-04T09:18:14.000Z",
+    "site_published_at": "2026-12-07T19:10:00.478Z",
+    "hero_image": "",
+    "publish_mode": "automatic"
+  },
+  {
     "id": "55ade4a00e505f44",
     "slug": "zf-bauma-china-da-tekerlekli-yukleyici-ve-madencilik-aktarma-sistemlerini-tanitiyor",
     "title": "ZF, bauma CHINA'da tekerlekli yükleyici ve madencilik aktarma sistemlerini tanıtıyor",
