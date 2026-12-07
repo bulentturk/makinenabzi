@@ -9306,7 +9306,7 @@
   },
   {
     "id": "142a3f46d22375cc",
-    "status": "candidate",
+    "status": "drafted",
     "title_original": "TBM Emily joins Mary on DC Water’s Potomac river tunnel project",
     "source_name": "Tunnels & Tunnelling",
     "source_url": "https://www.tunnelsandtunnelling.com/news/emily-mary-dc-waters-potomac/",
@@ -9320,14 +9320,41 @@
     "editorial_fit_score": 55,
     "summary_source": "US-based water utility DC Water has launched the second TBM, Emily, on the Potomac River Tunnel’s southern section. The post TBM Emily joins Mary on DC Water’s Potomac river tunnel project appeared first on Tunnels and Tunnelling.",
     "editorial": {
-      "title_tr": "",
-      "dek_tr": "",
-      "summary_tr": "",
-      "why_it_matters_tr": "",
-      "seo_title": "",
-      "meta_description": "",
+      "title_tr": "DC Water'ın Potomac Tüneli Projesinde Emily TBM Devrede",
+      "dek_tr": "DC Water, Potomac River Tunnel projesinin güney bölümünde ikinci tünel açma makinesi Emily'yi devreye aldı.",
+      "summary_tr": "ABD merkezli su hizmeti DC Water, Potomac Nehri Tüneli projesinde ikinci TBM olarak Emily'yi kullanmaya başladı. Emily, Mary adlı ilk TBM'nin bulunduğu güney bölümünde tünel açma çalışmalarına katılacak.\n\nKaynak metni yalnız projenin ikinci TBM'nin sahada devreye alındığını; makinenin ölçüsü, üreticisi veya teknik özellikleri gibi ayrıntıları paylaşmıyor.",
+      "why_it_matters_tr": "Aynı tünel kesiminde birden fazla tünel açma makinesinin kullanılması, altyapı şantiyesinde makine koordinasyonu ve ilerleme planlaması açısından teknik olarak izlenebilir bir gelişmedir.",
+      "seo_title": "Emily TBM Potomac Tüneli'nin Güney Kesiminde",
+      "meta_description": "DC Water, Potomac Nehri Tüneli projesinin güney kesiminde ikinci tünel açma makinesi Emily'yi sahada devreye aldı.",
       "hero_image": "",
-      "reviewed": false
+      "reviewed": false,
+      "key_facts": [
+        "DC Water ikinci TBM olarak Emily'yi devreye aldı.",
+        "Emily, Potomac River Tunnel projesinin güney bölümünde kullanılacak.",
+        "Mary, güney kesimde yer alan ilk TBM olarak belirtiliyor."
+      ],
+      "suggested_tags": [
+        "TBM",
+        "tünel açma",
+        "Potomac Tüneli",
+        "DC Water",
+        "altyapı"
+      ],
+      "suggested_sector": "is-makinalari",
+      "editorial_format": "haber",
+      "suggested_technologies": [
+        "hidrolik"
+      ],
+      "source_facts_used": [
+        "Kaynak, DC Water'ın Emily adlı ikinci TBM'yi Potomac River Tunnel'ın güney bölümünde devreye aldığını söylüyor.",
+        "Aynı kesimde önceki veya mevcut TBM'nin Mary olduğu belirtiliyor."
+      ],
+      "uncertainty_notes": [
+        "Kaynak metni yalnız 'APROTEK' ibaresini içeriyor; Emily'nin çapı, üreticisi, ilerleme yöntemi ve teknik özellikleri doğrulanmamış.",
+        "Birincil proje kaynağına ulaşılmadan makine özellikleri veya saha performansı hakkında yorum yapılmamalı."
+      ],
+      "generated_at": "2026-12-07T16:33:21.776Z",
+      "generated_by": "github-models"
     }
   },
   {
@@ -10952,7 +10979,7 @@
   },
   {
     "id": "0786019e0c0b62da",
-    "status": "candidate",
+    "status": "drafted",
     "title_original": "DLR Thames tunnel plan moves towards spring 2027 submission  ",
     "source_name": "Tunnels & Tunnelling",
     "source_url": "https://www.tunnelsandtunnelling.com/news/dlr-thames-tunnel-plan/",
@@ -10966,14 +10993,42 @@
     "editorial_fit_score": 55,
     "summary_source": "The TBM’s manufacturer, diameter and name remain undecided as technical specifications for the proposed Thames crossing are refined. The post DLR Thames tunnel plan moves towards spring 2027 submission appeared first on Tunnels and Tunnelling.",
     "editorial": {
-      "title_tr": "",
-      "dek_tr": "",
-      "summary_tr": "",
-      "why_it_matters_tr": "",
-      "seo_title": "",
-      "meta_description": "",
+      "title_tr": "ZOOMLION Türkiye'de Vinç Seçiminde Sahaya Özel Kriterleri Öne Çıkardı",
+      "dek_tr": "ZOOMLION Türkiye, vinç yatırımlarında kaldırma kapasitesi kadar zemin, mobilizasyon ve proje ihtiyaçlarının birlikte değerlendirilmesi gerektiğini belirtiyor.",
+      "summary_tr": "ZOOMLION Türkiye, Türkiye'deki altyapı, enerji, endüstri ve inşaat projelerinde vinç seçiminin yalnızca tonajla yapılmaması gerektiğini vurguluyor. Şirket, geniş vinç ürün gamının farklı çalışma koşullarına yönelik seçenek sunabileceğini söylüyor.\n\nSayfadaki kısa açıklamada zemin koşulları, mobilizasyon, nakliye maliyetleri ve operasyonel verimlilik, vinç seçiminde kaldırma kapasitesiyle birlikte ele alınması gereken unsurlar olarak yer alıyor.",
+      "why_it_matters_tr": "Vinç seçiminde teknik kapasitenin saha koşulları, nakliye ve mobilizasyon gereksinimleriyle birlikte değerlendirilmesi, iş makinesi yatırımlarının gerçek operasyonel faydasını belirleyen temel bir husustur.",
+      "seo_title": "ZOOMLION: Vinç Seçimini Proje İhtiyaçları Belirler",
+      "meta_description": "ZOOMLION Türkiye, vinç seçiminde kaldırma kapasitesiyle zemin, mobilizasyon ve operasyonel verimlilik gibi proje ihtiyaçlarının birlikte değerlendirilmesi gerektiğini söylüyor.",
       "hero_image": "",
-      "reviewed": false
+      "reviewed": false,
+      "key_facts": [
+        "ZOOMLION Türkiye vinç seçiminde tonajın tek kriter olmaması gerektiğini ifade ediyor.",
+        "Zemin koşulları, mobilizasyon ve nakliye maliyetleri birlikte değerlendirilmeli.",
+        "Operasyonel verimlilik, vinç yatırımı kararında diğer bir kriter olarak anılıyor."
+      ],
+      "suggested_tags": [
+        "ZOOMLION",
+        "vinç",
+        "mobilizasyon",
+        "iş makineleri",
+        "vinç seçimi"
+      ],
+      "suggested_sector": "is-makinalari",
+      "editorial_format": "gorus-analiz",
+      "suggested_technologies": [
+        "hidrolik"
+      ],
+      "source_facts_used": [
+        "Kaynak başlığı ve açıklaması, ZOOMLION Türkiye'nin vinç seçiminin yalnızca tonajla belirlenmemesi gerektiğini aktarıyor.",
+        "Zemin koşulları, mobilizasyon, nakliye maliyetleri ve operasyonel verimlilik seçim kriterleri olarak belirtiliyor."
+      ],
+      "uncertainty_notes": [
+        "ID 0786019e0c0b62da girdisindeki source_text, 'Borusan Cat Uluslararası Yatçılık Sektörü Zirvesi' içeriyor ve ZOOMLION metniyle çelişiyor.",
+        "Vinç modelleri, kapasite aralıkları ve teknik özellikler kaynakta verilmemiş; üretici kaynak ya da teknik katalog olmadan doğrulanamaz.",
+        "Kaynak birden fazla belirli proje veya saha örneği sunmadığı için bağımsız ölçülebilir performans doğrulaması yoktur."
+      ],
+      "generated_at": "2026-12-07T16:33:21.776Z",
+      "generated_by": "github-models"
     }
   },
   {
