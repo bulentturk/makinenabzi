@@ -62,70 +62,6 @@
     "subsector": null
   },
   {
-    "id": "55ade4a00e505f44",
-    "status": "published",
-    "title_original": "ZF at bauma CHINA 2026",
-    "source_name": "Powertrain International Off-Highway",
-    "source_url": "https://www.powertraininternationalweb.com/events/zf-at-bauma-china-2026/",
-    "source_feed": "https://www.powertraininternationalweb.com/category/off-highway/feed/",
-    "published_at": "2026-12-03T16:02:42.000Z",
-    "discovered_at": "2026-12-03T17:08:04.169Z",
-    "sector": "madencilik",
-    "subsector": null,
-    "technologies": [
-      "elektrifikasyon",
-      "yuruyus-guc-aktarma"
-    ],
-    "relevance_score": 169,
-    "editorial_fit_score": 79,
-    "summary_source": "From multi-platform wheel loader drivelines to electric telehandler concepts and heavy-duty mining gearboxes, ZF showcases tailored propulsion technologies in Shanghai to boost efficiency and uptime The post ZF at bauma CHINA 2026 appeared first on Powertrain International.",
-    "editorial": {
-      "title_tr": "ZF, bauma CHINA'da tekerlekli yükleyici ve madencilik aktarma sistemlerini tanıtıyor",
-      "dek_tr": "ZF, Bauma CHINA 2026'da BASICPOWER, cPOWER ve eTRAC platformlarıyla tekerlekli yükleyiciler için farklı tahrik çözümleri sunarken, yeraltı madenciliği için de ağır hizmet aktarma sistemlerini öne çıkarıyor.",
-      "summary_tr": "ZF, bauma CHINA 2026 kapsamında tekerlekli yükleyiciler ve madencilik ekipmanları için geliştirdiği aktarma organı çözümlerini sergiledi. Şirket, makinelerin çalışma profillerine göre geleneksel, sürekli değişken transmisyonlu veya bataryalı elektrikli platformları sunan üç ayrı tekerlekli yükleyici yaklaşımı açıkladı.\n\nBASICPOWER adını taşıyan güç aktarma sistemi 22 tona kadar makineler için tasarlanmış powershift transmisyonu olarak sunuluyor. cPOWER, dinamik yükleme döngüleri için hidrostatik-mekanik sürekli değişken transmisyon seçeneği sağlayıyor; eTRAC ise orta boy bataryalı yükleyiciler için eCD110-230 elektrikli merkez tahrik sunuyor.\n\nZF, GFC 315 pompa aktarma kutusunun 100-200 tonluk tek aktarma gruplu ekskavatörlerde kullanılabildiğini, paralel düzenlemede üst sınırın 400 tona çıktığını belirtiyor. Şirket ayrıca saha servisi, kutu muayene ve değişimi, onarım, yeniden imalat ve yedek parça hizmetlerini kapsayan bir servis paketi sunuyor.",
-      "why_it_matters_tr": "Farklı yükleme profillerine uygun transmisyon, e-tahrik ve ağır hizmet aktarma seçeneklerinin birlikte ele alınması, iş makinalarında motordan tekerleğe kadar sistem entegrasyonunu ve devre dışı kalma süresini doğrudan etkiliyor.",
-      "seo_title": "ZF'den yükleyici ve madencilik aktarma çözümleri",
-      "meta_description": "ZF, bauma CHINA 2026'da tekerlekli yükleyici ve madencilik aktarma platformlarını; GFC 315 kutusu ve servis seçeneklerini tanıtıyor.",
-      "hero_image": "",
-      "reviewed": false,
-      "key_facts": [
-        "ZF, bauma CHINA 2026'da tekerlekli yükleyiciler için BASICPOWER, cPOWER ve eTRAC platformlarını sundu.",
-        "BASICPOWER 22 tona kadar makineler için konvansiyonel powershift transmisyondur.",
-        "eTRAC eCD110-230, bataryalı orta boy tekerlekli yükleyiciler için elektrikli merkez tahriktir.",
-        "GFC 315 pompa aktarma kutusu tek aktarma gruplu 100-200 tonluk ekskavatörlerde, paralel kullanımda 400 tona kadar kullanılabilir.",
-        "ZF; saha servisi, aktarma kutusu muayene ve değişimi, onarım, yeniden imalat ve yedek parça hizmetleri sunuyor."
-      ],
-      "suggested_tags": [
-        "ZF",
-        "bauma CHINA",
-        "tekerlekli yükleyici",
-        "madencilik",
-        "e-tahrik",
-        "aktarma sistemi"
-      ],
-      "suggested_sector": "madencilik",
-      "editorial_format": "haber",
-      "suggested_technologies": [
-        "elektrifikasyon",
-        "yuruyus-guc-aktarma"
-      ],
-      "source_facts_used": [
-        "ZF'nin bauma CHINA 2026'da wheel loader drivelines, eTRAC ve madencilik aktarma kutularını sergilediği",
-        "BASICPOWER, cPOWER ve eTRAC'in çalışma profillerine göre sunulan üç yaklaşım olduğu",
-        "GFC 315'in 100-200 tonluk tek aktarma gruplu ve 400 tona kadar paralel kullanım sınırları",
-        "ZF'nin saha servisi, onarım, yeniden imalat ve yedek parça hizmetlerini kapsayan paket sunduğu"
-      ],
-      "uncertainty_notes": [
-        "Girdi, ZF'nin ürün duyurusunun ikincil sektör haber kaynağına göre özetlenmiş içeriğidir; teknik sınırlar ve uygulama kapsamı birincil ZF kaynağıyla doğrulanmalıdır.",
-        "Kaynak metni saha performansı veya bağımsız test verisi içermiyor."
-      ],
-      "generated_at": "2026-12-03T17:10:01.671Z",
-      "generated_by": "github-models",
-      "review_result": "auto_published",
-      "reviewed_at": "2026-12-04T14:45:10.975Z"
-    }
-  },
-  {
     "id": "b0cd8ab295d2ff0e",
     "status": "drafted",
     "title_original": "Chitian Motor displays world class battery electric truck line up at bauma CHINA",
@@ -702,35 +638,6 @@
       ],
       "generated_at": "2026-11-25T23:32:53.143Z",
       "generated_by": "github-models"
-    }
-  },
-  {
-    "id": "c88ce2875ecd179b",
-    "status": "candidate",
-    "title_original": "XCMG’s cabless, electric wide body truck fleet at Yimin hits 300 mark",
-    "source_name": "International Mining",
-    "source_url": "https://im-mining.com/2026/12/03/xcmgs-cabless-electric-wide-body-truck-fleet-at-yimin-hits-300-mark/",
-    "source_feed": "https://im-mining.com/feed/",
-    "published_at": "2026-12-03T14:58:22.000Z",
-    "discovered_at": "2026-12-03T17:08:03.948Z",
-    "sector": "madencilik",
-    "subsector": null,
-    "technologies": [
-      "elektrifikasyon",
-      "otonomi-ai"
-    ],
-    "relevance_score": 160,
-    "editorial_fit_score": 34,
-    "summary_source": "During bauma CHINA, XCMG announced that it has now officially delivered 300 jointly developed Huaneng Ruichi ZNK95 90 t payload cabless, driverless electric wide-body trucks to the China Huaneng Group-operated Yimin open-pit coal mine in Inner Mongolia, China. On December 1，the third fleet of 100 trucks was put into large-scale operation, the first 100 trucks The post XCMG’s cabless, electric wide body truck fleet at Yimin hits 300 mark appeared first on International Mining.",
-    "editorial": {
-      "title_tr": "",
-      "dek_tr": "",
-      "summary_tr": "",
-      "why_it_matters_tr": "",
-      "seo_title": "",
-      "meta_description": "",
-      "hero_image": "",
-      "reviewed": false
     }
   },
   {
@@ -9398,6 +9305,32 @@
     }
   },
   {
+    "id": "142a3f46d22375cc",
+    "status": "candidate",
+    "title_original": "TBM Emily joins Mary on DC Water’s Potomac river tunnel project",
+    "source_name": "Tunnels & Tunnelling",
+    "source_url": "https://www.tunnelsandtunnelling.com/news/emily-mary-dc-waters-potomac/",
+    "source_feed": "https://www.tunnelsandtunnelling.com/feed/",
+    "published_at": "2026-12-07T13:03:33.000Z",
+    "discovered_at": "2026-12-07T16:31:56.977Z",
+    "sector": "is-makinalari",
+    "subsector": null,
+    "technologies": [],
+    "relevance_score": 126,
+    "editorial_fit_score": 55,
+    "summary_source": "US-based water utility DC Water has launched the second TBM, Emily, on the Potomac River Tunnel’s southern section. The post TBM Emily joins Mary on DC Water’s Potomac river tunnel project appeared first on Tunnels and Tunnelling.",
+    "editorial": {
+      "title_tr": "",
+      "dek_tr": "",
+      "summary_tr": "",
+      "why_it_matters_tr": "",
+      "seo_title": "",
+      "meta_description": "",
+      "hero_image": "",
+      "reviewed": false
+    }
+  },
+  {
     "id": "3cf80e57bc57681a",
     "status": "drafted",
     "title_original": "Sagami Railway prepares to launch TBM at Tsurugamine Station, Yokohama",
@@ -11018,6 +10951,32 @@
     }
   },
   {
+    "id": "0786019e0c0b62da",
+    "status": "candidate",
+    "title_original": "DLR Thames tunnel plan moves towards spring 2027 submission  ",
+    "source_name": "Tunnels & Tunnelling",
+    "source_url": "https://www.tunnelsandtunnelling.com/news/dlr-thames-tunnel-plan/",
+    "source_feed": "https://www.tunnelsandtunnelling.com/feed/",
+    "published_at": "2026-12-07T13:09:09.000Z",
+    "discovered_at": "2026-12-07T16:31:56.975Z",
+    "sector": "is-makinalari",
+    "subsector": null,
+    "technologies": [],
+    "relevance_score": 116,
+    "editorial_fit_score": 55,
+    "summary_source": "The TBM’s manufacturer, diameter and name remain undecided as technical specifications for the proposed Thames crossing are refined. The post DLR Thames tunnel plan moves towards spring 2027 submission appeared first on Tunnels and Tunnelling.",
+    "editorial": {
+      "title_tr": "",
+      "dek_tr": "",
+      "summary_tr": "",
+      "why_it_matters_tr": "",
+      "seo_title": "",
+      "meta_description": "",
+      "hero_image": "",
+      "reviewed": false
+    }
+  },
+  {
     "id": "5e933a769d868521",
     "status": "drafted",
     "title_original": "New Holland B110D, yerli üretim gücüyle sahada",
@@ -11118,58 +11077,6 @@
       ],
       "generated_at": "2026-12-06T22:20:02.258Z",
       "generated_by": "github-models"
-    }
-  },
-  {
-    "id": "523eea1104ac5755",
-    "status": "candidate",
-    "title_original": "Twin TBMs to bore 3.5km Singapore TEL extension under $334.5m STECS deal",
-    "source_name": "Tunnels & Tunnelling",
-    "source_url": "https://www.tunnelsandtunnelling.com/news/twin-tbms-singapore-tel-extension/",
-    "source_feed": "https://www.tunnelsandtunnelling.com/feed/",
-    "published_at": "2026-12-03T13:37:28.000Z",
-    "discovered_at": "2026-12-03T17:08:02.585Z",
-    "sector": "is-makinalari",
-    "subsector": null,
-    "technologies": [],
-    "relevance_score": 116,
-    "editorial_fit_score": 55,
-    "summary_source": "Singapore's LTA has awarded a $334.52m contract to STECS for twin TBM-driven tunnels on the Thomson-East Coast Line Extension (TELe). The post Twin TBMs to bore 3.5km Singapore TEL extension under $334.5m STECS deal appeared first on Tunnels and Tunnelling.",
-    "editorial": {
-      "title_tr": "",
-      "dek_tr": "",
-      "summary_tr": "",
-      "why_it_matters_tr": "",
-      "seo_title": "",
-      "meta_description": "",
-      "hero_image": "",
-      "reviewed": false
-    }
-  },
-  {
-    "id": "65b10427bddd8b24",
-    "status": "candidate",
-    "title_original": "Haimo TBM completes first 1,000m at Tyrol hydropower project",
-    "source_name": "Tunnels & Tunnelling",
-    "source_url": "https://www.tunnelsandtunnelling.com/news/haimo-tbm-tyrol-project/",
-    "source_feed": "https://www.tunnelsandtunnelling.com/feed/",
-    "published_at": "2026-12-03T13:08:35.000Z",
-    "discovered_at": "2026-12-03T17:08:02.587Z",
-    "sector": "is-makinalari",
-    "subsector": null,
-    "technologies": [],
-    "relevance_score": 116,
-    "editorial_fit_score": 55,
-    "summary_source": "The Haimo TBM has completed its first 1,000m of excavation through the Tyrolean mountains for the Innstufe Imst-Haiming hydropower expansion. The post Haimo TBM completes first 1,000m at Tyrol hydropower project appeared first on Tunnels and Tunnelling.",
-    "editorial": {
-      "title_tr": "",
-      "dek_tr": "",
-      "summary_tr": "",
-      "why_it_matters_tr": "",
-      "seo_title": "",
-      "meta_description": "",
-      "hero_image": "",
-      "reviewed": false
     }
   },
   {
@@ -12283,6 +12190,32 @@
     }
   },
   {
+    "id": "1b8af85e31301b88",
+    "status": "candidate",
+    "title_original": "ZOOMLION Türkiye: “Doğru vinç seçimi yalnızca tonajla değil, projenin ihtiyaçlarıyla belirlenmeli”",
+    "source_name": "Makina Market",
+    "source_url": "https://makina-market.com.tr/zoomlion-turkiye-dogru-vinc-secimi-yalnizca-tonajla-degil-projenin-ihtiyaclariyla-belirlenmeli/",
+    "source_feed": "https://makina-market.com.tr/feed/",
+    "published_at": "2026-12-07T06:28:45.000Z",
+    "discovered_at": "2026-12-07T16:32:00.331Z",
+    "sector": "liman",
+    "subsector": null,
+    "technologies": [],
+    "relevance_score": 106,
+    "editorial_fit_score": 55,
+    "summary_source": "İş ve inşaat makineleri sektörünün küresel üreticilerinden biri olan ZOOMLION, Türkiye’deki altyapı, enerji, endüstri ve inşaat projelerinde doğru… The post ZOOMLION Türkiye: “Doğru vinç seçimi yalnızca tonajla değil, projenin ihtiyaçlarıyla belirlenmeli” first appeared on Makina Market.",
+    "editorial": {
+      "title_tr": "",
+      "dek_tr": "",
+      "summary_tr": "",
+      "why_it_matters_tr": "",
+      "seo_title": "",
+      "meta_description": "",
+      "hero_image": "",
+      "reviewed": false
+    }
+  },
+  {
     "id": "673bf434c8034434",
     "status": "drafted",
     "title_original": "ASKO GLOB ALL, DEVELON DX225LC-7 ekskavatörleri Türkiye Belediyeler Birliği’ne teslim etti",
@@ -12502,32 +12435,6 @@
     "relevance_score": 105,
     "editorial_fit_score": 55,
     "summary_source": "Linde Material Handling (MH) EMEA Merkez Ofisi’nin üst yönetimi, Türkiye distribütörlüğü iş ortaklığının 30. yılını kutlamak amacıyla HASEL İstif Makinaları’nı ziyaret etti. Ziyarette Linde MH yönetimi, uzun soluklu iş birliği için HASEL’e özel bir plaket takdim etti. Türkiye istif ve iş makineleri sektörünün köklü kuruluşlarından HASEL İstif Makinaları, iç lojistik alanında küresel lider konumundaki Linde […]",
-    "editorial": {
-      "title_tr": "",
-      "dek_tr": "",
-      "summary_tr": "",
-      "why_it_matters_tr": "",
-      "seo_title": "",
-      "meta_description": "",
-      "hero_image": "",
-      "reviewed": false
-    }
-  },
-  {
-    "id": "6f6d50dee252e335",
-    "status": "candidate",
-    "title_original": "MEKALIFT, Avrasya Cam Fuarı’nda SMARTLIFT modellerini ziyaretçilerle buluşturdu",
-    "source_name": "LHT",
-    "source_url": "https://www.lht.com.tr/mekalift-avrasya-cam-fuarinda-smartlift-modellerini-ziyaretcilerle-bulusturdu/",
-    "source_feed": "https://www.lht.com.tr/feed/",
-    "published_at": "2026-12-03T06:37:49.000Z",
-    "discovered_at": "2026-12-03T17:08:05.333Z",
-    "sector": "liman",
-    "subsector": null,
-    "technologies": [],
-    "relevance_score": 105,
-    "editorial_fit_score": 55,
-    "summary_source": "MEKALIFT, 21–24 Kasım 2026 tarihleri arasında İstanbul Tüyap Fuar ve Kongre Merkezi’nde düzenlenen Avrasya Cam Fuarı’na SMARTLIFT’in SLX 2000 ve SL 409 HL modelleriyle katıldı. SMARTLIFT Türkiye Direktörü Ahmet Faruk Karainci, fuarda yoğun ilgi gören SLX 2000’in 6 metre erişim mesafesi, 1 ton kaldırma kapasitesi ve vinç işleviyle cam montajı ve taşıma uygulamalarında çok yönlü […]",
     "editorial": {
       "title_tr": "",
       "dek_tr": "",
