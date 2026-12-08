@@ -5350,7 +5350,7 @@
   },
   {
     "id": "4e764fc5923fd2cf",
-    "status": "candidate",
+    "status": "drafted",
     "title_original": "Case Launches Smallest G-Series Compact Wheel Loader: the 21G",
     "source_name": "Equipment World",
     "source_url": "https://www.equipmentworld.com/construction-equipment/compact-equipment/compact-wheel-loaders/article/16580363/case-releases-21g-its-smallest-g-series-compact-wheel-loader",
@@ -5364,19 +5364,48 @@
     "editorial_fit_score": 55,
     "summary_source": "Weighing in at 10,574 pounds, the new 21G gets a redesigned cab from its F-Series predecessor and 55 horsepower.",
     "editorial": {
-      "title_tr": "",
-      "dek_tr": "",
-      "summary_tr": "",
-      "why_it_matters_tr": "",
-      "seo_title": "",
-      "meta_description": "",
+      "title_tr": "CASE, G Serisi'nin En Küçük Tekerlekli Yükleyicisi 21G'yi Tanıttı",
+      "dek_tr": "21G, 10.574 pound ağırlığı ve 55 beygir gücüyle CASE'in yeni küçük G-Series kompakt tekerlekli yükleyicisi olarak öne çıkıyor.",
+      "summary_tr": "CASE, G-Series kompakt tekerlekli yükleyici ailesinin en küçük modeli olarak 21G'yi duyurdu. Kaynak bilgilerine göre makine 10.574 pound ağırlığında ve 55 beygirlik motora sahip. \n\n21G'nin F-Series selefine göre yeniden tasarlanan kabine sahip olduğu belirtiliyor. Verilen özet teknik ayrıntının yanı sıra yeni modelin kompakt iş makineleri içindeki yerini ve kabin değişikliğini doğrulanabilir biçimde aktarıyor.",
+      "why_it_matters_tr": "Dar alanlarda hassas ve kompakt yükleme ihtiyacı olan şantiye, belediye ve servis uygulamalarında kabin düzeni ve makine boyutu kritik satın alma kriterleri arasında bulunuyor.",
+      "seo_title": "CASE 21G: En Küçük G-Series Kompakt Yükleyici",
+      "meta_description": "CASE'in 21G kompakt tekerlekli yükleyicisi 10.574 pound ağırlık, 55 beygir güç ve yeniden tasarlanan kabinle sunuldu.",
       "hero_image": "",
-      "reviewed": false
+      "reviewed": false,
+      "key_facts": [
+        "CASE 21G, G-Series kompakt tekerlekli yükleyiciler içinde en küçük model olarak sunuluyor.",
+        "Makinenin ağırlığı 10.574 pound olarak veriliyor.",
+        "Gücü 55 beygir olarak belirtiliyor.",
+        "Yeni model, F-Series selefine göre yeniden tasarlanan kabine sahip."
+      ],
+      "suggested_tags": [
+        "CASE",
+        "21G",
+        "kompakt tekerlekli yükleyici",
+        "G-Series"
+      ],
+      "suggested_sector": "is-makinalari",
+      "editorial_format": "haber",
+      "suggested_technologies": [
+        "hidrolik"
+      ],
+      "source_facts_used": [
+        "21G'nin G-Series kompakt tekerlekli yükleyici ailesinin en küçük modeli olduğu.",
+        "Ağırlığın 10.574 pound olduğu.",
+        "Gücün 55 beygir olduğu.",
+        "Kabinin F-Series selefine göre yeniden tasarlandığı."
+      ],
+      "uncertainty_notes": [
+        "Kaynak sayfasına HTTP 403 nedeniyle erişilemedi; ayrıntılı teknik özellikler, hidrolik sistem, kaldırma kapasitesi veya taşıma ölçüleri bu girdide doğrulanamadı.",
+        "55 beygirin motor gücü mü net makine gücü mü olduğu kaynak özetinde açıkça belirtilmemiştir."
+      ],
+      "generated_at": "2026-12-08T04:12:52.104Z",
+      "generated_by": "github-models"
     }
   },
   {
     "id": "877585835fa8d6e2",
-    "status": "candidate",
+    "status": "drafted",
     "title_original": "New MatHaul Paperless Trucking: Jobsite Deliveries With No App, No Paper Needed",
     "source_name": "Equipment World",
     "source_url": "https://www.equipmentworld.com/technology/article/16542563/mathauls-paperless-trucking-eliminates-paper-tickets-for-haulers",
@@ -5390,14 +5419,41 @@
     "editorial_fit_score": 65,
     "summary_source": "The dump truck driver photos the ticket, and Paperless Trucking does the rest, so invoices are automatically ready when the truck...",
     "editorial": {
-      "title_tr": "",
-      "dek_tr": "",
-      "summary_tr": "",
-      "why_it_matters_tr": "",
-      "seo_title": "",
-      "meta_description": "",
+      "title_tr": "MatHaul Paperless Trucking: Şantiye Teslimlerinde Kağıtsız İşlem",
+      "dek_tr": "Damperli kamyon sürücüsünün çektiği irsaliye fotoğrafı, MatHaul'un kağıtsız nakliye sürecini başlatıyor.",
+      "summary_tr": "MatHaul, şantiye teslimlerinde damperli kamyon sürücüsünün irsaliye veya teslimat fişinin fotoğrafını çekmesini öngören kağıtsız bir trucking çözümünü duyurdu. Sistemin geri kalan süreçleri devraldığı ve faturalama için belgeleri otomatik olarak hazır hale getirdiği belirtiliyor.\n\nVerilen bilgilere göre çözüm ayrıca sürücünün uygulama kurmasına veya kağıt fiş kullanmasına gerek kalmadan çalışma akışını yürütüyor. Bu yaklaşım, saha teslimatlarının belgelendirilmesini dijitalleştirirken yönlendirme ve faturalandırma adımları arasındaki el süresini azaltmayı hedefliyor.",
+      "why_it_matters_tr": "Şantiye lojistiğinde dijital kayıt akışı, teslimat belgelerinin eksik veya geç işlenmesi riskini ve idari yükü azaltabilecek bir alan sunuyor.",
+      "seo_title": "MatHaul Kağıtsız Trucking: Şantiyede Dijital Fiş Süreci",
+      "meta_description": "MatHaul'un kağıtsız nakliye sistemi, damperli kamyonlarda fiş fotoğrafıyla dijital belgeleri otomatik faturalamaya dönüştürüyor.",
       "hero_image": "",
-      "reviewed": false
+      "reviewed": false,
+      "key_facts": [
+        "MatHaul Paperless Trucking, damperli kamyon sürücüsünün fişi fotoğraflamasına dayanıyor.",
+        "Çözümün, teslimat sonrası faturalama kayıtlarını otomatik olarak hazır hale getirdiği aktarılıyor.",
+        "Kaynak özetinde sürücü uygulaması veya kağıt fiş gerekmediği belirtiliyor."
+      ],
+      "suggested_tags": [
+        "MatHaul",
+        "kağıtsız trucking",
+        "şantiye lojistiği",
+        "dijital irsaliye"
+      ],
+      "suggested_sector": "is-makinalari",
+      "editorial_format": "haber",
+      "suggested_technologies": [
+        "elektronik-telematik"
+      ],
+      "source_facts_used": [
+        "Damperli kamyon sürücüsünün teslimat fişinin fotoğrafını çektiği.",
+        "Paperless Trucking sürecin geri kalanını yürüttüğü ve faturaları otomatik hazır hale getirdiği.",
+        "Kaynak, uygulama veya kağıt fiş gereksinimini ortadan kaldırdığını öne sürüyor."
+      ],
+      "uncertainty_notes": [
+        "Kaynak sayfasına HTTP 403 nedeniyle ulaşılması mümkün olmadığından belge tarama, veri doğrulama ve faturalama adımları yalnızca özetle sınırlı kaldı.",
+        "Bağımsız teknik doğrulama yapılmadan performans, uyumluluk veya maliyet iddiası üretmemek gerekir."
+      ],
+      "generated_at": "2026-12-08T04:12:52.104Z",
+      "generated_by": "github-models"
     }
   },
   {
@@ -10273,7 +10329,7 @@
   },
   {
     "id": "ae007ead141e7806",
-    "status": "candidate",
+    "status": "drafted",
     "title_original": "At WorkBoat 2026, Defense Contracts Fuel Shipbuilding Optimism",
     "source_name": "The Maritime Executive",
     "source_url": "https://maritime-executive.com/article/at-workboat-2026-defense-contracts-fuel-shipbuilding-optimism",
@@ -10287,14 +10343,48 @@
     "editorial_fit_score": 55,
     "summary_source": "",
     "editorial": {
-      "title_tr": "",
-      "dek_tr": "",
-      "summary_tr": "",
-      "why_it_matters_tr": "",
-      "seo_title": "",
-      "meta_description": "",
+      "title_tr": "WorkBoat 2026: Savunma Siparişleri Gemi İnşa Yatırımında İvme Yarattı",
+      "dek_tr": "ABD donanmasının insansız gemi programları ve tersane modernizasyonu, Saronic ve Blue Water Autonomy gibi girişimleri yeni üretim yatırımlarına yönlendiriyor.",
+      "summary_tr": "The Maritime Executive'ın WorkBoat 2026 değerlendirmesine göre Amerikan tersaneleri, ABD Donanması'nın insansız savaş gemileri, dağıtık gemi üretimi ve tersane modernizasyonu yönündeki hamlesinden yeni fırsatlar bekliyor. Kaynak, savunma gemisi inşasının Amerikan tersane faaliyetlerinin büyük bölümünü ve özellikle dolar bazında ülke ölçeğindeki gemi üretimini temsil ettiğini belirtiyor.\n\nSaronic, Medium Unmanned Surface Vessel (MUSV) talebine yanıt olarak Franklin, Louisiana'daki mevcut bir tesisi revize ederken Texas'ta Port Alpha adlı yeşil alan projesini duyurdu. Kaynak, Port Alpha için dünyanın en büyük gemi kaydırma sistemlerinden biri ve Pemamek'ten 60 milyon dolarlık robotik panel hattı anlaşmasını aktarıyor. Blue Water Autonomy ise Liberty-class insansız yüzey aracını modüler ve değiştirilebilir motorlarla Conrad Shipyard'da seri üretime hazırlıyor.",
+      "why_it_matters_tr": "İnsansız gemi programları, tersane otomasyonunu ve modüler makine üretimini savunma ölçekli talep yaratabilen bir geçiş alanına taşıyor; bu gelişme, mobil yapım ekipmanları ve üretim hattı teknoloji pazarında da talep sinyali verebilir.",
+      "seo_title": "WorkBoat 2026: Savunma Siparişleri Tersane İvmesini Artırıyor",
+      "meta_description": "WorkBoat 2026'da insansız gemi siparişleri, tersane otomasyonu ve ABD'deki yeni gemi üretim yatırımları savunma ihracatına bağlanıyor.",
       "hero_image": "",
-      "reviewed": false
+      "reviewed": false,
+      "key_facts": [
+        "Kaynak, Amerikan tersane yapımında savunma siparişlerinin baskın payda olduğunu aktarıyor.",
+        "ABD Donanması'nın MUSV programında onar gövdeden oluşan üç sözleşme verildiği belirtiliyor.",
+        "Saronic'in Port Alpha adlı projesi için 850 feet'e kadar insansız ve mürettebatlı gemi üretimi planladığı kaynakta yer alıyor.",
+        "Saronic'in Syncrolift'ten dünyanın en büyük shiplift sistemlerinden birini ve Pemamek'ten 60 milyon dolarlık robotik panel hattı yatırımı planladığı aktarılıyor.",
+        "Blue Water Autonomy'nin Liberty-class USV'yi Conrad Shipyard'da üreteceği ve tasarımda değiştirilebilir modüler motorları kullandığı belirtiliyor."
+      ],
+      "suggested_tags": [
+        "WorkBoat 2026",
+        "insansız gemi",
+        "MUSV",
+        "tersane otomasyonu",
+        "gemi üretimi"
+      ],
+      "suggested_sector": "marine-yatcilik",
+      "editorial_format": "haber",
+      "suggested_technologies": [
+        "otonomi-ai",
+        "elektronik-telematik"
+      ],
+      "source_facts_used": [
+        "WorkBoat 2026'da ABD gemi üreticilerinin savunma siparişleriyle iyimserlik taşıdığı.",
+        "ABD Donanması'nın insansız savaş gemileri, dağıtık üretim ve tersane modernizasyonuna odaklandığı.",
+        "Saronic'in Port Alpha'da MUSV ve şiplift, robotik panel hattı projelerini geliştirdiği.",
+        "Blue Water Autonomy'nin Liberty-class USV için Conrad Shipyard'ı seçtiği ve modüler motor kullandığı.",
+        "Conrad Shipyard'ın Pemamek'ten robotik panel hattı yatırımı aldığı."
+      ],
+      "uncertainty_notes": [
+        "Port Alpha'nın açılışı, 850 feet sınırı ve ilan edilen yatırım/kapasite hedefleri kaynakta şirket veya yöneticilere atfedilen gelecek vaatleridir.",
+        "Robotic panel hattı, shiplift ve MUSV üretim sözleşmeleri için bağımsız saha, teslimat veya kurulum doğrulaması sağlanmamıştır.",
+        "Saronic'in Port Alpha'nın iki yıl içinde devreye alınacağına ilişkin ifade üretici yöneticisine ait; bağımsız ilerleme teyidi içerilmektedir."
+      ],
+      "generated_at": "2026-12-08T04:12:52.104Z",
+      "generated_by": "github-models"
     }
   },
   {
