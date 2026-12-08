@@ -6301,7 +6301,7 @@
   },
   {
     "id": "2b26eba5bcda1f70",
-    "status": "drafted",
+    "status": "published",
     "title_original": "Battery-Electric Boat Explodes After Grounding off Fairhaven",
     "source_name": "The Maritime Executive",
     "source_url": "https://maritime-executive.com/article/battery-electric-boat-explodes-after-grounding-off-fairhaven",
@@ -6357,7 +6357,9 @@
         "Lityum iyon batarya tasarımının ve güvenlik korumalarının ayrıntıları kaynakta belirtilmemiştir."
       ],
       "generated_at": "2026-12-08T16:07:45.818Z",
-      "generated_by": "github-models"
+      "generated_by": "github-models",
+      "review_result": "auto_published",
+      "reviewed_at": "2026-12-08T18:14:48.409Z"
     }
   },
   {

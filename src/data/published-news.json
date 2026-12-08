@@ -1,5 +1,40 @@
 [
   {
+    "id": "2b26eba5bcda1f70",
+    "slug": "fairhaven-da-bataryali-tekne-patladi",
+    "title": "Fairhaven'da Bataryalı Tekne Patladı",
+    "dek": "Fairhaven'daki lityum iyon bataryalı skif, fırtınada sürüklenip karaya oturduktan sonra patlayarak çevredeki güvenlik riskini ortaya koydu.",
+    "summary": "Fairhaven'daki Hoppy's Landing marinasında, ticari istiridye çiftliği çalışmasında kullanılan bataryalı skif, kuvvetli fırtına nedeniyle demirlerinden kurtulup kıyıya sürüklendi. İlk müdahalede tekneyi çekmeye çalışan ekipler, araçta duman tespit edince polis ve itfaiyeyi göreve çağırdı.\n\nHarbormaster Tim Cox'un hatları almak için kıyıya yaklaşması sırasında tekne patladı. Patlama sonucu parçalar yaklaşık 60 fit uzağa savrulsa da kimse yaralanmadı. İlk müdahale ekiplerine göre patlamayla bağlantılı olasılık, teknenin lityum iyon bataryalarından kaynaklanıyor; tekne ilk patlamanın ardından saatlerce yanmaya devam etti.",
+    "why_it_matters": "Bu olay, marine elektrifikasyonunun getirdiği sessiz çalışma ve düşük işletme maliyeti gibi avantajların yanında batarya fiziksel hasarı, su girişine maruz kalma ve termal sorunlar karşısında daha sıkı güvenlik tasarımını da işaret ediyor.",
+    "key_facts": [
+      "Tekne, fırtınada oyster çiftliği demirlerinden koparak Hoppy's Landing'e sürüklendi.",
+      "Tekne patladı; parçalar yaklaşık 60 fit uzağa savruldu.",
+      "İlk müdahale ekipleri patlamayı lityum iyon bataryalara bağladı.",
+      "Tekne ilk patlamadan sonra saatlerce yanmaya devam etti.",
+      "Olayda yaralanan bulunmadı."
+    ],
+    "format": "haber",
+    "sector": "marine-yatcilik",
+    "subsector": null,
+    "technologies": [
+      "elektrifikasyon",
+      "termal-yonetim"
+    ],
+    "tags": [
+      "Marine",
+      "Bataryalı tekne",
+      "Lityum iyon",
+      "Batarya güvenliği",
+      "İstiridye çiftliği"
+    ],
+    "source_name": "The Maritime Executive",
+    "source_url": "https://maritime-executive.com/article/battery-electric-boat-explodes-after-grounding-off-fairhaven",
+    "source_published_at": "2026-12-08T04:40:00.000Z",
+    "site_published_at": "2026-12-08T18:14:48.409Z",
+    "hero_image": "",
+    "publish_mode": "automatic"
+  },
+  {
     "id": "4df6ea33e9383393",
     "slug": "drager-doncaster-sheffield-havalimani-itfaiyesine-solunum-ve-telemetri-ekipmani-saglayacak",
     "title": "Dräger, Doncaster Sheffield Havalimanı itfaiyesine solunum ve telemetri ekipmanı sağlayacak",
