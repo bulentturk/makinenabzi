@@ -6301,7 +6301,7 @@
   },
   {
     "id": "2b26eba5bcda1f70",
-    "status": "candidate",
+    "status": "drafted",
     "title_original": "Battery-Electric Boat Explodes After Grounding off Fairhaven",
     "source_name": "The Maritime Executive",
     "source_url": "https://maritime-executive.com/article/battery-electric-boat-explodes-after-grounding-off-fairhaven",
@@ -6317,14 +6317,47 @@
     "editorial_fit_score": 79,
     "summary_source": "",
     "editorial": {
-      "title_tr": "",
-      "dek_tr": "",
-      "summary_tr": "",
-      "why_it_matters_tr": "",
-      "seo_title": "",
-      "meta_description": "",
+      "title_tr": "Fairhaven'da Bataryalı Tekne Patladı",
+      "dek_tr": "Fairhaven'daki lityum iyon bataryalı skif, fırtınada sürüklenip karaya oturduktan sonra patlayarak çevredeki güvenlik riskini ortaya koydu.",
+      "summary_tr": "Fairhaven'daki Hoppy's Landing marinasında, ticari istiridye çiftliği çalışmasında kullanılan bataryalı skif, kuvvetli fırtına nedeniyle demirlerinden kurtulup kıyıya sürüklendi. İlk müdahalede tekneyi çekmeye çalışan ekipler, araçta duman tespit edince polis ve itfaiyeyi göreve çağırdı.\n\nHarbormaster Tim Cox'un hatları almak için kıyıya yaklaşması sırasında tekne patladı. Patlama sonucu parçalar yaklaşık 60 fit uzağa savrulsa da kimse yaralanmadı. İlk müdahale ekiplerine göre patlamayla bağlantılı olasılık, teknenin lityum iyon bataryalarından kaynaklanıyor; tekne ilk patlamanın ardından saatlerce yanmaya devam etti.",
+      "why_it_matters_tr": "Bu olay, marine elektrifikasyonunun getirdiği sessiz çalışma ve düşük işletme maliyeti gibi avantajların yanında batarya fiziksel hasarı, su girişine maruz kalma ve termal sorunlar karşısında daha sıkı güvenlik tasarımını da işaret ediyor.",
+      "seo_title": "Fairhaven'da Bataryalı Tekne Patladı",
+      "meta_description": "Fairhaven'da fırtınada sürüklenen bataryalı tekne patladı; lityum iyon bataryalar, yangın ve marine elektrikli sistem güvenliği gündeme geldi.",
       "hero_image": "",
-      "reviewed": false
+      "reviewed": false,
+      "key_facts": [
+        "Tekne, fırtınada oyster çiftliği demirlerinden koparak Hoppy's Landing'e sürüklendi.",
+        "Tekne patladı; parçalar yaklaşık 60 fit uzağa savruldu.",
+        "İlk müdahale ekipleri patlamayı lityum iyon bataryalara bağladı.",
+        "Tekne ilk patlamadan sonra saatlerce yanmaya devam etti.",
+        "Olayda yaralanan bulunmadı."
+      ],
+      "suggested_tags": [
+        "Marine",
+        "Bataryalı tekne",
+        "Lityum iyon",
+        "Batarya güvenliği",
+        "İstiridye çiftliği"
+      ],
+      "suggested_sector": "marine-yatcilik",
+      "editorial_format": "haber",
+      "suggested_technologies": [
+        "elektrifikasyon",
+        "termal-yonetim"
+      ],
+      "source_facts_used": [
+        "Bataryalı skifin ticari istiridye çiftliği çalışmasında bulunduğu",
+        "Fırtınada demirlerinden kopup kıyıya sürüklenmesi",
+        "Patlamadan önce duman çıkmaya başlaması",
+        "Parçaların 60 fit uzağa savrulması ve yaralanma olmaması",
+        "İlk müdahale ekiplerinin patlamayı lityum iyon bataryalara bağlaması"
+      ],
+      "uncertainty_notes": [
+        "Batarya patlamasının kesin teknik kök nedeni bağımsız inceleme veya resmi araştırma raporu bulunmadığından doğrulanmamıştır.",
+        "Lityum iyon batarya tasarımının ve güvenlik korumalarının ayrıntıları kaynakta belirtilmemiştir."
+      ],
+      "generated_at": "2026-12-08T16:07:45.818Z",
+      "generated_by": "github-models"
     }
   },
   {
@@ -7996,7 +8029,7 @@
   },
   {
     "id": "73053fa48ca1afce",
-    "status": "candidate",
+    "status": "drafted",
     "title_original": "Basic version of the Giant wheel loader",
     "source_name": "profi",
     "source_url": "https://www.profi.co.uk/news/basic-version-of-the-giant-wheel-loader/",
@@ -8012,14 +8045,48 @@
     "editorial_fit_score": 67,
     "summary_source": "The latest compact wheel loader from Tobroco-Giant is aimed at users seeking a simple an attractively priced machine. Sharing much of its technology with the Giant G1500 series, power to the new Giant D264SW Basic comes from a 26hp Kubota D1105 Stage V motor. With a top speed of 15km/hr, the 4wd hydrostat is said […] The post Basic version of the Giant wheel loader appeared first on Profi.",
     "editorial": {
-      "title_tr": "",
-      "dek_tr": "",
-      "summary_tr": "",
-      "why_it_matters_tr": "",
-      "seo_title": "",
-      "meta_description": "",
+      "title_tr": "Giant D264SW Basic: Basit Donanımlı Kompakt Yükleyici",
+      "dek_tr": "Tobroco-Giant, G1500 serisi teknolojilerinden yararlanan D264SW Basic modelini sade ve uygun fiyatlı kompakt yükleyici segmentine taşıyor.",
+      "summary_tr": "Tobroco-Giant, daha sade ve erişilebilir fiyatlı bir kompakt tekerlekli yükleyici olarak D264SW Basic'i duyurdu. Model, G1500 serisiyle birçok teknolojiyi paylaşırken motor tarafında Kubota D1105 Stage V ünitesini kullanıyor.\n\n26 bg güç sağlayan motor, dört tekerlekten çekişli hidrostatik aktarma organlarıyla çalışıyor. Kaynakta belirtilen maksimum sürat 15 km/s; yeni modelin tüm saha ve kullanım ayrıntıları paylaşılmadı.",
+      "why_it_matters_tr": "Basit donanım, kompakt yükleyicilerde toplam maliyet ve bakım ihtiyacını doğrudan etkileyebileceğinden D264SW Basic, küçük ölçekli işletmeler için ilgi çekici olabilir. Ancak stok, teçhizat ve saha performansı gibi ölçülebilir veriler doğrulanmalıdır.",
+      "seo_title": "Giant D264SW Basic Kompakt Yükleyici",
+      "meta_description": "Tobroco-Giant'in D264SW Basic modeli 26 bg Kubota motoru ve 4WD hidrostatik aktarma ile kompakt yükleyici segmentine giriyor.",
       "hero_image": "",
-      "reviewed": false
+      "reviewed": false,
+      "key_facts": [
+        "Giant D264SW Basic, Tobroco-Giant'in kompakt tekerlekli yükleyicisidir.",
+        "Model G1500 serisiyle teknoloji paylaşmaktadır.",
+        "26 bg Kubota D1105 Stage V motor kullanmaktadır.",
+        "Dört tekerlekten çekişli hidrostatik aktarma organına sahiptir.",
+        "Kaynakta belirtilen maksimum sürat 15 km/s'tir."
+      ],
+      "suggested_tags": [
+        "Giant",
+        "Kompakt yükleyici",
+        "Kubota",
+        "Stage V",
+        "Hidrostatik aktarma"
+      ],
+      "suggested_sector": "is-makinalari",
+      "editorial_format": "haber",
+      "suggested_technologies": [
+        "emisyon-stage-v",
+        "yuruyus-guc-aktarma"
+      ],
+      "source_facts_used": [
+        "Tobroco-Giant'in D264SW Basic modelini basit ve uygun fiyatlı kompakt yükleyici olarak konumlandırması",
+        "G1500 serisiyle teknoloji paylaşması",
+        "26 bg Kubota D1105 Stage V motoru",
+        "Dört tekerlekten çekişli hidrostatik aktarma",
+        "Kaynakta belirtilen 15 km/s maksimum sürat"
+      ],
+      "uncertainty_notes": [
+        "Orijinal kaynak metni kısa RSS özetinden ibaret; üreticinin teknik özellik sayfasına ulaşılmadığından donanım kapsamı doğrulanmamıştır.",
+        "Kaynak erişiminde HTTP 403 hatası oluşmuş, bağımsız veya birincil üretici doğrulaması yapılmamıştır.",
+        "Sehpa azami kaldırma kapasitesi, işletim ağırlığı ve kullanım alanı gibi teknik veriler kaynakta yer almamaktadır."
+      ],
+      "generated_at": "2026-12-08T16:07:45.818Z",
+      "generated_by": "github-models"
     }
   },
   {
