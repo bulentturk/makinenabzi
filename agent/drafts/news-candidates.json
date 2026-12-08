@@ -5349,6 +5349,58 @@
     }
   },
   {
+    "id": "4e764fc5923fd2cf",
+    "status": "candidate",
+    "title_original": "Case Launches Smallest G-Series Compact Wheel Loader: the 21G",
+    "source_name": "Equipment World",
+    "source_url": "https://www.equipmentworld.com/construction-equipment/compact-equipment/compact-wheel-loaders/article/16580363/case-releases-21g-its-smallest-g-series-compact-wheel-loader",
+    "source_feed": "https://www.equipmentworld.com/feed/",
+    "published_at": "2026-12-07T17:00:00.000Z",
+    "discovered_at": "2026-12-08T04:11:18.464Z",
+    "sector": "is-makinalari",
+    "subsector": null,
+    "technologies": [],
+    "relevance_score": 145,
+    "editorial_fit_score": 55,
+    "summary_source": "Weighing in at 10,574 pounds, the new 21G gets a redesigned cab from its F-Series predecessor and 55 horsepower.",
+    "editorial": {
+      "title_tr": "",
+      "dek_tr": "",
+      "summary_tr": "",
+      "why_it_matters_tr": "",
+      "seo_title": "",
+      "meta_description": "",
+      "hero_image": "",
+      "reviewed": false
+    }
+  },
+  {
+    "id": "877585835fa8d6e2",
+    "status": "candidate",
+    "title_original": "New MatHaul Paperless Trucking: Jobsite Deliveries With No App, No Paper Needed",
+    "source_name": "Equipment World",
+    "source_url": "https://www.equipmentworld.com/technology/article/16542563/mathauls-paperless-trucking-eliminates-paper-tickets-for-haulers",
+    "source_feed": "https://www.equipmentworld.com/feed/",
+    "published_at": "2026-12-07T17:00:00.000Z",
+    "discovered_at": "2026-12-08T04:11:18.465Z",
+    "sector": "is-makinalari",
+    "subsector": null,
+    "technologies": [],
+    "relevance_score": 145,
+    "editorial_fit_score": 65,
+    "summary_source": "The dump truck driver photos the ticket, and Paperless Trucking does the rest, so invoices are automatically ready when the truck...",
+    "editorial": {
+      "title_tr": "",
+      "dek_tr": "",
+      "summary_tr": "",
+      "why_it_matters_tr": "",
+      "seo_title": "",
+      "meta_description": "",
+      "hero_image": "",
+      "reviewed": false
+    }
+  },
+  {
     "id": "8f217b2ac7eeaea8",
     "status": "drafted",
     "title_original": "Case Unveils Next-Gen 121G Compact Wheel Loader with Focus on Operator Comfort",
@@ -10217,6 +10269,32 @@
       ],
       "generated_at": "2026-10-28T20:12:20.826Z",
       "generated_by": "github-models"
+    }
+  },
+  {
+    "id": "ae007ead141e7806",
+    "status": "candidate",
+    "title_original": "At WorkBoat 2026, Defense Contracts Fuel Shipbuilding Optimism",
+    "source_name": "The Maritime Executive",
+    "source_url": "https://maritime-executive.com/article/at-workboat-2026-defense-contracts-fuel-shipbuilding-optimism",
+    "source_feed": "https://maritime-executive.com/articles.rss",
+    "published_at": "2026-12-08T01:54:00.000Z",
+    "discovered_at": "2026-12-08T04:11:18.573Z",
+    "sector": "marine-yatcilik",
+    "subsector": null,
+    "technologies": [],
+    "relevance_score": 124,
+    "editorial_fit_score": 55,
+    "summary_source": "",
+    "editorial": {
+      "title_tr": "",
+      "dek_tr": "",
+      "summary_tr": "",
+      "why_it_matters_tr": "",
+      "seo_title": "",
+      "meta_description": "",
+      "hero_image": "",
+      "reviewed": false
     }
   },
   {
