@@ -756,7 +756,7 @@
   },
   {
     "id": "ef6af492f4cb51ca",
-    "status": "candidate",
+    "status": "drafted",
     "title_original": "Volvo CE launches 155 t class cable electric excavator – the EC1500 Electric",
     "source_name": "International Mining",
     "source_url": "https://im-mining.com/2026/12/09/volvo-ce-launches-155-t-class-cable-electric-excavator-the-ec1500-electric/",
@@ -772,19 +772,45 @@
     "editorial_fit_score": 77,
     "summary_source": "Volvo Construction Equipment India has launched the EC1500 Electric, its largest excavator to date, at an exclusive customer event in Kolkata on 7th December, held alongside IMME 2026. A 155 t class grid-electric excavator, the EC1500 Electric is purpose-built for large-scale mining operations, bringing together high-volume material handling, continuous electric power and the productivity required The post Volvo CE launches 155 t class cable electric excavator – the EC1500 Electric appeared first on International Mining.",
     "editorial": {
-      "title_tr": "",
-      "dek_tr": "",
-      "summary_tr": "",
-      "why_it_matters_tr": "",
-      "seo_title": "",
-      "meta_description": "",
+      "title_tr": "Volvo CE, 155 ton sınıfı kablolu elektrikli EC1500’ü tanıttı",
+      "dek_tr": "Volvo Construction Equipment India, EC1500 Electric’i 7 Aralık’ta Kolkata’da düzenlenen etkinlikte tanıttı. Kaynak, makineyi büyük ölçekli madencilik için tasarlanmış şebeke bağlantılı elektrikli ekskavatör olarak tanımlıyor.",
+      "summary_tr": "Volvo Construction Equipment India, EC1500 Electric’i Kolkata’da, IMME 2026 ile bağlantılı düzenlenen müşteri etkinliğinde tanıttı. Kaynakta makine 155 ton sınıfında ve Volvo CE’nin bugüne kadarki en büyük ekskavatörü olarak tanımlanıyor.\n\nVerilen bilgilere göre ekskavatör şebekeden elektrik alıyor ve büyük ölçekli maden operasyonlarında yüksek hacimli malzeme elleçleme için tasarlandı. Kablo düzeni, güç sistemi ve üretkenlik verilerine ilişkin ayrıntılar kaynak metninde yer almıyor.",
+      "why_it_matters_tr": "Büyük sınıf bir ekskavatörde kablolu elektrikli tahrik, maden sahalarında elektrifikasyon seçeneklerinin değerlendirilmesi açısından ilgi çekici. Ancak saha düzeni, enerji altyapısı ve operasyonel performans bilinmeden uygulama avantajları hakkında kesin sonuç çıkarılamaz.",
+      "seo_title": "Volvo CE’den 155 ton sınıfı EC1500 Electric ekskavatör",
+      "meta_description": "Volvo CE India, 155 ton sınıfındaki şebeke bağlantılı EC1500 Electric’i tanıttı. Kaynakta maden operasyonlarına yönelik olarak tanımlanan makinenin teknik ayrıntıları sınırlı.",
       "hero_image": "",
-      "reviewed": false
+      "reviewed": false,
+      "key_facts": [
+        "EC1500 Electric, kaynakta 155 ton sınıfında belirtiliyor.",
+        "Volvo Construction Equipment India makineyi 7 Aralık’ta Kolkata’da tanıttı.",
+        "Kaynak, ekskavatörü şebeke bağlantılı elektrikli ve büyük ölçekli madenciliğe yönelik olarak tanımlıyor."
+      ],
+      "suggested_tags": [
+        "Volvo CE",
+        "EC1500 Electric",
+        "elektrikli ekskavatör",
+        "madencilik"
+      ],
+      "suggested_sector": "madencilik",
+      "editorial_format": "haber",
+      "suggested_technologies": [
+        "elektrifikasyon"
+      ],
+      "source_facts_used": [
+        "Volvo CE India’nın EC1500 Electric’i Kolkata’daki etkinlikte tanıttığı bilgisi",
+        "Makinenin 155 ton sınıfında, şebeke bağlantılı elektrikli ve büyük ölçekli madenciliğe yönelik olduğu bilgisi"
+      ],
+      "uncertainty_notes": [
+        "Kaynak sayfası alınamadı; taslak yalnızca sağlanan kısa metne dayanıyor.",
+        "Kablo sistemi, güç değerleri, çalışma sınırları, saha uygulaması ve performans verileri kaynak metninde yok; birincil üretici kaynağından doğrulama gerekir."
+      ],
+      "generated_at": "2026-12-09T18:37:03.118Z",
+      "generated_by": "github-models"
     }
   },
   {
     "id": "2bd3b68ca119e069",
-    "status": "candidate",
+    "status": "drafted",
     "title_original": "All electric ADTs from SANY, XCMG and LiuGong enter market",
     "source_name": "International Mining",
     "source_url": "https://im-mining.com/2026/12/09/all-electric-adts-from-sany-xcmg-and-liugong-enter-market/",
@@ -800,14 +826,44 @@
     "editorial_fit_score": 77,
     "summary_source": "Volvo has already rolled out its battery electric ADTs on the market – the A30 Electric and A40 Electric models entered serial production in April 2026. With a payload of 29 t and 39 t respectively, these mighty machines are now among the largest in Volvo CE’s electric portfolio and have already seen deliveries in The post All electric ADTs from SANY, XCMG and LiuGong enter market appeared first on International Mining.",
     "editorial": {
-      "title_tr": "",
-      "dek_tr": "",
-      "summary_tr": "",
-      "why_it_matters_tr": "",
-      "seo_title": "",
-      "meta_description": "",
+      "title_tr": "SANY, XCMG ve LiuGong’un elektrikli ADT’leri için ayrıntılar sınırlı",
+      "dek_tr": "Haber başlığı üç üreticinin elektrikli belden kırmalı kaya kamyonlarının pazara girdiğini öne sürüyor. Ancak sağlanan metin bu modellere ilişkin ayrıntı vermiyor; yalnızca Volvo’nun A30 Electric ve A40 Electric modellerinin seri üretim ve yük verilerini aktarıyor.",
+      "summary_tr": "International Mining’in başlığı, SANY, XCMG ve LiuGong’a ait tamamen elektrikli belden kırmalı kaya kamyonlarının pazara girdiğini bildiriyor. Ancak sağlanan haber metninde bu üreticilerin makineleri, teknik özellikleri veya teslimatları hakkında bilgi bulunmuyor.\n\nMetin, Volvo A30 Electric ve A40 Electric modellerinin Nisan 2026’da seri üretime geçtiğini; taşıma kapasitelerinin sırasıyla 29 ve 39 ton olduğunu belirtiyor. Bu bilgiler, başlıkta adı geçen diğer üreticilerin ürünlerini doğrulamıyor.",
+      "why_it_matters_tr": "Elektrikli ADT’ler maden ve şantiye taşımacılığında elektrifikasyonun ağır hizmet sınıfına yayılmasına işaret edebilir. Ancak başlıktaki üreticiler için model, batarya, şarj ve saha verileri olmadan teknik karşılaştırma yapmak mümkün değil.",
+      "seo_title": "Elektrikli ADT’ler: SANY, XCMG ve LiuGong iddiası",
+      "meta_description": "Haber başlığı SANY, XCMG ve LiuGong’un elektrikli ADT’lerini duyuruyor; sağlanan metin teknik ayrıntıları doğrulamıyor, Volvo modellerine ait verileri aktarıyor.",
       "hero_image": "",
-      "reviewed": false
+      "reviewed": false,
+      "key_facts": [
+        "Haber başlığı SANY, XCMG ve LiuGong’un elektrikli ADT’lerinin pazara girdiğini öne sürüyor.",
+        "Sağlanan metin bu üç üreticinin modelleri hakkında teknik bilgi içermiyor.",
+        "Metne göre Volvo A30 Electric ve A40 Electric, Nisan 2026’da seri üretime geçti.",
+        "Metinde Volvo A30 Electric için 29 ton, A40 Electric için 39 ton taşıma kapasitesi belirtiliyor."
+      ],
+      "suggested_tags": [
+        "elektrikli ADT",
+        "belden kırmalı kaya kamyonu",
+        "SANY",
+        "XCMG",
+        "LiuGong",
+        "Volvo CE"
+      ],
+      "suggested_sector": "madencilik",
+      "editorial_format": "haber",
+      "suggested_technologies": [
+        "elektrifikasyon"
+      ],
+      "source_facts_used": [
+        "Başlıkta SANY, XCMG ve LiuGong’un elektrikli ADT’lerinin pazara girişinin öne sürülmesi",
+        "Sağlanan metinde Volvo A30 Electric ve A40 Electric için seri üretim tarihi ve taşıma kapasitesi verilmesi"
+      ],
+      "uncertainty_notes": [
+        "Kaynak sayfası alınamadı; mevcut metin başlıktaki üç üreticiye ilişkin iddiayı destekleyecek ayrıntı sunmuyor.",
+        "SANY, XCMG ve LiuGong modellerinin pazara giriş durumu ve teknik özellikleri birincil üretici kaynaklarından doğrulanmalı.",
+        "Volvo modellerine ait metin, başlıktaki diğer üreticilerin iddiasına bağımsız doğrulama sağlamıyor."
+      ],
+      "generated_at": "2026-12-09T18:37:03.118Z",
+      "generated_by": "github-models"
     }
   },
   {
@@ -2896,7 +2952,7 @@
   },
   {
     "id": "ba19cfbe75475a89",
-    "status": "candidate",
+    "status": "drafted",
     "title_original": "Kioti Unveils New Flex-Wing Cutter, Hydraulic Dump Trailer for Tractors",
     "source_name": "Equipment World",
     "source_url": "https://www.equipmentworld.com/ag-equipment/implements-attachments/article/16580732/kioti-to-enter-flexwing-cutter-dump-trailer-markets",
@@ -2912,14 +2968,43 @@
     "editorial_fit_score": 77,
     "summary_source": "The cutters will come as 10 or 12 foot wide with 2-inch-diameter cutting capacity. The dump trailer gets a 1.5-ton capacity.",
     "editorial": {
-      "title_tr": "",
-      "dek_tr": "",
-      "summary_tr": "",
-      "why_it_matters_tr": "",
-      "seo_title": "",
-      "meta_description": "",
+      "title_tr": "Kioti, traktörler için kanatlı biçme tablası ve hidrolik damperli römork tanıttı",
+      "dek_tr": "Sağlanan bilgilere göre Kioti’nin yeni biçme tablaları 10 veya 12 ft genişliğinde ve 2 inç çapındaki materyali kesme kapasitesinde olacak. Traktör römorkunun kapasitesi 1,5 ton olarak belirtiliyor.",
+      "summary_tr": "Equipment World’ün haberine göre Kioti, traktörler için kanatlı biçme tablası ve hidrolik damperli römork ürün gruplarına giriyor. Sağlanan metin, biçme tablası seçeneklerinin 10 ve 12 ft genişliğinde olacağını bildiriyor.\n\nBiçme ekipmanı için 2 inç çapında kesme kapasitesi, römork içinse 1,5 ton kapasite veriliyor. Metinde ürün model adları, hidrolik sistem özellikleri veya fiyat ve teslimat bilgileri bulunmuyor.",
+      "why_it_matters_tr": "Biçme ekipmanı ve damperli römork, traktörlerin arazi bakım ve malzeme taşıma işlerinde kullanım alanını genişletebilir. Ancak kapasite ve uyumluluk ayrıntıları olmadan ürünlerin farklı traktör sınıflarındaki kullanımını değerlendirmek mümkün değil.",
+      "seo_title": "Kioti’den traktörlere biçme tablası ve damperli römork",
+      "meta_description": "Kioti’nin yeni traktör ekipmanları arasında 10 ve 12 ft biçme tablaları ile 1,5 ton kapasiteli hidrolik damperli römork yer alıyor.",
       "hero_image": "",
-      "reviewed": false
+      "reviewed": false,
+      "key_facts": [
+        "Biçme tablaları 10 veya 12 ft genişliğinde sunulacak.",
+        "Kaynak, biçme ekipmanı için 2 inç çapında kesme kapasitesi belirtiyor.",
+        "Damperli traktör römorkunun kapasitesi 1,5 ton olarak veriliyor.",
+        "Kaynak başlığı römorku hidrolik damperli olarak tanımlıyor."
+      ],
+      "suggested_tags": [
+        "Kioti",
+        "tarım ekipmanları",
+        "traktör",
+        "biçme tablası",
+        "damperli römork"
+      ],
+      "suggested_sector": "tarim",
+      "editorial_format": "haber",
+      "suggested_technologies": [
+        "hidrolik"
+      ],
+      "source_facts_used": [
+        "Biçme tablalarının 10 veya 12 ft genişliğinde olacağı bilgisi",
+        "Biçme ekipmanı için 2 inç çapında kesme kapasitesi verilmesi",
+        "Römorkun 1,5 ton kapasiteli ve başlıkta hidrolik damperli olarak tanımlanması"
+      ],
+      "uncertainty_notes": [
+        "Kaynak sayfası alınamadı; taslak yalnızca sağlanan kısa metne ve başlığa dayanıyor.",
+        "1,5 ton kapasitenin ölçüm temeli, ürün modelleri, traktör uyumluluğu ve hidrolik teknik ayrıntıları kaynak metninde belirtilmiyor."
+      ],
+      "generated_at": "2026-12-09T18:37:03.118Z",
+      "generated_by": "github-models"
     }
   },
   {
