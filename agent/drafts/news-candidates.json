@@ -5920,7 +5920,7 @@
   },
   {
     "id": "fb97f97c624c1743",
-    "status": "candidate",
+    "status": "drafted",
     "title_original": "FPT @ the International Workboat Show 2026",
     "source_name": "Powertrain International Marine",
     "source_url": "https://www.powertraininternationalweb.com/events/fpt-international-workboiat-show-2026/",
@@ -5936,14 +5936,48 @@
     "editorial_fit_score": 67,
     "summary_source": "FPT showcased at the International WorkBoat Show 2026, held December 2-4, 2026, in New Orleans, Louisiana The post FPT @ the International Workboat Show 2026 appeared first on Powertrain International.",
     "editorial": {
-      "title_tr": "",
-      "dek_tr": "",
-      "summary_tr": "",
-      "why_it_matters_tr": "",
-      "seo_title": "",
-      "meta_description": "",
+      "title_tr": "FPT, N67 450 N Motorunu International WorkBoat Show'da Tanıttı",
+      "dek_tr": "FPT, ticari denizcilik uygulamalarına yönelik yeni N67 450 N motorunu; değişken hızlı tahrik ve kontrollü adım pervane çözümleriyle sergiledi.",
+      "summary_tr": "FPT, 2-4 Aralık 2026’da New Orleans’ta düzenlenen International WorkBoat Show’da ticari denizcilik motor portföyünü gösterdi. Yeni F67 450 N yerine kaynak metninde açıkça N67 450 N olarak geçen ağır hizmet sınıfı deniz motoru, sınırsız çalışma gerektiren uygulamalar için sunuldu.\n\nN67 450 N, 600 saate kadar bakım aralıkları, tek taraflı servis erişimi ve kompakt montaj boyutu gibi bakım odaklı özelliklerle gündeme geldi. Motor, heat-exchanger ve keel-cooling konfigürasyonlarında sunulurken değişken hızlı tahrik için E3 ve kontrollü adım pervane uygulamaları için E2 çevrimlerinde tasarlandığı bildirildi.\n\nFPT ayrıca standında C90 410 ve C16 1000 motorlarını sergiledi. Yeni C16 Marine Fixed Speed Auxiliary, sabit hızlı jeneratör grupları için ürün gamına eklenen motor olarak tanıtıldı.",
+      "why_it_matters_tr": "Ticari denizci teknesi operatörleri için montaj alanı, bakım aralığı ve servis erişimi, kullanılabilirlik ve işletme maliyetini doğrudan etkileyen kriterlerdir. FPT’nin yeni motoru; tahrik çevrimi, soğutma seçeneği ve bakım hizmet ağı bağlamında değerlendirilmelidir.",
+      "seo_title": "FPT'nin Yeni Deniz Motoru N67 450 N Tanıtıldı",
+      "meta_description": "FPT, New Orleans'taki International WorkBoat Show'da ticari deniz motoru N67 450 N, C16 Marine ve Kuzey Amerika servis ağı gelişimini sundu.",
       "hero_image": "",
-      "reviewed": false
+      "reviewed": false,
+      "key_facts": [
+        "N67 450 N heavy-duty marine motoru ticari denizcilik uygulamalarına yönelik olarak tanıtıldı.",
+        "Motor heat-exchanger ve keel-cooling konfigürasyonlarında sunuldu.",
+        "N67 450 N, E3 çevriminde değişken hızlı tahrik ve E2 çevriminde kontrollü adım pervane uygulamaları için tasarlandı.",
+        "Bakım aralığı kaynak metninde 600 saate kadar olarak belirtildi.",
+        "N67, kompakt montaj alanı ve tek taraflı servis erişimi ile öne çıkarıldı.",
+        "FPT, Kuzey Amerika denizcilik servis ağına 16 yeni bayii eklediğini bildirdi.",
+        "N67’nin bulunduğu panoda C90 410 ve C16 1000 motorları da sergilendi."
+      ],
+      "suggested_tags": [
+        "FPT",
+        "N67 450 N",
+        "deniz motorları",
+        "International WorkBoat Show",
+        "ticari denizcilik"
+      ],
+      "suggested_sector": "marine-yatcilik",
+      "editorial_format": "haber",
+      "suggested_technologies": [
+        "yuruyus-guc-aktarma"
+      ],
+      "source_facts_used": [
+        "Uluslararası denizcilik fuarında FPT’nin N67 450 N motorunu sergilediği",
+        "N67’nin heat-exchanger ve keel-cooling seçenekleri ile E3/E2 uygulama çevrimleri",
+        "600 saat bakım aralığı ve tek taraflı servis erişimi",
+        "Kuzey Amerika’da 16 bayii eklenerek 32 doğu, 6 batı ve 16 körfez servis noktası oluştuğu",
+        "C90 410, C16 1000 ve C16 Marine Fixed Speed Auxiliary motorlarının standda yer aldığı"
+      ],
+      "uncertainty_notes": [
+        "Kaynak, performans veya saha verilerine yer vermiyor; NVH, yakıt tüketimi ve işletme maliyeti iddiaları bağımsız testlerle doğrulanmış değildir.",
+        "C90 410 için “best-in-class” ve C16 1000 için genel verimlilik iddiaları üretici açıklaması niteliğindedir."
+      ],
+      "generated_at": "2026-12-09T01:16:26.253Z",
+      "generated_by": "github-models"
     }
   },
   {
@@ -8629,7 +8663,7 @@
   },
   {
     "id": "384e92856045860c",
-    "status": "candidate",
+    "status": "drafted",
     "title_original": "Takeuchi Introduces Two New Excavators",
     "source_name": "Construction Equipment Guide",
     "source_url": "https://www.constructionequipmentguide.com/takeuchi-introduces-two-new-excavators/72953",
@@ -8643,14 +8677,39 @@
     "editorial_fit_score": 65,
     "summary_source": "Takeuchi is updating its excavator lineup with the addition of the TB3150 and TB3150R, two new 15-ton class models....",
     "editorial": {
-      "title_tr": "",
-      "dek_tr": "",
-      "summary_tr": "",
-      "why_it_matters_tr": "",
-      "seo_title": "",
-      "meta_description": "",
+      "title_tr": "Takeuchi 15 Ton Sınıfında TB3150 ve TB3150R Ekskavatörlerini Tanıttı",
+      "dek_tr": "Takeuchi, ekskavatör gamına eklenen TB3150 ve TB3150R modellerini 15 ton sınıfında duyurdu.",
+      "summary_tr": "Takeuchi, ekskavatör ürün gamına TB3150 ve TB3150R adını taşıyan iki yeni model eklediğini duyurdu. Kaynak, modellerin 15 ton sınıfına dahil olduğunu belirtirken TB3150 ve TB3150R arasındaki teknik farklara ilişkin ayrıntı vermedi.\n\nKaynak metninin genel RSS özeti, yalnızca bu iki model ve sınıf bilgisini destekliyor. Motor, hidrolik sistem, ağırlık, kazı performansı veya çalışma ekipmanı hakkında doğrulanabilir bir bilgi bulunmuyor.",
+      "why_it_matters_tr": "15 ton sınıfı ekskavatörler kentsel altyapı, arazi çalışmaları ve orta ölçekli işlerde yaygın kullanım alanı bulabilir. Ancak yeni modellerin teknik katkısı, paylaşılan kaynaktaki ayrıntı sınırlılığı nedeniyle henüz değerlendirilemiyor.",
+      "seo_title": "Takeuchi 15 Ton Sınıfı TB3150 Ekskavatörleri",
+      "meta_description": "Takeuchi, TB3150 ve TB3150R adını taşıyan 15 ton sınıfında iki yeni ekskavatör modelini ürün gamına eklediğini duyurdu.",
       "hero_image": "",
-      "reviewed": false
+      "reviewed": false,
+      "key_facts": [
+        "Takeuchi’nin güncel ekskavatör gamına TB3150 ve TB3150R modelleri ekleniyor.",
+        "Her iki modelin 15 ton sınıfında olduğu bildiriliyor."
+      ],
+      "suggested_tags": [
+        "Takeuchi",
+        "TB3150",
+        "TB3150R",
+        "ekskavatör",
+        "15 ton sınıfı"
+      ],
+      "suggested_sector": "is-makinalari",
+      "editorial_format": "haber",
+      "suggested_technologies": [],
+      "source_facts_used": [
+        "Takeuchi’nin TB3150 ve TB3150R olarak iki yeni ekskavatör eklediği",
+        "Modellerin 15 ton sınıfında olduğu"
+      ],
+      "uncertainty_notes": [
+        "Kaynak sayfası HTTP 403 nedeniyle eldeki metin yalnızca kısa RSS özetinden oluşuyor.",
+        "Kaynakta TB3150 ile TB3150R arasındaki teknik farklar, motor, hidrolik güç ve çalışma ağırlığı doğrulanmıyor.",
+        "Üretici veya başka birincil kaynak kontrolünden önce teknik özelliklerin yayınlanması önerilmez."
+      ],
+      "generated_at": "2026-12-09T01:16:26.253Z",
+      "generated_by": "github-models"
     }
   },
   {
