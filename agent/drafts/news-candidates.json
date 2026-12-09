@@ -755,6 +755,62 @@
     }
   },
   {
+    "id": "ef6af492f4cb51ca",
+    "status": "candidate",
+    "title_original": "Volvo CE launches 155 t class cable electric excavator – the EC1500 Electric",
+    "source_name": "International Mining",
+    "source_url": "https://im-mining.com/2026/12/09/volvo-ce-launches-155-t-class-cable-electric-excavator-the-ec1500-electric/",
+    "source_feed": "https://im-mining.com/feed/",
+    "published_at": "2026-12-09T11:03:17.000Z",
+    "discovered_at": "2026-12-09T18:36:04.770Z",
+    "sector": "madencilik",
+    "subsector": null,
+    "technologies": [
+      "elektrifikasyon"
+    ],
+    "relevance_score": 158,
+    "editorial_fit_score": 77,
+    "summary_source": "Volvo Construction Equipment India has launched the EC1500 Electric, its largest excavator to date, at an exclusive customer event in Kolkata on 7th December, held alongside IMME 2026. A 155 t class grid-electric excavator, the EC1500 Electric is purpose-built for large-scale mining operations, bringing together high-volume material handling, continuous electric power and the productivity required The post Volvo CE launches 155 t class cable electric excavator – the EC1500 Electric appeared first on International Mining.",
+    "editorial": {
+      "title_tr": "",
+      "dek_tr": "",
+      "summary_tr": "",
+      "why_it_matters_tr": "",
+      "seo_title": "",
+      "meta_description": "",
+      "hero_image": "",
+      "reviewed": false
+    }
+  },
+  {
+    "id": "2bd3b68ca119e069",
+    "status": "candidate",
+    "title_original": "All electric ADTs from SANY, XCMG and LiuGong enter market",
+    "source_name": "International Mining",
+    "source_url": "https://im-mining.com/2026/12/09/all-electric-adts-from-sany-xcmg-and-liugong-enter-market/",
+    "source_feed": "https://im-mining.com/feed/",
+    "published_at": "2026-12-09T09:33:14.000Z",
+    "discovered_at": "2026-12-09T18:36:04.773Z",
+    "sector": "madencilik",
+    "subsector": null,
+    "technologies": [
+      "elektrifikasyon"
+    ],
+    "relevance_score": 158,
+    "editorial_fit_score": 77,
+    "summary_source": "Volvo has already rolled out its battery electric ADTs on the market – the A30 Electric and A40 Electric models entered serial production in April 2026. With a payload of 29 t and 39 t respectively, these mighty machines are now among the largest in Volvo CE’s electric portfolio and have already seen deliveries in The post All electric ADTs from SANY, XCMG and LiuGong enter market appeared first on International Mining.",
+    "editorial": {
+      "title_tr": "",
+      "dek_tr": "",
+      "summary_tr": "",
+      "why_it_matters_tr": "",
+      "seo_title": "",
+      "meta_description": "",
+      "hero_image": "",
+      "reviewed": false
+    }
+  },
+  {
     "id": "ef309703edc7792c",
     "status": "drafted",
     "title_original": "Chinese AHS newcomer RoboNets aims to accelerate growth",
@@ -2839,6 +2895,34 @@
     }
   },
   {
+    "id": "ba19cfbe75475a89",
+    "status": "candidate",
+    "title_original": "Kioti Unveils New Flex-Wing Cutter, Hydraulic Dump Trailer for Tractors",
+    "source_name": "Equipment World",
+    "source_url": "https://www.equipmentworld.com/ag-equipment/implements-attachments/article/16580732/kioti-to-enter-flexwing-cutter-dump-trailer-markets",
+    "source_feed": "https://www.equipmentworld.com/feed/",
+    "published_at": "2026-12-09T16:55:00.000Z",
+    "discovered_at": "2026-12-09T18:36:04.018Z",
+    "sector": "is-makinalari",
+    "subsector": null,
+    "technologies": [
+      "hidrolik"
+    ],
+    "relevance_score": 153,
+    "editorial_fit_score": 77,
+    "summary_source": "The cutters will come as 10 or 12 foot wide with 2-inch-diameter cutting capacity. The dump trailer gets a 1.5-ton capacity.",
+    "editorial": {
+      "title_tr": "",
+      "dek_tr": "",
+      "summary_tr": "",
+      "why_it_matters_tr": "",
+      "seo_title": "",
+      "meta_description": "",
+      "hero_image": "",
+      "reviewed": false
+    }
+  },
+  {
     "id": "e6eac96346115b87",
     "status": "drafted",
     "title_original": "HCSS, Verizon Connect Team Up on Telematics for Mixed-Fleet Management",
@@ -3052,6 +3136,32 @@
       ],
       "generated_at": "2026-11-09T13:30:43.026Z",
       "generated_by": "github-models"
+    }
+  },
+  {
+    "id": "34dfbc46e12952f7",
+    "status": "candidate",
+    "title_original": "Indonesian contractor Madhani orders two more Liebherr R 9100 G8 excavators",
+    "source_name": "International Mining",
+    "source_url": "https://im-mining.com/2026/12/09/indonesian-contractor-madhani-orders-two-more-liebherr-r-9100-g8-excavators/",
+    "source_feed": "https://im-mining.com/feed/",
+    "published_at": "2026-12-09T10:12:00.000Z",
+    "discovered_at": "2026-12-09T18:36:04.771Z",
+    "sector": "madencilik",
+    "subsector": null,
+    "technologies": [],
+    "relevance_score": 150,
+    "editorial_fit_score": 55,
+    "summary_source": "In September, contractor Madhani added two new Liebherr R 9100 G8 excavators to its fleets at Berau Coal Energy’s Sambarata and Lati coal mines in Indonesia’s East Kalimantan region. This delivery follows successful pre-series validation of the 100 t excavator within Madhani’s fleet at Tanjung Enim mine, where the machine’s performance exceeded the company’s expectations. The post Indonesian contractor Madhani orders two more Liebherr R 9100 G8 excavators appeared first on International Mining.",
+    "editorial": {
+      "title_tr": "",
+      "dek_tr": "",
+      "summary_tr": "",
+      "why_it_matters_tr": "",
+      "seo_title": "",
+      "meta_description": "",
+      "hero_image": "",
+      "reviewed": false
     }
   },
   {
@@ -5919,6 +6029,34 @@
     }
   },
   {
+    "id": "cd1dd8ad6dd19f2b",
+    "status": "candidate",
+    "title_original": "Flikweert targets smaller farms with affordable optical potato grader",
+    "source_name": "Future Farming",
+    "source_url": "https://www.futurefarming.com/smart-farming/flikweert-targets-smaller-farms-with-affordable-optical-potato-grader/",
+    "source_feed": "https://www.futurefarming.com/feed/",
+    "published_at": "2026-12-09T11:00:00.000Z",
+    "discovered_at": "2026-12-09T18:36:05.785Z",
+    "sector": "is-makinalari",
+    "subsector": null,
+    "technologies": [
+      "otonomi-ai"
+    ],
+    "relevance_score": 143,
+    "editorial_fit_score": 67,
+    "summary_source": "Flikweert Vision has launched the Quality Grader Select, a compact and cheaper version of its AI-driven optical potato grader, aimed at arable farmers with smaller volumes.",
+    "editorial": {
+      "title_tr": "",
+      "dek_tr": "",
+      "summary_tr": "",
+      "why_it_matters_tr": "",
+      "seo_title": "",
+      "meta_description": "",
+      "hero_image": "",
+      "reviewed": false
+    }
+  },
+  {
     "id": "fb97f97c624c1743",
     "status": "drafted",
     "title_original": "FPT @ the International Workboat Show 2026",
@@ -7491,6 +7629,32 @@
     }
   },
   {
+    "id": "76f8d3cb2a846329",
+    "status": "candidate",
+    "title_original": "The “Just Right” Machine? — Compact Wheel Loader Buyer's Guide 2026-27",
+    "source_name": "Equipment World",
+    "source_url": "https://www.equipmentworld.com/construction-equipment/compact-equipment/compact-wheel-loaders/article/16580742/compact-wheel-loader-buyers-guide-20262027",
+    "source_feed": "https://www.equipmentworld.com/feed/",
+    "published_at": "2026-12-09T17:00:00.000Z",
+    "discovered_at": "2026-12-09T18:36:04.016Z",
+    "sector": "is-makinalari",
+    "subsector": null,
+    "technologies": [],
+    "relevance_score": 135,
+    "editorial_fit_score": 55,
+    "summary_source": "CWLs deliver more power, speed and flexibility than a skid steer and more maneuverability than a standard wheel loader.",
+    "editorial": {
+      "title_tr": "",
+      "dek_tr": "",
+      "summary_tr": "",
+      "why_it_matters_tr": "",
+      "seo_title": "",
+      "meta_description": "",
+      "hero_image": "",
+      "reviewed": false
+    }
+  },
+  {
     "id": "f31031761e85c13c",
     "status": "drafted",
     "title_original": "Rare, Original 150-Ton GM Terex 33-15 Dump Truck Saved From the Scrapyard",
@@ -8713,6 +8877,32 @@
     }
   },
   {
+    "id": "03c71c0c5e0b4d19",
+    "status": "candidate",
+    "title_original": "Hyundai Rounds Our CTL Lineup With HT26",
+    "source_name": "Construction Equipment Guide",
+    "source_url": "https://www.constructionequipmentguide.com/hyundai-rounds-our-ctl-lineup-with-ht26/72955",
+    "source_feed": "https://feeds.feedburner.com/ceg",
+    "published_at": "2026-12-08T05:00:00.000Z",
+    "discovered_at": "2026-12-09T18:36:03.518Z",
+    "sector": "is-makinalari",
+    "subsector": null,
+    "technologies": [],
+    "relevance_score": 130,
+    "editorial_fit_score": 55,
+    "summary_source": "HD Construction Equipment Hyundai North America introduces its new 72 hp (53.5 kW) HT26 compact track loader....",
+    "editorial": {
+      "title_tr": "",
+      "dek_tr": "",
+      "summary_tr": "",
+      "why_it_matters_tr": "",
+      "seo_title": "",
+      "meta_description": "",
+      "hero_image": "",
+      "reviewed": false
+    }
+  },
+  {
     "id": "449177a6836dc24a",
     "status": "drafted",
     "title_original": "Trimble Announces Earthworks Autos Integration",
@@ -9587,6 +9777,32 @@
       ],
       "generated_at": "2026-10-29T11:13:09.656Z",
       "generated_by": "github-models"
+    }
+  },
+  {
+    "id": "db01f4e9eb4d232f",
+    "status": "candidate",
+    "title_original": "Metrolinx announces arrival of second TBM for Yonge North Subway Extension in Markham, Ontario",
+    "source_name": "Tunnels & Tunnelling",
+    "source_url": "https://www.tunnelsandtunnelling.com/news/metrolinx-second-tbm/",
+    "source_feed": "https://www.tunnelsandtunnelling.com/feed/",
+    "published_at": "2026-12-09T11:48:36.000Z",
+    "discovered_at": "2026-12-09T18:36:03.534Z",
+    "sector": "is-makinalari",
+    "subsector": null,
+    "technologies": [],
+    "relevance_score": 126,
+    "editorial_fit_score": 55,
+    "summary_source": "Metrolinx has announced the arrival of the final TBM for the Yonge North Subway Extension at a launch shaft in Markham, Ontario, Canada. The post Metrolinx announces arrival of second TBM for Yonge North Subway Extension in Markham, Ontario appeared first on Tunnels and Tunnelling.",
+    "editorial": {
+      "title_tr": "",
+      "dek_tr": "",
+      "summary_tr": "",
+      "why_it_matters_tr": "",
+      "seo_title": "",
+      "meta_description": "",
+      "hero_image": "",
+      "reviewed": false
     }
   },
   {
@@ -10928,6 +11144,34 @@
     }
   },
   {
+    "id": "31e71740c42b4d67",
+    "status": "candidate",
+    "title_original": "Bauma China 2026, yeni nesil platform ve ekipmanları buluşturdu",
+    "source_name": "LHT",
+    "source_url": "https://www.lht.com.tr/bauma-china-2026-yeni-nesil-platform-ve-ekipmanlari-bulusturdu/",
+    "source_feed": "https://www.lht.com.tr/feed/",
+    "published_at": "2026-12-09T07:57:05.000Z",
+    "discovered_at": "2026-12-09T18:36:06.066Z",
+    "sector": "arac-ustu-ekipman",
+    "subsector": null,
+    "technologies": [
+      "elektrifikasyon"
+    ],
+    "relevance_score": 123,
+    "editorial_fit_score": 77,
+    "summary_source": "Şanghay’da düzenlenen Bauma China 2026, personel yükseltici platform ve kiralama ekipmanlarındaki yeni teknolojilere ev sahipliği yaptı. Elektrikli ve hibrit makineler, yüksek erişimli platformlar ve özel çalışma alanlarına yönelik robotik çözümler, fuarın öne çıkan yenilikleri arasında yer aldı. Dünyanın önemli iş ve inşaat makineleri fuarlarından Bauma China 2026, 23-27 Kasım tarihleri arasında Çin’in Şanghay kentinde gerçekleştirildi. […]",
+    "editorial": {
+      "title_tr": "",
+      "dek_tr": "",
+      "summary_tr": "",
+      "why_it_matters_tr": "",
+      "seo_title": "",
+      "meta_description": "",
+      "hero_image": "",
+      "reviewed": false
+    }
+  },
+  {
     "id": "0abff1b31bd2cbae",
     "status": "drafted",
     "title_original": "Sinoboom, yeni platform ve teleskopik yükleyici modellerini tanıttı",
@@ -11889,6 +12133,32 @@
     }
   },
   {
+    "id": "cb3432c993e7182b",
+    "status": "candidate",
+    "title_original": "Deutz-Fahr franchise for J Low Agri Services",
+    "source_name": "profi",
+    "source_url": "https://www.profi.co.uk/news/deutz-fahr-franchise-for-j-low-agri-services/",
+    "source_feed": "https://www.profi.co.uk/feed/",
+    "published_at": "2026-12-09T09:00:00.000Z",
+    "discovered_at": "2026-12-09T18:36:05.224Z",
+    "sector": "tarim",
+    "subsector": null,
+    "technologies": [],
+    "relevance_score": 115,
+    "editorial_fit_score": 55,
+    "summary_source": "Kelty-based J Low Agri Services has been appointed as a Deutz-Fahr tractor dealer for a large part of the Fife area. The post Deutz-Fahr franchise for J Low Agri Services appeared first on Profi.",
+    "editorial": {
+      "title_tr": "",
+      "dek_tr": "",
+      "summary_tr": "",
+      "why_it_matters_tr": "",
+      "seo_title": "",
+      "meta_description": "",
+      "hero_image": "",
+      "reviewed": false
+    }
+  },
+  {
     "id": "1a3feab7f5a1c848",
     "status": "candidate",
     "title_original": "Personel yükseltici platform üreticileri zorlu pazarda gelir kaybı yaşadı",
@@ -12665,84 +12935,6 @@
       ],
       "generated_at": "2026-10-25T09:31:26.861Z",
       "generated_by": "github-models"
-    }
-  },
-  {
-    "id": "4c1d02cfe71f89d0",
-    "status": "candidate",
-    "title_original": "İş makinesi devleri arasında liderlik mücadelesi sürüyor",
-    "source_name": "Makina Market",
-    "source_url": "https://makina-market.com.tr/is-makinesi-devleri-arasinda-liderlik-mucadelesi-suruyor/",
-    "source_feed": "https://makina-market.com.tr/feed/",
-    "published_at": "2026-12-08T12:14:40.000Z",
-    "discovered_at": "2026-12-08T16:06:10.135Z",
-    "sector": "is-makinalari",
-    "subsector": null,
-    "technologies": [],
-    "relevance_score": 106,
-    "editorial_fit_score": 55,
-    "summary_source": "International Construction tarafından hazırlanan Yellow Table 2026 araştırmasına göre, dünyanın en büyük 50 iş makinesi üreticisinin 2025 yılında… The post İş makinesi devleri arasında liderlik mücadelesi sürüyor first appeared on Makina Market.",
-    "editorial": {
-      "title_tr": "",
-      "dek_tr": "",
-      "summary_tr": "",
-      "why_it_matters_tr": "",
-      "seo_title": "",
-      "meta_description": "",
-      "hero_image": "",
-      "reviewed": false
-    }
-  },
-  {
-    "id": "5236fb199578ba2b",
-    "status": "candidate",
-    "title_original": "Bir iş makinesi ihalenin sonucunu değiştirebilir mi?",
-    "source_name": "Makina Market",
-    "source_url": "https://makina-market.com.tr/bir-is-makinesi-ihalenin-sonucunu-degistirebilir-mi/",
-    "source_feed": "https://makina-market.com.tr/feed/",
-    "published_at": "2026-12-08T08:41:31.000Z",
-    "discovered_at": "2026-12-08T16:06:10.138Z",
-    "sector": "is-makinalari",
-    "subsector": null,
-    "technologies": [],
-    "relevance_score": 106,
-    "editorial_fit_score": 55,
-    "summary_source": "WRI Türkiye Ulaşım & Yol Güvenliği Kıdemli Yöneticisi Celal Tolga İmamoğlu, “Bir iş makinesi ihalenin sonucunu değiştirebilir mi?”… The post Bir iş makinesi ihalenin sonucunu değiştirebilir mi? first appeared on Makina Market.",
-    "editorial": {
-      "title_tr": "",
-      "dek_tr": "",
-      "summary_tr": "",
-      "why_it_matters_tr": "",
-      "seo_title": "",
-      "meta_description": "",
-      "hero_image": "",
-      "reviewed": false
-    }
-  },
-  {
-    "id": "1b8af85e31301b88",
-    "status": "candidate",
-    "title_original": "ZOOMLION Türkiye: “Doğru vinç seçimi yalnızca tonajla değil, projenin ihtiyaçlarıyla belirlenmeli”",
-    "source_name": "Makina Market",
-    "source_url": "https://makina-market.com.tr/zoomlion-turkiye-dogru-vinc-secimi-yalnizca-tonajla-degil-projenin-ihtiyaclariyla-belirlenmeli/",
-    "source_feed": "https://makina-market.com.tr/feed/",
-    "published_at": "2026-12-07T06:28:45.000Z",
-    "discovered_at": "2026-12-07T16:32:00.331Z",
-    "sector": "liman",
-    "subsector": null,
-    "technologies": [],
-    "relevance_score": 106,
-    "editorial_fit_score": 55,
-    "summary_source": "İş ve inşaat makineleri sektörünün küresel üreticilerinden biri olan ZOOMLION, Türkiye’deki altyapı, enerji, endüstri ve inşaat projelerinde doğru… The post ZOOMLION Türkiye: “Doğru vinç seçimi yalnızca tonajla değil, projenin ihtiyaçlarıyla belirlenmeli” first appeared on Makina Market.",
-    "editorial": {
-      "title_tr": "",
-      "dek_tr": "",
-      "summary_tr": "",
-      "why_it_matters_tr": "",
-      "seo_title": "",
-      "meta_description": "",
-      "hero_image": "",
-      "reviewed": false
     }
   },
   {
