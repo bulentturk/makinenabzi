@@ -5919,6 +5919,34 @@
     }
   },
   {
+    "id": "fb97f97c624c1743",
+    "status": "candidate",
+    "title_original": "FPT @ the International Workboat Show 2026",
+    "source_name": "Powertrain International Marine",
+    "source_url": "https://www.powertraininternationalweb.com/events/fpt-international-workboiat-show-2026/",
+    "source_feed": "https://www.powertraininternationalweb.com/category/marine/feed/",
+    "published_at": "2026-12-08T17:13:11.000Z",
+    "discovered_at": "2026-12-09T01:14:47.357Z",
+    "sector": "marine-yatcilik",
+    "subsector": null,
+    "technologies": [
+      "yuruyus-guc-aktarma"
+    ],
+    "relevance_score": 143,
+    "editorial_fit_score": 67,
+    "summary_source": "FPT showcased at the International WorkBoat Show 2026, held December 2-4, 2026, in New Orleans, Louisiana The post FPT @ the International Workboat Show 2026 appeared first on Powertrain International.",
+    "editorial": {
+      "title_tr": "",
+      "dek_tr": "",
+      "summary_tr": "",
+      "why_it_matters_tr": "",
+      "seo_title": "",
+      "meta_description": "",
+      "hero_image": "",
+      "reviewed": false
+    }
+  },
+  {
     "id": "ede5725d4178c386",
     "status": "drafted",
     "title_original": "Tadano Revives Its 120-Ton Mobile All-Terrain Crane: the AC 4.100L-1",
@@ -8600,6 +8628,32 @@
     }
   },
   {
+    "id": "384e92856045860c",
+    "status": "candidate",
+    "title_original": "Takeuchi Introduces Two New Excavators",
+    "source_name": "Construction Equipment Guide",
+    "source_url": "https://www.constructionequipmentguide.com/takeuchi-introduces-two-new-excavators/72953",
+    "source_feed": "https://feeds.feedburner.com/ceg",
+    "published_at": "2026-12-08T05:00:00.000Z",
+    "discovered_at": "2026-12-09T01:14:46.149Z",
+    "sector": "is-makinalari",
+    "subsector": null,
+    "technologies": [],
+    "relevance_score": 130,
+    "editorial_fit_score": 65,
+    "summary_source": "Takeuchi is updating its excavator lineup with the addition of the TB3150 and TB3150R, two new 15-ton class models....",
+    "editorial": {
+      "title_tr": "",
+      "dek_tr": "",
+      "summary_tr": "",
+      "why_it_matters_tr": "",
+      "seo_title": "",
+      "meta_description": "",
+      "hero_image": "",
+      "reviewed": false
+    }
+  },
+  {
     "id": "449177a6836dc24a",
     "status": "drafted",
     "title_original": "Trimble Announces Earthworks Autos Integration",
@@ -10873,6 +10927,32 @@
       ],
       "generated_at": "2026-11-23T15:34:30.184Z",
       "generated_by": "github-models"
+    }
+  },
+  {
+    "id": "515f832c2a02f676",
+    "status": "candidate",
+    "title_original": "How Expertise, Support Build Lasting Customer Trust",
+    "source_name": "Construction Equipment Guide",
+    "source_url": "https://www.constructionequipmentguide.com/how-expertise-support-build-lasting-customer-trust/72951",
+    "source_feed": "https://feeds.feedburner.com/ceg",
+    "published_at": "2026-12-08T05:00:00.000Z",
+    "discovered_at": "2026-12-09T01:14:46.151Z",
+    "sector": "is-makinalari",
+    "subsector": null,
+    "technologies": [],
+    "relevance_score": 120,
+    "editorial_fit_score": 55,
+    "summary_source": "Crane repair operator and expert, Victor Gracia Ortiz shares his insights....",
+    "editorial": {
+      "title_tr": "",
+      "dek_tr": "",
+      "summary_tr": "",
+      "why_it_matters_tr": "",
+      "seo_title": "",
+      "meta_description": "",
+      "hero_image": "",
+      "reviewed": false
     }
   },
   {
