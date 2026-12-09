@@ -1,5 +1,35 @@
 [
   {
+    "id": "ef309703edc7792c",
+    "slug": "robonets-cin-de-otonom-maden-tasimaciligi-pazarina-giriyor",
+    "title": "RoboNets, Çin’de otonom maden taşımacılığı pazarına giriyor",
+    "dek": "Hangzhou merkezli Luobo Wanglian, RoboNets markasıyla otonom taşıma sistemleri alanında büyümeyi hedefliyor. Mevcut kaynak, şirketin teknik farklılıklarına ilişkin ayrıntı sunmuyor.",
+    "summary": "International Mining’in haber özetine göre Hangzhou merkezli Luobo Wanglian, RoboNets markasıyla Çin’de otonom taşıma sistemleri pazarında yeni bir oyuncu olarak konumlanıyor. Şirketin EACON, CiDi, TAGE Idriver ve Boonray gibi yerleşik isimlerle aynı pazarda büyümeyi hedeflediği aktarılıyor.\n\nYayın editörünün şirketle bauma CHINA 2026 kapsamında görüştüğü belirtilse de, sağlanan içerikte sistem mimarisi, kullanılan araçlar, saha uygulamaları veya performans verileri yer almıyor. Bu nedenle RoboNets’in teknik farklarına ilişkin değerlendirme yapmak için kaynak yeterli değil.",
+    "why_it_matters": "Otonom maden taşımacılığı, özellikle büyük ölçekli saha operasyonlarında araç yönetimi ve iş akışları açısından önemli bir teknoloji alanı. Ancak bu adayın mevcut içeriği, RoboNets’in sahadaki uygulamasını veya teknik katkısını ortaya koymuyor.",
+    "key_facts": [
+      "Luobo Wanglian, RoboNets markasını kullanıyor.",
+      "Şirket Hangzhou merkezli olarak tanımlanıyor.",
+      "International Mining, şirketle bauma CHINA 2026 kapsamında görüşüldüğünü belirtiyor."
+    ],
+    "format": "haber",
+    "sector": "madencilik",
+    "subsector": null,
+    "technologies": [
+      "otonomi-ai"
+    ],
+    "tags": [
+      "RoboNets",
+      "otonom taşıma",
+      "madencilik"
+    ],
+    "source_name": "International Mining",
+    "source_url": "https://im-mining.com/2026/12/06/chinese-ahs-newcomer-robonets-aims-to-accelerate-growth/",
+    "source_published_at": "2026-12-06T20:14:55.000Z",
+    "site_published_at": "2026-12-09T20:48:40.718Z",
+    "hero_image": "",
+    "publish_mode": "automatic"
+  },
+  {
     "id": "2b26eba5bcda1f70",
     "slug": "fairhaven-da-bataryali-tekne-patladi",
     "title": "Fairhaven'da Bataryalı Tekne Patladı",

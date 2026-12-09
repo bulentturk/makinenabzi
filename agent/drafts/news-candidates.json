@@ -868,7 +868,7 @@
   },
   {
     "id": "ef309703edc7792c",
-    "status": "drafted",
+    "status": "published",
     "title_original": "Chinese AHS newcomer RoboNets aims to accelerate growth",
     "source_name": "International Mining",
     "source_url": "https://im-mining.com/2026/12/06/chinese-ahs-newcomer-robonets-aims-to-accelerate-growth/",
@@ -916,7 +916,9 @@
         "RoboNets’in teknik farklılıkları, ürünleri, saha uygulamaları ve performansı hakkında birincil kaynak doğrulaması gerekli."
       ],
       "generated_at": "2026-12-06T22:20:02.258Z",
-      "generated_by": "github-models"
+      "generated_by": "github-models",
+      "review_result": "auto_published",
+      "reviewed_at": "2026-12-09T20:48:40.718Z"
     }
   },
   {
