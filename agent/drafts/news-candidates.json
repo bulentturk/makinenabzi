@@ -756,7 +756,7 @@
   },
   {
     "id": "5bd69e774066fea7",
-    "status": "candidate",
+    "status": "drafted",
     "title_original": "YIMU INTELLIGENCE’s vision for the future of mining transportation",
     "source_name": "International Mining",
     "source_url": "https://im-mining.com/2026/12/09/yimu-intelligences-vision-for-the-future-of-mining-transportation/",
@@ -772,14 +772,45 @@
     "editorial_fit_score": 67,
     "summary_source": "During bauma CHINA 2026, IM Editorial Director Paul Moore sat down with Zhang Huakun, Founder & CEO of YIMU INTELLIGENCE. Based in Xiamen, Fujian Province, with a factory in Wuhai and R&D centre in Beijing, YIMU INTELLIGENCE is a fast growing OEM of new energy intelligent mining dump trucks equipped with an innovative multi-axle steering The post YIMU INTELLIGENCE’s vision for the future of mining transportation appeared first on International Mining.",
     "editorial": {
-      "title_tr": "",
-      "dek_tr": "",
-      "summary_tr": "",
-      "why_it_matters_tr": "",
-      "seo_title": "",
-      "meta_description": "",
+      "title_tr": "YIMU INTELLIGENCE, maden taşımacılığı vizyonunu anlattı",
+      "dek_tr": "International Mining, Bauma China 2026’da YIMU INTELLIGENCE CEO’su Zhang Huakun ile yapılan söyleşiyi duyurdu. Erişilebilen kaynak metni, şirketin çok akslı yönlendirmeli yeni enerji maden kamyonlarından söz ediyor; teknik ayrıntı sunmuyor.",
+      "summary_tr": "International Mining’in başlık ve kısa açıklamasına göre yayın, Bauma China 2026 sırasında YIMU INTELLIGENCE Kurucusu ve CEO’su Zhang Huakun ile maden taşımacılığının geleceği üzerine bir söyleşi yaptı.\n\nAçıklama, şirketi yeni enerji kullanan akıllı maden damperli kamyonlar üreten bir OEM olarak tanımlıyor ve çok akslı yönlendirme sistemini yenilikçi olarak nitelendiriyor. Şirketin Xiamen’de bulunduğu, Wuhai’de fabrikası ve Pekin’de Ar-Ge merkezi olduğu belirtiliyor.\n\nKaynak sayfasının içeriğine erişilemediğinden söyleşideki görüşlerin kapsamı ve araçların teknik özellikleri bu taslakta doğrulanamıyor.",
+      "why_it_matters_tr": "Maden kamyonlarında çok akslı yönlendirme, araç manevra kabiliyeti ve çalışma sahasına uyum açısından araştırılmaya değer bir konu olabilir. Ancak bu kaynak, sistemin çalışma biçimini veya belirli bir maden sahasındaki faydasını açıklamadığı için teknik değerlendirme sınırlı tutulmalı.",
+      "seo_title": "YIMU INTELLIGENCE’ın maden taşımacılığı yaklaşımı",
+      "meta_description": "International Mining’in YIMU INTELLIGENCE CEO’suyla söyleşisinin erişilebilen özeti, yeni enerji maden kamyonları ve çok akslı yönlendirmeye değiniyor.",
       "hero_image": "",
-      "reviewed": false
+      "reviewed": false,
+      "key_facts": [
+        "International Mining, Bauma China 2026’da YIMU INTELLIGENCE CEO’su Zhang Huakun ile söyleşi yaptığını bildiriyor.",
+        "Yayın, şirketi yeni enerji akıllı maden damperli kamyonları üreten bir OEM olarak tanımlıyor.",
+        "Kısa açıklamada çok akslı yönlendirme, şirketin kamyonlarıyla ilişkilendiriliyor.",
+        "Kaynak, şirketin Xiamen’de bulunduğunu; Wuhai’de fabrikası ve Pekin’de Ar-Ge merkezi olduğunu belirtiyor."
+      ],
+      "suggested_tags": [
+        "YIMU INTELLIGENCE",
+        "maden kamyonu",
+        "maden taşımacılığı",
+        "çok akslı yönlendirme",
+        "Bauma China 2026"
+      ],
+      "suggested_sector": "madencilik",
+      "editorial_format": "gorus-analiz",
+      "suggested_technologies": [
+        "yuruyus-guc-aktarma",
+        "elektrifikasyon"
+      ],
+      "source_facts_used": [
+        "International Mining’in başlık ve kısa açıklamasında söyleşinin Bauma China 2026’da yapıldığı ve konuşmacının Zhang Huakun olduğu belirtiliyor.",
+        "Kısa açıklama YIMU INTELLIGENCE’ı yeni enerji akıllı maden damperli kamyonları üreticisi olarak tanımlıyor.",
+        "Şirket konumu, fabrika ve Ar-Ge merkezi bilgileri kaynak açıklamasında yer alıyor."
+      ],
+      "uncertainty_notes": [
+        "Kaynak sayfası HTTP 403 nedeniyle alınamadı; yalnızca başlık ve kısa açıklama kullanılabildi.",
+        "Çok akslı yönlendirme sisteminin teknik yapısı, makine modelleri, güç sistemi ve maden sahası uygulamaları doğrulanamıyor; birincil üretici kaynağı ve söyleşinin tam metni incelenmeli.",
+        "Yayın açıklamasındaki 'yenilikçi' nitelemesi editoryal değerlendirme veya bağımsız doğrulama olarak sunulmamalıdır."
+      ],
+      "generated_at": "2026-12-10T05:37:19.750Z",
+      "generated_by": "github-models"
     }
   },
   {
@@ -6145,7 +6176,7 @@
   },
   {
     "id": "cd1dd8ad6dd19f2b",
-    "status": "candidate",
+    "status": "drafted",
     "title_original": "Flikweert targets smaller farms with affordable optical potato grader",
     "source_name": "Future Farming",
     "source_url": "https://www.futurefarming.com/smart-farming/flikweert-targets-smaller-farms-with-affordable-optical-potato-grader/",
@@ -6161,14 +6192,43 @@
     "editorial_fit_score": 67,
     "summary_source": "Flikweert Vision has launched the Quality Grader Select, a compact and cheaper version of its AI-driven optical potato grader, aimed at arable farmers with smaller volumes.",
     "editorial": {
-      "title_tr": "",
-      "dek_tr": "",
-      "summary_tr": "",
-      "why_it_matters_tr": "",
-      "seo_title": "",
-      "meta_description": "",
+      "title_tr": "Flikweert Vision, küçük işletmeler için optik patates sınıflandırıcıyı tanıttı",
+      "dek_tr": "Quality Grader Select, şirketin yapay zekâ destekli optik patates sınıflandırıcısının daha kompakt ve daha düşük fiyatlı sürümü olarak duyuruldu. Ürün, daha düşük hacimlerde üretim yapan çiftlikleri hedefliyor.",
+      "summary_tr": "Future Farming’in kısa haberine göre Flikweert Vision, Quality Grader Select adlı optik patates sınıflandırıcısını piyasaya sundu. Ürün, şirketin yapay zekâ destekli optik sınıflandırıcısının daha kompakt ve daha düşük fiyatlı bir sürümü olarak tanımlanıyor.\n\nHaberde hedef kullanıcı grubu, daha küçük hacimlerde üretim yapan tarım işletmeleri olarak belirtiliyor. Kaynakta makinenin kapasitesi, algılama yönteminin teknik ayrıntıları veya fiyat bilgisi verilmediğinden bu özelliklere ilişkin karşılaştırma yapılamıyor.",
+      "why_it_matters_tr": "Optik sınıflandırmanın daha küçük hacimli işletmelere yönelik bir ekipman seçeneği olarak sunulması, tarımda otomatik kalite ayıklamanın ölçeklenebilirliği açısından ilgi çekici. Ancak yatırım uygunluğu ve sınıflandırma doğruluğu, kaynakta bulunmayan kapasite, maliyet ve performans verilerine bağlı.",
+      "seo_title": "Flikweert’ten küçük çiftliklere optik patates sınıflandırıcı",
+      "meta_description": "Flikweert Vision, daha düşük hacimli tarım işletmelerini hedefleyen kompakt optik patates sınıflandırıcısı Quality Grader Select’i duyurdu.",
       "hero_image": "",
-      "reviewed": false
+      "reviewed": false,
+      "key_facts": [
+        "Flikweert Vision, Quality Grader Select adlı optik patates sınıflandırıcısını tanıttı.",
+        "Ürün, şirketin yapay zekâ destekli optik sınıflandırıcısının kompakt sürümü olarak aktarılıyor.",
+        "Haberde ürünün daha düşük hacimli işletmeleri hedeflediği belirtiliyor.",
+        "Kaynak ürün kapasitesi, fiyatı veya sınıflandırma performansı hakkında sayısal bilgi vermiyor."
+      ],
+      "suggested_tags": [
+        "Flikweert Vision",
+        "Quality Grader Select",
+        "patates sınıflandırma",
+        "optik ayıklama",
+        "tarım teknolojileri"
+      ],
+      "suggested_sector": "tarim",
+      "editorial_format": "haber",
+      "suggested_technologies": [
+        "otonomi-ai"
+      ],
+      "source_facts_used": [
+        "Future Farming kısa açıklaması Quality Grader Select’in piyasaya sunulduğunu belirtiyor.",
+        "Ürün, Flikweert Vision’ın yapay zekâ destekli optik sınıflandırıcısının kompakt ve daha düşük fiyatlı sürümü olarak tanımlanıyor.",
+        "Hedef kitlenin daha düşük hacimli üretim yapan çiftlikler olduğu aktarılıyor."
+      ],
+      "uncertainty_notes": [
+        "Kaynak sayfasına HTTP 403 nedeniyle erişilemedi; taslak yalnızca başlık ve kısa açıklamaya dayanıyor.",
+        "Ürünün kapasitesi, optik algılama teknikleri, sınıflandırma doğruluğu ve fiyatı doğrulanamıyor; önemli ürün iddiaları için üretici kaynağı kontrol edilmeli."
+      ],
+      "generated_at": "2026-12-10T05:37:19.750Z",
+      "generated_by": "github-models"
     }
   },
   {
@@ -11312,7 +11372,7 @@
   },
   {
     "id": "31e71740c42b4d67",
-    "status": "candidate",
+    "status": "drafted",
     "title_original": "Bauma China 2026, yeni nesil platform ve ekipmanları buluşturdu",
     "source_name": "LHT",
     "source_url": "https://www.lht.com.tr/bauma-china-2026-yeni-nesil-platform-ve-ekipmanlari-bulusturdu/",
@@ -11328,14 +11388,47 @@
     "editorial_fit_score": 77,
     "summary_source": "Şanghay’da düzenlenen Bauma China 2026, personel yükseltici platform ve kiralama ekipmanlarındaki yeni teknolojilere ev sahipliği yaptı. Elektrikli ve hibrit makineler, yüksek erişimli platformlar ve özel çalışma alanlarına yönelik robotik çözümler, fuarın öne çıkan yenilikleri arasında yer aldı. Dünyanın önemli iş ve inşaat makineleri fuarlarından Bauma China 2026, 23-27 Kasım tarihleri arasında Çin’in Şanghay kentinde gerçekleştirildi. […]",
     "editorial": {
-      "title_tr": "",
-      "dek_tr": "",
-      "summary_tr": "",
-      "why_it_matters_tr": "",
-      "seo_title": "",
-      "meta_description": "",
+      "title_tr": "Bauma China 2026’da elektrikli platformlar ve robotik çözümler öne çıktı",
+      "dek_tr": "Şanghay’daki fuarda üreticiler yüksek erişimli elektrikli platformlardan tünel delme ve tersane robotlarına uzanan ürünler sergiledi. LHT’nin aktardığı teknik özellikler üretici beyanlarına dayanıyor.",
+      "summary_tr": "Bauma China 2026, 23-27 Kasım’da Şanghay’da düzenlendi. LHT’nin fuar haberine göre personel yükseltici platformlarda elektrikli ve hibrit tahrik, yüksek çalışma erişimi ve özel uygulamalara yönelik çözümler öne çıktı.\n\nDingli, 60 metre çalışma yüksekliğine sahip dizel BT60RT ve elektrikli BT60ERT teleskopik bomlu platform serisini tanıttı. Şirketin sergilediği DH1025RR-E robotu ise görsel takip ve lazer konumlandırmayla tünel delme işlemlerini otomatikleştirmek üzere tasarlandı; entegre toz toplama sistemi bulunuyor.\n\nSinoboom’un sergilediği çarpışma önleme sistemi LiDAR ve ultrasonik sensörlerle üst bölümdeki engelleri algılayıp platformun yukarı hareketini durduruyor. XCMG ise tersane kullanımı için elektrikli, C5 sınıfı korozyon korumalı ve değiştirilebilir bataryalı bir bomlu platform tanıttı.",
+      "why_it_matters_tr": "Elektrikli platformların yüksek erişim ve özel çalışma alanlarına taşınması, iç mekân, tersane ve tünel gibi farklı iş sahalarında ekipman seçimini etkileyebilir. Sensör tabanlı hareket sınırlama da operatör güvenliği açısından incelenmeye değer; ancak sahadaki etkinliği bu kaynakla doğrulanamıyor.",
+      "seo_title": "Bauma China 2026’da elektrikli platform ve robotlar",
+      "meta_description": "Bauma China 2026’da elektrikli yüksek erişimli platformlar, tünel delme robotu ve sensör tabanlı çarpışma önleme sistemleri sergilendi.",
       "hero_image": "",
-      "reviewed": false
+      "reviewed": false,
+      "key_facts": [
+        "Bauma China 2026, kaynakta 23-27 Kasım tarihlerinde Şanghay’da düzenlenen bir fuar olarak aktarılıyor.",
+        "Dingli, 60 metre çalışma yüksekliğine sahip BT60RT dizel ve BT60ERT elektrikli platform serisini tanıttı.",
+        "DH1025RR-E, görsel takip ve lazer konumlandırma kullanan bir tünel delme robotu olarak tanıtıldı.",
+        "Sinoboom’un çarpışma önleme sistemi LiDAR ve ultrasonik sensörlerle engel algılayıp yukarı yönlü hareketi durduruyor.",
+        "XCMG, tersane uygulamalarına yönelik C5 sınıfı korozyon korumalı elektrikli platform sergiledi."
+      ],
+      "suggested_tags": [
+        "Bauma China 2026",
+        "personel yükseltici platform",
+        "elektrikli platform",
+        "tünel robotu",
+        "iş güvenliği"
+      ],
+      "suggested_sector": "is-makinalari",
+      "editorial_format": "haber",
+      "suggested_technologies": [
+        "elektrifikasyon",
+        "otonomi-ai",
+        "fonksiyonel-guvenlik"
+      ],
+      "source_facts_used": [
+        "LHT haberinde fuarın tarihleri ve Şanghay’daki iki fuar merkezinde düzenlendiği belirtiliyor.",
+        "Haberde Dingli’nin 60 metre erişimli BT60RT ve BT60ERT serisi ile DH1025RR-E robotu aktarılıyor.",
+        "Sinoboom’un LiDAR ve ultrasonik sensörlü çarpışma önleme sistemi haberin ürün örnekleri arasında.",
+        "XCMG’nin tersane kullanımı için korozyon korumalı elektrikli platform tanıttığı aktarılıyor."
+      ],
+      "uncertainty_notes": [
+        "Kaynak sektör yayını LHT’dir; ürün özellikleri ve üretici beyanları birincil üretici açıklamalarıyla doğrulanmamıştır.",
+        "Sensör sisteminin güvenlik performansı veya robotların saha sonuçları hakkında bağımsız test bilgisi kaynakta yer almıyor."
+      ],
+      "generated_at": "2026-12-10T05:37:19.750Z",
+      "generated_by": "github-models"
     }
   },
   {
