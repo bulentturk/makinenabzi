@@ -755,6 +755,34 @@
     }
   },
   {
+    "id": "5bd69e774066fea7",
+    "status": "candidate",
+    "title_original": "YIMU INTELLIGENCE’s vision for the future of mining transportation",
+    "source_name": "International Mining",
+    "source_url": "https://im-mining.com/2026/12/09/yimu-intelligences-vision-for-the-future-of-mining-transportation/",
+    "source_feed": "https://im-mining.com/feed/",
+    "published_at": "2026-12-09T20:26:28.000Z",
+    "discovered_at": "2026-12-10T05:36:18.369Z",
+    "sector": "madencilik",
+    "subsector": null,
+    "technologies": [
+      "yuruyus-guc-aktarma"
+    ],
+    "relevance_score": 158,
+    "editorial_fit_score": 67,
+    "summary_source": "During bauma CHINA 2026, IM Editorial Director Paul Moore sat down with Zhang Huakun, Founder & CEO of YIMU INTELLIGENCE. Based in Xiamen, Fujian Province, with a factory in Wuhai and R&D centre in Beijing, YIMU INTELLIGENCE is a fast growing OEM of new energy intelligent mining dump trucks equipped with an innovative multi-axle steering The post YIMU INTELLIGENCE’s vision for the future of mining transportation appeared first on International Mining.",
+    "editorial": {
+      "title_tr": "",
+      "dek_tr": "",
+      "summary_tr": "",
+      "why_it_matters_tr": "",
+      "seo_title": "",
+      "meta_description": "",
+      "hero_image": "",
+      "reviewed": false
+    }
+  },
+  {
     "id": "ef6af492f4cb51ca",
     "status": "drafted",
     "title_original": "Volvo CE launches 155 t class cable electric excavator – the EC1500 Electric",
@@ -8964,6 +8992,32 @@
     }
   },
   {
+    "id": "c82f71245edfc55b",
+    "status": "candidate",
+    "title_original": "Hyundai Rounds CTL Lineup With HT26",
+    "source_name": "Construction Equipment Guide",
+    "source_url": "https://www.constructionequipmentguide.com/hyundai-rounds-ctl-lineup-with-ht26/72955",
+    "source_feed": "https://feeds.feedburner.com/ceg",
+    "published_at": "2026-12-08T05:00:00.000Z",
+    "discovered_at": "2026-12-10T05:36:18.099Z",
+    "sector": "is-makinalari",
+    "subsector": null,
+    "technologies": [],
+    "relevance_score": 130,
+    "editorial_fit_score": 55,
+    "summary_source": "HD Construction Equipment Hyundai North America introduces its new 72 hp (53.5 kW) HT26 compact track loader....",
+    "editorial": {
+      "title_tr": "",
+      "dek_tr": "",
+      "summary_tr": "",
+      "why_it_matters_tr": "",
+      "seo_title": "",
+      "meta_description": "",
+      "hero_image": "",
+      "reviewed": false
+    }
+  },
+  {
     "id": "03c71c0c5e0b4d19",
     "status": "candidate",
     "title_original": "Hyundai Rounds Our CTL Lineup With HT26",
@@ -10832,6 +10886,32 @@
     }
   },
   {
+    "id": "ab3de801000082bb",
+    "status": "candidate",
+    "title_original": "Coast Guard Warns Workboat Operators of Fatigue Risks From Reduced Manning",
+    "source_name": "The Maritime Executive",
+    "source_url": "https://maritime-executive.com/article/coast-guard-warns-workboat-operators-of-fatigue-risks-from-reduced-manning",
+    "source_feed": "https://maritime-executive.com/articles.rss",
+    "published_at": "2026-12-09T21:12:12.000Z",
+    "discovered_at": "2026-12-10T05:36:19.230Z",
+    "sector": "marine-yatcilik",
+    "subsector": null,
+    "technologies": [],
+    "relevance_score": 124,
+    "editorial_fit_score": 55,
+    "summary_source": "",
+    "editorial": {
+      "title_tr": "",
+      "dek_tr": "",
+      "summary_tr": "",
+      "why_it_matters_tr": "",
+      "seo_title": "",
+      "meta_description": "",
+      "hero_image": "",
+      "reviewed": false
+    }
+  },
+  {
     "id": "ae007ead141e7806",
     "status": "drafted",
     "title_original": "At WorkBoat 2026, Defense Contracts Fuel Shipbuilding Optimism",
@@ -11317,32 +11397,6 @@
       ],
       "generated_at": "2026-11-23T15:34:30.184Z",
       "generated_by": "github-models"
-    }
-  },
-  {
-    "id": "515f832c2a02f676",
-    "status": "candidate",
-    "title_original": "How Expertise, Support Build Lasting Customer Trust",
-    "source_name": "Construction Equipment Guide",
-    "source_url": "https://www.constructionequipmentguide.com/how-expertise-support-build-lasting-customer-trust/72951",
-    "source_feed": "https://feeds.feedburner.com/ceg",
-    "published_at": "2026-12-08T05:00:00.000Z",
-    "discovered_at": "2026-12-09T01:14:46.151Z",
-    "sector": "is-makinalari",
-    "subsector": null,
-    "technologies": [],
-    "relevance_score": 120,
-    "editorial_fit_score": 55,
-    "summary_source": "Crane repair operator and expert, Victor Gracia Ortiz shares his insights....",
-    "editorial": {
-      "title_tr": "",
-      "dek_tr": "",
-      "summary_tr": "",
-      "why_it_matters_tr": "",
-      "seo_title": "",
-      "meta_description": "",
-      "hero_image": "",
-      "reviewed": false
     }
   },
   {
@@ -12217,58 +12271,6 @@
       ],
       "generated_at": "2026-10-20T09:45:23.236Z",
       "generated_by": "github-models"
-    }
-  },
-  {
-    "id": "cb3432c993e7182b",
-    "status": "candidate",
-    "title_original": "Deutz-Fahr franchise for J Low Agri Services",
-    "source_name": "profi",
-    "source_url": "https://www.profi.co.uk/news/deutz-fahr-franchise-for-j-low-agri-services/",
-    "source_feed": "https://www.profi.co.uk/feed/",
-    "published_at": "2026-12-09T09:00:00.000Z",
-    "discovered_at": "2026-12-09T18:36:05.224Z",
-    "sector": "tarim",
-    "subsector": null,
-    "technologies": [],
-    "relevance_score": 115,
-    "editorial_fit_score": 55,
-    "summary_source": "Kelty-based J Low Agri Services has been appointed as a Deutz-Fahr tractor dealer for a large part of the Fife area. The post Deutz-Fahr franchise for J Low Agri Services appeared first on Profi.",
-    "editorial": {
-      "title_tr": "",
-      "dek_tr": "",
-      "summary_tr": "",
-      "why_it_matters_tr": "",
-      "seo_title": "",
-      "meta_description": "",
-      "hero_image": "",
-      "reviewed": false
-    }
-  },
-  {
-    "id": "1a3feab7f5a1c848",
-    "status": "candidate",
-    "title_original": "Personel yükseltici platform üreticileri zorlu pazarda gelir kaybı yaşadı",
-    "source_name": "LHT",
-    "source_url": "https://www.lht.com.tr/personel-yukseltici-platform-ureticileri-zorlu-pazarda-gelir-kaybi-yasadi/",
-    "source_feed": "https://www.lht.com.tr/feed/",
-    "published_at": "2026-12-08T13:33:38.000Z",
-    "discovered_at": "2026-12-08T16:06:09.989Z",
-    "sector": "arac-ustu-ekipman",
-    "subsector": null,
-    "technologies": [],
-    "relevance_score": 115,
-    "editorial_fit_score": 65,
-    "summary_source": "Dünyanın en büyük 20 personel yükseltici platform üreticisini kapsayan accessM20 listesi, 2025 yılında sektörün ekonomik ve jeopolitik baskılarla karşı karşıya kaldığını ortaya koydu. JLG ve Genie ilk iki sıradaki yerini korurken Dingli üçüncü sıraya yükseldi. Çinli üreticilerin ilk beş içerisindeki ağırlığı artarken, Avrupa pazarında 2025’in son çeyreğinden itibaren toparlanma işaretleri görüldü. Dünyanın önde gelen personel […]",
-    "editorial": {
-      "title_tr": "",
-      "dek_tr": "",
-      "summary_tr": "",
-      "why_it_matters_tr": "",
-      "seo_title": "",
-      "meta_description": "",
-      "hero_image": "",
-      "reviewed": false
     }
   },
   {
