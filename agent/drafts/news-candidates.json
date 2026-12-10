@@ -755,6 +755,34 @@
     }
   },
   {
+    "id": "3a214dbe87e1b802",
+    "status": "candidate",
+    "title_original": "VIDEO: Oxa’s NexSys terminal tractor is certified as autonomous mobile machinery",
+    "source_name": "iVT International",
+    "source_url": "https://www.ivtinternational.com/news/autonomous-vehicles/oxas-nexsys-terminal-tractor-is-certified-as-autonomous-mobile-machinery.html",
+    "source_feed": "https://www.ivtinternational.com/feed",
+    "published_at": "2026-12-10T13:40:59.000Z",
+    "discovered_at": "2026-12-10T20:27:00.302Z",
+    "sector": "liman",
+    "subsector": null,
+    "technologies": [
+      "otonomi-ai"
+    ],
+    "relevance_score": 158,
+    "editorial_fit_score": 67,
+    "summary_source": "Oxa has unveiled Oxa NexSys, a Physical AI platform for industrial mobile autonomy, and says the first NexSys terminal tractor model has been certified by TÜV SÜD as Autonomous Mobile [...] The post VIDEO: Oxa’s NexSys terminal tractor is certified as autonomous mobile machinery appeared first on Industrial Vehicle Technology International.",
+    "editorial": {
+      "title_tr": "",
+      "dek_tr": "",
+      "summary_tr": "",
+      "why_it_matters_tr": "",
+      "seo_title": "",
+      "meta_description": "",
+      "hero_image": "",
+      "reviewed": false
+    }
+  },
+  {
     "id": "5bd69e774066fea7",
     "status": "drafted",
     "title_original": "YIMU INTELLIGENCE’s vision for the future of mining transportation",
@@ -923,61 +951,6 @@
       ],
       "generated_at": "2026-12-09T18:37:03.118Z",
       "generated_by": "github-models"
-    }
-  },
-  {
-    "id": "ef309703edc7792c",
-    "status": "published",
-    "title_original": "Chinese AHS newcomer RoboNets aims to accelerate growth",
-    "source_name": "International Mining",
-    "source_url": "https://im-mining.com/2026/12/06/chinese-ahs-newcomer-robonets-aims-to-accelerate-growth/",
-    "source_feed": "https://im-mining.com/feed/",
-    "published_at": "2026-12-06T20:14:55.000Z",
-    "discovered_at": "2026-12-06T22:19:09.162Z",
-    "sector": "madencilik",
-    "subsector": null,
-    "technologies": [
-      "otonomi-ai"
-    ],
-    "relevance_score": 158,
-    "editorial_fit_score": 77,
-    "summary_source": "Hangzhou-based Luobo Wanglian, better known by its brand RoboNets – is an emerging autonomous haulage company in China, aiming to join the ranks of well known established players such as EACON, CiDi, TAGE Idriver and Boonray. IM Editorial Director Paul Moore met with the company during bauma CHINA 2026 to learn more about its differentiators. The post Chinese AHS newcomer RoboNets aims to accelerate growth appeared first on International Mining.",
-    "editorial": {
-      "title_tr": "RoboNets, Çin’de otonom maden taşımacılığı pazarına giriyor",
-      "dek_tr": "Hangzhou merkezli Luobo Wanglian, RoboNets markasıyla otonom taşıma sistemleri alanında büyümeyi hedefliyor. Mevcut kaynak, şirketin teknik farklılıklarına ilişkin ayrıntı sunmuyor.",
-      "summary_tr": "International Mining’in haber özetine göre Hangzhou merkezli Luobo Wanglian, RoboNets markasıyla Çin’de otonom taşıma sistemleri pazarında yeni bir oyuncu olarak konumlanıyor. Şirketin EACON, CiDi, TAGE Idriver ve Boonray gibi yerleşik isimlerle aynı pazarda büyümeyi hedeflediği aktarılıyor.\n\nYayın editörünün şirketle bauma CHINA 2026 kapsamında görüştüğü belirtilse de, sağlanan içerikte sistem mimarisi, kullanılan araçlar, saha uygulamaları veya performans verileri yer almıyor. Bu nedenle RoboNets’in teknik farklarına ilişkin değerlendirme yapmak için kaynak yeterli değil.",
-      "why_it_matters_tr": "Otonom maden taşımacılığı, özellikle büyük ölçekli saha operasyonlarında araç yönetimi ve iş akışları açısından önemli bir teknoloji alanı. Ancak bu adayın mevcut içeriği, RoboNets’in sahadaki uygulamasını veya teknik katkısını ortaya koymuyor.",
-      "seo_title": "RoboNets Çin’de otonom maden taşımacılığı pazarında",
-      "meta_description": "Hangzhou merkezli Luobo Wanglian, RoboNets markasıyla Çin’de otonom maden taşımacılığı pazarında büyümeyi hedefliyor; teknik ayrıntılar paylaşılmadı.",
-      "hero_image": "",
-      "reviewed": false,
-      "key_facts": [
-        "Luobo Wanglian, RoboNets markasını kullanıyor.",
-        "Şirket Hangzhou merkezli olarak tanımlanıyor.",
-        "International Mining, şirketle bauma CHINA 2026 kapsamında görüşüldüğünü belirtiyor."
-      ],
-      "suggested_tags": [
-        "RoboNets",
-        "otonom taşıma",
-        "madencilik"
-      ],
-      "suggested_sector": "madencilik",
-      "editorial_format": "haber",
-      "suggested_technologies": [
-        "otonomi-ai"
-      ],
-      "source_facts_used": [
-        "International Mining özetindeki şirket merkezi, marka adı ve otonom taşıma alanındaki konum bilgisi",
-        "Haberde bauma CHINA 2026 kapsamında görüşme yapıldığı bilgisi"
-      ],
-      "uncertainty_notes": [
-        "Kaynak sayfasına erişim uyarısı bulunuyor; içerik yalnızca haber özetiyle sınırlı.",
-        "RoboNets’in teknik farklılıkları, ürünleri, saha uygulamaları ve performansı hakkında birincil kaynak doğrulaması gerekli."
-      ],
-      "generated_at": "2026-12-06T22:20:02.258Z",
-      "generated_by": "github-models",
-      "review_result": "auto_published",
-      "reviewed_at": "2026-12-09T20:48:40.718Z"
     }
   },
   {
@@ -3285,6 +3258,58 @@
     }
   },
   {
+    "id": "b0723795c79cbffa",
+    "status": "candidate",
+    "title_original": "Chevron readies Delo® heavy-duty engine oil portfolio ahead of PC-12 transition",
+    "source_name": "International Mining",
+    "source_url": "https://im-mining.com/2026/12/10/chevron-readies-delo-heavy-duty-engine-oil-portfolio-ahead-of-pc-12-transition/",
+    "source_feed": "https://im-mining.com/feed/",
+    "published_at": "2026-12-10T18:27:51.000Z",
+    "discovered_at": "2026-12-10T20:27:00.544Z",
+    "sector": "madencilik",
+    "subsector": null,
+    "technologies": [],
+    "relevance_score": 150,
+    "editorial_fit_score": 55,
+    "summary_source": "Chevron has announced a refreshed Delo® heavy-duty engine oil lineup to coincide with the industry’s transition to the new API CL-4 and API FB-4 categories, known previously as PC-12. The refreshed lineup includes Delo 200, Delo 400, Delo 600 and Delo 800, with most products available beginning January 1, 2027. Chevron’s Delo heavy-duty diesel engine The post Chevron readies Delo® heavy-duty engine oil portfolio ahead of PC-12 transition appeared first on International Mining.",
+    "editorial": {
+      "title_tr": "",
+      "dek_tr": "",
+      "summary_tr": "",
+      "why_it_matters_tr": "",
+      "seo_title": "",
+      "meta_description": "",
+      "hero_image": "",
+      "reviewed": false
+    }
+  },
+  {
+    "id": "eeed70aed9b019d6",
+    "status": "candidate",
+    "title_original": "Manitowoc hosts US Congressman John Joyce at Pennsylvania crane plant",
+    "source_name": "iVT International",
+    "source_url": "https://www.ivtinternational.com/news/materials-handling/manitowoc-hosts-us-congressman-john-joyce-at-pennsylvania-crane-plant.html",
+    "source_feed": "https://www.ivtinternational.com/feed",
+    "published_at": "2026-12-10T10:47:24.000Z",
+    "discovered_at": "2026-12-10T20:27:00.304Z",
+    "sector": "is-makinalari",
+    "subsector": null,
+    "technologies": [],
+    "relevance_score": 150,
+    "editorial_fit_score": 55,
+    "summary_source": "Manitowoc has hosted Congressman John Joyce at its crane manufacturing facility in Shady Grove, Pennsylvania, where discussions covered workforce development, skilled trades and support for veterans and the local community. [...] The post Manitowoc hosts US Congressman John Joyce at Pennsylvania crane plant appeared first on Industrial Vehicle Technology International.",
+    "editorial": {
+      "title_tr": "",
+      "dek_tr": "",
+      "summary_tr": "",
+      "why_it_matters_tr": "",
+      "seo_title": "",
+      "meta_description": "",
+      "hero_image": "",
+      "reviewed": false
+    }
+  },
+  {
     "id": "34dfbc46e12952f7",
     "status": "candidate",
     "title_original": "Indonesian contractor Madhani orders two more Liebherr R 9100 G8 excavators",
@@ -5253,6 +5278,34 @@
     }
   },
   {
+    "id": "bd1d87345eb2b117",
+    "status": "candidate",
+    "title_original": "Finalists announced for 2026 Gussies electric boat awards",
+    "source_name": "Marine Industry News",
+    "source_url": "https://marineindustrynews.co.uk/2026-gussies-electric-boat-awards-finalists/",
+    "source_feed": "https://marineindustrynews.co.uk/feed/",
+    "published_at": "2026-12-10T10:00:25.000Z",
+    "discovered_at": "2026-12-10T20:27:00.074Z",
+    "sector": "marine-yatcilik",
+    "subsector": null,
+    "technologies": [
+      "elektrifikasyon"
+    ],
+    "relevance_score": 146,
+    "editorial_fit_score": 79,
+    "summary_source": "The finalists for the 2026 Gustave Trouvé Awards for Excellence in Electric Boats and Boating, known as The Gussies, have been announced, with 63 boats selected across 10 categories. Public voting is now open until 10 January 2027. “What The Gussies vividly demonstrate is that ‘an electric boat’ is now any kind of boat. It […] The post Finalists announced for 2026 Gussies electric boat awards appeared first on Marine Industry News.",
+    "editorial": {
+      "title_tr": "",
+      "dek_tr": "",
+      "summary_tr": "",
+      "why_it_matters_tr": "",
+      "seo_title": "",
+      "meta_description": "",
+      "hero_image": "",
+      "reviewed": false
+    }
+  },
+  {
     "id": "3cab51564462e606",
     "status": "drafted",
     "title_original": "Perkins 3200 Series at bauma CHINA",
@@ -6172,6 +6225,34 @@
       ],
       "generated_at": "2026-11-17T22:50:48.216Z",
       "generated_by": "github-models"
+    }
+  },
+  {
+    "id": "f76b12fd4957ba57",
+    "status": "candidate",
+    "title_original": "Liebherr Reveals Next-Gen Street-Legal Mobile Crane: MK 88-4.2E",
+    "source_name": "Equipment World",
+    "source_url": "https://www.equipmentworld.com/aeriallifting-equipment/cranes/article/16580937/liebherr-debuts-nextgen-mk-8842e-mobile-crane-for-us",
+    "source_feed": "https://www.equipmentworld.com/feed/",
+    "published_at": "2026-12-10T16:55:00.000Z",
+    "discovered_at": "2026-12-10T20:27:01.046Z",
+    "sector": "is-makinalari",
+    "subsector": null,
+    "technologies": [
+      "yuruyus-guc-aktarma"
+    ],
+    "relevance_score": 143,
+    "editorial_fit_score": 67,
+    "summary_source": "The four-axle crane can lift up to 17,636 pounds and gets a max height of 194 feet.",
+    "editorial": {
+      "title_tr": "",
+      "dek_tr": "",
+      "summary_tr": "",
+      "why_it_matters_tr": "",
+      "seo_title": "",
+      "meta_description": "",
+      "hero_image": "",
+      "reviewed": false
     }
   },
   {
@@ -7295,6 +7376,34 @@
       ],
       "generated_at": "2026-10-24T09:14:35.409Z",
       "generated_by": "github-models"
+    }
+  },
+  {
+    "id": "7a5053fd1bd075ae",
+    "status": "candidate",
+    "title_original": "Daimler Truck concludes practical trials of GenH2 hydrogen truck",
+    "source_name": "electrive",
+    "source_url": "https://www.electrive.com/2026/12/10/daimler-truck-concludes-practical-trials-of-genh2-hydrogen-truck/",
+    "source_feed": "https://www.electrive.com/feed/",
+    "published_at": "2026-12-10T11:07:43.000Z",
+    "discovered_at": "2026-12-10T20:26:59.653Z",
+    "sector": "tarim",
+    "subsector": null,
+    "technologies": [
+      "elektrifikasyon"
+    ],
+    "relevance_score": 138,
+    "editorial_fit_score": 67,
+    "summary_source": "Daimler Truck has concluded customer trials of its hydrogen-powered Mercedes-Benz GenH2 Truck. While the manufacturer is drawing conclusions from the practical tests, it emphasises that this does not mark the end for hydrogen trucks. The NextGenH2 Truck, the second generation of the fuel cell-powered tractor unit, is already in the pipeline.",
+    "editorial": {
+      "title_tr": "",
+      "dek_tr": "",
+      "summary_tr": "",
+      "why_it_matters_tr": "",
+      "seo_title": "",
+      "meta_description": "",
+      "hero_image": "",
+      "reviewed": false
     }
   },
   {
@@ -9052,58 +9161,6 @@
     }
   },
   {
-    "id": "c82f71245edfc55b",
-    "status": "candidate",
-    "title_original": "Hyundai Rounds CTL Lineup With HT26",
-    "source_name": "Construction Equipment Guide",
-    "source_url": "https://www.constructionequipmentguide.com/hyundai-rounds-ctl-lineup-with-ht26/72955",
-    "source_feed": "https://feeds.feedburner.com/ceg",
-    "published_at": "2026-12-08T05:00:00.000Z",
-    "discovered_at": "2026-12-10T05:36:18.099Z",
-    "sector": "is-makinalari",
-    "subsector": null,
-    "technologies": [],
-    "relevance_score": 130,
-    "editorial_fit_score": 55,
-    "summary_source": "HD Construction Equipment Hyundai North America introduces its new 72 hp (53.5 kW) HT26 compact track loader....",
-    "editorial": {
-      "title_tr": "",
-      "dek_tr": "",
-      "summary_tr": "",
-      "why_it_matters_tr": "",
-      "seo_title": "",
-      "meta_description": "",
-      "hero_image": "",
-      "reviewed": false
-    }
-  },
-  {
-    "id": "03c71c0c5e0b4d19",
-    "status": "candidate",
-    "title_original": "Hyundai Rounds Our CTL Lineup With HT26",
-    "source_name": "Construction Equipment Guide",
-    "source_url": "https://www.constructionequipmentguide.com/hyundai-rounds-our-ctl-lineup-with-ht26/72955",
-    "source_feed": "https://feeds.feedburner.com/ceg",
-    "published_at": "2026-12-08T05:00:00.000Z",
-    "discovered_at": "2026-12-09T18:36:03.518Z",
-    "sector": "is-makinalari",
-    "subsector": null,
-    "technologies": [],
-    "relevance_score": 130,
-    "editorial_fit_score": 55,
-    "summary_source": "HD Construction Equipment Hyundai North America introduces its new 72 hp (53.5 kW) HT26 compact track loader....",
-    "editorial": {
-      "title_tr": "",
-      "dek_tr": "",
-      "summary_tr": "",
-      "why_it_matters_tr": "",
-      "seo_title": "",
-      "meta_description": "",
-      "hero_image": "",
-      "reviewed": false
-    }
-  },
-  {
     "id": "449177a6836dc24a",
     "status": "drafted",
     "title_original": "Trimble Announces Earthworks Autos Integration",
@@ -9978,58 +10035,6 @@
       ],
       "generated_at": "2026-10-29T11:13:09.656Z",
       "generated_by": "github-models"
-    }
-  },
-  {
-    "id": "db01f4e9eb4d232f",
-    "status": "candidate",
-    "title_original": "Metrolinx announces arrival of second TBM for Yonge North Subway Extension in Markham, Ontario",
-    "source_name": "Tunnels & Tunnelling",
-    "source_url": "https://www.tunnelsandtunnelling.com/news/metrolinx-second-tbm/",
-    "source_feed": "https://www.tunnelsandtunnelling.com/feed/",
-    "published_at": "2026-12-09T11:48:36.000Z",
-    "discovered_at": "2026-12-09T18:36:03.534Z",
-    "sector": "is-makinalari",
-    "subsector": null,
-    "technologies": [],
-    "relevance_score": 126,
-    "editorial_fit_score": 55,
-    "summary_source": "Metrolinx has announced the arrival of the final TBM for the Yonge North Subway Extension at a launch shaft in Markham, Ontario, Canada. The post Metrolinx announces arrival of second TBM for Yonge North Subway Extension in Markham, Ontario appeared first on Tunnels and Tunnelling.",
-    "editorial": {
-      "title_tr": "",
-      "dek_tr": "",
-      "summary_tr": "",
-      "why_it_matters_tr": "",
-      "seo_title": "",
-      "meta_description": "",
-      "hero_image": "",
-      "reviewed": false
-    }
-  },
-  {
-    "id": "3bd61984c857430d",
-    "status": "candidate",
-    "title_original": "TBM Barbara starts work on Blackburn stormwater storage tank",
-    "source_name": "Tunnels & Tunnelling",
-    "source_url": "https://www.tunnelsandtunnelling.com/news/tbm-barbara-blackburn-stormwater-storage-tank/",
-    "source_feed": "https://www.tunnelsandtunnelling.com/feed/",
-    "published_at": "2026-12-08T13:22:13.000Z",
-    "discovered_at": "2026-12-08T16:06:07.374Z",
-    "sector": "is-makinalari",
-    "subsector": null,
-    "technologies": [],
-    "relevance_score": 126,
-    "editorial_fit_score": 55,
-    "summary_source": "United Utilities has launched a TBM, Barbara, to link a new underground stormwater storage tank in Blackburn, UK, to an existing facility. The post TBM Barbara starts work on Blackburn stormwater storage tank appeared first on Tunnels and Tunnelling.",
-    "editorial": {
-      "title_tr": "",
-      "dek_tr": "",
-      "summary_tr": "",
-      "why_it_matters_tr": "",
-      "seo_title": "",
-      "meta_description": "",
-      "hero_image": "",
-      "reviewed": false
     }
   },
   {
@@ -10943,32 +10948,6 @@
       ],
       "generated_at": "2026-10-28T20:12:20.826Z",
       "generated_by": "github-models"
-    }
-  },
-  {
-    "id": "ab3de801000082bb",
-    "status": "candidate",
-    "title_original": "Coast Guard Warns Workboat Operators of Fatigue Risks From Reduced Manning",
-    "source_name": "The Maritime Executive",
-    "source_url": "https://maritime-executive.com/article/coast-guard-warns-workboat-operators-of-fatigue-risks-from-reduced-manning",
-    "source_feed": "https://maritime-executive.com/articles.rss",
-    "published_at": "2026-12-09T21:12:12.000Z",
-    "discovered_at": "2026-12-10T05:36:19.230Z",
-    "sector": "marine-yatcilik",
-    "subsector": null,
-    "technologies": [],
-    "relevance_score": 124,
-    "editorial_fit_score": 55,
-    "summary_source": "",
-    "editorial": {
-      "title_tr": "",
-      "dek_tr": "",
-      "summary_tr": "",
-      "why_it_matters_tr": "",
-      "seo_title": "",
-      "meta_description": "",
-      "hero_image": "",
-      "reviewed": false
     }
   },
   {
