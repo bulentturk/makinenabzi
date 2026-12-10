@@ -756,7 +756,7 @@
   },
   {
     "id": "3a214dbe87e1b802",
-    "status": "candidate",
+    "status": "drafted",
     "title_original": "VIDEO: Oxa’s NexSys terminal tractor is certified as autonomous mobile machinery",
     "source_name": "iVT International",
     "source_url": "https://www.ivtinternational.com/news/autonomous-vehicles/oxas-nexsys-terminal-tractor-is-certified-as-autonomous-mobile-machinery.html",
@@ -772,14 +772,44 @@
     "editorial_fit_score": 67,
     "summary_source": "Oxa has unveiled Oxa NexSys, a Physical AI platform for industrial mobile autonomy, and says the first NexSys terminal tractor model has been certified by TÜV SÜD as Autonomous Mobile [...] The post VIDEO: Oxa’s NexSys terminal tractor is certified as autonomous mobile machinery appeared first on Industrial Vehicle Technology International.",
     "editorial": {
-      "title_tr": "",
-      "dek_tr": "",
-      "summary_tr": "",
-      "why_it_matters_tr": "",
-      "seo_title": "",
-      "meta_description": "",
+      "title_tr": "Oxa NexSys Terminal Traktörü TÜV SÜD Sertifikasını Aldı",
+      "dek_tr": "Oxa'nın NexSys Physical AI platformu kullanan terminal traktörünün, EU Regulation 2023/1230 kapsamında Autonomous Mobile Machinery olarak sertifikalandığı bildirildi.",
+      "summary_tr": "Oxa, endüstriyel mobil otonomi platformu NexSys'i tanıttı ve ilk terminal traktör modelinin TÜV SÜD tarafından Autonomous Mobile Machinery olarak sertifikalandığını açıkladı. Kaynağa göre geliştirme, Avrupa Birliği'nin 2023/1230 sayılı Makine Yönetmeliği çerçevesine yönelik olarak nitelendiriliyor.\n\nTerminal traktörlerin liman ve lojistik sahalarında elleçleme trafiği içinde kullanılması, otonom çalışma için iş güvenliği fonksiyonlarını ve sertifika kapsamında işlenen riskleri ön plana çıkarıyor.",
+      "why_it_matters_tr": "Limanda terminal traktörü otomasyonunun sertifikalı bir otonom mobil makine olarak duyurulması, bağımsız saha doğrulaması yayınlanmadıkça ticari hazırlıktan çok düzenleyici ve güvenlik odaklı bir ilerlemeye işaret ediyor.",
+      "seo_title": "Oxa NexSys Terminal Traktörü Sertifika Aldı",
+      "meta_description": "Oxa'nın NexSys terminal traktörü, bildirildiğine göre TÜV SÜD'den 2023/1230 çerçevesinde otonom mobil makine sertifikası aldı.",
       "hero_image": "",
-      "reviewed": false
+      "reviewed": false,
+      "key_facts": [
+        "Oxa, NexSys'i endüstriyel mobil otonomi için Physical AI platformu olarak tanımlıyor.",
+        "İlk NexSys terminal traktör modelinin TÜV SÜD tarafından Autonomous Mobile Machinery olarak sertifikalandığı bildirildi.",
+        "Sertifika, EU Regulation 2023/1230 kapsamında verilmiş olarak kaynakta belirtiliyor."
+      ],
+      "suggested_tags": [
+        "Oxa",
+        "NexSys",
+        "Terminal traktörü",
+        "Liman otomasyonu",
+        "Otonom mobil makine"
+      ],
+      "suggested_sector": "liman",
+      "editorial_format": "haber",
+      "suggested_technologies": [
+        "otonomi-ai",
+        "fonksiyonel-guvenlik"
+      ],
+      "source_facts_used": [
+        "Oxa'nın NexSys'in Physical AI tabanlı endüstriyel mobil otonomi platformu olduğu açıklanmış.",
+        "İlk NexSys terminal traktör modelinin TÜV SÜD sertifikasına sahip olduğu belirtilmiş.",
+        "Sertifikalandırmanın EU Regulation 2023/1230 kapsamında olduğu duyurulmuş."
+      ],
+      "uncertainty_notes": [
+        "Girdi metninde sertifika belgesi, sertifika kapsamı veya TÜV SÜD'nin resmi sayfası bulunmuyor.",
+        "Sertifikasyon ve saha performansı ayrımı açık değil; bağımsız teknik doğrulama yapılmadan üretici beyanı olarak değerlendirilmelidir.",
+        "Verilen metin sayfası yalnız arşiv/edisyon bilgisini içeriyor; teknik ayrıntılar RSS özetinde aktarılmıştır."
+      ],
+      "generated_at": "2026-12-10T20:28:27.805Z",
+      "generated_by": "github-models"
     }
   },
   {
@@ -5279,7 +5309,7 @@
   },
   {
     "id": "bd1d87345eb2b117",
-    "status": "candidate",
+    "status": "drafted",
     "title_original": "Finalists announced for 2026 Gussies electric boat awards",
     "source_name": "Marine Industry News",
     "source_url": "https://marineindustrynews.co.uk/2026-gussies-electric-boat-awards-finalists/",
@@ -5295,14 +5325,44 @@
     "editorial_fit_score": 79,
     "summary_source": "The finalists for the 2026 Gustave Trouvé Awards for Excellence in Electric Boats and Boating, known as The Gussies, have been announced, with 63 boats selected across 10 categories. Public voting is now open until 10 January 2027. “What The Gussies vividly demonstrate is that ‘an electric boat’ is now any kind of boat. It […] The post Finalists announced for 2026 Gussies electric boat awards appeared first on Marine Industry News.",
     "editorial": {
-      "title_tr": "",
-      "dek_tr": "",
-      "summary_tr": "",
-      "why_it_matters_tr": "",
-      "seo_title": "",
-      "meta_description": "",
+      "title_tr": "2026 Gussies Elektrikli Tekne Ödülleri İçin 63 Finalist Açıklandı",
+      "dek_tr": "Gustave Trouvé Elektrikli Tekneler ve Elektrikli Tekneciliği Mükemmellik Ödülleri'nde 10 kategoride finalistler belirlendi. Halk oylaması 10 Ocak 2027'ye kadar açık.",
+      "summary_tr": "2026 Gustave Trouvé Elektrikli Tekneler ve Elektrikli Tekneciliği Mükemmellik Ödülleri, The Gussies adıyla 10 kategoride 63 tekneyi finalist olarak seçti. Finalistler, 24 ülkedeki elektrikli tekne, hidrofoil, iş botu ve ticari yolcu gemisi projelerini temsil ediyor.\n\nOylamaya 10 Ocak 2027 tarihine kadar katılınabiliyor. Jüri sonuçları, halk oylarının yanı sıra uluslararası elektrikli tekne uzmanlarının ve önceki Gussies kazananlarının değerlendirmeleriyle belirleniyor.",
+      "why_it_matters_tr": "Finallerde elektrikli tahrikin rekreasyonel teknelerden yük gemileri ve römorkörlere kadar geniş bir uygulama alanına yayılması, denizcilik sektöründe elektrifikasyonun yalnızca niş bir ürün segmenti olmadığını gösteriyor.",
+      "seo_title": "2026 Gussies'te 63 Elektrikli Tekne Finalisti",
+      "meta_description": "2026 Gussies elektrikli tekne ödüllerinde 10 kategoride 63 finalist belirlendi; halk oylaması 10 Ocak 2027'ye kadar sürüyor.",
       "hero_image": "",
-      "reviewed": false
+      "reviewed": false,
+      "key_facts": [
+        "2026 Gussies ödüllerinde 10 kategoride 63 finalist seçildi.",
+        "Finalistler 24 ülkeden ve altı kıtadan elektrikli tekne uzmanları panelince belirlendi.",
+        "Halk oylaması 10 Ocak 2027'de sona eriyor.",
+        "Finalistler; 130 metre ölçüsündeki pil-elektrikli kargo gemisi dahil birçok ticari ve rekreasyonel elektrikli tekneyi kapsıyor."
+      ],
+      "suggested_tags": [
+        "Elektrikli tekneler",
+        "Gussies",
+        "Denizcilik elektrifikasyonu",
+        "Hidrofoil",
+        "Elektrikli tahrik"
+      ],
+      "suggested_sector": "marine-yatcilik",
+      "editorial_format": "haber",
+      "suggested_technologies": [
+        "elektrifikasyon"
+      ],
+      "source_facts_used": [
+        "The Gussies tarafından 10 kategoride 63 finalist açıklandı.",
+        "Finallere 24 ülkeden 6 kıtaya yayılan adaylar seçildi.",
+        "Halk oylaması 10 Ocak 2027 tarihine kadar açık.",
+        "Adaylar arasında 130 metre kargo gemisi ve farklı elektrikli iş/rekreasyon botları bulunuyor."
+      ],
+      "uncertainty_notes": [
+        "Kaynak metninde finalist listesi veya teknik ekipmanlara ilişkin tek tek model bilgileri bulunmuyor.",
+        "Kazananlar henüz açıklanmadığı için yalnızca ödül ve oylama süreci esas alınmıştır."
+      ],
+      "generated_at": "2026-12-10T20:28:27.805Z",
+      "generated_by": "github-models"
     }
   },
   {
@@ -6229,7 +6289,7 @@
   },
   {
     "id": "f76b12fd4957ba57",
-    "status": "candidate",
+    "status": "drafted",
     "title_original": "Liebherr Reveals Next-Gen Street-Legal Mobile Crane: MK 88-4.2E",
     "source_name": "Equipment World",
     "source_url": "https://www.equipmentworld.com/aeriallifting-equipment/cranes/article/16580937/liebherr-debuts-nextgen-mk-8842e-mobile-crane-for-us",
@@ -6245,14 +6305,42 @@
     "editorial_fit_score": 67,
     "summary_source": "The four-axle crane can lift up to 17,636 pounds and gets a max height of 194 feet.",
     "editorial": {
-      "title_tr": "",
-      "dek_tr": "",
-      "summary_tr": "",
-      "why_it_matters_tr": "",
-      "seo_title": "",
-      "meta_description": "",
+      "title_tr": "Liebherr MK 88-4.2E Yeni Nesil Mobil Vinç: Dört Dingil, 17.636 Pound Kaldırma",
+      "dek_tr": "Liebherr'in sözü edilen sokak kullanımına uygun dört dingilli modelinde 17.636 pound kaldırma kapasitesi ve 194 feet maksimum çalışma yüksekliği bulunuyor.",
+      "summary_tr": "Liebherr'in MK 88-4.2E adlı dört dingilli mobil vincinin yeni nesil bir model olarak duyurulduğu belirtiliyor. Kaynakta vincin 17.636 pound'a kadar kaldırma kapasitesine sahip olduğu ve maksimum 194 feet yüksekliğe ulaşabildiği aktarılıyor.\n\nSokak kullanımına uygun mobil vinc sınıfı için bu veriler, vinç kurulumunu ve projeler arasındaki taşıma operasyonunu tek bir makine üzerinde değerlendiren bir konfigürasyona işaret ediyor.",
+      "why_it_matters_tr": "Mobil vinçlerin taşınabilirlik ve kaldırma özellikleri aynı teknolojik çerçevede değerlendirilmeli; MK 88-4.2E'nin ABD piyasasıyla ilgili somut uygulama ve teknik ayrıntıları birincil kaynaktan teyit edilmeden genişletilmemelidir.",
+      "seo_title": "Liebherr MK 88-4.2E Yeni Nesil Mobil Vinç",
+      "meta_description": "Liebherr MK 88-4.2E'nin dört dingilli yapısı, 17.636 pound kaldırma kapasitesi ve 194 feet maksimum yüksekliği öne çıkıyor.",
       "hero_image": "",
-      "reviewed": false
+      "reviewed": false,
+      "key_facts": [
+        "MK 88-4.2E'nin dört dingilli mobil vinç olduğu belirtiliyor.",
+        "Kaynakta 17.636 pound kaldırma kapasitesi veriliyor.",
+        "Kaynakta maksimum çalışma yüksekliği 194 feet olarak aktarılıyor."
+      ],
+      "suggested_tags": [
+        "Liebherr",
+        "MK 88-4.2E",
+        "Mobil vinç",
+        "Kaldırma ekipmanı",
+        "İnşaat makineleri"
+      ],
+      "suggested_sector": "is-makinalari",
+      "editorial_format": "haber",
+      "suggested_technologies": [
+        "yuruyus-guc-aktarma"
+      ],
+      "source_facts_used": [
+        "Dört dingilli MK 88-4.2E modeli 17.636 pound kaldırma kapasitesine sahip.",
+        "Modelin maksimum yüksekliği 194 feet olarak verilmiş.",
+        "Başlık, modelin sokak kullanımına uygun yeni nesil mobil vinç olduğunu söylüyor."
+      ],
+      "uncertainty_notes": [
+        "Kaynak metni yalnızca kısa teknik özet ve RSS açıklamasından oluşuyor; motor, aktarma sistemi, botaşınırlık ve ABD konfigürasyonu teyit edilmemiş.",
+        "HTTP 403 nedeniyle üretici veya ayrıntılı ürün sayfasına erişilemedi; teknik özellikler birincil kaynak üzerinden doğrulanmalıdır."
+      ],
+      "generated_at": "2026-12-10T20:28:27.805Z",
+      "generated_by": "github-models"
     }
   },
   {
