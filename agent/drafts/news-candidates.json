@@ -6378,6 +6378,34 @@
     }
   },
   {
+    "id": "1e700d828e2f24ca",
+    "status": "candidate",
+    "title_original": "Break It Up! — Hydraulic Hammers for Mini Excavators, CTLs, Skid Steers",
+    "source_name": "Equipment World",
+    "source_url": "https://www.equipmentworld.com/attachments/compact-equipment-attachments/article/16579694/hydraulic-hammers-for-mini-excavators-ctls-and-skid-steers",
+    "source_feed": "https://www.equipmentworld.com/feed/",
+    "published_at": "2026-12-11T17:05:00.000Z",
+    "discovered_at": "2026-12-11T21:36:38.915Z",
+    "sector": "is-makinalari",
+    "subsector": null,
+    "technologies": [
+      "hidrolik"
+    ],
+    "relevance_score": 143,
+    "editorial_fit_score": 67,
+    "summary_source": "See what Epiroc, NPK, Indeco, Montabert and other manufacturers offer for compact equipment, plus key specs to consider when choosing...",
+    "editorial": {
+      "title_tr": "",
+      "dek_tr": "",
+      "summary_tr": "",
+      "why_it_matters_tr": "",
+      "seo_title": "",
+      "meta_description": "",
+      "hero_image": "",
+      "reviewed": false
+    }
+  },
+  {
     "id": "f76b12fd4957ba57",
     "status": "drafted",
     "title_original": "Liebherr Reveals Next-Gen Street-Legal Mobile Crane: MK 88-4.2E",
@@ -6931,69 +6959,6 @@
       ],
       "generated_at": "2026-10-21T19:12:56.951Z",
       "generated_by": "github-models"
-    }
-  },
-  {
-    "id": "2b26eba5bcda1f70",
-    "status": "published",
-    "title_original": "Battery-Electric Boat Explodes After Grounding off Fairhaven",
-    "source_name": "The Maritime Executive",
-    "source_url": "https://maritime-executive.com/article/battery-electric-boat-explodes-after-grounding-off-fairhaven",
-    "source_feed": "https://maritime-executive.com/articles.rss",
-    "published_at": "2026-12-08T04:40:00.000Z",
-    "discovered_at": "2026-12-08T16:06:08.210Z",
-    "sector": "marine-yatcilik",
-    "subsector": null,
-    "technologies": [
-      "elektrifikasyon"
-    ],
-    "relevance_score": 142,
-    "editorial_fit_score": 79,
-    "summary_source": "",
-    "editorial": {
-      "title_tr": "Fairhaven'da Bataryalı Tekne Patladı",
-      "dek_tr": "Fairhaven'daki lityum iyon bataryalı skif, fırtınada sürüklenip karaya oturduktan sonra patlayarak çevredeki güvenlik riskini ortaya koydu.",
-      "summary_tr": "Fairhaven'daki Hoppy's Landing marinasında, ticari istiridye çiftliği çalışmasında kullanılan bataryalı skif, kuvvetli fırtına nedeniyle demirlerinden kurtulup kıyıya sürüklendi. İlk müdahalede tekneyi çekmeye çalışan ekipler, araçta duman tespit edince polis ve itfaiyeyi göreve çağırdı.\n\nHarbormaster Tim Cox'un hatları almak için kıyıya yaklaşması sırasında tekne patladı. Patlama sonucu parçalar yaklaşık 60 fit uzağa savrulsa da kimse yaralanmadı. İlk müdahale ekiplerine göre patlamayla bağlantılı olasılık, teknenin lityum iyon bataryalarından kaynaklanıyor; tekne ilk patlamanın ardından saatlerce yanmaya devam etti.",
-      "why_it_matters_tr": "Bu olay, marine elektrifikasyonunun getirdiği sessiz çalışma ve düşük işletme maliyeti gibi avantajların yanında batarya fiziksel hasarı, su girişine maruz kalma ve termal sorunlar karşısında daha sıkı güvenlik tasarımını da işaret ediyor.",
-      "seo_title": "Fairhaven'da Bataryalı Tekne Patladı",
-      "meta_description": "Fairhaven'da fırtınada sürüklenen bataryalı tekne patladı; lityum iyon bataryalar, yangın ve marine elektrikli sistem güvenliği gündeme geldi.",
-      "hero_image": "",
-      "reviewed": false,
-      "key_facts": [
-        "Tekne, fırtınada oyster çiftliği demirlerinden koparak Hoppy's Landing'e sürüklendi.",
-        "Tekne patladı; parçalar yaklaşık 60 fit uzağa savruldu.",
-        "İlk müdahale ekipleri patlamayı lityum iyon bataryalara bağladı.",
-        "Tekne ilk patlamadan sonra saatlerce yanmaya devam etti.",
-        "Olayda yaralanan bulunmadı."
-      ],
-      "suggested_tags": [
-        "Marine",
-        "Bataryalı tekne",
-        "Lityum iyon",
-        "Batarya güvenliği",
-        "İstiridye çiftliği"
-      ],
-      "suggested_sector": "marine-yatcilik",
-      "editorial_format": "haber",
-      "suggested_technologies": [
-        "elektrifikasyon",
-        "termal-yonetim"
-      ],
-      "source_facts_used": [
-        "Bataryalı skifin ticari istiridye çiftliği çalışmasında bulunduğu",
-        "Fırtınada demirlerinden kopup kıyıya sürüklenmesi",
-        "Patlamadan önce duman çıkmaya başlaması",
-        "Parçaların 60 fit uzağa savrulması ve yaralanma olmaması",
-        "İlk müdahale ekiplerinin patlamayı lityum iyon bataryalara bağlaması"
-      ],
-      "uncertainty_notes": [
-        "Batarya patlamasının kesin teknik kök nedeni bağımsız inceleme veya resmi araştırma raporu bulunmadığından doğrulanmamıştır.",
-        "Lityum iyon batarya tasarımının ve güvenlik korumalarının ayrıntıları kaynakta belirtilmemiştir."
-      ],
-      "generated_at": "2026-12-08T16:07:45.818Z",
-      "generated_by": "github-models",
-      "review_result": "auto_published",
-      "reviewed_at": "2026-12-08T18:14:48.409Z"
     }
   },
   {
