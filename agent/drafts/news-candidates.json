@@ -3405,7 +3405,7 @@
   },
   {
     "id": "eeed70aed9b019d6",
-    "status": "candidate",
+    "status": "drafted",
     "title_original": "Manitowoc hosts US Congressman John Joyce at Pennsylvania crane plant",
     "source_name": "iVT International",
     "source_url": "https://www.ivtinternational.com/news/materials-handling/manitowoc-hosts-us-congressman-john-joyce-at-pennsylvania-crane-plant.html",
@@ -3419,19 +3419,43 @@
     "editorial_fit_score": 55,
     "summary_source": "Manitowoc has hosted Congressman John Joyce at its crane manufacturing facility in Shady Grove, Pennsylvania, where discussions covered workforce development, skilled trades and support for veterans and the local community. [...] The post Manitowoc hosts US Congressman John Joyce at Pennsylvania crane plant appeared first on Industrial Vehicle Technology International.",
     "editorial": {
-      "title_tr": "",
-      "dek_tr": "",
-      "summary_tr": "",
-      "why_it_matters_tr": "",
-      "seo_title": "",
-      "meta_description": "",
+      "title_tr": "Manitowoc’un Pennsylvania vinç fabrikasını ABD Kongre üyesi ziyaret etti",
+      "dek_tr": "Manitowoc, Shady Grove’daki vinç üretim tesisinde Kongre üyesi John Joyce’u ağırladı. Görüşmelerde iş gücü geliştirme, nitelikli meslekler, gazilere destek ve yerel topluluk konuları ele alındı.",
+      "summary_tr": "iVT International’ın haberine göre Manitowoc, Pennsylvania eyaletinin Shady Grove kentindeki vinç üretim tesisinde ABD Kongre üyesi John Joyce’u ağırladı.\n\nHaberde görüşme başlıkları iş gücü geliştirme, nitelikli meslekler, gazilere destek ve yerel topluluk olarak sıralanıyor. Üretim kapasitesi, makine teknolojisi veya yeni bir yatırım hakkında bilgi verilmiyor.",
+      "why_it_matters_tr": "Ziyaret, iş makinesi üretimindeki iş gücü ve mesleki beceri gündemini yansıtıyor; ancak sunulan bilgiler teknik bir yenilik ya da ölçülebilir sektör etkisi ortaya koymuyor.",
+      "seo_title": "Manitowoc’un vinç fabrikasına John Joyce’tan ziyaret",
+      "meta_description": "ABD Kongre üyesi John Joyce, Manitowoc’un Pennsylvania’daki Shady Grove vinç tesisini ziyaret etti. Görüşmeler iş gücü ve yerel topluluğa odaklandı.",
       "hero_image": "",
-      "reviewed": false
+      "reviewed": false,
+      "key_facts": [
+        "Ziyaret Manitowoc’un Shady Grove, Pennsylvania’daki vinç üretim tesisinde gerçekleşti.",
+        "Ziyaretçi ABD Kongre üyesi John Joyce’tu.",
+        "Görüşme konuları arasında iş gücü geliştirme, nitelikli meslekler, gazilere destek ve yerel topluluk yer aldı."
+      ],
+      "suggested_tags": [
+        "Manitowoc",
+        "vinç",
+        "üretim",
+        "iş gücü"
+      ],
+      "suggested_sector": "is-makinalari",
+      "editorial_format": "haber",
+      "suggested_technologies": [],
+      "source_facts_used": [
+        "iVT International, John Joyce’un Manitowoc’un Shady Grove tesisini ziyaret ettiğini bildiriyor.",
+        "Kaynak, görüşmelerin iş gücü, mesleki beceriler, gaziler ve yerel topluluk başlıklarını kapsadığını belirtiyor."
+      ],
+      "uncertainty_notes": [
+        "Kaynak sayfasına erişim zaman aşımına uğradı; taslak, sağlanan haber özetiyle sınırlıdır.",
+        "Haber, teknik ürün veya üretim gelişmesi bildirmiyor."
+      ],
+      "generated_at": "2026-12-11T21:37:39.878Z",
+      "generated_by": "github-models"
     }
   },
   {
     "id": "34dfbc46e12952f7",
-    "status": "candidate",
+    "status": "drafted",
     "title_original": "Indonesian contractor Madhani orders two more Liebherr R 9100 G8 excavators",
     "source_name": "International Mining",
     "source_url": "https://im-mining.com/2026/12/09/indonesian-contractor-madhani-orders-two-more-liebherr-r-9100-g8-excavators/",
@@ -3445,14 +3469,41 @@
     "editorial_fit_score": 55,
     "summary_source": "In September, contractor Madhani added two new Liebherr R 9100 G8 excavators to its fleets at Berau Coal Energy’s Sambarata and Lati coal mines in Indonesia’s East Kalimantan region. This delivery follows successful pre-series validation of the 100 t excavator within Madhani’s fleet at Tanjung Enim mine, where the machine’s performance exceeded the company’s expectations. The post Indonesian contractor Madhani orders two more Liebherr R 9100 G8 excavators appeared first on International Mining.",
     "editorial": {
-      "title_tr": "",
-      "dek_tr": "",
-      "summary_tr": "",
-      "why_it_matters_tr": "",
-      "seo_title": "",
-      "meta_description": "",
+      "title_tr": "Madhani, Endonezya’daki iki kömür madeni için iki Liebherr R 9100 G8 ekledi",
+      "dek_tr": "Madhani, Eylül ayında iki Liebherr R 9100 G8 ekskavatörü Berau Coal Energy’nin Sambarata ve Lati madenlerindeki filolarına kattı. Kaynak, bu gelişmeyi Tanjung Enim’deki ön seri doğrulamasının ardından aktarıyor.",
+      "summary_tr": "International Mining’in haberine göre Endonezyalı yüklenici Madhani, iki R 9100 G8 ekskavatörü Berau Coal Energy’nin Doğu Kalimantan’daki Sambarata ve Lati kömür madenlerinde kullandığı filolara ekledi. Haberde makinelerin Eylül ayında filoya katıldığı belirtiliyor.\n\nBu ekleme, Tanjung Enim madeninde aynı 100 ton sınıfındaki ekskavatörün ön seri doğrulamasını izledi. Kaynak, performansın Madhani’nin beklentilerini aştığını bildiriyor; bu değerlendirme bağımsız saha testi sonucu olarak sunulmamalı.",
+      "why_it_matters_tr": "İki yeni maden sahasına yapılan ekleme, modelin Endonezya kömür madenciliğinde kullanım alanının genişlediğine işaret ediyor. Ancak kaynak, saha performansını karşılaştırmaya yarayacak ölçümler veya teknik konfigürasyon ayrıntıları vermiyor.",
+      "seo_title": "Madhani iki Liebherr R 9100 G8’i maden filosuna ekledi",
+      "meta_description": "Madhani, iki Liebherr R 9100 G8 ekskavatörü Endonezya’daki Sambarata ve Lati kömür madenlerinde kullanılan filolarına kattı.",
       "hero_image": "",
-      "reviewed": false
+      "reviewed": false,
+      "key_facts": [
+        "Madhani, iki Liebherr R 9100 G8 ekskavatörü Sambarata ve Lati kömür madenlerindeki filolarına ekledi.",
+        "Kaynak, makinelerin Eylül ayında filoya katıldığını belirtiyor.",
+        "Haberde R 9100 G8, 100 ton sınıfında tanımlanıyor.",
+        "Ekleme öncesinde Tanjung Enim’de ön seri doğrulaması yapıldığı aktarılıyor."
+      ],
+      "suggested_tags": [
+        "Liebherr R 9100 G8",
+        "Madhani",
+        "kömür madenciliği",
+        "hidrolik ekskavatör"
+      ],
+      "suggested_sector": "madencilik",
+      "editorial_format": "haber",
+      "suggested_technologies": [],
+      "source_facts_used": [
+        "International Mining, iki R 9100 G8’in Sambarata ve Lati madenlerindeki filolara eklendiğini bildiriyor.",
+        "Kaynak, önceki ön seri doğrulamasını Tanjung Enim’de konumlandırıyor ve modeli 100 ton sınıfında tanımlıyor.",
+        "Beklentilerin aşıldığı ifadesi, kaynakta Madhani’nin performans değerlendirmesi olarak aktarılıyor."
+      ],
+      "uncertainty_notes": [
+        "Üretici veya işletmeci kaynak metni sağlanmadığından haberin teknik iddiaları birincil kaynaktan doğrulanmış değildir.",
+        "Performans değerlendirmesini destekleyen ölçümler, makine konfigürasyonu ve çalışma koşulları verilmemiştir.",
+        "Başlık siparişten söz ederken haber özeti makinelerin Eylül ayında filoya eklendiğini belirtiyor; sipariş tarihi ve teslimat ayrıntısı net değil."
+      ],
+      "generated_at": "2026-12-11T21:37:39.878Z",
+      "generated_by": "github-models"
     }
   },
   {
@@ -6379,7 +6430,7 @@
   },
   {
     "id": "1e700d828e2f24ca",
-    "status": "candidate",
+    "status": "drafted",
     "title_original": "Break It Up! — Hydraulic Hammers for Mini Excavators, CTLs, Skid Steers",
     "source_name": "Equipment World",
     "source_url": "https://www.equipmentworld.com/attachments/compact-equipment-attachments/article/16579694/hydraulic-hammers-for-mini-excavators-ctls-and-skid-steers",
@@ -6395,14 +6446,39 @@
     "editorial_fit_score": 67,
     "summary_source": "See what Epiroc, NPK, Indeco, Montabert and other manufacturers offer for compact equipment, plus key specs to consider when choosing...",
     "editorial": {
-      "title_tr": "",
-      "dek_tr": "",
-      "summary_tr": "",
-      "why_it_matters_tr": "",
-      "seo_title": "",
-      "meta_description": "",
+      "title_tr": "Mini ekskavatör ve kompakt yükleyiciler için hidrolik kırıcı seçimi",
+      "dek_tr": "Equipment World’ün içeriği, mini ekskavatörler ve kompakt yükleyiciler için sunulan hidrolik kırıcıları ve seçimde dikkate alınacak temel özellikleri ele alıyor. Kaynak metinde ürün veya teknik değer ayrıntısı bulunmuyor.",
+      "summary_tr": "Ekipman Dünyası’nın haber başlığı ve özeti; Epiroc, NPK, Indeco ve Montabert’in kompakt makinelerde kullanılabilen hidrolik kırıcılarına değiniyor. İçeriğin seçim ölçütlerini de kapsadığı belirtiliyor.\n\nAncak erişilebilen kaynak metni yalnızca kısa bir özetten ibaret. Modeller, uyumluluk ölçütleri veya teknik değerler hakkında doğrulanabilir ayrıntı sunmuyor.",
+      "why_it_matters_tr": "Hidrolik kırıcı seçimi, kompakt makinenin ataşmanla uyumu ve işteki kullanımını etkileyebilir; fakat bu kaynak, belirli seçim ölçütlerini teknik olarak değerlendirmek için yeterli bilgi sağlamıyor.",
+      "seo_title": "Kompakt makineler için hidrolik kırıcı seçimi",
+      "meta_description": "Mini ekskavatör ve kompakt yükleyicilerde kullanılabilen hidrolik kırıcılar ele alınıyor. Modeller ve teknik seçim ölçütleri kaynakta doğrulanamıyor.",
       "hero_image": "",
-      "reviewed": false
+      "reviewed": false,
+      "key_facts": [
+        "İçerik mini ekskavatörler, CTL’ler ve skid steer’ler için hidrolik kırıcıları konu alıyor.",
+        "Özette Epiroc, NPK, Indeco ve Montabert adı geçiyor."
+      ],
+      "suggested_tags": [
+        "hidrolik kırıcı",
+        "mini ekskavatör",
+        "kompakt ekipman",
+        "ataşman"
+      ],
+      "suggested_sector": "is-makinalari",
+      "editorial_format": "haber",
+      "suggested_technologies": [
+        "hidrolik"
+      ],
+      "source_facts_used": [
+        "Kaynak özeti, hidrolik kırıcıları mini ekskavatörler, CTL’ler ve skid steer’lerle ilişkilendiriyor.",
+        "Kaynak özeti Epiroc, NPK, Indeco ve Montabert’i üretici örnekleri olarak sıralıyor."
+      ],
+      "uncertainty_notes": [
+        "Kaynak sayfası 403 hatası nedeniyle alınamamış; ürün modelleri, teknik özellikler ve seçim ölçütleri doğrulanamıyor.",
+        "Teknik karşılaştırma veya belirli bir ürün iddiası için üretici kaynakları gerekir."
+      ],
+      "generated_at": "2026-12-11T21:37:39.878Z",
+      "generated_by": "github-models"
     }
   },
   {
