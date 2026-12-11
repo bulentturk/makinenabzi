@@ -3016,7 +3016,7 @@
   },
   {
     "id": "187f4eb14dfd6426",
-    "status": "candidate",
+    "status": "drafted",
     "title_original": "Danfoss and Proterra team up for heavy-duty vehicle electrification",
     "source_name": "Powertrain International Off-Highway",
     "source_url": "https://www.powertraininternationalweb.com/sustainability/danfoss-proterra-electrification/",
@@ -3033,14 +3033,46 @@
     "editorial_fit_score": 91,
     "summary_source": "The two companies have signed a strategic agreement to supply North American heavy-duty and specialty vehicle OEMs with tested, pre-validated electrification solutions, integrating their respective electric drivetrain and battery systems to reduce development risks, costs, and time-to-market The post Danfoss and Proterra team up for heavy-duty vehicle electrification appeared first on Powertrain International.",
     "editorial": {
-      "title_tr": "",
-      "dek_tr": "",
-      "summary_tr": "",
-      "why_it_matters_tr": "",
-      "seo_title": "",
-      "meta_description": "",
+      "title_tr": "Danfoss Editron ve Proterra, ağır hizmet araçlarının elektrifikasyonu için anlaştı",
+      "dek_tr": "Şirketler, Danfoss Editron elektrikli güç aktarma sistemlerini Proterra bataryalarıyla eşleştiren çözümler sunmayı planlıyor. Ortak açıklamanın aktarılan içeriğinde, bileşenlerin birlikte test edildiği belirtiliyor.",
+      "summary_tr": "Danfoss Power Solutions bünyesindeki Editron bölümü ile Proterra, Kuzey Amerika’daki ağır hizmet ve özel amaçlı araç üreticilerine yönelik stratejik bir anlaşma imzaladı. Sunulması planlanan çözüm, Editron’un elektrikli güç aktarma sistemlerini Proterra’nın ağır hizmet bataryalarıyla bir araya getiriyor.\n\nKaynak, iki şirketin güç aktarma ve batarya sistemlerini birlikte test ettiğini aktarıyor. Bu yaklaşımın, farklı tedarikçilerin bileşenlerini entegre etmek için gereken mühendislik çalışmasını ve geliştirme riskini azaltması hedefleniyor.\n\nDuyuruda belirli bir makine uygulaması, batarya kapasitesi, motor gücü veya saha performansı verisi paylaşılmıyor. Geliştirme süresi ve maliyetindeki olası kazanımlar şirketlerin beklentisi olarak değerlendirilmeli.",
+      "why_it_matters_tr": "Önceden eşleştirilmiş batarya ve e-tahrik sistemleri, iş ve özel amaçlı araç üreticilerinin elektrifikasyon entegrasyonunu kolaylaştırabilir. Ancak uygulama örneği ve ölçülebilir performans verisi olmadan çözümün belirli makine sınıflarına uygunluğu değerlendirilemiyor.",
+      "seo_title": "Danfoss Editron ve Proterra’dan e-tahrik iş birliği",
+      "meta_description": "Danfoss Editron ve Proterra, Kuzey Amerika’daki ağır hizmet ve özel araç üreticilerine yönelik e-tahrik ve batarya çözümleri sunmak için anlaştı.",
       "hero_image": "",
-      "reviewed": false
+      "reviewed": false,
+      "key_facts": [
+        "Anlaşma, Danfoss Power Solutions’ın Editron bölümü ile Proterra arasında yapıldı.",
+        "Çözüm, Editron elektrikli güç aktarma sistemi ile Proterra ağır hizmet bataryalarını eşleştiriyor.",
+        "Hedef pazar Kuzey Amerika’daki ağır hizmet ve özel amaçlı araç OEM’leri.",
+        "Kaynağa göre iki şirket bileşenleri birlikte test etti."
+      ],
+      "suggested_tags": [
+        "Danfoss Editron",
+        "Proterra",
+        "elektrikli güç aktarma",
+        "ağır hizmet araçları",
+        "batarya"
+      ],
+      "suggested_sector": "is-makinalari",
+      "editorial_format": "haber",
+      "suggested_technologies": [
+        "elektrifikasyon",
+        "yuruyus-guc-aktarma"
+      ],
+      "source_facts_used": [
+        "Danfoss Editron ile Proterra’nın stratejik anlaşma imzaladığı bilgisi.",
+        "Editron güç aktarma sistemlerinin Proterra ağır hizmet bataryalarıyla eşleştirileceği bilgisi.",
+        "Çözümün Kuzey Amerika’daki ağır hizmet ve özel amaçlı araç OEM’lerini hedeflediği bilgisi.",
+        "Şirketlerin ilgili sistemleri birlikte test ettiği bilgisi."
+      ],
+      "uncertainty_notes": [
+        "Girdi, sektör yayını haberini içeriyor; üretici açıklamasının tam metni veya birincil teknik doküman sunulmuyor.",
+        "Bir makine modeli, teknik değer, saha uygulaması ya da bağımsız performans doğrulaması belirtilmemiş.",
+        "Geliştirme süresi, maliyet ve risk azaltımına ilişkin sonuçlar ölçülmüş bulgular değil, anlaşmanın hedefleri olarak aktarılıyor."
+      ],
+      "generated_at": "2026-12-11T07:32:56.743Z",
+      "generated_by": "github-models"
     }
   },
   {
@@ -3318,7 +3350,7 @@
   },
   {
     "id": "b0723795c79cbffa",
-    "status": "candidate",
+    "status": "drafted",
     "title_original": "Chevron readies Delo® heavy-duty engine oil portfolio ahead of PC-12 transition",
     "source_name": "International Mining",
     "source_url": "https://im-mining.com/2026/12/10/chevron-readies-delo-heavy-duty-engine-oil-portfolio-ahead-of-pc-12-transition/",
@@ -3332,14 +3364,43 @@
     "editorial_fit_score": 55,
     "summary_source": "Chevron has announced a refreshed Delo® heavy-duty engine oil lineup to coincide with the industry’s transition to the new API CL-4 and API FB-4 categories, known previously as PC-12. The refreshed lineup includes Delo 200, Delo 400, Delo 600 and Delo 800, with most products available beginning January 1, 2027. Chevron’s Delo heavy-duty diesel engine The post Chevron readies Delo® heavy-duty engine oil portfolio ahead of PC-12 transition appeared first on International Mining.",
     "editorial": {
-      "title_tr": "",
-      "dek_tr": "",
-      "summary_tr": "",
-      "why_it_matters_tr": "",
-      "seo_title": "",
-      "meta_description": "",
+      "title_tr": "Chevron, PC-12 geçişi öncesinde Delo motor yağı serisini yeniliyor",
+      "dek_tr": "Chevron’un yenilenen Delo ağır hizmet motor yağı serisinde Delo 200, 400, 600 ve 800 ürünleri yer alıyor. Kaynağa göre ürünlerin çoğunun 1 Ocak 2027’den itibaren sunulması planlanıyor.",
+      "summary_tr": "International Mining’in aktardığına göre Chevron, API CL-4 ve API FB-4 kategorilerine geçiş öncesinde Delo ağır hizmet motor yağı portföyünü yeniledi. Haberde bu kategoriler, daha önce PC-12 olarak bilinen geçişle ilişkilendiriliyor.\n\nYenilenen seride Delo 200, Delo 400, Delo 600 ve Delo 800 bulunuyor. Kaynak, ürünlerin çoğunun 1 Ocak 2027’den itibaren satışa sunulacağını belirtiyor; ürün bazında kategori, teknik özellik veya uyumluluk ayrıntısı vermiyor.",
+      "why_it_matters_tr": "Motor yağı kategorilerindeki geçişler, dizel motor kullanan maden ve diğer ağır hizmet filolarında bakım ürünü seçimini etkileyebilir. Ancak ürünlerin hangi motorlarla uyumlu olduğu ve saha bakımına olası etkisi için üreticinin teknik dokümanları gerekir.",
+      "seo_title": "Chevron Delo yağ serisini API kategori geçişine hazırlıyor",
+      "meta_description": "Chevron’un yenilenen Delo 200, 400, 600 ve 800 ağır hizmet motor yağı serisinin çoğunun 1 Ocak 2027’de sunulması bekleniyor.",
       "hero_image": "",
-      "reviewed": false
+      "reviewed": false,
+      "key_facts": [
+        "Habere göre Chevron, Delo ağır hizmet motor yağı portföyünü yeniledi.",
+        "Seride Delo 200, 400, 600 ve 800 ürünleri yer alıyor.",
+        "Kaynağa göre ürünlerin çoğu 1 Ocak 2027’den itibaren sunulacak.",
+        "Haber, geçişi API CL-4 ve API FB-4 kategorileriyle ilişkilendiriyor."
+      ],
+      "suggested_tags": [
+        "Chevron",
+        "Delo",
+        "ağır hizmet motor yağı",
+        "API CL-4",
+        "API FB-4"
+      ],
+      "suggested_sector": "madencilik",
+      "editorial_format": "haber",
+      "suggested_technologies": [],
+      "source_facts_used": [
+        "Chevron’un Delo ağır hizmet motor yağı portföyünü yenilediği bilgisi.",
+        "Delo 200, 400, 600 ve 800 ürün adları.",
+        "Ürünlerin çoğu için bildirilen 1 Ocak 2027 sunum tarihi.",
+        "API CL-4 ve API FB-4 kategorilerinin PC-12 geçişiyle ilişkilendirildiği bilgisi."
+      ],
+      "uncertainty_notes": [
+        "Girdi, sektör yayınının kısa haber metnini içeriyor; Chevron’un birincil duyurusu veya ürün teknik föyleri sunulmuyor.",
+        "Ürünlerin kategori bazındaki sınıflandırması, performans özellikleri ve motor uyumlulukları doğrulanamıyor.",
+        "Madencilik ekipmanlarına özgü bir uygulama haberde belirtilmemiş; sektör bağlantısı ağır hizmet dizel motor yağlarıyla sınırlı."
+      ],
+      "generated_at": "2026-12-11T07:32:56.743Z",
+      "generated_by": "github-models"
     }
   },
   {
@@ -7497,7 +7558,7 @@
   },
   {
     "id": "7a5053fd1bd075ae",
-    "status": "candidate",
+    "status": "drafted",
     "title_original": "Daimler Truck concludes practical trials of GenH2 hydrogen truck",
     "source_name": "electrive",
     "source_url": "https://www.electrive.com/2026/12/10/daimler-truck-concludes-practical-trials-of-genh2-hydrogen-truck/",
@@ -7513,14 +7574,42 @@
     "editorial_fit_score": 67,
     "summary_source": "Daimler Truck has concluded customer trials of its hydrogen-powered Mercedes-Benz GenH2 Truck. While the manufacturer is drawing conclusions from the practical tests, it emphasises that this does not mark the end for hydrogen trucks. The NextGenH2 Truck, the second generation of the fuel cell-powered tractor unit, is already in the pipeline.",
     "editorial": {
-      "title_tr": "",
-      "dek_tr": "",
-      "summary_tr": "",
-      "why_it_matters_tr": "",
-      "seo_title": "",
-      "meta_description": "",
+      "title_tr": "Daimler Truck, GenH2 hidrojenli kamyonun müşteri denemelerini tamamladı",
+      "dek_tr": "Daimler Truck, Mercedes-Benz GenH2 Truck ile yürütülen müşteri denemelerini sonlandırdı. Kaynağa göre yakıt hücreli çekicinin ikinci nesli NextGenH2 geliştirme sürecinde.",
+      "summary_tr": "Daimler Truck, hidrojenle çalışan Mercedes-Benz GenH2 Truck’ın müşteri denemelerini tamamladı. Kaynakta denemelerin sonuçları, katılımcıların değerlendirmeleri veya aracın teknik performansına ilişkin veri yer almıyor.\n\nŞirketin hidrojenli kamyon programının sona ermediği; yakıt hücreli çekicinin ikinci nesli olarak tanımlanan NextGenH2’nin geliştirilmekte olduğu aktarılıyor. Yeni nesle ilişkin teknik özellik veya takvim paylaşılmamış.",
+      "why_it_matters_tr": "Yakıt hücreli ağır taşıtlar, mobil makine ve saha lojistiği için aktarılabilir güç sistemi seçenekleri sunabilir; ancak bu haberin odağı karayolu çekicisi. Deneme sonuçları ve teknik veriler olmadan teknolojinin iş makineleri ya da maden araçlarına uygulanabilirliği hakkında sonuç çıkarmak mümkün değil.",
+      "seo_title": "GenH2 müşteri denemeleri tamamlandı, NextGenH2 geliyor",
+      "meta_description": "Daimler Truck, Mercedes-Benz GenH2 hidrojenli kamyonun müşteri denemelerini tamamladı. İkinci nesil NextGenH2 geliştiriliyor.",
       "hero_image": "",
-      "reviewed": false
+      "reviewed": false,
+      "key_facts": [
+        "GenH2 Truck müşteri denemeleri tamamlandı.",
+        "Kaynak, GenH2’yi hidrojenli kamyon olarak tanımlıyor.",
+        "NextGenH2, yakıt hücreli çekicinin ikinci nesli olarak geliştirme aşamasında."
+      ],
+      "suggested_tags": [
+        "Daimler Truck",
+        "GenH2",
+        "NextGenH2",
+        "hidrojen",
+        "yakıt hücresi"
+      ],
+      "suggested_sector": "elektrifikasyon",
+      "editorial_format": "haber",
+      "suggested_technologies": [
+        "elektrifikasyon"
+      ],
+      "source_facts_used": [
+        "GenH2 Truck ile müşteri denemelerinin tamamlandığı bilgisi.",
+        "NextGenH2’nin yakıt hücreli çekicinin ikinci nesli olduğu ve geliştirilmekte olduğu bilgisi."
+      ],
+      "uncertainty_notes": [
+        "Kaynak sayfası alınamadı; taslak yalnızca sağlanan kısa özet bilgisine dayanıyor.",
+        "Denemelerin süresi, kapsamı, sonuçları ve aracın teknik özellikleri verilmemiş.",
+        "NextGenH2 için teknik özellik veya pazara çıkış takvimi belirtilmiyor; üreticinin birincil açıklamasıyla doğrulama gerekli."
+      ],
+      "generated_at": "2026-12-11T07:32:56.743Z",
+      "generated_by": "github-models"
     }
   },
   {
