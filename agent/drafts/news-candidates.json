@@ -3015,6 +3015,35 @@
     }
   },
   {
+    "id": "187f4eb14dfd6426",
+    "status": "candidate",
+    "title_original": "Danfoss and Proterra team up for heavy-duty vehicle electrification",
+    "source_name": "Powertrain International Off-Highway",
+    "source_url": "https://www.powertraininternationalweb.com/sustainability/danfoss-proterra-electrification/",
+    "source_feed": "https://www.powertraininternationalweb.com/category/off-highway/feed/",
+    "published_at": "2026-12-11T07:14:18.000Z",
+    "discovered_at": "2026-12-11T07:32:04.017Z",
+    "sector": "is-makinalari",
+    "subsector": null,
+    "technologies": [
+      "elektrifikasyon",
+      "yuruyus-guc-aktarma"
+    ],
+    "relevance_score": 154,
+    "editorial_fit_score": 91,
+    "summary_source": "The two companies have signed a strategic agreement to supply North American heavy-duty and specialty vehicle OEMs with tested, pre-validated electrification solutions, integrating their respective electric drivetrain and battery systems to reduce development risks, costs, and time-to-market The post Danfoss and Proterra team up for heavy-duty vehicle electrification appeared first on Powertrain International.",
+    "editorial": {
+      "title_tr": "",
+      "dek_tr": "",
+      "summary_tr": "",
+      "why_it_matters_tr": "",
+      "seo_title": "",
+      "meta_description": "",
+      "hero_image": "",
+      "reviewed": false
+    }
+  },
+  {
     "id": "ba19cfbe75475a89",
     "status": "drafted",
     "title_original": "Kioti Unveils New Flex-Wing Cutter, Hydraulic Dump Trailer for Tractors",
@@ -7998,32 +8027,6 @@
       ],
       "generated_at": "2026-11-09T23:45:09.768Z",
       "generated_by": "github-models"
-    }
-  },
-  {
-    "id": "76f8d3cb2a846329",
-    "status": "candidate",
-    "title_original": "The “Just Right” Machine? — Compact Wheel Loader Buyer's Guide 2026-27",
-    "source_name": "Equipment World",
-    "source_url": "https://www.equipmentworld.com/construction-equipment/compact-equipment/compact-wheel-loaders/article/16580742/compact-wheel-loader-buyers-guide-20262027",
-    "source_feed": "https://www.equipmentworld.com/feed/",
-    "published_at": "2026-12-09T17:00:00.000Z",
-    "discovered_at": "2026-12-09T18:36:04.016Z",
-    "sector": "is-makinalari",
-    "subsector": null,
-    "technologies": [],
-    "relevance_score": 135,
-    "editorial_fit_score": 55,
-    "summary_source": "CWLs deliver more power, speed and flexibility than a skid steer and more maneuverability than a standard wheel loader.",
-    "editorial": {
-      "title_tr": "",
-      "dek_tr": "",
-      "summary_tr": "",
-      "why_it_matters_tr": "",
-      "seo_title": "",
-      "meta_description": "",
-      "hero_image": "",
-      "reviewed": false
     }
   },
   {
