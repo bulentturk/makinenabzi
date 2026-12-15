@@ -1,5 +1,39 @@
 [
   {
+    "id": "187f4eb14dfd6426",
+    "slug": "danfoss-editron-ve-proterra-agir-hizmet-araclarinin-elektrifikasyonu-icin-anlasti",
+    "title": "Danfoss Editron ve Proterra, ağır hizmet araçlarının elektrifikasyonu için anlaştı",
+    "dek": "Şirketler, Danfoss Editron elektrikli güç aktarma sistemlerini Proterra bataryalarıyla eşleştiren çözümler sunmayı planlıyor. Ortak açıklamanın aktarılan içeriğinde, bileşenlerin birlikte test edildiği belirtiliyor.",
+    "summary": "Danfoss Power Solutions bünyesindeki Editron bölümü ile Proterra, Kuzey Amerika’daki ağır hizmet ve özel amaçlı araç üreticilerine yönelik stratejik bir anlaşma imzaladı. Sunulması planlanan çözüm, Editron’un elektrikli güç aktarma sistemlerini Proterra’nın ağır hizmet bataryalarıyla bir araya getiriyor.\n\nKaynak, iki şirketin güç aktarma ve batarya sistemlerini birlikte test ettiğini aktarıyor. Bu yaklaşımın, farklı tedarikçilerin bileşenlerini entegre etmek için gereken mühendislik çalışmasını ve geliştirme riskini azaltması hedefleniyor.\n\nDuyuruda belirli bir makine uygulaması, batarya kapasitesi, motor gücü veya saha performansı verisi paylaşılmıyor. Geliştirme süresi ve maliyetindeki olası kazanımlar şirketlerin beklentisi olarak değerlendirilmeli.",
+    "why_it_matters": "Önceden eşleştirilmiş batarya ve e-tahrik sistemleri, iş ve özel amaçlı araç üreticilerinin elektrifikasyon entegrasyonunu kolaylaştırabilir. Ancak uygulama örneği ve ölçülebilir performans verisi olmadan çözümün belirli makine sınıflarına uygunluğu değerlendirilemiyor.",
+    "key_facts": [
+      "Anlaşma, Danfoss Power Solutions’ın Editron bölümü ile Proterra arasında yapıldı.",
+      "Çözüm, Editron elektrikli güç aktarma sistemi ile Proterra ağır hizmet bataryalarını eşleştiriyor.",
+      "Hedef pazar Kuzey Amerika’daki ağır hizmet ve özel amaçlı araç OEM’leri.",
+      "Kaynağa göre iki şirket bileşenleri birlikte test etti."
+    ],
+    "format": "haber",
+    "sector": "is-makinalari",
+    "subsector": null,
+    "technologies": [
+      "elektrifikasyon",
+      "yuruyus-guc-aktarma"
+    ],
+    "tags": [
+      "Danfoss Editron",
+      "Proterra",
+      "elektrikli güç aktarma",
+      "ağır hizmet araçları",
+      "batarya"
+    ],
+    "source_name": "Powertrain International Off-Highway",
+    "source_url": "https://www.powertraininternationalweb.com/sustainability/danfoss-proterra-electrification/",
+    "source_published_at": "2026-12-11T07:14:18.000Z",
+    "site_published_at": "2026-12-15T01:30:20.622Z",
+    "hero_image": "",
+    "publish_mode": "automatic"
+  },
+  {
     "id": "ef309703edc7792c",
     "slug": "robonets-cin-de-otonom-maden-tasimaciligi-pazarina-giriyor",
     "title": "RoboNets, Çin’de otonom maden taşımacılığı pazarına giriyor",

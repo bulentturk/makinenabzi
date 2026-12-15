@@ -3016,7 +3016,7 @@
   },
   {
     "id": "187f4eb14dfd6426",
-    "status": "drafted",
+    "status": "published",
     "title_original": "Danfoss and Proterra team up for heavy-duty vehicle electrification",
     "source_name": "Powertrain International Off-Highway",
     "source_url": "https://www.powertraininternationalweb.com/sustainability/danfoss-proterra-electrification/",
@@ -3072,7 +3072,9 @@
         "Geliştirme süresi, maliyet ve risk azaltımına ilişkin sonuçlar ölçülmüş bulgular değil, anlaşmanın hedefleri olarak aktarılıyor."
       ],
       "generated_at": "2026-12-11T07:32:56.743Z",
-      "generated_by": "github-models"
+      "generated_by": "github-models",
+      "review_result": "auto_published",
+      "reviewed_at": "2026-12-15T01:30:20.622Z"
     }
   },
   {
