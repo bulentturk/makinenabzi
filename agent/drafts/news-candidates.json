@@ -62,6 +62,35 @@
     "subsector": null
   },
   {
+    "id": "6a87cb1aba6f5f8b",
+    "status": "candidate",
+    "title_original": "HD Hyundai leads autonomous excavator digital twin project",
+    "source_name": "iVT International",
+    "source_url": "https://www.ivtinternational.com/news/technology/hd-hyundai-leads-autonomous-excavator-digital-twin-project.html",
+    "source_feed": "https://www.ivtinternational.com/feed",
+    "published_at": "2026-12-14T15:40:38.000Z",
+    "discovered_at": "2026-12-15T11:56:11.485Z",
+    "sector": "is-makinalari",
+    "subsector": null,
+    "technologies": [
+      "otonomi-ai",
+      "elektronik-telematik"
+    ],
+    "relevance_score": 166,
+    "editorial_fit_score": 79,
+    "summary_source": "HD Hyundai XiteSolution is to lead a national research and development (R&D) project to create a simulation-based digital twin platform for artificial intelligence (AI)-powered autonomous excavators. The Hyundai business will [...] The post HD Hyundai leads autonomous excavator digital twin project appeared first on Industrial Vehicle Technology International.",
+    "editorial": {
+      "title_tr": "",
+      "dek_tr": "",
+      "summary_tr": "",
+      "why_it_matters_tr": "",
+      "seo_title": "",
+      "meta_description": "",
+      "hero_image": "",
+      "reviewed": false
+    }
+  },
+  {
     "id": "b0cd8ab295d2ff0e",
     "status": "drafted",
     "title_original": "Chitian Motor displays world class battery electric truck line up at bauma CHINA",
@@ -3012,69 +3041,6 @@
       ],
       "generated_at": "2026-11-11T12:20:05.475Z",
       "generated_by": "github-models"
-    }
-  },
-  {
-    "id": "187f4eb14dfd6426",
-    "status": "published",
-    "title_original": "Danfoss and Proterra team up for heavy-duty vehicle electrification",
-    "source_name": "Powertrain International Off-Highway",
-    "source_url": "https://www.powertraininternationalweb.com/sustainability/danfoss-proterra-electrification/",
-    "source_feed": "https://www.powertraininternationalweb.com/category/off-highway/feed/",
-    "published_at": "2026-12-11T07:14:18.000Z",
-    "discovered_at": "2026-12-11T07:32:04.017Z",
-    "sector": "is-makinalari",
-    "subsector": null,
-    "technologies": [
-      "elektrifikasyon",
-      "yuruyus-guc-aktarma"
-    ],
-    "relevance_score": 154,
-    "editorial_fit_score": 91,
-    "summary_source": "The two companies have signed a strategic agreement to supply North American heavy-duty and specialty vehicle OEMs with tested, pre-validated electrification solutions, integrating their respective electric drivetrain and battery systems to reduce development risks, costs, and time-to-market The post Danfoss and Proterra team up for heavy-duty vehicle electrification appeared first on Powertrain International.",
-    "editorial": {
-      "title_tr": "Danfoss Editron ve Proterra, ağır hizmet araçlarının elektrifikasyonu için anlaştı",
-      "dek_tr": "Şirketler, Danfoss Editron elektrikli güç aktarma sistemlerini Proterra bataryalarıyla eşleştiren çözümler sunmayı planlıyor. Ortak açıklamanın aktarılan içeriğinde, bileşenlerin birlikte test edildiği belirtiliyor.",
-      "summary_tr": "Danfoss Power Solutions bünyesindeki Editron bölümü ile Proterra, Kuzey Amerika’daki ağır hizmet ve özel amaçlı araç üreticilerine yönelik stratejik bir anlaşma imzaladı. Sunulması planlanan çözüm, Editron’un elektrikli güç aktarma sistemlerini Proterra’nın ağır hizmet bataryalarıyla bir araya getiriyor.\n\nKaynak, iki şirketin güç aktarma ve batarya sistemlerini birlikte test ettiğini aktarıyor. Bu yaklaşımın, farklı tedarikçilerin bileşenlerini entegre etmek için gereken mühendislik çalışmasını ve geliştirme riskini azaltması hedefleniyor.\n\nDuyuruda belirli bir makine uygulaması, batarya kapasitesi, motor gücü veya saha performansı verisi paylaşılmıyor. Geliştirme süresi ve maliyetindeki olası kazanımlar şirketlerin beklentisi olarak değerlendirilmeli.",
-      "why_it_matters_tr": "Önceden eşleştirilmiş batarya ve e-tahrik sistemleri, iş ve özel amaçlı araç üreticilerinin elektrifikasyon entegrasyonunu kolaylaştırabilir. Ancak uygulama örneği ve ölçülebilir performans verisi olmadan çözümün belirli makine sınıflarına uygunluğu değerlendirilemiyor.",
-      "seo_title": "Danfoss Editron ve Proterra’dan e-tahrik iş birliği",
-      "meta_description": "Danfoss Editron ve Proterra, Kuzey Amerika’daki ağır hizmet ve özel araç üreticilerine yönelik e-tahrik ve batarya çözümleri sunmak için anlaştı.",
-      "hero_image": "",
-      "reviewed": false,
-      "key_facts": [
-        "Anlaşma, Danfoss Power Solutions’ın Editron bölümü ile Proterra arasında yapıldı.",
-        "Çözüm, Editron elektrikli güç aktarma sistemi ile Proterra ağır hizmet bataryalarını eşleştiriyor.",
-        "Hedef pazar Kuzey Amerika’daki ağır hizmet ve özel amaçlı araç OEM’leri.",
-        "Kaynağa göre iki şirket bileşenleri birlikte test etti."
-      ],
-      "suggested_tags": [
-        "Danfoss Editron",
-        "Proterra",
-        "elektrikli güç aktarma",
-        "ağır hizmet araçları",
-        "batarya"
-      ],
-      "suggested_sector": "is-makinalari",
-      "editorial_format": "haber",
-      "suggested_technologies": [
-        "elektrifikasyon",
-        "yuruyus-guc-aktarma"
-      ],
-      "source_facts_used": [
-        "Danfoss Editron ile Proterra’nın stratejik anlaşma imzaladığı bilgisi.",
-        "Editron güç aktarma sistemlerinin Proterra ağır hizmet bataryalarıyla eşleştirileceği bilgisi.",
-        "Çözümün Kuzey Amerika’daki ağır hizmet ve özel amaçlı araç OEM’lerini hedeflediği bilgisi.",
-        "Şirketlerin ilgili sistemleri birlikte test ettiği bilgisi."
-      ],
-      "uncertainty_notes": [
-        "Girdi, sektör yayını haberini içeriyor; üretici açıklamasının tam metni veya birincil teknik doküman sunulmuyor.",
-        "Bir makine modeli, teknik değer, saha uygulaması ya da bağımsız performans doğrulaması belirtilmemiş.",
-        "Geliştirme süresi, maliyet ve risk azaltımına ilişkin sonuçlar ölçülmüş bulgular değil, anlaşmanın hedefleri olarak aktarılıyor."
-      ],
-      "generated_at": "2026-12-11T07:32:56.743Z",
-      "generated_by": "github-models",
-      "review_result": "auto_published",
-      "reviewed_at": "2026-12-15T01:30:20.622Z"
     }
   },
   {
