@@ -63,7 +63,7 @@
   },
   {
     "id": "6a87cb1aba6f5f8b",
-    "status": "drafted",
+    "status": "published",
     "title_original": "HD Hyundai leads autonomous excavator digital twin project",
     "source_name": "iVT International",
     "source_url": "https://www.ivtinternational.com/news/technology/hd-hyundai-leads-autonomous-excavator-digital-twin-project.html",
@@ -118,7 +118,9 @@
         "Bağımsız saha testi veya performans ölçümü bulunmadığından dijital ikiz platformunun henüz somut iş verimi kazanımı sunulduğu yönünde yorum yapılmamalıdır."
       ],
       "generated_at": "2026-12-15T11:57:09.593Z",
-      "generated_by": "github-models"
+      "generated_by": "github-models",
+      "review_result": "auto_published",
+      "reviewed_at": "2026-12-16T02:15:46.060Z"
     }
   },
   {

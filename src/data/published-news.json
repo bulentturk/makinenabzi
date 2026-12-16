@@ -1,5 +1,39 @@
 [
   {
+    "id": "6a87cb1aba6f5f8b",
+    "slug": "hd-hyundai-otonom-ekskavator-icin-dijital-ikiz-projesinde-lider",
+    "title": "HD Hyundai, Otonom Ekskavatör İçin Dijital İkiz Projesinde Lider",
+    "dek": "HD Hyundai XiteSolution, yapay zekâ destekli otomatize ekskavatörler için simülasyon tabanlı bir dijital ikiz platformu geliştirecek ulusal araştırma projesini yönetecek.",
+    "summary": "HD Hyundai XiteSolution, yapay zekâ destekli otomatize ekskavatörlerin geliştirilmesine yönelik simülasyon tabanlı dijital ikiz platformu oluşturacak ulusal bir Ar-Ge projesine liderlik edecek.\n\nKaynak bilgide proje bütçesinin 4,2 milyon euro olduğu belirtiliyor. Dijital ikizin; otonom ekskavatörlerin yazılımını, algılama ve karar mekanizmalarını sanal ortamda test ederek geliştirme sürecine katkı sağlaması amaçlanıyor.",
+    "why_it_matters": "Dijital ikizler, otonom iş makinalarının iş döngülerini saha denemelerine geçmeden önce sanal ortamda değerlendirme potansiyeli taşıyor; bu yaklaşım doğrulanan teknik verilerle birlikte geliştirme süresini ve test maliyetlerini etkileyebilir.",
+    "key_facts": [
+      "HD Hyundai XiteSolution proje lideri olarak belirtiliyor.",
+      "Proje yapay zekâ destekli otomatize ekskavatörler için dijital ikiz platformu geliştirmeyi hedefliyor.",
+      "Platform simülasyon tabanlı olarak tanımlanıyor.",
+      "Kaynak sayfası proje bütçesini 4,2 milyon euro olarak gösteriyor."
+    ],
+    "format": "haber",
+    "sector": "is-makinalari",
+    "subsector": null,
+    "technologies": [
+      "otonomi-ai",
+      "elektronik-telematik"
+    ],
+    "tags": [
+      "HD Hyundai",
+      "HD Hyundai XiteSolution",
+      "Otonom ekskavatör",
+      "Dijital ikiz",
+      "Yapay zekâ"
+    ],
+    "source_name": "iVT International",
+    "source_url": "https://www.ivtinternational.com/news/technology/hd-hyundai-leads-autonomous-excavator-digital-twin-project.html",
+    "source_published_at": "2026-12-14T15:40:38.000Z",
+    "site_published_at": "2026-12-16T02:15:46.060Z",
+    "hero_image": "",
+    "publish_mode": "automatic"
+  },
+  {
     "id": "187f4eb14dfd6426",
     "slug": "danfoss-editron-ve-proterra-agir-hizmet-araclarinin-elektrifikasyonu-icin-anlasti",
     "title": "Danfoss Editron ve Proterra, ağır hizmet araçlarının elektrifikasyonu için anlaştı",
