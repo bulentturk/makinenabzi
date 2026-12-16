@@ -63,7 +63,7 @@
   },
   {
     "id": "873927a1255d43c9",
-    "status": "candidate",
+    "status": "drafted",
     "title_original": "EACON signs strategic cooperation agreement with battery wide body truck OEM Great Wall Heavy Industry",
     "source_name": "International Mining",
     "source_url": "https://im-mining.com/2026/12/16/eacon-signs-strategic-cooperation-agreement-with-battery-wide-body-truck-oem-great-wall-heavy-industry/",
@@ -80,14 +80,44 @@
     "editorial_fit_score": 89,
     "summary_source": "EACON has partnered with Jining, Shandong-based Great Wall Heavy Industry (GWMHi), part of the broader Great Wall Group headquartered in headquartered in Baoding, Hebei, under a strategic cooperation agreement covering a 300-truck initiative to advance integrated autonomous haulage solutions for open-pit mining operations. Signed in October 2026, the agreement brings together GWMHi’s mining truck manufacturing The post EACON signs strategic cooperation agreement with battery wide body truck OEM Great Wall Heavy Industry appeared first on International Mining.",
     "editorial": {
-      "title_tr": "",
-      "dek_tr": "",
-      "summary_tr": "",
-      "why_it_matters_tr": "",
-      "seo_title": "",
-      "meta_description": "",
+      "title_tr": "EACON ve Great Wall Heavy Industry’den 300 kamyonluk otonom madencilik iş birliği",
+      "dek_tr": "EACON ile Great Wall Heavy Industry, açık ocak madenciliğinde entegre otonom taşıma çözümlerini geliştirmek üzere stratejik iş birliği anlaşması imzaladı. Anlaşma, 300 kamyonluk bir girişimi kapsıyor.",
+      "summary_tr": "International Mining’in aktardığına göre EACON ve Jining merkezli Great Wall Heavy Industry (GWMHi), açık ocak madenciliğinde entegre otonom taşıma çözümleri için stratejik iş birliği anlaşması yaptı. Anlaşmanın Ekim 2026’da imzalandığı ve 300 kamyonluk bir girişimi kapsadığı bildiriliyor.\n\nKaynak başlığı, GWMHi’yi bataryalı geniş gövdeli kamyon üreticisi olarak tanımlıyor. Ancak sağlanan kaynak metni; kamyonların teknik özelliklerini, teslimat takvimini, çalışma sahasını veya otonom sistemin kapsamını açıklamıyor.",
+      "why_it_matters_tr": "Kamyon üreticisi ile otonom taşıma çözümleri sağlayıcısının iş birliği, açık ocaklarda elektrikli araçların ve otonom filoların birlikte uygulanmasına yönelik bir gelişme olabilir. 300 kamyonluk girişimin sahadaki kapsamı ve teknik ayrıntıları doğrulanmadan uygulama ölçeği ya da performansı hakkında sonuç çıkarmak mümkün değil.",
+      "seo_title": "EACON ve Great Wall Heavy Industry’den 300 kamyonluk anlaşma",
+      "meta_description": "EACON ile Great Wall Heavy Industry, açık ocak madenciliğinde entegre otonom taşıma çözümleri için 300 kamyonluk iş birliği anlaşması imzaladı.",
       "hero_image": "",
-      "reviewed": false
+      "reviewed": false,
+      "key_facts": [
+        "EACON ile Great Wall Heavy Industry stratejik iş birliği anlaşması imzaladı.",
+        "Anlaşma, açık ocak madenciliği için entegre otonom taşıma çözümlerini kapsıyor.",
+        "Kaynak, girişimin 300 kamyonluk olduğunu bildiriyor.",
+        "Anlaşmanın Ekim 2026’da imzalandığı aktarılıyor."
+      ],
+      "suggested_tags": [
+        "EACON",
+        "Great Wall Heavy Industry",
+        "otonom taşıma",
+        "açık ocak madenciliği",
+        "bataryalı maden kamyonu"
+      ],
+      "suggested_sector": "madencilik",
+      "editorial_format": "haber",
+      "suggested_technologies": [
+        "elektrifikasyon",
+        "otonomi-ai"
+      ],
+      "source_facts_used": [
+        "International Mining’in sağlanan metninde EACON ile Great Wall Heavy Industry arasında açık ocak madenciliğine yönelik stratejik iş birliği bildiriliyor.",
+        "Metin, girişimi 300 kamyonla ilişkilendiriyor ve anlaşmanın Ekim 2026’da imzalandığını belirtiyor.",
+        "Kaynak başlığı GWMHi’yi bataryalı geniş gövdeli kamyon üreticisi olarak tanımlıyor."
+      ],
+      "uncertainty_notes": [
+        "Kaynak sayfası 403 hatası nedeniyle alınamamış; değerlendirme yalnızca sağlanan başlık ve kısa metne dayanıyor.",
+        "Anlaşmanın 300 kamyonluk kapsamı, batarya sistemi, araç modelleri, otonomi seviyesi, saha ve takvim için üretici açıklamasıyla birincil kaynak doğrulaması gerekli."
+      ],
+      "generated_at": "2026-12-16T15:44:32.088Z",
+      "generated_by": "github-models"
     }
   },
   {
