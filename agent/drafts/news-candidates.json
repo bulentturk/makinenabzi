@@ -62,65 +62,32 @@
     "subsector": null
   },
   {
-    "id": "6a87cb1aba6f5f8b",
-    "status": "published",
-    "title_original": "HD Hyundai leads autonomous excavator digital twin project",
-    "source_name": "iVT International",
-    "source_url": "https://www.ivtinternational.com/news/technology/hd-hyundai-leads-autonomous-excavator-digital-twin-project.html",
-    "source_feed": "https://www.ivtinternational.com/feed",
-    "published_at": "2026-12-14T15:40:38.000Z",
-    "discovered_at": "2026-12-15T11:56:11.485Z",
-    "sector": "is-makinalari",
+    "id": "873927a1255d43c9",
+    "status": "candidate",
+    "title_original": "EACON signs strategic cooperation agreement with battery wide body truck OEM Great Wall Heavy Industry",
+    "source_name": "International Mining",
+    "source_url": "https://im-mining.com/2026/12/16/eacon-signs-strategic-cooperation-agreement-with-battery-wide-body-truck-oem-great-wall-heavy-industry/",
+    "source_feed": "https://im-mining.com/feed/",
+    "published_at": "2026-12-16T11:59:18.000Z",
+    "discovered_at": "2026-12-16T15:43:41.243Z",
+    "sector": "madencilik",
     "subsector": null,
     "technologies": [
-      "otonomi-ai",
-      "elektronik-telematik"
+      "elektrifikasyon",
+      "otonomi-ai"
     ],
     "relevance_score": 166,
-    "editorial_fit_score": 79,
-    "summary_source": "HD Hyundai XiteSolution is to lead a national research and development (R&D) project to create a simulation-based digital twin platform for artificial intelligence (AI)-powered autonomous excavators. The Hyundai business will [...] The post HD Hyundai leads autonomous excavator digital twin project appeared first on Industrial Vehicle Technology International.",
+    "editorial_fit_score": 89,
+    "summary_source": "EACON has partnered with Jining, Shandong-based Great Wall Heavy Industry (GWMHi), part of the broader Great Wall Group headquartered in headquartered in Baoding, Hebei, under a strategic cooperation agreement covering a 300-truck initiative to advance integrated autonomous haulage solutions for open-pit mining operations. Signed in October 2026, the agreement brings together GWMHi’s mining truck manufacturing The post EACON signs strategic cooperation agreement with battery wide body truck OEM Great Wall Heavy Industry appeared first on International Mining.",
     "editorial": {
-      "title_tr": "HD Hyundai, Otonom Ekskavatör İçin Dijital İkiz Projesinde Lider",
-      "dek_tr": "HD Hyundai XiteSolution, yapay zekâ destekli otomatize ekskavatörler için simülasyon tabanlı bir dijital ikiz platformu geliştirecek ulusal araştırma projesini yönetecek.",
-      "summary_tr": "HD Hyundai XiteSolution, yapay zekâ destekli otomatize ekskavatörlerin geliştirilmesine yönelik simülasyon tabanlı dijital ikiz platformu oluşturacak ulusal bir Ar-Ge projesine liderlik edecek.\n\nKaynak bilgide proje bütçesinin 4,2 milyon euro olduğu belirtiliyor. Dijital ikizin; otonom ekskavatörlerin yazılımını, algılama ve karar mekanizmalarını sanal ortamda test ederek geliştirme sürecine katkı sağlaması amaçlanıyor.",
-      "why_it_matters_tr": "Dijital ikizler, otonom iş makinalarının iş döngülerini saha denemelerine geçmeden önce sanal ortamda değerlendirme potansiyeli taşıyor; bu yaklaşım doğrulanan teknik verilerle birlikte geliştirme süresini ve test maliyetlerini etkileyebilir.",
-      "seo_title": "HD Hyundai Otonom Ekskavatör Dijital İkiz Projesini Yönetiyor",
-      "meta_description": "HD Hyundai XiteSolution, yapay zekâ destekli otomatize ekskavatörler için 4,2 milyon euroluk simülasyon tabanlı dijital ikiz projesine liderlik edecek.",
+      "title_tr": "",
+      "dek_tr": "",
+      "summary_tr": "",
+      "why_it_matters_tr": "",
+      "seo_title": "",
+      "meta_description": "",
       "hero_image": "",
-      "reviewed": false,
-      "key_facts": [
-        "HD Hyundai XiteSolution proje lideri olarak belirtiliyor.",
-        "Proje yapay zekâ destekli otomatize ekskavatörler için dijital ikiz platformu geliştirmeyi hedefliyor.",
-        "Platform simülasyon tabanlı olarak tanımlanıyor.",
-        "Kaynak sayfası proje bütçesini 4,2 milyon euro olarak gösteriyor."
-      ],
-      "suggested_tags": [
-        "HD Hyundai",
-        "HD Hyundai XiteSolution",
-        "Otonom ekskavatör",
-        "Dijital ikiz",
-        "Yapay zekâ"
-      ],
-      "suggested_sector": "is-makinalari",
-      "editorial_format": "haber",
-      "suggested_technologies": [
-        "otonomi-ai",
-        "elektronik-telematik"
-      ],
-      "source_facts_used": [
-        "HD Hyundai XiteSolution'ın ulusal bir Ar-Ge projesine liderlik edeceği",
-        "Projenin yapay zekâ destekli otonom ekskavatörler için simülasyon tabanlı dijital ikiz platformu geliştirmeyi hedeflediği",
-        "Kaynak sayfasının proje bütçesini 4,2 milyon euro olarak göstermesi"
-      ],
-      "uncertainty_notes": [
-        "Verilen içerikte projenin ortakları, süresi, uygulama takvimi ve teknik mimariye ilişkin ayrıntılar bulunmuyor.",
-        "Üretici veya resmî kurum birincil duyurusu elimizde bulunmadığı için bütçe ve proje kapsamı bağımsız teknik kaynakla teyit edilmelidir.",
-        "Bağımsız saha testi veya performans ölçümü bulunmadığından dijital ikiz platformunun henüz somut iş verimi kazanımı sunulduğu yönünde yorum yapılmamalıdır."
-      ],
-      "generated_at": "2026-12-15T11:57:09.593Z",
-      "generated_by": "github-models",
-      "review_result": "auto_published",
-      "reviewed_at": "2026-12-16T02:15:46.060Z"
+      "reviewed": false
     }
   },
   {
