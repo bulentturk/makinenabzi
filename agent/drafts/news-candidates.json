@@ -63,7 +63,7 @@
   },
   {
     "id": "5635448272ca0184",
-    "status": "candidate",
+    "status": "drafted",
     "title_original": "New Cat 6060 electric mining shovel out to help mines lower emissions, boost productivity",
     "source_name": "International Mining",
     "source_url": "https://im-mining.com/2026/12/17/new-cat-6060-electric-mining-shovel-out-to-help-mines-lower-emissions-boost-productivity/",
@@ -80,14 +80,43 @@
     "editorial_fit_score": 89,
     "summary_source": "From increasing productivity to lowering operating costs to reducing greenhouse gas (GHG) emissions, every mining operation faces its own set of unique challenges and priorities. The new Cat® 6060 electric hydraulic mining shovel gives customers another loading solution to match those needs, delivering zero direct carbon emissions while maintaining the productivity, durability and efficiency expected The post New Cat 6060 electric mining shovel out to help mines lower emissions, boost productivity appeared first on International Mining.",
     "editorial": {
-      "title_tr": "",
-      "dek_tr": "",
-      "summary_tr": "",
-      "why_it_matters_tr": "",
-      "seo_title": "",
-      "meta_description": "",
+      "title_tr": "Cat 6060 elektrikli madencilik kepçesi tanıtıldı",
+      "dek_tr": "Cat 6060, elektrikli-hidrolik bir maden yükleme makinesi olarak duyuruldu. Kaynak, makinenin doğrudan karbon emisyonu üretmediğini belirtiyor; teknik kapasite ve performans verileri paylaşılmıyor.",
+      "summary_tr": "International Mining’in haberine göre yeni Cat 6060, maden işletmelerine yönelik elektrikli-hidrolik bir yükleme çözümü olarak sunuluyor. Haberde makinenin doğrudan karbon emisyonu üretmediği ifade ediliyor.\n\nKaynak, üreticinin beklenen üretkenlik, dayanıklılık ve verimliliğin korunacağını belirttiğini aktarıyor. Ancak kova kapasitesi, güç sistemi, enerji gereksinimi veya performans ölçümleri gibi teknik ayrıntılar sağlanan metinde yer almıyor.",
+      "why_it_matters_tr": "Elektrikli maden yükleme makineleri, özellikle saha içi doğrudan emisyonların azaltılmasının hedeflendiği operasyonlarda değerlendirilebilir. Cat 6060’ın işletme koşullarına uygunluğu ve üretkenlik iddialarının kapsamı için daha ayrıntılı teknik veriler gerekir.",
+      "seo_title": "Cat 6060 elektrikli maden kepçesi duyuruldu",
+      "meta_description": "Cat 6060, elektrikli-hidrolik maden yükleme makinesi olarak tanıtıldı. Doğrudan emisyon iddiası aktarılsa da teknik kapasite verileri paylaşılmadı.",
       "hero_image": "",
-      "reviewed": false
+      "reviewed": false,
+      "key_facts": [
+        "Cat 6060, elektrikli-hidrolik maden kepçesi olarak duyuruldu.",
+        "Kaynak, makinenin doğrudan karbon emisyonu üretmediğini bildiriyor.",
+        "Sağlanan metinde kapasite ve performans ölçümleri bulunmuyor."
+      ],
+      "suggested_tags": [
+        "Cat 6060",
+        "elektrikli maden makinesi",
+        "madencilik",
+        "hidrolik kepçe"
+      ],
+      "suggested_sector": "madencilik",
+      "editorial_format": "haber",
+      "suggested_technologies": [
+        "elektrifikasyon",
+        "hidrolik"
+      ],
+      "source_facts_used": [
+        "International Mining haberinde Cat 6060 yeni elektrikli-hidrolik maden kepçesi olarak tanımlanıyor.",
+        "Kaynak metin makinenin doğrudan karbon emisyonu üretmediğini belirtiyor.",
+        "Üretkenlik, dayanıklılık ve verimliliğin korunacağı iddiası kaynakta yer alıyor."
+      ],
+      "uncertainty_notes": [
+        "Kaynak sayfası 403 hatası nedeniyle alınamadı; değerlendirme yalnızca sağlanan başlık ve kısa özet metnine dayanıyor.",
+        "Orijinal Cat duyurusu ve teknik dokümanlar sağlanmadığından emisyon, üretkenlik ve verimlilik iddiaları birincil kaynaktan doğrulanmalı.",
+        "Makinenin kapasitesi, elektrik beslemesi ve saha uygulamasına ilişkin ayrıntılar mevcut kaynak verisinde yok."
+      ],
+      "generated_at": "2026-12-17T19:38:46.519Z",
+      "generated_by": "github-models"
     }
   },
   {
