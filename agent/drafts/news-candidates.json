@@ -5448,7 +5448,7 @@
   },
   {
     "id": "bd1d87345eb2b117",
-    "status": "drafted",
+    "status": "published",
     "title_original": "Finalists announced for 2026 Gussies electric boat awards",
     "source_name": "Marine Industry News",
     "source_url": "https://marineindustrynews.co.uk/2026-gussies-electric-boat-awards-finalists/",
@@ -5501,7 +5501,9 @@
         "Kazananlar henüz açıklanmadığı için yalnızca ödül ve oylama süreci esas alınmıştır."
       ],
       "generated_at": "2026-12-10T20:28:27.805Z",
-      "generated_by": "github-models"
+      "generated_by": "github-models",
+      "review_result": "auto_published",
+      "reviewed_at": "2026-12-17T12:56:27.399Z"
     }
   },
   {
