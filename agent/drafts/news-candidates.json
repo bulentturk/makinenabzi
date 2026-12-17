@@ -62,6 +62,35 @@
     "subsector": null
   },
   {
+    "id": "5635448272ca0184",
+    "status": "candidate",
+    "title_original": "New Cat 6060 electric mining shovel out to help mines lower emissions, boost productivity",
+    "source_name": "International Mining",
+    "source_url": "https://im-mining.com/2026/12/17/new-cat-6060-electric-mining-shovel-out-to-help-mines-lower-emissions-boost-productivity/",
+    "source_feed": "https://im-mining.com/feed/",
+    "published_at": "2026-12-17T06:51:22.000Z",
+    "discovered_at": "2026-12-17T19:38:07.552Z",
+    "sector": "madencilik",
+    "subsector": null,
+    "technologies": [
+      "elektrifikasyon",
+      "hidrolik"
+    ],
+    "relevance_score": 166,
+    "editorial_fit_score": 89,
+    "summary_source": "From increasing productivity to lowering operating costs to reducing greenhouse gas (GHG) emissions, every mining operation faces its own set of unique challenges and priorities. The new Cat® 6060 electric hydraulic mining shovel gives customers another loading solution to match those needs, delivering zero direct carbon emissions while maintaining the productivity, durability and efficiency expected The post New Cat 6060 electric mining shovel out to help mines lower emissions, boost productivity appeared first on International Mining.",
+    "editorial": {
+      "title_tr": "",
+      "dek_tr": "",
+      "summary_tr": "",
+      "why_it_matters_tr": "",
+      "seo_title": "",
+      "meta_description": "",
+      "hero_image": "",
+      "reviewed": false
+    }
+  },
+  {
     "id": "873927a1255d43c9",
     "status": "drafted",
     "title_original": "EACON signs strategic cooperation agreement with battery wide body truck OEM Great Wall Heavy Industry",
@@ -5444,66 +5473,6 @@
       ],
       "generated_at": "2026-10-23T19:03:05.099Z",
       "generated_by": "github-models"
-    }
-  },
-  {
-    "id": "bd1d87345eb2b117",
-    "status": "published",
-    "title_original": "Finalists announced for 2026 Gussies electric boat awards",
-    "source_name": "Marine Industry News",
-    "source_url": "https://marineindustrynews.co.uk/2026-gussies-electric-boat-awards-finalists/",
-    "source_feed": "https://marineindustrynews.co.uk/feed/",
-    "published_at": "2026-12-10T10:00:25.000Z",
-    "discovered_at": "2026-12-10T20:27:00.074Z",
-    "sector": "marine-yatcilik",
-    "subsector": null,
-    "technologies": [
-      "elektrifikasyon"
-    ],
-    "relevance_score": 146,
-    "editorial_fit_score": 79,
-    "summary_source": "The finalists for the 2026 Gustave Trouvé Awards for Excellence in Electric Boats and Boating, known as The Gussies, have been announced, with 63 boats selected across 10 categories. Public voting is now open until 10 January 2027. “What The Gussies vividly demonstrate is that ‘an electric boat’ is now any kind of boat. It […] The post Finalists announced for 2026 Gussies electric boat awards appeared first on Marine Industry News.",
-    "editorial": {
-      "title_tr": "2026 Gussies Elektrikli Tekne Ödülleri İçin 63 Finalist Açıklandı",
-      "dek_tr": "Gustave Trouvé Elektrikli Tekneler ve Elektrikli Tekneciliği Mükemmellik Ödülleri'nde 10 kategoride finalistler belirlendi. Halk oylaması 10 Ocak 2027'ye kadar açık.",
-      "summary_tr": "2026 Gustave Trouvé Elektrikli Tekneler ve Elektrikli Tekneciliği Mükemmellik Ödülleri, The Gussies adıyla 10 kategoride 63 tekneyi finalist olarak seçti. Finalistler, 24 ülkedeki elektrikli tekne, hidrofoil, iş botu ve ticari yolcu gemisi projelerini temsil ediyor.\n\nOylamaya 10 Ocak 2027 tarihine kadar katılınabiliyor. Jüri sonuçları, halk oylarının yanı sıra uluslararası elektrikli tekne uzmanlarının ve önceki Gussies kazananlarının değerlendirmeleriyle belirleniyor.",
-      "why_it_matters_tr": "Finallerde elektrikli tahrikin rekreasyonel teknelerden yük gemileri ve römorkörlere kadar geniş bir uygulama alanına yayılması, denizcilik sektöründe elektrifikasyonun yalnızca niş bir ürün segmenti olmadığını gösteriyor.",
-      "seo_title": "2026 Gussies'te 63 Elektrikli Tekne Finalisti",
-      "meta_description": "2026 Gussies elektrikli tekne ödüllerinde 10 kategoride 63 finalist belirlendi; halk oylaması 10 Ocak 2027'ye kadar sürüyor.",
-      "hero_image": "",
-      "reviewed": false,
-      "key_facts": [
-        "2026 Gussies ödüllerinde 10 kategoride 63 finalist seçildi.",
-        "Finalistler 24 ülkeden ve altı kıtadan elektrikli tekne uzmanları panelince belirlendi.",
-        "Halk oylaması 10 Ocak 2027'de sona eriyor.",
-        "Finalistler; 130 metre ölçüsündeki pil-elektrikli kargo gemisi dahil birçok ticari ve rekreasyonel elektrikli tekneyi kapsıyor."
-      ],
-      "suggested_tags": [
-        "Elektrikli tekneler",
-        "Gussies",
-        "Denizcilik elektrifikasyonu",
-        "Hidrofoil",
-        "Elektrikli tahrik"
-      ],
-      "suggested_sector": "marine-yatcilik",
-      "editorial_format": "haber",
-      "suggested_technologies": [
-        "elektrifikasyon"
-      ],
-      "source_facts_used": [
-        "The Gussies tarafından 10 kategoride 63 finalist açıklandı.",
-        "Finallere 24 ülkeden 6 kıtaya yayılan adaylar seçildi.",
-        "Halk oylaması 10 Ocak 2027 tarihine kadar açık.",
-        "Adaylar arasında 130 metre kargo gemisi ve farklı elektrikli iş/rekreasyon botları bulunuyor."
-      ],
-      "uncertainty_notes": [
-        "Kaynak metninde finalist listesi veya teknik ekipmanlara ilişkin tek tek model bilgileri bulunmuyor.",
-        "Kazananlar henüz açıklanmadığı için yalnızca ödül ve oylama süreci esas alınmıştır."
-      ],
-      "generated_at": "2026-12-10T20:28:27.805Z",
-      "generated_by": "github-models",
-      "review_result": "auto_published",
-      "reviewed_at": "2026-12-17T12:56:27.399Z"
     }
   },
   {
