@@ -873,7 +873,7 @@
   },
   {
     "id": "d7a74b6dc00da8f3",
-    "status": "candidate",
+    "status": "drafted",
     "title_original": "TOMRA Mining’s sensor-based ore sorting tech heading to Metso",
     "source_name": "International Mining",
     "source_url": "https://im-mining.com/2026/12/17/tomra-minings-sensor-based-ore-sorting-tech-heading-to-metso/",
@@ -889,14 +889,42 @@
     "editorial_fit_score": 67,
     "summary_source": "Metso has signed an agreement to acquire the mining business of TOMRA Sorting AS, bringing sensor-based ore sorting technology into the OEM’s mineral processing offering. Metso and TOMRA Mining already had a long-standing collaboration dating back to 2014 when Outotec agreed on a non-exclusive cooperation to supply particle ore sorting solutions for the mining and The post TOMRA Mining’s sensor-based ore sorting tech heading to Metso appeared first on International Mining.",
     "editorial": {
-      "title_tr": "",
-      "dek_tr": "",
-      "summary_tr": "",
-      "why_it_matters_tr": "",
-      "seo_title": "",
-      "meta_description": "",
+      "title_tr": "Metso, TOMRA Mining’in cevher ayıklama işini devralmak için anlaşma imzaladı",
+      "dek_tr": "Anlaşma, sensör tabanlı cevher ayıklama teknolojisini Metso’nun mineral işleme portföyüne taşımayı hedefliyor. Tarafların iş birliği 2014’e uzanıyor.",
+      "summary_tr": "International Mining’in aktardığına göre Metso, TOMRA Sorting AS’nin madencilik iş kolunu devralmak üzere anlaşma imzaladı. Bu iş kolunun sensör tabanlı cevher ayıklama teknolojisi, Metso’nun mineral işleme çözümlerine eklenecek.\n\nMetso ile TOMRA Mining’in iş birliği 2014’e dayanıyor. Kaynak, o yıl Outotec’in madencilik ve mineral işleme alanlarında parçacık cevher ayıklama çözümlerinin tedariki için münhasır olmayan bir iş birliği kararlaştırdığını belirtiyor.",
+      "why_it_matters_tr": "Cevher ayıklama, maden işleme hattındaki bir teknoloji alanı olarak ekipman portföylerini ve tedarikçi ilişkilerini etkileyebilir. Ancak anlaşmanın kapsamı ve uygulama sonuçları bu kaynakta ayrıntılandırılmadığından, sektörel etkisi şimdilik sınırlı değerlendirilebilir.",
+      "seo_title": "Metso, TOMRA Mining iş kolunu devralmak için anlaştı",
+      "meta_description": "Metso, TOMRA Sorting’in madencilik iş kolunu devralmak üzere anlaşma imzaladı. Sensör tabanlı cevher ayıklama teknolojisinin portföye eklenmesi hedefleniyor.",
       "hero_image": "",
-      "reviewed": false
+      "reviewed": false,
+      "key_facts": [
+        "Metso, TOMRA Sorting AS’nin madencilik iş kolunu devralmak üzere anlaşma imzaladı.",
+        "Kaynağa göre iş kolu sensör tabanlı cevher ayıklama teknolojisini içeriyor.",
+        "Taraflar arasındaki iş birliğinin başlangıcı 2014’teki münhasır olmayan tedarik iş birliğine dayanıyor."
+      ],
+      "suggested_tags": [
+        "Metso",
+        "TOMRA Mining",
+        "cevher ayıklama",
+        "sensör teknolojisi",
+        "mineral işleme"
+      ],
+      "suggested_sector": "madencilik",
+      "editorial_format": "haber",
+      "suggested_technologies": [
+        "elektronik-telematik"
+      ],
+      "source_facts_used": [
+        "Metso’nun TOMRA Sorting AS madencilik iş kolunu devralmak üzere anlaşma imzaladığı bilgisi",
+        "Sensör tabanlı cevher ayıklama teknolojisinin Metso’nun mineral işleme portföyüne katılmasının hedeflendiği bilgisi",
+        "2014’te başlayan münhasır olmayan cevher ayıklama çözümleri iş birliği bilgisi"
+      ],
+      "uncertainty_notes": [
+        "Kaynak, International Mining’in ikincil haber metnidir; orijinal Metso veya TOMRA açıklaması girdi içinde bulunmuyor. Anlaşmanın kapsamı ve teknik ayrıntılar birincil kaynaklardan doğrulanmalı.",
+        "Anlaşmanın kapanış koşulları ve tamamlanma takvimi verilen kaynak metninde belirtilmiyor."
+      ],
+      "generated_at": "2026-12-18T19:38:39.165Z",
+      "generated_by": "github-models"
     }
   },
   {
