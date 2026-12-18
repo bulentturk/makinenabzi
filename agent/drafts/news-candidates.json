@@ -1443,7 +1443,7 @@
   },
   {
     "id": "fc911a9f4fc162ef",
-    "status": "drafted",
+    "status": "published",
     "title_original": "XCMG’s battery electric XDE260E giant unveiled to the crowds at bauma CHINA",
     "source_name": "International Mining",
     "source_url": "https://im-mining.com/2026/11/24/xcmgs-battery-electric-xde260e-giant-unveiled-to-the-crowds-at-bauma-china/",
@@ -1495,7 +1495,9 @@
         "Üretici duyurusu veya birincil teknik kaynakla XDE260E'nin resmi teknik özellikleri doğrulanmalıdır."
       ],
       "generated_at": "2026-11-24T23:51:02.006Z",
-      "generated_by": "github-models"
+      "generated_by": "github-models",
+      "review_result": "auto_published",
+      "reviewed_at": "2026-12-18T12:37:25.270Z"
     }
   },
   {
