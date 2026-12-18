@@ -872,6 +872,34 @@
     }
   },
   {
+    "id": "d7a74b6dc00da8f3",
+    "status": "candidate",
+    "title_original": "TOMRA Mining’s sensor-based ore sorting tech heading to Metso",
+    "source_name": "International Mining",
+    "source_url": "https://im-mining.com/2026/12/17/tomra-minings-sensor-based-ore-sorting-tech-heading-to-metso/",
+    "source_feed": "https://im-mining.com/feed/",
+    "published_at": "2026-12-17T08:34:32.000Z",
+    "discovered_at": "2026-12-18T19:37:31.323Z",
+    "sector": "madencilik",
+    "subsector": null,
+    "technologies": [
+      "elektronik-telematik"
+    ],
+    "relevance_score": 158,
+    "editorial_fit_score": 67,
+    "summary_source": "Metso has signed an agreement to acquire the mining business of TOMRA Sorting AS, bringing sensor-based ore sorting technology into the OEM’s mineral processing offering. Metso and TOMRA Mining already had a long-standing collaboration dating back to 2014 when Outotec agreed on a non-exclusive cooperation to supply particle ore sorting solutions for the mining and The post TOMRA Mining’s sensor-based ore sorting tech heading to Metso appeared first on International Mining.",
+    "editorial": {
+      "title_tr": "",
+      "dek_tr": "",
+      "summary_tr": "",
+      "why_it_matters_tr": "",
+      "seo_title": "",
+      "meta_description": "",
+      "hero_image": "",
+      "reviewed": false
+    }
+  },
+  {
     "id": "3a214dbe87e1b802",
     "status": "drafted",
     "title_original": "VIDEO: Oxa’s NexSys terminal tractor is certified as autonomous mobile machinery",
@@ -1439,65 +1467,6 @@
       ],
       "generated_at": "2026-11-25T15:12:30.787Z",
       "generated_by": "github-models"
-    }
-  },
-  {
-    "id": "fc911a9f4fc162ef",
-    "status": "published",
-    "title_original": "XCMG’s battery electric XDE260E giant unveiled to the crowds at bauma CHINA",
-    "source_name": "International Mining",
-    "source_url": "https://im-mining.com/2026/11/24/xcmgs-battery-electric-xde260e-giant-unveiled-to-the-crowds-at-bauma-china/",
-    "source_feed": "https://im-mining.com/feed/",
-    "published_at": "2026-11-24T13:15:11.000Z",
-    "discovered_at": "2026-11-24T15:26:21.275Z",
-    "sector": "madencilik",
-    "subsector": null,
-    "technologies": [
-      "elektrifikasyon"
-    ],
-    "relevance_score": 158,
-    "editorial_fit_score": 77,
-    "summary_source": "On the same day that SANY showed off its new SET260E battery electric truck – XCMG wowed the crowds, including IM Editorial Director Paul Moore, with its ultraclass battery offering – the XDE260E. This is a very important moment and truck for XCMG. IM first sat down with Jiansen Liu, XCMG Group VP with mining The post XCMG’s battery electric XDE260E giant unveiled to the crowds at bauma CHINA appeared first on International Mining.",
-    "editorial": {
-      "title_tr": "XCMG, Bataryalı XDE260E Ultraclass Kamyonu bauma CHINA'da Tanıttı",
-      "dek_tr": "XCMG, bauma CHINA'da bataryalı ultraclass sınıfı XDE260E madencilik kamyonunu görücüye çıkarıyor.",
-      "summary_tr": "Uluslararası Maden kaynaklarına göre XCMG, XDE260E adlı bataryalı elektrikli kamyonu etkinlikte sergiledi. Aynı günün SANY SET260E duyurusuyla birlikte iki bataryalı ultraclass teklifinin gündeme geldiği belirtiliyor.\n\nKaynak, kamyonun teknik özellikleri, kapasitesi, batarya sistemi veya çalışma performansı hakkında ayrıntı vermiyor.",
-      "why_it_matters_tr": "Ultraclass madencilik kamyonlarının elektrikli tahrike geçmesi, açık ocak operasyonlarında enerji altyapısı, batarya yönetimi ve vardiya planlaması gibi uygulama alanlarını öne çıkarıyor. XDE260E için somut saha verisi henüz açık metinde bulunmuyor.",
-      "seo_title": "XCMG XDE260E Bataryalı Madenci Kamyonunu Tanıttı",
-      "meta_description": "XCMG, bauma CHINA'da bataryalı ultraclass madencilik kamyonu XDE260E'yi tanıttı; teknik özellikler ve saha verileri henüz doğrulanmadı.",
-      "hero_image": "",
-      "reviewed": false,
-      "key_facts": [
-        "XCMG, XDE260E adlı bataryalı ultraclass madencilik kamyonunu bauma CHINA'da sergiledi",
-        "SANY'nin SET260E bataryalı kamyonu aynı dönemde duyuruldu",
-        "Kaynak, XCMG'nin kamyonu önemli bir ürün olarak değerlendirdiğini aktarıyor"
-      ],
-      "suggested_tags": [
-        "XCMG",
-        "XDE260E",
-        "ultraclass kamyon",
-        "bataryalı madencilik",
-        "bauma CHINA"
-      ],
-      "suggested_sector": "madencilik",
-      "editorial_format": "haber",
-      "suggested_technologies": [
-        "elektrifikasyon",
-        "yuruyus-guc-aktarma"
-      ],
-      "source_facts_used": [
-        "XCMG'nin XDE260E bataryalı ultraclass kamyonunu bauma CHINA'da sergilediği",
-        "Uluslararası Maden'in XCMG genel müdür yardımcısıyla bir görüşme yaptığını belirtmesi",
-        "Aynı gün SANY'nin SET260E bataryalı kamyonunu duyurduğu"
-      ],
-      "uncertainty_notes": [
-        "Taşıma kapasitesi, motor veya batarya sistemi, menzil, şarj süresi ve bağımsız saha performansı gibi teknik ayrıntılar bulunmuyor.",
-        "Üretici duyurusu veya birincil teknik kaynakla XDE260E'nin resmi teknik özellikleri doğrulanmalıdır."
-      ],
-      "generated_at": "2026-11-24T23:51:02.006Z",
-      "generated_by": "github-models",
-      "review_result": "auto_published",
-      "reviewed_at": "2026-12-18T12:37:25.270Z"
     }
   },
   {
