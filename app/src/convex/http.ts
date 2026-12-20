@@ -19,13 +19,26 @@ interface FeedArticle {
   publishedAt: number;
 }
 
+// Üretilen kod biçimi (bkz. rss.ts).
+const RSS_TOKEN_PATTERN = /^[a-f0-9]{32}$/;
+
+// XML 1.0'da izin verilmeyen denetim karakterlerini atar, sonra özel
+// karakterleri kaçırır. Başlık, özet, kategori ve adres alanlarında kullanılır.
 function xmlEscape(value: string): string {
-  return value
+  return String(value ?? "")
+    .replace(/[\u0000-\u0008\u000B\u000C\u000E-\u001F\u007F]/g, "")
     .replace(/&/g, "&amp;")
     .replace(/</g, "&lt;")
     .replace(/>/g, "&gt;")
     .replace(/"/g, "&quot;")
     .replace(/'/g, "&apos;");
+}
+
+function rssDate(timestamp: number): string {
+  const date = new Date(timestamp);
+  return Number.isNaN(date.getTime())
+    ? new Date(0).toUTCString()
+    : date.toUTCString();
 }
 
 function buildRssXml(feed: { articles: FeedArticle[] }): string {
@@ -36,9 +49,9 @@ function buildRssXml(feed: { articles: FeedArticle[] }): string {
       return [
         "    <item>",
         `      <title>${xmlEscape(article.title)}</title>`,
-        `      <link>${link}</link>`,
-        `      <guid isPermaLink="true">${link}</guid>`,
-        `      <pubDate>${new Date(article.publishedAt).toUTCString()}</pubDate>`,
+        `      <link>${xmlEscape(link)}</link>`,
+        `      <guid isPermaLink="true">${xmlEscape(link)}</guid>`,
+        `      <pubDate>${rssDate(article.publishedAt)}</pubDate>`,
         `      <category>${xmlEscape(article.category)}</category>`,
         `      <description>${xmlEscape(article.summary)}</description>`,
         "    </item>",
@@ -50,7 +63,7 @@ function buildRssXml(feed: { articles: FeedArticle[] }): string {
     '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">',
     "  <channel>",
     "    <title>Makine Nabzı · Kişisel akış</title>",
-    `    <link>${SITE}/haberler/</link>`,
+    `    <link>${xmlEscape(`${SITE}/haberler/`)}</link>`,
     "    <description>Takip listenize göre süzülen Makine Nabzı haberleri.</description>",
     "    <language>tr</language>",
     `    <lastBuildDate>${lastBuild}</lastBuildDate>`,
@@ -81,7 +94,7 @@ http.route({
       .replace(/^\/rss\//, "")
       .replace(/\.xml$/, "")
       .replace(/\/$/, "");
-    if (token.length < 16) {
+    if (!RSS_TOKEN_PATTERN.test(token)) {
       return textResponse("Geçersiz RSS bağlantısı.", 404);
     }
     const feed = await ctx.runQuery(internal.rss.personalFeed, { token });

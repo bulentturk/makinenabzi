@@ -862,6 +862,10 @@ function WatchList({
   const rotateRss = useMutation(api.rss.rotateRssToken);
   const [rssBusy, setRssBusy] = useState<null | "create" | "rotate">(null);
   const [rssCopied, setRssCopied] = useState(false);
+  const [rssMsg, setRssMsg] = useState<{
+    tone: "ok" | "err";
+    text: string;
+  } | null>(null);
 
   const rssSiteBase = convexUrl
     .replace(/\.convex\.cloud\/?$/i, ".convex.site")
@@ -1110,18 +1114,25 @@ function WatchList({
 
   async function createRss() {
     setRssBusy("create");
+    setRssMsg(null);
     try {
       await ensureRss({});
       setRssCopied(false);
+      setRssMsg({
+        tone: "ok",
+        text: "Kişisel RSS bağlantınız oluşturuldu. Adresi kopyalayıp RSS okuyucunuza ekleyin.",
+      });
       onFlash({
         tone: "ok",
         text: "Kişisel RSS bağlantınız oluşturuldu.",
       });
     } catch (error) {
-      onFlash({
-        tone: "err",
-        text: errorMessage(error, "RSS bağlantısı oluşturulamadı, tekrar deneyin."),
-      });
+      const text = errorMessage(
+        error,
+        "RSS bağlantısı oluşturulamadı. Bağlantınız oluşmadı; tekrar deneyin.",
+      );
+      setRssMsg({ tone: "err", text });
+      onFlash({ tone: "err", text });
     } finally {
       setRssBusy(null);
     }
@@ -1136,18 +1147,25 @@ function WatchList({
       return;
     }
     setRssBusy("rotate");
+    setRssMsg(null);
     try {
       await rotateRss({});
       setRssCopied(false);
+      setRssMsg({
+        tone: "ok",
+        text: "RSS bağlantınız yenilendi. Eski adres artık çalışmaz; yeni adresi kopyalayın.",
+      });
       onFlash({
         tone: "ok",
         text: "RSS bağlantınız yenilendi. Eski adres artık çalışmaz.",
       });
     } catch (error) {
-      onFlash({
-        tone: "err",
-        text: errorMessage(error, "RSS bağlantısı yenilenemedi, tekrar deneyin."),
-      });
+      const text = errorMessage(
+        error,
+        "RSS bağlantısı yenilenemedi. Mevcut bağlantınız değişmedi; tekrar deneyin.",
+      );
+      setRssMsg({ tone: "err", text });
+      onFlash({ tone: "err", text });
     } finally {
       setRssBusy(null);
     }
@@ -1155,18 +1173,25 @@ function WatchList({
 
   async function copyRss() {
     if (!rssUrl) return;
+    setRssMsg(null);
     try {
+      if (!navigator.clipboard?.writeText) {
+        throw new Error("pano yok");
+      }
       await navigator.clipboard.writeText(rssUrl);
       setRssCopied(true);
+      setRssMsg({ tone: "ok", text: "RSS bağlantısı kopyalandı." });
       onFlash({ tone: "ok", text: "RSS bağlantısı kopyalandı." });
     } catch {
+      // Pano izni yoksa veya tarayıcı desteklemiyorsa adresi seçip uyar.
+      setRssCopied(false);
       const input = document.getElementById("rss-url") as HTMLInputElement | null;
       input?.focus();
       input?.select();
-      onFlash({
-        tone: "err",
-        text: "Kopyalama tarayıcıda engellendi. Bağlantı seçildi; Ctrl+C ile kopyalayın.",
-      });
+      const text =
+        "Bağlantı kopyalanamadı. Adres seçildi; Ctrl+C (veya Kopyala) ile kopyalayın.";
+      setRssMsg({ tone: "err", text });
+      onFlash({ tone: "err", text });
     }
   }
 
@@ -1424,6 +1449,15 @@ function WatchList({
             değiştirdiğinizde besleme kendiliğinden güncellenir. "Yenile"
             derseniz eski adres çalışmaz.
           </p>
+          {rssMsg && (
+            <p
+              className={`rss-msg ${rssMsg.tone}`}
+              role="status"
+              aria-live="polite"
+            >
+              {rssMsg.text}
+            </p>
+          )}
         </div>
         <p className="member-fine">
           Seçimleriniz hesabınıza kaydedilir; aynı hesap Android uygulamasında

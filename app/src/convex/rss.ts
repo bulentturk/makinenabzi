@@ -12,6 +12,8 @@ import { DEFAULT_PREFS } from "./news";
  */
 
 const MAX_ITEMS = 40;
+// Üretilen kod: 32 küçük harfli onaltılık karakter (crypto.randomUUID, tiresiz).
+const TOKEN_PATTERN = /^[a-f0-9]{32}$/;
 
 function newToken(): string {
   return crypto.randomUUID().replace(/-/g, "");
@@ -93,13 +95,15 @@ export const rotateRssToken = mutation({
 export const personalFeed = internalQuery({
   args: { token: v.string() },
   handler: async (ctx, args) => {
-    const token = args.token.trim();
-    if (token.length < 16) return null;
+    if (!TOKEN_PATTERN.test(args.token)) return null;
     const prefs = await ctx.db
       .query("notificationPrefs")
-      .withIndex("by_rss_token", (q) => q.eq("rssToken", token))
+      .withIndex("by_rss_token", (q) => q.eq("rssToken", args.token))
       .unique();
     if (!prefs) return null;
+    // Kod yalnızca takip süzgecini seçer. Akışa asla hesap bilgisi, e-posta,
+    // kod veya yayından kaldırılmış haber girmez; yalnız herkese açık alanlar
+    // döner (aşağıdaki açık eşleme).
     const rows = await ctx.db
       .query("articles")
       .withIndex("by_publishedAt")
@@ -111,13 +115,12 @@ export const personalFeed = internalQuery({
     const matched = rows
       .filter(
         (article) =>
+          article.isPublished !== false &&
           (categories.length === 0 || categories.includes(article.category)) &&
           (sources.length === 0 || sources.includes(article.source)),
       )
       .slice(0, MAX_ITEMS);
     return {
-      categories,
-      sources,
       articles: matched.map((article) => ({
         slug: article.slug,
         title: article.title,

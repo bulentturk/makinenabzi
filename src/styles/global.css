@@ -377,4 +377,7 @@ h1,h2,h3{line-height:1.12;margin:0}.hero h1{font-size:clamp(2.7rem,6vw,5.8rem);m
 .rss-box{display:grid;gap:10px;margin-top:10px}
 .rss-url{width:100%;padding:11px 12px;border:1px solid var(--line);border-radius:10px;background:rgba(8,17,26,.6);color:#e8f2f9;font:inherit;font-size:.8rem;font-family:ui-monospace,Consolas,monospace}
 .rss-url:focus{outline:2px solid var(--cyan);outline-offset:1px}
+.rss-msg{margin:10px 0 0;padding:10px 12px;border-radius:10px;border:1px solid var(--line);font-size:.82rem;line-height:1.5}
+.rss-msg.ok{border-color:rgba(95,208,255,.38);background:rgba(95,208,255,.09);color:#d8f2ff}
+.rss-msg.err{border-color:rgba(255,123,123,.4);background:rgba(255,123,123,.09);color:#ffd3d3}
 @media(max-width:620px){.nav-bell{width:36px;height:36px}}
