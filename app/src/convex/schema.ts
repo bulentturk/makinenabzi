@@ -77,6 +77,18 @@ const schema = defineSchema(
       emailWeekly: v.optional(v.boolean()),
     }).index("by_user", ["userId"]),
 
+    // Üye olmadan e-posta haber aboneliği (bkz. newsletter.ts).
+    subscribers: defineTable({
+      email: v.string(), // küçük harfe çevrilmiş adres
+      categories: v.array(v.string()), // boş dizi: tüm alanlar
+      token: v.string(), // abonelikten çıkma bağlantısındaki kod
+      active: v.boolean(),
+      createdAt: v.number(),
+      updatedAt: v.number(),
+    })
+      .index("by_email", ["email"])
+      .index("by_token", ["token"]),
+
     // Notifications actually delivered to a user (in-app inbox + browser push).
     notifications: defineTable({
       userId: v.id("users"),

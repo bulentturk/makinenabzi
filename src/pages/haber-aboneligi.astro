@@ -1,0 +1,40 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import NewsletterForm from '../components/NewsletterForm';
+import { CONVEX_URL as convexUrl } from '../lib/convex-url';
+
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const href = (p: string) => `${base}${p}`;
+---
+
+<BaseLayout
+  title="Haber Aboneliği"
+  description="Makine Nabzı haberlerini e-postayla alın: üye olmadan e-posta adresinizle abone olun, ilgi alanlarınızı seçin, haftalık özet her pazartesi gelen kutunuzda olsun."
+>
+  <section class="page-head"><div class="container">
+    <span class="eyebrow">E-posta</span>
+    <h1>Haber aboneliği</h1>
+    <p>Üye olmadan haberleri e-postayla takip edin. İlgi alanlarınızı seçin; haftalık özet her pazartesi sabahı e-postanıza gelir.</p>
+  </div></section>
+
+  <section class="section"><div class="container">
+    <div class="hesap-grid">
+      <div>
+        <NewsletterForm client:load convexUrl={convexUrl} />
+      </div>
+      <aside class="hesap-side">
+        <h2>Nasıl çalışır?</h2>
+        <ol class="hesap-steps">
+          <li><strong>E-postanızı yazın</strong><span>Hesap açmanız veya şifre belirlemeniz gerekmez.</span></li>
+          <li><strong>İlgi alanlarınızı seçin</strong><span>İsterseniz boş bırakın; tüm alanların özeti gelir.</span></li>
+          <li><strong>Her pazartesi okuyun</strong><span>Son 7 günün haberleri tek e-postada toplanır.</span></li>
+        </ol>
+        <p class="hesap-note">
+          Her e-postanın sonunda abonelikten çıkma bağlantısı vardır.
+          Üye hesaplar takip listesini <a href={href('/hesabim/')}>Hesabım</a> sayfasından yönetir.
+          Haber kaydetmek ve sektör takibi için <a href={href('/hesap/')}>ücretsiz hesap açın</a>.
+        </p>
+      </aside>
+    </div>
+  </div></section>
+</BaseLayout>

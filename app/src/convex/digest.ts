@@ -82,9 +82,10 @@ function buildDigest(input: {
   name?: string | null;
   categories: string[];
   articles: DigestArticle[];
-  weeks?: number;
+  /** Üye olmadan abone olanlara özel abonelikten çıkma bağlantısı. */
+  unsubscribeUrl?: string;
 }) {
-  const { name, categories, articles } = input;
+  const { name, categories, articles, unsubscribeUrl } = input;
   const firstName = name?.trim().split(/\s+/)[0] || "Merhaba";
   const scope =
     categories.length === 0
@@ -107,8 +108,16 @@ function buildDigest(input: {
     "",
     ...lines,
     "",
-    "Takip listenizi düzenlemek veya e-postayı kapatmak için:",
-    `${SITE}/hesabim/`,
+    ...(unsubscribeUrl
+      ? [
+          "Bu e-postayı Makine Nabzı haber aboneliği için alıyorsunuz.",
+          "Abonelikten çıkmak için:",
+          unsubscribeUrl,
+        ]
+      : [
+          "Takip listenizi düzenlemek veya e-postayı kapatmak için:",
+          `${SITE}/hesabim/`,
+        ]),
   ].join("\n");
 
   const itemsHtml = articles
@@ -133,7 +142,7 @@ function buildDigest(input: {
 <h1 style="margin:10px 0 4px;font-size:22px;line-height:1.3">Haftalık özet</h1>
 <p style="margin:0 0 22px;font-size:13px;color:#64748b">${escapeHtml(firstName)}, takip listeniz: ${escapeHtml(scope)}</p>
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0">${itemsHtml}</table>
-<p style="margin:8px 0 0;font-size:12px;line-height:1.6;color:#64748b">Takip listenizi düzenlemek veya e-postayı kapatmak için <a href="${SITE}/hesabim/" style="color:#0b7285">Hesabım</a> sayfanızı kullanın.<br><a href="${SITE}/haberler/" style="color:#0b7285">Tüm haberler</a></p>
+${unsubscribeUrl ? `<p style="margin:8px 0 0;font-size:12px;line-height:1.6;color:#64748b">Bu e-postayı Makine Nabzı haber aboneliği için alıyorsunuz. <a href="${escapeHtml(unsubscribeUrl)}" style="color:#0b7285">Abonelikten çıkın</a>.<br><a href="${SITE}/haberler/" style="color:#0b7285">Tüm haberler</a></p>` : `<p style="margin:8px 0 0;font-size:12px;line-height:1.6;color:#64748b">Takip listenizi düzenlemek veya e-postayı kapatmak için <a href="${SITE}/hesabim/" style="color:#0b7285">Hesabım</a> sayfanızı kullanın.<br><a href="${SITE}/haberler/" style="color:#0b7285">Tüm haberler</a></p>`}
 </td></tr></table>
 </body></html>`;
 
@@ -245,10 +254,38 @@ export const sendWeekly = internalAction({
       categories: string[];
     }[] = await ctx.runQuery(internal.digest.weeklyRecipients, {});
 
+    // Üye olmadan yalnız e-posta ile abone olanlar.
+    const subscribers: {
+      email: string;
+      categories: string[];
+      token: string;
+    }[] = await ctx.runQuery(internal.newsletter.activeSubscribers, {});
+
+    const memberEmails = new Set(
+      recipients.map((item) => item.email.trim().toLowerCase()),
+    );
+
+    const targets = [
+      ...recipients.map((item) => ({
+        email: item.email,
+        name: item.name,
+        categories: item.categories,
+        unsubscribeUrl: null as string | null,
+      })),
+      ...subscribers
+        .filter((item) => !memberEmails.has(item.email.trim().toLowerCase()))
+        .map((item) => ({
+          email: item.email,
+          name: null as string | null,
+          categories: item.categories,
+          unsubscribeUrl: `${SITE}/haber-aboneligi/?iptal=${encodeURIComponent(item.token)}`,
+        })),
+    ];
+
     let sent = 0;
     let skipped = 0;
     let failed = 0;
-    for (const recipient of recipients) {
+    for (const recipient of targets) {
       const picked = filterForUser(articles, recipient.categories);
       if (picked.length === 0) {
         skipped += 1;
@@ -258,6 +295,9 @@ export const sendWeekly = internalAction({
         name: recipient.name,
         categories: recipient.categories,
         articles: picked,
+        ...(recipient.unsubscribeUrl
+          ? { unsubscribeUrl: recipient.unsubscribeUrl }
+          : {}),
       });
       try {
         await sendEmail(recipient.email, mail.subject, mail.text, mail.html);

@@ -325,6 +325,24 @@ h1,h2,h3{line-height:1.12;margin:0}.hero h1{font-size:clamp(2.7rem,6vw,5.8rem);m
 .watch-feed li:last-child{border-bottom:0;padding-bottom:0}
 .watch-feed a{color:#e8f2f9;font-weight:700;font-size:.9rem;line-height:1.45;text-decoration:none}
 .watch-feed a:hover{color:var(--cyan)}
+
+/* Üye olmadan e-posta haber aboneliği */
+.newsletter-card{padding:26px 28px;border:1px solid var(--line);border-radius:var(--radius);background:linear-gradient(180deg,var(--surface),rgba(13,24,35,.72));box-shadow:var(--shadow)}
+.newsletter-card h2{font-size:clamp(1.35rem,2.2vw,1.75rem);letter-spacing:-.03em;margin-top:8px}
+.newsletter-form{display:grid;gap:16px;margin-top:18px;max-width:640px}
+.newsletter-cats{display:grid;gap:8px}
+.newsletter-cats-label{font-size:.8rem;font-weight:700;color:#c1d0dc}
+.newsletter-cats .watch-options{margin-top:0}
+.newsletter-actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px}
+.newsletter-actions button.button{font:inherit;cursor:pointer;background:var(--cyan);color:#041019;border-color:transparent}
+.newsletter-actions button.button:hover{background:var(--cyan-2);color:#041019}
+.newsletter-actions button.button:disabled{opacity:.6;cursor:progress}
+.newsletter-actions .member-fine{margin:0}
+.newsletter-card .member-alert{margin:0}
+.newsletter-band{margin-top:54px;display:grid;gap:14px}
+.newsletter-band-link{margin:0}
+.newsletter-band-link a{color:var(--cyan);font-weight:700}
+.nav-account.is-member{background:rgba(95,208,255,.24);border-color:var(--cyan)}
 .watch-feed span{color:var(--muted);font-size:.74rem}
 @media(max-width:900px){.watch-grid{grid-template-columns:1fr}}
 @media(max-width:620px){.watch-options{grid-template-columns:1fr}.story-actions{flex-direction:column;align-items:flex-start}}

@@ -849,7 +849,7 @@ function WatchList({
         </div>
         <p className="member-fine">
           Seçimleriniz hesabınıza kaydedilir; aynı hesap Android uygulamasında
-          da geçerlidir.
+          da geçerlidir. Üye olmadan yalnız e-posta ile abone olmak isteyenler <a href={href("/haber-aboneligi/")}>haber aboneliği sayfasını</a> kullanabilir.
         </p>
       </div>
 

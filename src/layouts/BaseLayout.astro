@@ -1,6 +1,7 @@
 ---
 import '../styles/global.css';
 import NotificationBell from '../components/member/NotificationBell';
+import NavAccount from '../components/member/NavAccount';
 import { CONVEX_URL as convexUrl } from '../lib/convex-url';
 
 interface Props {
@@ -88,10 +89,7 @@ const fullTitle = title === siteName ? title : `${title} | ${siteName}`;
 
         <NotificationBell client:only="react" convexUrl={convexUrl} />
 
-        <a class="nav-account" href={href('/hesap/')}>
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 21a8 8 0 0 0-16 0"/><circle cx="12" cy="8" r="4"/></svg>
-          <span>Hesap / Üye ol</span>
-        </a>
+        <NavAccount client:load convexUrl={convexUrl} />
       </div>
     </header>
 
@@ -112,6 +110,7 @@ const fullTitle = title === siteName ? title : `${title} | ${siteName}`;
           <a href={href('/ilanlar/')}>İlanlar</a>
           <a href={href('/ilan-ver/')}>İlan ver</a>
           <a href={href('/rss.xml')}>RSS ile takip et</a>
+          <a href={href('/haber-aboneligi/')}>Haber aboneliği (e-posta)</a>
           <a href={href('/teknik-blog/')}>Teknik Merkez</a>
           <a href={href('/formatlar/')}>İçerik Formatları</a>
           <a href={href('/fuar-takvimi/')}>Fuar Takvimi</a>

@@ -20,6 +20,7 @@ import type * as lib_founder from "../lib/founder.js";
 import type * as listings from "../listings.js";
 import type * as magazines from "../magazines.js";
 import type * as news from "../news.js";
+import type * as newsletter from "../newsletter.js";
 import type * as profiles from "../profiles.js";
 import type * as push from "../push.js";
 import type * as seed from "../seed.js";
@@ -50,6 +51,7 @@ declare const fullApi: ApiFromModules<{
   listings: typeof listings;
   magazines: typeof magazines;
   news: typeof news;
+  newsletter: typeof newsletter;
   profiles: typeof profiles;
   push: typeof push;
   seed: typeof seed;

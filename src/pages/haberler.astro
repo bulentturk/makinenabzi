@@ -1,5 +1,7 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import NewsletterForm from '../components/NewsletterForm';
+import { CONVEX_URL as convexUrl } from '../lib/convex-url';
 import news from '../data/published-news.json';
 
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
@@ -52,6 +54,13 @@ const streams=[['OEM & Ürün','Yeni ürünler, ürün gamı genişletmeleri ve 
       <div><span class="eyebrow">Haber akışları</span><h2>Takip ettiğimiz alanlar.</h2></div>
     </div>
     <div class="content-grid">{streams.map(([title,desc]) => <article class="card"><span class="tag">Haber akışı</span><h3>{title}</h3><p>{desc}</p></article>)}</div>
+
+    <div class="newsletter-band">
+      <NewsletterForm client:visible convexUrl={convexUrl} compact />
+      <p class="member-fine newsletter-band-link">
+        Aboneliğinizi yönetmek veya üye olmadan takip etmek için <a href={href('/haber-aboneligi/')}>haber aboneliği sayfasını</a> açın.
+      </p>
+    </div>
   </div></section>
   <script is:inline>
     const requested = new URLSearchParams(window.location.search).get('sektor');
