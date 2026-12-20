@@ -12,6 +12,8 @@ android/.idea/
 android/local.properties
 android/.kotlin/
 android/capacitor-cordova-android-plugins/build/
+# Firebase yapılandırması (FCM push): cihaza özel, depoya girmez
+android/app/google-services.json
 *.iml
 .idea/
 # Convex istemcisi `npx convex dev` / `npx convex deploy` ile üretilir.

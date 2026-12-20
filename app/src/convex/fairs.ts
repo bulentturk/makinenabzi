@@ -377,6 +377,13 @@ export const deliverReminder = internalMutation({
       kind: "fair",
       createdAt: now,
     });
+    // Telefonu kayıtlı üyeye FCM bildirimi de gönder.
+    await ctx.scheduler.runAfter(0, internal.push.sendToUsers, {
+      userIds: [args.userId],
+      title: args.title,
+      body: args.body,
+      data: { kind: "fair", tab: "bildirimler" },
+    });
     return { delivered: true };
   },
 });

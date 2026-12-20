@@ -1,5 +1,7 @@
 import { getAuthUserId } from "@convex-dev/auth/server";
 import { v } from "convex/values";
+import { internal } from "./_generated/api";
+import type { Id } from "./_generated/dataModel";
 import { mutation, query } from "./_generated/server";
 import { ROLES } from "./schema";
 
@@ -439,6 +441,21 @@ export const pushStory = mutation({
         createdAt: Date.now(),
       });
       delivered += 1;
+    }
+
+    // Bildirim kutusuna yazılan son dakika haberi, telefonu kayıtlı üyelerin
+    // cihazlarına da FCM ile düşer (bkz. push.ts, `FCM_SERVICE_ACCOUNT`).
+    if (delivered > 0) {
+      await ctx.scheduler.runAfter(0, internal.push.sendToUsers, {
+        userIds: [...recipients] as Id<"users">[],
+        title: article.title,
+        body: article.summary.slice(0, 150),
+        data: {
+          kind: "breaking",
+          articleId: article._id,
+          tab: "bildirimler",
+        },
+      });
     }
 
     return { delivered, articleId: article._id };

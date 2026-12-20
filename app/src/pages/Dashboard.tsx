@@ -9,6 +9,8 @@ import { SettingsPanel } from "@/components/app/SettingsPanel";
 import { api } from "@/convex/_generated/api";
 import type { Id } from "@/convex/_generated/dataModel";
 import { useAuth } from "@/hooks/use-auth";
+import { isNativeAndroid } from "@/lib/capacitor";
+import { useNativePush } from "@/hooks/use-native-push";
 import { useNotifyOnNew, useWebPush } from "@/hooks/use-web-push";
 import { useAction, useMutation, useQuery } from "convex/react";
 import { useCallback, useEffect, useRef, useState } from "react";
@@ -35,6 +37,39 @@ export default function Dashboard() {
 
   const push = useWebPush();
   const { permission, error: permissionError, request, show } = push;
+
+  // Android: FCM tokenı hesaba yazılır; bildirime dokununca haber veya
+  // bildirim kutusu açılır. Öncelik tercihi Ayarlar'dan gelir.
+  const [nativePushTick, setNativePushTick] = useState(0);
+  const handlePushOpen = useCallback((data: Record<string, string>) => {
+    if (data.articleId) setOpenArticleId(data.articleId as Id<"articles">);
+    if (data.tab === "bildirimler") setTab("bildirimler");
+  }, []);
+  const native = isNativeAndroid();
+  const nativePush = useNativePush(
+    prefs?.pushEnabled ?? true,
+    nativePushTick,
+    handlePushOpen,
+  );
+  const effectivePermission: "unsupported" | "default" | "granted" | "denied" =
+    native
+      ? nativePush === "granted"
+        ? "granted"
+        : nativePush === "denied"
+          ? "denied"
+          : "default"
+      : permission;
+  const effectiveError = native
+    ? nativePush === "denied"
+      ? "Telefon bildirim izni verilmedi. Telefon ayarlarından Makine Nabzı bildirimlerine izin verin."
+      : nativePush === "error"
+        ? "Telefon bildirimi kaydı yapılamadı. Uygulamayı yeniden açmayı deneyin."
+        : null
+    : permissionError;
+  const requestPermission = () => {
+    if (native) setNativePushTick((value) => value + 1);
+    else void request();
+  };
 
   // Pull the newsroom in on open, unless the scheduled sync just ran.
   const syncRequested = useRef(false);
@@ -131,9 +166,9 @@ export default function Dashboard() {
 
         {tab === "bildirimler" && (
           <NotificationCenter
-            permission={permission}
-            permissionError={permissionError}
-            onRequestPermission={() => void request()}
+            permission={effectivePermission}
+            permissionError={effectiveError}
+            onRequestPermission={requestPermission}
             onOpenArticle={setOpenArticleId}
             onEditPrefs={() => setTab("ayarlar")}
             isEditor={user?.role === "admin"}
@@ -153,9 +188,9 @@ export default function Dashboard() {
           <SettingsPanel
             name={user?.name ?? undefined}
             email={user?.email ?? undefined}
-            permission={permission}
-            permissionError={permissionError}
-            onRequestPermission={() => void request()}
+            permission={effectivePermission}
+            permissionError={effectiveError}
+            onRequestPermission={requestPermission}
             onSignOut={handleSignOut}
           />
         )}

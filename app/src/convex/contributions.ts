@@ -1,4 +1,5 @@
 import { v } from "convex/values";
+import { internal } from "./_generated/api";
 import { mutation, query } from "./_generated/server";
 import { currentUser, requireAdmin, requireUser } from "./lib/authz";
 import { ROLES } from "./schema";
@@ -159,13 +160,21 @@ export const approve = mutation({
         updatedAt: now,
         rejectionReason: undefined,
       });
+      const title = "Katkınız yayınlandı";
+      const body = `"${row.title}" katkınız editör onayından geçti. Onaylanan katkılar Okur katkıları sayfasında yayınlanır.`;
       await ctx.db.insert("notifications", {
         userId: row.userId,
-        title: "Katkınız yayınlandı",
-        body: `"${row.title}" katkınız editör onayından geçti. Onaylanan katkılar Okur katkıları sayfasında yayınlanır.`,
+        title,
+        body,
         category: "Katkı",
         kind: "system",
         createdAt: now,
+      });
+      await ctx.scheduler.runAfter(0, internal.push.sendToUsers, {
+        userIds: [row.userId],
+        title,
+        body,
+        data: { kind: "contribution", tab: "bildirimler" },
       });
     }
     return row._id;
@@ -187,13 +196,21 @@ export const reject = mutation({
         rejectionReason: reason,
         updatedAt: now,
       });
+      const title = "Katkınız yayınlanmadı";
+      const body = `"${row.title}" katkınız yayınlanmadı. Gerekçe: ${reason}`;
       await ctx.db.insert("notifications", {
         userId: row.userId,
-        title: "Katkınız yayınlanmadı",
-        body: `"${row.title}" katkınız yayınlanmadı. Gerekçe: ${reason}`,
+        title,
+        body,
         category: "Katkı",
         kind: "system",
         createdAt: now,
+      });
+      await ctx.scheduler.runAfter(0, internal.push.sendToUsers, {
+        userIds: [row.userId],
+        title,
+        body,
+        data: { kind: "contribution", tab: "bildirimler" },
       });
     }
     return row._id;
