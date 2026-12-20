@@ -100,6 +100,8 @@ export interface WatchPrefs {
   quietEnd: number;
   /** Boş dizi: tüm alanları takip et. */
   categories: string[];
+  /** Takip edilen kaynak adları; boş dizi: tüm kaynaklar. */
+  sources?: string[];
   /** Haftalık özet e-postası aboneliği. */
   emailWeekly?: boolean;
 }

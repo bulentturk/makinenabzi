@@ -320,6 +320,8 @@ h1,h2,h3{line-height:1.12;margin:0}.hero h1{font-size:clamp(2.7rem,6vw,5.8rem);m
 .watch-option input{width:16px;height:16px;margin-top:2px;flex:none;accent-color:var(--cyan)}
 .watch-option span{display:grid;gap:2px}
 .watch-option small{color:var(--muted);font-size:.72rem;font-weight:600}
+.watch-subtitle{font-size:1.05rem;margin:20px 0 4px}
+.watch-sources{max-height:248px;overflow:auto;padding-right:4px}
 .watch-feed{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:10px}
 .watch-feed li{display:grid;gap:3px;padding-bottom:10px;border-bottom:1px solid rgba(255,255,255,.06)}
 .watch-feed li:last-child{border-bottom:0;padding-bottom:0}

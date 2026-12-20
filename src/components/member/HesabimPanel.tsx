@@ -82,6 +82,9 @@ function Panel() {
   const categoryStats = useQuery(api.news.categoryStats) as
     | CategoryStats
     | undefined;
+  const outlets = useQuery(api.sources.outletStats) as
+    | { name: string; published: number }[]
+    | undefined;
   const newsFeed = useQuery(api.news.feed, { limit: 100 }) as
     | NewsArticle[]
     | undefined;
@@ -257,6 +260,7 @@ function Panel() {
         <WatchList
           prefs={prefs}
           stats={categoryStats}
+          outlets={outlets}
           feed={newsFeed}
           email={user?.email ?? null}
           onFlash={setFlash}
@@ -671,12 +675,14 @@ function SavedStories({
 function WatchList({
   prefs,
   stats,
+  outlets,
   feed,
   email,
   onFlash,
 }: {
   prefs: WatchPrefs | undefined;
   stats: CategoryStats | undefined;
+  outlets: { name: string; published: number }[] | undefined;
   feed: NewsArticle[] | undefined;
   email: string | null;
   onFlash: (flash: Flash) => void;
@@ -697,7 +703,8 @@ function WatchList({
   }
 
   const selected = prefs.categories;
-  const followsAll = selected.length === 0;
+  const selectedSources = prefs.sources ?? [];
+  const followsAll = selected.length === 0 && selectedSources.length === 0;
 
   async function toggle(label: string) {
     if (!prefs) return;
@@ -713,6 +720,7 @@ function WatchList({
         quietStart: prefs.quietStart,
         quietEnd: prefs.quietEnd,
         categories: next,
+        sources: selectedSources,
         emailWeekly: prefs.emailWeekly ?? false,
       });
       onFlash({
@@ -734,6 +742,39 @@ function WatchList({
     }
   }
 
+  async function toggleSource(name: string) {
+    if (!prefs) return;
+    const next = selectedSources.includes(name)
+      ? selectedSources.filter((item) => item !== name)
+      : [...selectedSources, name];
+    setBusy(`kaynak:${name}`);
+    try {
+      await savePrefs({
+        pushEnabled: prefs.pushEnabled,
+        breakingOnly: prefs.breakingOnly,
+        digest: prefs.digest,
+        quietStart: prefs.quietStart,
+        quietEnd: prefs.quietEnd,
+        categories: selected,
+        sources: next,
+        emailWeekly: prefs.emailWeekly ?? false,
+      });
+      onFlash({
+        tone: "ok",
+        text: next.includes(name)
+          ? `${name} kaynak takibinize eklendi.`
+          : `${name} kaynak takibinizden çıkarıldı.`,
+      });
+    } catch (error) {
+      onFlash({
+        tone: "err",
+        text: errorMessage(error, "Kaynak takibi güncellenemedi, tekrar deneyin."),
+      });
+    } finally {
+      setBusy(null);
+    }
+  }
+
   async function toggleEmail() {
     if (!prefs) return;
     setEmailBusy("toggle");
@@ -746,6 +787,7 @@ function WatchList({
         quietStart: prefs.quietStart,
         quietEnd: prefs.quietEnd,
         categories: selected,
+        sources: selectedSources,
         emailWeekly: next,
       });
       onFlash({
@@ -788,15 +830,21 @@ function WatchList({
   }
 
   const followed =
-    feed?.filter((article) => followsAll || selected.includes(article.category)) ?? [];
+    feed?.filter(
+      (article) =>
+        (selected.length === 0 || selected.includes(article.category)) &&
+        (selectedSources.length === 0 ||
+          selectedSources.includes(article.source)),
+    ) ?? [];
 
   return (
     <div className="watch-grid">
       <div className="member-card">
         <h2>Takip listem</h2>
         <p className="member-note">
-          İlgi alanlarınızı seçin. Seçtiğiniz alanların son haberleri yanda
-          listelenir. Hiçbir alan seçili değilse tüm alanlar takip edilir.
+          İlgi alanlarınızı ve kaynakları seçin. Seçtiğiniz alanların ve
+          kaynakların son haberleri yanda listelenir. Hiçbir seçim yoksa tüm
+          alanlar ve tüm kaynaklar takip edilir.
         </p>
         <div className="watch-options">
           {stats.categories.map((item) => {
@@ -820,6 +868,39 @@ function WatchList({
             );
           })}
         </div>
+        <h3 className="watch-subtitle">Kaynaklardan takip</h3>
+        <p className="member-note">
+          Haberleri belirli kaynaklardan takip etmek için seçin. Hiçbiri
+          seçili değilse tüm kaynaklar listelenir.
+        </p>
+        {outlets === undefined ? (
+          <p className="member-note">Kaynaklar yükleniyor…</p>
+        ) : outlets.length === 0 ? (
+          <p className="member-note">Henüz kaynaklı haber yok.</p>
+        ) : (
+          <div className="watch-options watch-sources">
+            {outlets.map((item) => {
+              const checked = selectedSources.includes(item.name);
+              return (
+                <label
+                  key={item.name}
+                  className={`watch-option${checked ? " active" : ""}`}
+                >
+                  <input
+                    type="checkbox"
+                    checked={checked}
+                    disabled={busy !== null}
+                    onChange={() => void toggleSource(item.name)}
+                  />
+                  <span>
+                    {item.name}
+                    <small>{item.published} haber</small>
+                  </span>
+                </label>
+              );
+            })}
+          </div>
+        )}
         <div className="watch-email">
           <label
             className={`watch-option${prefs.emailWeekly ? " active" : ""}`}
@@ -856,7 +937,7 @@ function WatchList({
       <div className="member-card">
         <h2>
           {followsAll
-            ? "Tüm alanlardan son haberler"
+            ? "Tüm alanlardan ve kaynaklardan son haberler"
             : "Takip listemden son haberler"}
         </h2>
         {followed.length === 0 ? (

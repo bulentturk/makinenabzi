@@ -90,16 +90,16 @@ async function sendEmail(to: string, subject: string, text: string, html: string
 function buildDigest(input: {
   name?: string | null;
   categories: string[];
+  sources?: string[];
   articles: DigestArticle[];
   /** Üye olmadan abone olanlara özel abonelikten çıkma bağlantısı. */
   unsubscribeUrl?: string;
 }) {
-  const { name, categories, articles, unsubscribeUrl } = input;
+  const { name, categories, sources = [], articles, unsubscribeUrl } = input;
   const firstName = name?.trim().split(/\s+/)[0] || "Merhaba";
+  const scopeParts = [...categories, ...sources];
   const scope =
-    categories.length === 0
-      ? "Tüm alanlar"
-      : categories.join(" · ");
+    scopeParts.length === 0 ? "Tüm alanlar" : scopeParts.join(" · ");
   const count = articles.length;
   const subject =
     count === 1
@@ -162,11 +162,13 @@ ${unsubscribeUrl ? `<p style="margin:8px 0 0;font-size:12px;line-height:1.6;colo
 function filterForUser(
   articles: DigestArticle[],
   categories: string[],
+  sources: string[] = [],
 ): DigestArticle[] {
-  const picked =
-    categories.length === 0
-      ? articles
-      : articles.filter((article) => categories.includes(article.category));
+  const picked = articles.filter(
+    (article) =>
+      (categories.length === 0 || categories.includes(article.category)) &&
+      (sources.length === 0 || sources.includes(article.source)),
+  );
   return picked.slice(0, MAX_ARTICLES);
 }
 
@@ -195,6 +197,7 @@ export const weeklyRecipients = internalQuery({
       email: string;
       name: string | null;
       categories: string[];
+      sources: string[];
     }[] = [];
     for (const prefs of prefsRows) {
       if (!prefs.emailWeekly) continue;
@@ -204,6 +207,7 @@ export const weeklyRecipients = internalQuery({
         email: user.email,
         name: user.name ?? null,
         categories: prefs.categories,
+        sources: prefs.sources ?? [],
       });
     }
     return recipients;
@@ -225,11 +229,13 @@ export const userDigest = internalQuery({
       .filter((q) => q.neq(q.field("isPublished"), false))
       .order("desc")
       .take(120);
-    const inCategories = (article: DigestArticle) =>
+    const sources = prefs?.sources ?? [];
+    const inFollowList = (article: DigestArticle) =>
       !prefs ||
-      prefs.categories.length === 0 ||
-      prefs.categories.includes(article.category);
-    const all = rows.map(toDigestArticle).filter(inCategories);
+      ((prefs.categories.length === 0 ||
+        prefs.categories.includes(article.category)) &&
+        (sources.length === 0 || sources.includes(article.source)));
+    const all = rows.map(toDigestArticle).filter(inFollowList);
     let articles = all
       .filter((article) => article.publishedAt >= args.since)
       .slice(0, MAX_ARTICLES);
@@ -240,6 +246,7 @@ export const userDigest = internalQuery({
       email: user.email ?? null,
       name: user.name ?? null,
       categories: prefs?.categories ?? [],
+      sources,
       articles,
     };
   },
@@ -262,6 +269,7 @@ export const sendWeekly = internalAction({
       email: string;
       name: string | null;
       categories: string[];
+      sources: string[];
     }[] = await ctx.runQuery(internal.digest.weeklyRecipients, {});
 
     // Üye olmadan yalnız e-posta ile abone olanlar.
@@ -280,6 +288,7 @@ export const sendWeekly = internalAction({
         email: item.email,
         name: item.name,
         categories: item.categories,
+        sources: item.sources,
         unsubscribeUrl: null as string | null,
       })),
       ...subscribers
@@ -288,6 +297,7 @@ export const sendWeekly = internalAction({
           email: item.email,
           name: null as string | null,
           categories: item.categories,
+          sources: [] as string[],
           unsubscribeUrl: `${SITE}/haber-aboneligi/?iptal=${encodeURIComponent(item.token)}`,
         })),
     ];
@@ -296,7 +306,11 @@ export const sendWeekly = internalAction({
     let skipped = 0;
     let failed = 0;
     for (const recipient of targets) {
-      const picked = filterForUser(articles, recipient.categories);
+      const picked = filterForUser(
+        articles,
+        recipient.categories,
+        recipient.sources,
+      );
       if (picked.length === 0) {
         skipped += 1;
         continue;
@@ -304,6 +318,7 @@ export const sendWeekly = internalAction({
       const mail = buildDigest({
         name: recipient.name,
         categories: recipient.categories,
+        sources: recipient.sources,
         articles: picked,
         ...(recipient.unsubscribeUrl
           ? { unsubscribeUrl: recipient.unsubscribeUrl }
@@ -340,6 +355,7 @@ export const sendMine = action({
       email: string | null;
       name: string | null;
       categories: string[];
+      sources: string[];
       articles: DigestArticle[];
     } | null = await ctx.runQuery(internal.digest.userDigest, {
       userId,
@@ -354,6 +370,7 @@ export const sendMine = action({
     const mail = buildDigest({
       name: payload.name,
       categories: payload.categories,
+      sources: payload.sources,
       articles: payload.articles,
     });
     await sendEmail(payload.email, mail.subject, mail.text, mail.html);

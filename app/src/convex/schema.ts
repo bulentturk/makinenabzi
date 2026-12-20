@@ -75,6 +75,8 @@ const schema = defineSchema(
       categories: v.array(v.string()),
       // Haftalık özet e-postası aboneliği (varsayılan: kapalı).
       emailWeekly: v.optional(v.boolean()),
+      // Takip edilen kaynak adları (bkz. `articles.source`). Boş: tüm kaynaklar.
+      sources: v.optional(v.array(v.string())),
     }).index("by_user", ["userId"]),
 
     // Üye olmadan e-posta haber aboneliği (bkz. newsletter.ts).

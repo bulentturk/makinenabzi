@@ -22,6 +22,7 @@ export const DEFAULT_PREFS = {
   quietEnd: 7,
   categories: [] as string[],
   emailWeekly: false,
+  sources: [] as string[],
 };
 
 /** Stories from makinenabzi.com, newest first. */
@@ -225,6 +226,7 @@ export const myPrefs = query({
       quietEnd: prefs.quietEnd,
       categories: prefs.categories,
       emailWeekly: prefs.emailWeekly ?? false,
+      sources: prefs.sources ?? [],
     };
   },
 });
@@ -238,24 +240,26 @@ export const savePrefs = mutation({
     quietEnd: v.number(),
     categories: v.array(v.string()),
     emailWeekly: v.optional(v.boolean()),
+    sources: v.optional(v.array(v.string())),
   },
   handler: async (ctx, args) => {
     const userId = await getAuthUserId(ctx);
     if (!userId)
       throw new Error("Bildirim tercihleri için giriş yapmalısınız.");
 
-    const { emailWeekly, ...rest } = args;
+    const { emailWeekly, sources, ...rest } = args;
     const existing = await ctx.db
       .query("notificationPrefs")
       .withIndex("by_user", (q) => q.eq("userId", userId))
       .unique();
 
     if (existing) {
-      // Eski istemciler `emailWeekly` göndermez; mevcut seçimi koru.
-      await ctx.db.patch(
-        existing._id,
-        emailWeekly === undefined ? rest : { ...rest, emailWeekly },
-      );
+      // Eski istemciler `emailWeekly` ve `sources` göndermez; mevcut seçimi koru.
+      await ctx.db.patch(existing._id, {
+        ...rest,
+        ...(emailWeekly === undefined ? {} : { emailWeekly }),
+        ...(sources === undefined ? {} : { sources }),
+      });
       return existing._id;
     }
 
@@ -263,6 +267,7 @@ export const savePrefs = mutation({
       userId,
       ...rest,
       emailWeekly: emailWeekly ?? false,
+      sources: sources ?? [],
     });
   },
 });
@@ -392,7 +397,11 @@ export const pushStory = mutation({
         prefs.breakingOnly ||
         prefs.categories.length === 0 ||
         prefs.categories.includes(article.category);
-      if (wantsCategory) recipients.add(prefs.userId);
+      const wantsSource =
+        !prefs.sources ||
+        prefs.sources.length === 0 ||
+        prefs.sources.includes(article.source);
+      if (wantsCategory && wantsSource) recipients.add(prefs.userId);
     }
 
     let delivered = 0;
