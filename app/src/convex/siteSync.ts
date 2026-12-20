@@ -228,6 +228,19 @@ interface SyncStateRow {
   imported: number;
   scanned: number;
   message?: string;
+  feedHash?: string;
+}
+
+/** Besleme metninin ucuz parmak izi (FNV-1a türevleri + uzunluk). */
+function hashFeed(raw: string): string {
+  let a = 0x811c9dc5;
+  let b = 0x9e3779b1;
+  for (let i = 0; i < raw.length; i += 1) {
+    const code = raw.charCodeAt(i);
+    a = Math.imul(a ^ code, 0x01000193);
+    b = Math.imul(b ^ (code + i), 0x85ebca6b);
+  }
+  return `${raw.length.toString(36)}-${(a >>> 0).toString(36)}-${(b >>> 0).toString(36)}`;
 }
 
 /**
@@ -243,6 +256,33 @@ async function runStructuredSync(
     raw = await fetchText(FEED_JSON_URL);
   } catch {
     return null;
+  }
+
+  // Besleme değişmediyse 112 haberi yeniden karşılaştırmak boşuna veritabanı
+  // trafiği (ve Free plan kotası) harcar; yalnız son çalışma zamanını yaz.
+  const feedHash = hashFeed(raw);
+  const previous: SyncStateRow | null = await ctx.runQuery(
+    internal.siteSyncStore.readState,
+    {},
+  );
+  if (
+    previous &&
+    previous.lastStatus === "ok" &&
+    previous.feedHash === feedHash
+  ) {
+    await ctx.runMutation(internal.siteSyncStore.recordSync, {
+      lastStatus: "ok",
+      imported: 0,
+      scanned: previous.scanned,
+      message: previous.message,
+      feedHash,
+    });
+    return {
+      ok: true,
+      scanned: previous.scanned,
+      imported: 0,
+      skipped: true,
+    };
   }
 
   const articles = parsePublishedFeed(raw, SITE);
@@ -284,6 +324,7 @@ async function runStructuredSync(
       enriched > 0 || withdrawn > 0
         ? `${enriched} haber güncellendi, ${withdrawn} haber yayından çekildi`
         : undefined,
+    feedHash,
   });
 
   return { ok: true, scanned: articles.length, imported: inserted, enriched, withdrawn };

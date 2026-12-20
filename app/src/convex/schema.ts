@@ -150,6 +150,8 @@ const schema = defineSchema(
       imported: v.number(),
       scanned: v.number(),
       message: v.optional(v.string()),
+      // Besleme içeriğinin parmak izi: değişmediyse haberler tekrar taranmaz.
+      feedHash: v.optional(v.string()),
     }).index("by_key", ["key"]),
 
     // Verified fair & event calendar, mirrored from the newsroom's events file.

@@ -130,6 +130,7 @@ export const recordSync = internalMutation({
     imported: v.number(),
     scanned: v.number(),
     message: v.optional(v.string()),
+    feedHash: v.optional(v.string()),
   },
   handler: async (ctx, args) => {
     const existing = await ctx.db
@@ -143,6 +144,7 @@ export const recordSync = internalMutation({
       imported: args.imported,
       scanned: args.scanned,
       message: args.message,
+      ...(args.feedHash === undefined ? {} : { feedHash: args.feedHash }),
     };
 
     if (existing) {

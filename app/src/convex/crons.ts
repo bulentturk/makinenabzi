@@ -4,10 +4,11 @@ import { internal } from "./_generated/api";
 const crons = cronJobs();
 
 // Pull newly approved stories from makinenabzi.com so push notifications can be
-// fanned out without waiting for a reader to open the app.
+// fanned out without waiting for a reader to open the app. Haberler günde bir
+// yayımlandığı için saatte bir yeterli; besleme değişmediyse ağır tarama atlanır.
 crons.interval(
   "makinenabzi news sync",
-  { minutes: 30 },
+  { hours: 1 },
   internal.siteSync.syncFeed,
   { limit: 15 },
 );
@@ -16,7 +17,7 @@ crons.interval(
 // sonraki turlarda hiçbir şeye dokunulmaz. Ayrıntı: src/convex/seed.ts
 crons.interval(
   "makinenabzi content seed",
-  { minutes: 15 },
+  { hours: 6 },
   internal.seed.ensureSeeded,
 );
 
