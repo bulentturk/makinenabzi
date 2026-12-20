@@ -260,7 +260,9 @@ export function NotificationCenter({
                       ? "Son dakika"
                       : notification.kind === "digest"
                         ? "Özet"
-                        : "Sistem"}
+                        : notification.kind === "fair"
+                          ? "Fuar"
+                          : "Sistem"}
                   </span>
                   <span className="ml-auto text-[0.68rem] font-medium text-muted-foreground">
                     {formatRelative(notification.createdAt)}

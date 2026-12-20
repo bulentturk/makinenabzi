@@ -227,6 +227,8 @@ export const myPrefs = query({
       categories: prefs.categories,
       emailWeekly: prefs.emailWeekly ?? false,
       sources: prefs.sources ?? [],
+      fairReminders: prefs.fairReminders ?? false,
+      fairLeadDays: prefs.fairLeadDays ?? 7,
     };
   },
 });
@@ -241,13 +243,15 @@ export const savePrefs = mutation({
     categories: v.array(v.string()),
     emailWeekly: v.optional(v.boolean()),
     sources: v.optional(v.array(v.string())),
+    fairReminders: v.optional(v.boolean()),
+    fairLeadDays: v.optional(v.number()),
   },
   handler: async (ctx, args) => {
     const userId = await getAuthUserId(ctx);
     if (!userId)
       throw new Error("Bildirim tercihleri için giriş yapmalısınız.");
 
-    const { emailWeekly, sources, ...rest } = args;
+    const { emailWeekly, sources, fairReminders, fairLeadDays, ...rest } = args;
     const existing = await ctx.db
       .query("notificationPrefs")
       .withIndex("by_user", (q) => q.eq("userId", userId))
@@ -259,6 +263,12 @@ export const savePrefs = mutation({
         ...rest,
         ...(emailWeekly === undefined ? {} : { emailWeekly }),
         ...(sources === undefined ? {} : { sources }),
+        ...(fairReminders === undefined ? {} : { fairReminders }),
+        ...(fairLeadDays === undefined
+          ? {}
+          : {
+              fairLeadDays: Math.min(Math.max(Math.round(fairLeadDays), 1), 30),
+            }),
       });
       return existing._id;
     }
@@ -268,6 +278,11 @@ export const savePrefs = mutation({
       ...rest,
       emailWeekly: emailWeekly ?? false,
       sources: sources ?? [],
+      fairReminders: fairReminders ?? false,
+      fairLeadDays:
+        fairLeadDays === undefined
+          ? 7
+          : Math.min(Math.max(Math.round(fairLeadDays), 1), 30),
     });
   },
 });

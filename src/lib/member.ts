@@ -104,6 +104,10 @@ export interface WatchPrefs {
   sources?: string[];
   /** Haftalık özet e-postası aboneliği. */
   emailWeekly?: boolean;
+  /** Fuar hatırlatmaları: takip edilen alanların fuarları için. */
+  fairReminders?: boolean;
+  /** Hatırlatmanın fuar başlangıcından kaç gün önce gideceği. */
+  fairLeadDays?: number;
 }
 
 /** Üyeye gelen bildirim (son dakika, özet veya sistem). */
@@ -113,7 +117,7 @@ export interface NotificationItem {
   title: string;
   body: string;
   category: string;
-  kind: "breaking" | "digest" | "system";
+  kind: "breaking" | "digest" | "system" | "fair";
   readAt?: number;
   createdAt: number;
 }

@@ -77,7 +77,19 @@ const schema = defineSchema(
       emailWeekly: v.optional(v.boolean()),
       // Takip edilen kaynak adları (bkz. `articles.source`). Boş: tüm kaynaklar.
       sources: v.optional(v.array(v.string())),
+      // Fuar hatırlatmaları: takip edilen alanların fuarları başlamadan önce
+      // e-posta ve uygulama içi bildirimle hatırlatılır.
+      fairReminders: v.optional(v.boolean()),
+      // Hatırlatmanın fuar başlangıcından kaç gün önce gideceği (1-30).
+      fairLeadDays: v.optional(v.number()),
     }).index("by_user", ["userId"]),
+
+    // Gönderilmiş fuar hatırlatmaları: aynı üyeye aynı fuar iki kez gitmez.
+    fairReminderLog: defineTable({
+      userId: v.id("users"),
+      fairKey: v.string(),
+      createdAt: v.number(),
+    }).index("by_user_fair", ["userId", "fairKey"]),
 
     // Üye olmadan e-posta haber aboneliği (bkz. newsletter.ts).
     subscribers: defineTable({
@@ -102,6 +114,7 @@ const schema = defineSchema(
         v.literal("breaking"),
         v.literal("digest"),
         v.literal("system"),
+        v.literal("fair"),
       ),
       readAt: v.optional(v.number()),
       createdAt: v.number(),

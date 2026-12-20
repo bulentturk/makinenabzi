@@ -29,4 +29,13 @@ crons.weekly(
   {},
 );
 
+// Fuar hatırlatmaları: her gün 06:00 UTC (09:00 İstanbul). Takip listesindeki
+// sektörlerin fuarları, üyenin seçtiği gün sayısı kadar önce bildirilir.
+crons.daily(
+  "fuar hatirlatmasi",
+  { hourUTC: 6, minuteUTC: 0 },
+  internal.fairs.sendReminders,
+  {},
+);
+
 export default crons;

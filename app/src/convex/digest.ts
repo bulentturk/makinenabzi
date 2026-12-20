@@ -32,7 +32,7 @@ interface DigestArticle {
   readingMinutes: number;
 }
 
-function escapeHtml(value: string): string {
+export function escapeHtml(value: string): string {
   return value
     .replace(/&/g, "&amp;")
     .replace(/</g, "&lt;")
@@ -57,7 +57,7 @@ function toDigestArticle(article: Doc<"articles">): DigestArticle {
   };
 }
 
-async function sendEmail(to: string, subject: string, text: string, html: string) {
+export async function sendEmail(to: string, subject: string, text: string, html: string) {
   const apiKey = process.env.RESEND_API_KEY;
   const from = process.env.AUTH_EMAIL_FROM;
   if (!apiKey || !from) {

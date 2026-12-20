@@ -671,6 +671,22 @@ function SavedStories({
   );
 }
 
+type FairInfo = {
+  filtered: boolean;
+  totalMatched: number;
+  upcoming: {
+    key: string;
+    name: string;
+    start: string;
+    end: string | null;
+    dateLabel: string | null;
+    city: string;
+    country: string;
+    sector: string;
+    daysUntil: number;
+  }[];
+};
+
 /** Üyenin takip ettiği alanlar ve bu alanlardan son haberler. */
 function WatchList({
   prefs,
@@ -689,10 +705,14 @@ function WatchList({
 }) {
   const savePrefs = useMutation(api.news.savePrefs);
   const sendDigestNow = useAction(api.digest.sendMine);
+  const sendFairNow = useAction(api.fairs.sendFairTest);
+  const fairInfo = useQuery(api.fairs.upcomingForMe, { limit: 5 }) as
+    | FairInfo
+    | undefined;
   const [busy, setBusy] = useState<string | null>(null);
-  const [emailBusy, setEmailBusy] = useState<null | "toggle" | "send">(
-    null,
-  );
+  const [emailBusy, setEmailBusy] = useState<
+    null | "toggle" | "send" | "fair-toggle" | "fair-lead" | "fair-send"
+  >(null);
 
   if (prefs === undefined || stats === undefined) {
     return (
@@ -722,6 +742,8 @@ function WatchList({
         categories: next,
         sources: selectedSources,
         emailWeekly: prefs.emailWeekly ?? false,
+        fairReminders: prefs.fairReminders ?? false,
+        fairLeadDays: prefs.fairLeadDays ?? 7,
       });
       onFlash({
         tone: "ok",
@@ -758,6 +780,8 @@ function WatchList({
         categories: selected,
         sources: next,
         emailWeekly: prefs.emailWeekly ?? false,
+        fairReminders: prefs.fairReminders ?? false,
+        fairLeadDays: prefs.fairLeadDays ?? 7,
       });
       onFlash({
         tone: "ok",
@@ -789,6 +813,8 @@ function WatchList({
         categories: selected,
         sources: selectedSources,
         emailWeekly: next,
+        fairReminders: prefs.fairReminders ?? false,
+        fairLeadDays: prefs.fairLeadDays ?? 7,
       });
       onFlash({
         tone: "ok",
@@ -823,6 +849,94 @@ function WatchList({
       onFlash({
         tone: "err",
         text: errorMessage(error, "Özet e-postası gönderilemedi, tekrar deneyin."),
+      });
+    } finally {
+      setEmailBusy(null);
+    }
+  }
+
+  async function toggleFairReminders() {
+    if (!prefs) return;
+    setEmailBusy("fair-toggle");
+    try {
+      const next = !(prefs.fairReminders ?? false);
+      await savePrefs({
+        pushEnabled: prefs.pushEnabled,
+        breakingOnly: prefs.breakingOnly,
+        digest: prefs.digest,
+        quietStart: prefs.quietStart,
+        quietEnd: prefs.quietEnd,
+        categories: selected,
+        sources: selectedSources,
+        emailWeekly: prefs.emailWeekly ?? false,
+        fairReminders: next,
+        fairLeadDays: prefs.fairLeadDays ?? 7,
+      });
+      onFlash({
+        tone: "ok",
+        text: next
+          ? "Fuar hatırlatmaları açıldı. Takip listenizdeki sektörlerin fuarları başlamadan önce e-posta ve bildirimle haber verilir."
+          : "Fuar hatırlatmaları kapatıldı.",
+      });
+    } catch (error) {
+      onFlash({
+        tone: "err",
+        text: errorMessage(error, "Fuar hatırlatması kaydedilemedi, tekrar deneyin."),
+      });
+    } finally {
+      setEmailBusy(null);
+    }
+  }
+
+  async function changeFairLead(value: string) {
+    if (!prefs) return;
+    const days = Number(value);
+    setEmailBusy("fair-lead");
+    try {
+      await savePrefs({
+        pushEnabled: prefs.pushEnabled,
+        breakingOnly: prefs.breakingOnly,
+        digest: prefs.digest,
+        quietStart: prefs.quietStart,
+        quietEnd: prefs.quietEnd,
+        categories: selected,
+        sources: selectedSources,
+        emailWeekly: prefs.emailWeekly ?? false,
+        fairReminders: prefs.fairReminders ?? false,
+        fairLeadDays: days,
+      });
+      onFlash({
+        tone: "ok",
+        text: `Fuar hatırlatması, fuar başlamadan ${days} gün önce gönderilecek.`,
+      });
+    } catch (error) {
+      onFlash({
+        tone: "err",
+        text: errorMessage(error, "Tercih kaydedilemedi, tekrar deneyin."),
+      });
+    } finally {
+      setEmailBusy(null);
+    }
+  }
+
+  async function sendFair() {
+    setEmailBusy("fair-send");
+    try {
+      const result = (await sendFairNow({})) as {
+        sent: boolean;
+        fairName: string;
+        sample: boolean;
+      };
+      onFlash({
+        tone: "ok",
+        text: result.sample
+          ? `Takip listenizdeki sektörlerde yaklaşan fuar yok. Örnek hatırlatma "${result.fairName}" için e-postanıza gönderildi.`
+          : `"${result.fairName}" için fuar hatırlatması e-postanıza gönderildi.`,
+      });
+    } catch (error) {
+      onFlash({
+        tone: "err",
+        text: errorMessage(error, "Fuar hatırlatması gönderilemedi, tekrar deneyin."),
       });
     } finally {
       setEmailBusy(null);
@@ -927,6 +1041,96 @@ function WatchList({
           >
             {emailBusy === "send" ? "Gönderiliyor…" : "Özeti şimdi bana gönder"}
           </button>
+        </div>
+        <div className="watch-fair">
+          <h3 className="watch-subtitle">Fuar hatırlatmaları</h3>
+          <p className="member-note">
+            Takip listenizdeki sektörlerin fuarları başlamadan önce e-posta
+            ve bildirimle hatırlatılır. Bildirim, bu sayfadaki Bildirimler
+            sekmesinde ve başlıktaki zilde görünür.
+          </p>
+          <div className="watch-email">
+            <label
+              className={`watch-option${prefs.fairReminders ? " active" : ""}`}
+            >
+              <input
+                type="checkbox"
+                checked={Boolean(prefs.fairReminders)}
+                disabled={emailBusy !== null}
+                onChange={() => void toggleFairReminders()}
+              />
+              <span>
+                Fuar hatırlatması al
+                <small>
+                  {selected.length === 0
+                    ? "Tüm sektörlerdeki fuarlar"
+                    : `Takip listeniz: ${selected.join(", ")}`}
+                  {email ? ` · E-posta: ${email}` : ""}
+                </small>
+              </span>
+            </label>
+            <label className="watch-lead">
+              <span>Ne zaman hatırlatılsın?</span>
+              <select
+                value={prefs.fairLeadDays ?? 7}
+                disabled={emailBusy !== null}
+                onChange={(event) => void changeFairLead(event.target.value)}
+              >
+                <option value={3}>3 gün önce</option>
+                <option value={7}>7 gün önce</option>
+                <option value={14}>14 gün önce</option>
+                <option value={30}>30 gün önce</option>
+              </select>
+            </label>
+          </div>
+          {fairInfo === undefined ? (
+            <p className="member-note">Yaklaşan fuarlar yükleniyor…</p>
+          ) : fairInfo.upcoming.length === 0 ? (
+            <p className="member-note">
+              Takip listenizdeki sektörlerde yaklaşan fuar yok.{" "}
+              <a href={href("/fuar-takvimi/")}>Fuar takvimine</a> göz atın.
+            </p>
+          ) : (
+            <>
+              <p className="member-note">
+                {fairInfo.filtered
+                  ? "Takip listenize göre yaklaşan fuarlar:"
+                  : "Tüm sektörlerden yaklaşan fuarlar:"}
+              </p>
+              <ul className="watch-fairs">
+                {fairInfo.upcoming.map((fair) => (
+                  <li key={fair.key}>
+                    <strong>{fair.name}</strong>
+                    <span>
+                      {fair.dateLabel ||
+                        formatDate(
+                          Date.parse(`${fair.start}T00:00:00Z`),
+                        )}{" "}
+                      · {fair.city}, {fair.country} · {fair.sector}
+                      {fair.daysUntil <= 0
+                        ? " · Bugün başlıyor"
+                        : ` · ${fair.daysUntil} gün sonra`}
+                    </span>
+                  </li>
+                ))}
+              </ul>
+            </>
+          )}
+          <div className="member-actions member-actions-tight">
+            <button
+              type="button"
+              className="member-btn"
+              disabled={emailBusy !== null || !email}
+              onClick={() => void sendFair()}
+            >
+              {emailBusy === "fair-send"
+                ? "Gönderiliyor…"
+                : "Hatırlatmayı şimdi bana gönder"}
+            </button>
+            <a className="member-btn" href={href("/fuar-takvimi/")}>
+              Fuar takvimi
+            </a>
+          </div>
         </div>
         <p className="member-fine">
           Seçimleriniz hesabınıza kaydedilir; aynı hesap Android uygulamasında
@@ -1064,7 +1268,9 @@ function Notifications({
             ? "Son dakika"
             : item.kind === "digest"
               ? "Özet"
-              : "Sistem";
+              : item.kind === "fair"
+                ? "Fuar"
+                : "Sistem";
         const hrefArticle = slug ? href(`/haberler/${slug}/`) : null;
         const openArticle = () => {
           if (!item.readAt) void markRead({ notificationId: item._id });
