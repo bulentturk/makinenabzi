@@ -74,7 +74,16 @@ async function sendEmail(to: string, subject: string, text: string, html: string
     body: JSON.stringify({ from, to: [to], subject, text, html }),
   });
   if (!response.ok) {
-    throw new Error(`Özet e-postası gönderilemedi (HTTP ${response.status}).`);
+    let detail = "";
+    try {
+      const payload = (await response.json()) as { message?: string };
+      detail = payload.message ? `: ${payload.message}` : "";
+    } catch {
+      // Yanıt gövdesi okunamazsa durum kodu yeterli.
+    }
+    throw new Error(
+      `Özet e-postası gönderilemedi (HTTP ${response.status}${detail}).`,
+    );
   }
 }
 
@@ -216,16 +225,17 @@ export const userDigest = internalQuery({
       .filter((q) => q.neq(q.field("isPublished"), false))
       .order("desc")
       .take(120);
-    const articles = rows
+    const inCategories = (article: DigestArticle) =>
+      !prefs ||
+      prefs.categories.length === 0 ||
+      prefs.categories.includes(article.category);
+    const all = rows.map(toDigestArticle).filter(inCategories);
+    let articles = all
       .filter((article) => article.publishedAt >= args.since)
-      .map(toDigestArticle)
-      .filter(
-        (article) =>
-          !prefs ||
-          prefs.categories.length === 0 ||
-          prefs.categories.includes(article.category),
-      )
       .slice(0, MAX_ARTICLES);
+    // Test gönderimi: son 7 günde haber yoksa takip listesindeki son
+    // haberler gönderilir; böylece "bana gönder" düğmesi boş dönmez.
+    if (articles.length === 0) articles = all.slice(0, MAX_ARTICLES);
     return {
       email: user.email ?? null,
       name: user.name ?? null,

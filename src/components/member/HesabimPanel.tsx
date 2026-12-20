@@ -775,7 +775,7 @@ function WatchList({
         tone: "ok",
         text: result.sent
           ? `Haftalık özet ${result.count} haberle e-postanıza gönderildi.`
-          : "Son 7 günde takip listenizde yeni haber yok; özet gönderilmedi.",
+          : "Takip listenizde henüz haber yok; özet gönderilmedi.",
       });
     } catch (error) {
       onFlash({
