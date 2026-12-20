@@ -82,7 +82,11 @@ const schema = defineSchema(
       fairReminders: v.optional(v.boolean()),
       // Hatırlatmanın fuar başlangıcından kaç gün önce gideceği (1-30).
       fairLeadDays: v.optional(v.number()),
-    }).index("by_user", ["userId"]),
+      // Kişisel RSS bağlantısının gizli kodu (bkz. rss.ts).
+      rssToken: v.optional(v.string()),
+    })
+      .index("by_user", ["userId"])
+      .index("by_rss_token", ["rssToken"]),
 
     // Gönderilmiş fuar hatırlatmaları: aynı üyeye aynı fuar iki kez gitmez.
     fairReminderLog: defineTable({

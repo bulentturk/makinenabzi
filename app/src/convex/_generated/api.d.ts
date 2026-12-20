@@ -24,6 +24,7 @@ import type * as news from "../news.js";
 import type * as newsletter from "../newsletter.js";
 import type * as profiles from "../profiles.js";
 import type * as push from "../push.js";
+import type * as rss from "../rss.js";
 import type * as seed from "../seed.js";
 import type * as seedData from "../seedData.js";
 import type * as siteFeed from "../siteFeed.js";
@@ -56,6 +57,7 @@ declare const fullApi: ApiFromModules<{
   newsletter: typeof newsletter;
   profiles: typeof profiles;
   push: typeof push;
+  rss: typeof rss;
   seed: typeof seed;
   seedData: typeof seedData;
   siteFeed: typeof siteFeed;

@@ -63,13 +63,13 @@ export default function HesabimPanel({ convexUrl }: { convexUrl: string }) {
         title="Hesabınızı görmek için giriş yapın"
         description="İlanlarınızı, onay durumlarını ve editör kuyruğunu bu sayfadan yönetin."
       >
-        <Panel />
+        <Panel convexUrl={convexUrl} />
       </MemberGate>
     </MemberProvider>
   );
 }
 
-function Panel() {
+function Panel({ convexUrl }: { convexUrl: string }) {
   const { user, signOut } = useMember();
   const listings = useQuery(api.listings.myListings) as
     | ManagedListing[]
@@ -283,6 +283,7 @@ function Panel() {
           outlets={outlets}
           feed={newsFeed}
           email={user?.email ?? null}
+          convexUrl={convexUrl}
           onFlash={setFlash}
         />
       ) : tab === "katkilar" ? (
@@ -840,6 +841,7 @@ function WatchList({
   outlets,
   feed,
   email,
+  convexUrl,
   onFlash,
 }: {
   prefs: WatchPrefs | undefined;
@@ -847,11 +849,28 @@ function WatchList({
   outlets: { name: string; published: number }[] | undefined;
   feed: NewsArticle[] | undefined;
   email: string | null;
+  convexUrl: string;
   onFlash: (flash: Flash) => void;
 }) {
   const savePrefs = useMutation(api.news.savePrefs);
   const sendDigestNow = useAction(api.digest.sendMine);
   const sendFairNow = useAction(api.fairs.sendFairTest);
+  const rssInfo = useQuery(api.rss.myRss) as
+    | { token: string | null; url: string | null }
+    | undefined;
+  const ensureRss = useMutation(api.rss.ensureRssToken);
+  const rotateRss = useMutation(api.rss.rotateRssToken);
+  const [rssBusy, setRssBusy] = useState<null | "create" | "rotate">(null);
+  const [rssCopied, setRssCopied] = useState(false);
+
+  const rssSiteBase = convexUrl
+    .replace(/\.convex\.cloud\/?$/i, ".convex.site")
+    .replace(/\/$/, "");
+  const rssUrl =
+    rssInfo?.url ||
+    (rssInfo?.token
+      ? `${rssSiteBase}/rss/${rssInfo.token}.xml`
+      : null);
   const fairInfo = useQuery(api.fairs.upcomingForMe, { limit: 5 }) as
     | FairInfo
     | undefined;
@@ -1089,6 +1108,68 @@ function WatchList({
     }
   }
 
+  async function createRss() {
+    setRssBusy("create");
+    try {
+      await ensureRss({});
+      setRssCopied(false);
+      onFlash({
+        tone: "ok",
+        text: "Kişisel RSS bağlantınız oluşturuldu.",
+      });
+    } catch (error) {
+      onFlash({
+        tone: "err",
+        text: errorMessage(error, "RSS bağlantısı oluşturulamadı, tekrar deneyin."),
+      });
+    } finally {
+      setRssBusy(null);
+    }
+  }
+
+  async function rotateRssToken() {
+    if (
+      !window.confirm(
+        "Bağlantı yenilenince eski adres çalışmaz. Devam edilsin mi?",
+      )
+    ) {
+      return;
+    }
+    setRssBusy("rotate");
+    try {
+      await rotateRss({});
+      setRssCopied(false);
+      onFlash({
+        tone: "ok",
+        text: "RSS bağlantınız yenilendi. Eski adres artık çalışmaz.",
+      });
+    } catch (error) {
+      onFlash({
+        tone: "err",
+        text: errorMessage(error, "RSS bağlantısı yenilenemedi, tekrar deneyin."),
+      });
+    } finally {
+      setRssBusy(null);
+    }
+  }
+
+  async function copyRss() {
+    if (!rssUrl) return;
+    try {
+      await navigator.clipboard.writeText(rssUrl);
+      setRssCopied(true);
+      onFlash({ tone: "ok", text: "RSS bağlantısı kopyalandı." });
+    } catch {
+      const input = document.getElementById("rss-url") as HTMLInputElement | null;
+      input?.focus();
+      input?.select();
+      onFlash({
+        tone: "err",
+        text: "Kopyalama tarayıcıda engellendi. Bağlantı seçildi; Ctrl+C ile kopyalayın.",
+      });
+    }
+  }
+
   const followed =
     feed?.filter(
       (article) =>
@@ -1277,6 +1358,72 @@ function WatchList({
               Fuar takvimi
             </a>
           </div>
+        </div>
+        <div className="watch-fair">
+          <h3 className="watch-subtitle">Kişisel RSS bağlantısı</h3>
+          <p className="member-note">
+            Takip listenize uyan haberleri kendi RSS okuyucunuzda izleyin.
+            Adresi kopyalayıp Feedly, Inoreader veya benzeri bir uygulamaya
+            ekleyin. Bağlantı size özeldir; paylaşmayın.
+          </p>
+          {rssInfo === undefined ? (
+            <p className="member-note">RSS bilgisi yükleniyor…</p>
+          ) : rssUrl ? (
+            <div className="rss-box">
+              <input
+                id="rss-url"
+                className="rss-url"
+                readOnly
+                value={rssUrl}
+                aria-label="Kişisel RSS bağlantısı"
+                onFocus={(event) => event.currentTarget.select()}
+              />
+              <div className="member-actions member-actions-tight">
+                <button
+                  type="button"
+                  className="member-btn approve"
+                  onClick={() => void copyRss()}
+                >
+                  {rssCopied ? "Kopyalandı ✓" : "Kopyala"}
+                </button>
+                <button
+                  type="button"
+                  className="member-btn"
+                  disabled={rssBusy !== null}
+                  onClick={() => void rotateRssToken()}
+                >
+                  {rssBusy === "rotate" ? "Yenileniyor…" : "Yenile"}
+                </button>
+                <a
+                  className="member-btn"
+                  href={rssUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Önizle
+                </a>
+              </div>
+            </div>
+          ) : (
+            <div className="member-actions member-actions-tight">
+              <button
+                type="button"
+                className="member-btn approve"
+                disabled={rssBusy !== null}
+                onClick={() => void createRss()}
+              >
+                {rssBusy === "create"
+                  ? "Oluşturuluyor…"
+                  : "RSS bağlantımı oluştur"}
+              </button>
+            </div>
+          )}
+          <p className="member-fine">
+            Bağlantı, takip listenizdeki alan ve kaynaklara göre süzülür;
+            hiçbir seçim yoksa tüm haberler gelir. Takip listenizi
+            değiştirdiğinizde besleme kendiliğinden güncellenir. "Yenile"
+            derseniz eski adres çalışmaz.
+          </p>
         </div>
         <p className="member-fine">
           Seçimleriniz hesabınıza kaydedilir; aynı hesap Android uygulamasında
