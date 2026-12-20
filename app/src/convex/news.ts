@@ -21,6 +21,7 @@ export const DEFAULT_PREFS = {
   quietStart: 23,
   quietEnd: 7,
   categories: [] as string[],
+  emailWeekly: false,
 };
 
 /** Stories from makinenabzi.com, newest first. */
@@ -223,6 +224,7 @@ export const myPrefs = query({
       quietStart: prefs.quietStart,
       quietEnd: prefs.quietEnd,
       categories: prefs.categories,
+      emailWeekly: prefs.emailWeekly ?? false,
     };
   },
 });
@@ -235,23 +237,33 @@ export const savePrefs = mutation({
     quietStart: v.number(),
     quietEnd: v.number(),
     categories: v.array(v.string()),
+    emailWeekly: v.optional(v.boolean()),
   },
   handler: async (ctx, args) => {
     const userId = await getAuthUserId(ctx);
     if (!userId)
       throw new Error("Bildirim tercihleri için giriş yapmalısınız.");
 
+    const { emailWeekly, ...rest } = args;
     const existing = await ctx.db
       .query("notificationPrefs")
       .withIndex("by_user", (q) => q.eq("userId", userId))
       .unique();
 
     if (existing) {
-      await ctx.db.patch(existing._id, args);
+      // Eski istemciler `emailWeekly` göndermez; mevcut seçimi koru.
+      await ctx.db.patch(
+        existing._id,
+        emailWeekly === undefined ? rest : { ...rest, emailWeekly },
+      );
       return existing._id;
     }
 
-    return await ctx.db.insert("notificationPrefs", { userId, ...args });
+    return await ctx.db.insert("notificationPrefs", {
+      userId,
+      ...rest,
+      emailWeekly: emailWeekly ?? false,
+    });
   },
 });
 

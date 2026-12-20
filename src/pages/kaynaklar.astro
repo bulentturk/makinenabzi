@@ -1,7 +1,7 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import catalog from '../../agent/source-catalog.json';
-import { radarGroups } from '../data/takip-radari';
+import { ekKaynaklar, ekGruplar } from '../data/takip-radari';
 
 const groups: [string, string[]][] = [
   ['Off-highway & genel', ['iVT International','OEM Off-Highway','Power & Motion','KHL Group','SAE Truck & Off-Highway Engineering','Equipment World','Construction Briefing']],
@@ -30,6 +30,31 @@ const description = (name:string) => {
   if (source?.kind === 'event_source' || eventSources[name]) return 'Resmi etkinlik kaynağı';
   return 'Editoryal kaynak / izleme listesi';
 };
+
+type ResourceCard = { name: string; url?: string; note: string };
+type ResourceGroup = { title: string; items: ResourceCard[] };
+
+// Mevcut kütüphane grupları korunur; rapor kaynakları uygun grupların içine
+// eklenir. Yeni başlıklar aynı kart düzeninde listenin sonuna eklenir.
+const kutuphane: ResourceGroup[] = [
+  ...groups.map(([group, items]) => ({
+    title: group,
+    items: [
+      ...items.map(name => ({
+        name,
+        url: byName.get(name)?.url || eventSources[name],
+        note: description(name)
+      })),
+      ...(ekKaynaklar[group] ?? [])
+        .filter(extra => !items.includes(extra.name))
+        .map(extra => ({ name: extra.name, url: extra.url, note: extra.focus }))
+    ]
+  })),
+  ...ekGruplar.map(group => ({
+    title: group.title,
+    items: group.items.map(item => ({ name: item.name, url: item.url, note: item.focus }))
+  }))
+];
 ---
 <BaseLayout title="Kaynaklar" description="Makine Nabzı için off-highway, motor ve güç aktarma, GSE, marine, liman, tarım ve madencilik kaynakları.">
   <section class="page-head"><div class="container">
@@ -37,27 +62,11 @@ const description = (name:string) => {
     <p>Teknik basın, üretici duyuruları ve resmi etkinlikler birlikte izlenir. RSS ile taranan yazılar otomatik yayımlanmaz; her haber kaynak kontrolü ve insan onayı bekler.</p>
   </div></section>
   <section class="section"><div class="container">
-    {groups.map(([group,items]) => <section class="resource-group">
-      <h2>{group}</h2>
-      <div class="resource-list">{items.map(name => {
-        const url = byName.get(name)?.url || eventSources[name];
-        return url ? <a class="resource" href={url} target="_blank" rel="noopener noreferrer"><strong>{name} ↗</strong><span>{description(name)}</span></a>
-          : <div class="resource"><strong>{name}</strong><span>{description(name)}</span></div>;
-      })}</div>
-    </section>)}
-  </div></section>
-
-  <section class="section"><div class="container">
-    <div class="section-head">
-      <span class="eyebrow">Küresel mühendislik ve üretim teknolojileri</span>
-      <h2>Teknoloji Takip Radarı kütüphanesi</h2>
-      <p>İş makinesi üreticileri için hazırlanan takip radarı raporundaki (Rev B, 2 Aralık 2026) teknik yayınlar, OEM'ler, araştırma arşivleri ve fuarlar. Bağlantılar dış kaynaklara gider; içeriklerini yayından önce doğrulayın.</p>
-    </div>
-    {radarGroups.map(group => <section class="resource-group">
+    {kutuphane.map(group => <section class="resource-group">
       <h2>{group.title}</h2>
-      {group.intro && <p class="resource-intro">{group.intro}</p>}
-      <div class="resource-list">{group.items.map(item =>
-        <a class="resource" href={item.url} target="_blank" rel="noopener noreferrer"><strong>{item.name} ↗</strong><span>{item.focus}</span></a>
+      <div class="resource-list">{group.items.map(item => item.url
+        ? <a class="resource" href={item.url} target="_blank" rel="noopener noreferrer"><strong>{item.name} ↗</strong><span>{item.note}</span></a>
+        : <div class="resource"><strong>{item.name}</strong><span>{item.note}</span></div>
       )}</div>
     </section>)}
   </div></section>

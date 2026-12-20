@@ -100,6 +100,20 @@ export interface WatchPrefs {
   quietEnd: number;
   /** Boş dizi: tüm alanları takip et. */
   categories: string[];
+  /** Haftalık özet e-postası aboneliği. */
+  emailWeekly?: boolean;
+}
+
+/** Üyeye gelen bildirim (son dakika, özet veya sistem). */
+export interface NotificationItem {
+  _id: string;
+  articleId?: string;
+  title: string;
+  body: string;
+  category: string;
+  kind: "breaking" | "digest" | "system";
+  readAt?: number;
+  createdAt: number;
 }
 
 /** `listings.ts` ile birebir aynı sektör adları. */

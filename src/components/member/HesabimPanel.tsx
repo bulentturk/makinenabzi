@@ -1,4 +1,4 @@
-import { useMutation, useQuery } from "convex/react";
+import { useAction, useMutation, useQuery } from "convex/react";
 import { useEffect, useState } from "react";
 import {
   api,
@@ -13,6 +13,7 @@ import {
   STATUS,
   type ManagedListing,
   type NewsArticle,
+  type NotificationItem,
   type Quota,
   type WatchPrefs,
 } from "../../lib/member";
@@ -25,7 +26,26 @@ type CategoryStats = {
   categories: { label: string; count: number }[];
 };
 
-type PanelTab = "kaydedilenler" | "takip" | "ilanlarim" | "moderasyon";
+type PanelTab =
+  | "bildirimler"
+  | "kaydedilenler"
+  | "takip"
+  | "ilanlarim"
+  | "moderasyon";
+
+function readInitialTab(): PanelTab {
+  if (typeof window === "undefined") return "kaydedilenler";
+  const requested = new URLSearchParams(window.location.search).get("sekme");
+  if (
+    requested === "bildirimler" ||
+    requested === "takip" ||
+    requested === "ilanlarim" ||
+    requested === "moderasyon"
+  ) {
+    return requested;
+  }
+  return "kaydedilenler";
+}
 
 /**
  * Sitenin kendi tasarımıyla çalışan üye paneli.
@@ -65,9 +85,14 @@ function Panel() {
   const newsFeed = useQuery(api.news.feed, { limit: 100 }) as
     | NewsArticle[]
     | undefined;
+  const notifications = useQuery(api.news.myNotifications, {
+    limit: 50,
+  }) as NotificationItem[] | undefined;
 
   const isEditor = user?.role === "admin";
-  const [tab, setTab] = useState<PanelTab>("kaydedilenler");
+  const [tab, setTab] = useState<PanelTab>(readInitialTab);
+  const unreadCount =
+    notifications?.filter((item) => !item.readAt).length ?? 0;
   const [flash, setFlash] = useState<Flash>(null);
 
   useEffect(() => {
@@ -171,6 +196,16 @@ function Panel() {
         <button
           type="button"
           role="tab"
+          aria-selected={tab === "bildirimler"}
+          className="member-tab"
+          onClick={() => setTab("bildirimler")}
+        >
+          Bildirimler
+          {unreadCount > 0 ? ` (${unreadCount})` : ""}
+        </button>
+        <button
+          type="button"
+          role="tab"
           aria-selected={tab === "kaydedilenler"}
           className="member-tab"
           onClick={() => setTab("kaydedilenler")}
@@ -210,13 +245,20 @@ function Panel() {
         )}
       </div>
 
-      {tab === "kaydedilenler" ? (
+      {tab === "bildirimler" ? (
+        <Notifications
+          items={notifications}
+          feed={newsFeed}
+          onFlash={setFlash}
+        />
+      ) : tab === "kaydedilenler" ? (
         <SavedStories bookmarks={bookmarks} onFlash={setFlash} />
       ) : tab === "takip" ? (
         <WatchList
           prefs={prefs}
           stats={categoryStats}
           feed={newsFeed}
+          email={user?.email ?? null}
           onFlash={setFlash}
         />
       ) : tab === "moderasyon" && isEditor ? (
@@ -630,15 +672,21 @@ function WatchList({
   prefs,
   stats,
   feed,
+  email,
   onFlash,
 }: {
   prefs: WatchPrefs | undefined;
   stats: CategoryStats | undefined;
   feed: NewsArticle[] | undefined;
+  email: string | null;
   onFlash: (flash: Flash) => void;
 }) {
   const savePrefs = useMutation(api.news.savePrefs);
+  const sendDigestNow = useAction(api.digest.sendMine);
   const [busy, setBusy] = useState<string | null>(null);
+  const [emailBusy, setEmailBusy] = useState<null | "toggle" | "send">(
+    null,
+  );
 
   if (prefs === undefined || stats === undefined) {
     return (
@@ -665,6 +713,7 @@ function WatchList({
         quietStart: prefs.quietStart,
         quietEnd: prefs.quietEnd,
         categories: next,
+        emailWeekly: prefs.emailWeekly ?? false,
       });
       onFlash({
         tone: "ok",
@@ -682,6 +731,59 @@ function WatchList({
       });
     } finally {
       setBusy(null);
+    }
+  }
+
+  async function toggleEmail() {
+    if (!prefs) return;
+    setEmailBusy("toggle");
+    try {
+      const next = !(prefs.emailWeekly ?? false);
+      await savePrefs({
+        pushEnabled: prefs.pushEnabled,
+        breakingOnly: prefs.breakingOnly,
+        digest: prefs.digest,
+        quietStart: prefs.quietStart,
+        quietEnd: prefs.quietEnd,
+        categories: selected,
+        emailWeekly: next,
+      });
+      onFlash({
+        tone: "ok",
+        text: next
+          ? "Haftalık özet e-postası açıldı."
+          : "Haftalık özet e-postası kapatıldı.",
+      });
+    } catch (error) {
+      onFlash({
+        tone: "err",
+        text: errorMessage(error, "Tercih kaydedilemedi, tekrar deneyin."),
+      });
+    } finally {
+      setEmailBusy(null);
+    }
+  }
+
+  async function sendMine() {
+    setEmailBusy("send");
+    try {
+      const result = (await sendDigestNow({})) as {
+        sent: boolean;
+        count: number;
+      };
+      onFlash({
+        tone: "ok",
+        text: result.sent
+          ? `Haftalık özet ${result.count} haberle e-postanıza gönderildi.`
+          : "Son 7 günde takip listenizde yeni haber yok; özet gönderilmedi.",
+      });
+    } catch (error) {
+      onFlash({
+        tone: "err",
+        text: errorMessage(error, "Özet e-postası gönderilemedi, tekrar deneyin."),
+      });
+    } finally {
+      setEmailBusy(null);
     }
   }
 
@@ -717,6 +819,33 @@ function WatchList({
               </label>
             );
           })}
+        </div>
+        <div className="watch-email">
+          <label
+            className={`watch-option${prefs.emailWeekly ? " active" : ""}`}
+          >
+            <input
+              type="checkbox"
+              checked={Boolean(prefs.emailWeekly)}
+              disabled={emailBusy !== null}
+              onChange={() => void toggleEmail()}
+            />
+            <span>
+              Haftalık özet e-postası
+              <small>
+                Her pazartesi takip listenizdeki alanların özeti e-postanıza
+                gelir{email ? ` (${email})` : ""}.
+              </small>
+            </span>
+          </label>
+          <button
+            type="button"
+            className="member-btn"
+            disabled={emailBusy !== null || !email}
+            onClick={() => void sendMine()}
+          >
+            {emailBusy === "send" ? "Gönderiliyor…" : "Özeti şimdi bana gönder"}
+          </button>
         </div>
         <p className="member-fine">
           Seçimleriniz hesabınıza kaydedilir; aynı hesap Android uygulamasında
@@ -757,5 +886,160 @@ function WatchList({
         </div>
       </div>
     </div>
+  );
+}
+
+/** Üyeye gelen son dakika ve sistem bildirimleri. */
+function Notifications({
+  items,
+  feed,
+  onFlash,
+}: {
+  items: NotificationItem[] | undefined;
+  feed: NewsArticle[] | undefined;
+  onFlash: (flash: Flash) => void;
+}) {
+  const markRead = useMutation(api.news.markNotificationRead);
+  const markAll = useMutation(api.news.markAllNotificationsRead);
+  const [busy, setBusy] = useState<string | null>(null);
+
+  if (items === undefined) {
+    return (
+      <div className="member-card">
+        <p className="member-note">Bildirimler yükleniyor…</p>
+      </div>
+    );
+  }
+
+  if (items.length === 0) {
+    return (
+      <div className="member-empty">
+        <h2>Henüz bildiriminiz yok.</h2>
+        <p className="member-note">
+          Editör son dakika haberi gönderdiğinde burada görünür ve sayfa
+          başlığındaki zil okunmamış sayısını gösterir.
+        </p>
+      </div>
+    );
+  }
+
+  const slugById = new Map<string, string>();
+  for (const article of feed ?? []) slugById.set(article._id, article.slug);
+  const unread = items.filter((item) => !item.readAt).length;
+
+  async function markOne(notificationId: string) {
+    setBusy(notificationId);
+    try {
+      await markRead({ notificationId });
+    } catch (error) {
+      onFlash({
+        tone: "err",
+        text: errorMessage(error, "Bildirim güncellenemedi, tekrar deneyin."),
+      });
+    } finally {
+      setBusy(null);
+    }
+  }
+
+  async function markEverything() {
+    setBusy("all");
+    try {
+      const count = (await markAll({})) as number;
+      onFlash({
+        tone: "ok",
+        text: `${count} bildirim okundu işaretlendi.`,
+      });
+    } catch (error) {
+      onFlash({
+        tone: "err",
+        text: errorMessage(error, "Bildirimler güncellenemedi, tekrar deneyin."),
+      });
+    } finally {
+      setBusy(null);
+    }
+  }
+
+  return (
+    <section aria-label="Bildirimler" className="member-list">
+      {unread > 0 && (
+        <div className="member-actions member-actions-tight">
+          <button
+            type="button"
+            className="member-btn approve"
+            disabled={busy !== null}
+            onClick={() => void markEverything()}
+          >
+            {busy === "all" ? "İşaretleniyor…" : "Tümünü okundu işaretle"}
+          </button>
+          <span className="member-inline">{unread} okunmamış bildirim</span>
+        </div>
+      )}
+      {items.map((item) => {
+        const slug = item.articleId
+          ? slugById.get(item.articleId)
+          : undefined;
+        const kindLabel =
+          item.kind === "breaking"
+            ? "Son dakika"
+            : item.kind === "digest"
+              ? "Özet"
+              : "Sistem";
+        const hrefArticle = slug ? href(`/haberler/${slug}/`) : null;
+        const openArticle = () => {
+          if (!item.readAt) void markRead({ notificationId: item._id });
+        };
+        return (
+          <article
+            key={item._id}
+            className={`member-notification${item.readAt ? "" : " unread"}`}
+          >
+            <div className="member-listing-top">
+              <span
+                className={`member-badge ${
+                  item.kind === "breaking" ? "pending" : "approved"
+                }`}
+              >
+                {kindLabel}
+              </span>
+              <span className="member-inline">{item.category}</span>
+              <span className="member-inline">
+                {formatDate(item.createdAt)}
+              </span>
+            </div>
+            <h3>
+              {hrefArticle ? (
+                <a href={hrefArticle} onClick={openArticle}>
+                  {item.title}
+                </a>
+              ) : (
+                item.title
+              )}
+            </h3>
+            <p className="member-note">{item.body}</p>
+            <div className="member-actions member-actions-tight">
+              {hrefArticle && (
+                <a
+                  className="member-btn"
+                  href={hrefArticle}
+                  onClick={openArticle}
+                >
+                  Haberi aç
+                </a>
+              )}
+              {!item.readAt && (
+                <button
+                  type="button"
+                  className="member-btn"
+                  disabled={busy !== null}
+                  onClick={() => void markOne(item._id)}
+                >
+                  {busy === item._id ? "İşaretleniyor…" : "Okundu işaretle"}
+                </button>
+              )}
+            </div>
+          </article>
+        );
+      })}
+    </section>
   );
 }

@@ -328,3 +328,16 @@ h1,h2,h3{line-height:1.12;margin:0}.hero h1{font-size:clamp(2.7rem,6vw,5.8rem);m
 .watch-feed span{color:var(--muted);font-size:.74rem}
 @media(max-width:900px){.watch-grid{grid-template-columns:1fr}}
 @media(max-width:620px){.watch-options{grid-template-columns:1fr}.story-actions{flex-direction:column;align-items:flex-start}}
+.nav-bell{position:relative;display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:999px;border:1px solid var(--line);background:rgba(255,255,255,.03);color:#d7e4ee;margin-left:8px;flex:none}
+.nav-bell svg{width:17px;height:17px}
+.nav-bell:hover{border-color:var(--cyan);color:var(--cyan)}
+.nav-bell.has-unread{border-color:rgba(245,165,36,.55);color:#f7c46c}
+.nav-bell-count{position:absolute;top:-5px;right:-5px;min-width:18px;height:18px;padding:0 5px;display:inline-flex;align-items:center;justify-content:center;border-radius:999px;background:#f5a524;color:#1b1304;font-size:.66rem;font-weight:800;line-height:1}
+.member-notification{padding:18px;border:1px solid var(--line);border-radius:16px;background:var(--surface);display:grid;gap:6px}
+.member-notification.unread{border-color:rgba(95,208,255,.42);background:linear-gradient(180deg,rgba(95,208,255,.07),var(--surface))}
+.member-notification h3{font-size:1.02rem;line-height:1.4;margin:4px 0 0}
+.member-notification h3 a{color:inherit;text-decoration:none}
+.member-notification h3 a:hover{color:var(--cyan)}
+.watch-email{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:12px}
+.watch-email .watch-option{flex:1 1 260px}
+@media(max-width:620px){.nav-bell{width:36px;height:36px}}

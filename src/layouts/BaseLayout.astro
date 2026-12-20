@@ -1,5 +1,7 @@
 ---
 import '../styles/global.css';
+import NotificationBell from '../components/member/NotificationBell';
+import { CONVEX_URL as convexUrl } from '../lib/convex-url';
 
 interface Props {
   title?: string;
@@ -83,6 +85,8 @@ const fullTitle = title === siteName ? title : `${title} | ${siteName}`;
         <nav class="main-nav" aria-label="Ana menü">
           {nav.map(([label, path]) => <a href={href(path)}>{label}</a>)}
         </nav>
+
+        <NotificationBell client:only="react" convexUrl={convexUrl} />
 
         <a class="nav-account" href={href('/hesap/')}>
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 21a8 8 0 0 0-16 0"/><circle cx="12" cy="8" r="4"/></svg>

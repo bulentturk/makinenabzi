@@ -73,6 +73,8 @@ const schema = defineSchema(
       quietStart: v.number(), // hour of day, 0-23
       quietEnd: v.number(), // hour of day, 0-23
       categories: v.array(v.string()),
+      // Haftalık özet e-postası aboneliği (varsayılan: kapalı).
+      emailWeekly: v.optional(v.boolean()),
     }).index("by_user", ["userId"]),
 
     // Notifications actually delivered to a user (in-app inbox + browser push).

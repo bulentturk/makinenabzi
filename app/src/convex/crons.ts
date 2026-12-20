@@ -20,4 +20,13 @@ crons.interval(
   internal.seed.ensureSeeded,
 );
 
+// Haftalık özet e-postası: pazartesi 06:00 UTC (09:00 İstanbul).
+// Yalnızca takip listesi ve e-posta özeti tercihi açık üyelere gönderilir.
+crons.weekly(
+  "haftalik ozet e-postasi",
+  { dayOfWeek: "monday", hourUTC: 6, minuteUTC: 0 },
+  internal.digest.sendWeekly,
+  {},
+);
+
 export default crons;

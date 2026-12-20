@@ -127,6 +127,7 @@ function SaveControls({ slug, category }: { slug: string; category?: string }) {
         quietStart: prefs.quietStart,
         quietEnd: prefs.quietEnd,
         categories: next,
+        emailWeekly: prefs.emailWeekly ?? false,
       });
       setNote({
         tone: "ok",
