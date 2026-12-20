@@ -136,6 +136,7 @@ const schema = defineSchema(
         v.literal("digest"),
         v.literal("system"),
         v.literal("fair"),
+        v.literal("article"),
       ),
       readAt: v.optional(v.number()),
       createdAt: v.number(),

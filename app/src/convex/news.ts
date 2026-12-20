@@ -2,7 +2,7 @@ import { getAuthUserId } from "@convex-dev/auth/server";
 import { v } from "convex/values";
 import { internal } from "./_generated/api";
 import type { Id } from "./_generated/dataModel";
-import { mutation, query } from "./_generated/server";
+import { internalMutation, mutation, query } from "./_generated/server";
 import { ROLES } from "./schema";
 
 const digestValidator = v.union(
@@ -373,6 +373,84 @@ export const clearNotifications = mutation({
  * preferences allow it. This is the delivery half of the pipeline: the sync
  * brings content in, `pushStory` fans it out.
  */
+/** Türkiye saati (UTC+3) ile sessiz saat kontrolü. */
+function inQuietHours(prefs: { quietStart: number; quietEnd: number }): boolean {
+  const hour = (new Date().getUTCHours() + 3) % 24;
+  if (prefs.quietStart === prefs.quietEnd) return false;
+  if (prefs.quietStart > prefs.quietEnd) {
+    return hour >= prefs.quietStart || hour < prefs.quietEnd;
+  }
+  return hour >= prefs.quietStart && hour < prefs.quietEnd;
+}
+
+/**
+ * Siteye yeni eklenen haberi takip listesine uyan üyelere bildirir.
+ *
+ * `siteSyncStore.commitArticles` yeni haberi kaydettiğinde zamanlanır.
+ * Kural: bildirim açık, sıklık `instant`, `breakingOnly` kapalı ve haber
+ * üyenin alan/kaynak takibine uyuyor. Sessiz saatlerde telefon push'u
+ * gönderilmez; bildirim kutusuna yine yazılır.
+ */
+export const notifyFollowers = internalMutation({
+  args: { articleId: v.id("articles") },
+  handler: async (ctx, args) => {
+    const article = await ctx.db.get(args.articleId);
+    if (!article || article.isPublished === false) return { delivered: 0 };
+
+    const prefsRows = await ctx.db.query("notificationPrefs").take(500);
+    const pushTargets: Id<"users">[] = [];
+    for (const prefs of prefsRows) {
+      if (
+        !prefs.pushEnabled ||
+        prefs.digest !== "instant" ||
+        prefs.breakingOnly
+      ) {
+        continue;
+      }
+      const wantsCategory =
+        prefs.categories.length === 0 ||
+        prefs.categories.includes(article.category);
+      const wantsSource =
+        !prefs.sources ||
+        prefs.sources.length === 0 ||
+        prefs.sources.includes(article.source);
+      if (!wantsCategory || !wantsSource) continue;
+
+      const recent = await ctx.db
+        .query("notifications")
+        .withIndex("by_user_createdAt", (q) => q.eq("userId", prefs.userId))
+        .order("desc")
+        .take(30);
+      if (recent.some((row) => row.articleId === article._id)) continue;
+
+      await ctx.db.insert("notifications", {
+        userId: prefs.userId,
+        articleId: article._id,
+        title: article.title,
+        body: article.summary.slice(0, 150),
+        category: article.category,
+        kind: "article",
+        createdAt: Date.now(),
+      });
+      if (!inQuietHours(prefs)) pushTargets.push(prefs.userId);
+    }
+
+    if (pushTargets.length > 0) {
+      await ctx.scheduler.runAfter(0, internal.push.sendToUsers, {
+        userIds: pushTargets,
+        title: article.title,
+        body: article.summary.slice(0, 150),
+        data: {
+          kind: "article",
+          articleId: article._id,
+          tab: "bildirimler",
+        },
+      });
+    }
+    return { delivered: pushTargets.length };
+  },
+});
+
 export const pushStory = mutation({
   args: { articleId: v.optional(v.id("articles")) },
   handler: async (ctx, args) => {

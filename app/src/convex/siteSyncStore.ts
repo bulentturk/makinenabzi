@@ -1,8 +1,15 @@
 import { v } from "convex/values";
+import { internal } from "./_generated/api";
+import type { Id } from "./_generated/dataModel";
 import { internalMutation, internalQuery } from "./_generated/server";
 import { editorialPatch } from "./siteSyncLogic";
 
 export const SYNC_KEY = "makinenabzi.com";
+
+/** Yeni haber bildirimi yalnız bu süre içinde yayımlanan haberler için gider. */
+const FRESH_WINDOW_MS = 72 * 60 * 60 * 1000;
+/** Tek turda bundan fazla yeni taze haber geldiyse bu bir arşiv dolumudur; bildirim atılır. */
+const MAX_AUTO_NOTIFY = 5;
 
 export const readState = internalQuery({
   args: {},
@@ -52,6 +59,8 @@ export const commitArticles = internalMutation({
   handler: async (ctx, args) => {
     let inserted = 0;
     let enriched = 0;
+    const fresh: Id<"articles">[] = [];
+    const cutoff = Date.now() - FRESH_WINDOW_MS;
 
     for (const article of args.articles) {
       const existing = await ctx.db
@@ -60,8 +69,12 @@ export const commitArticles = internalMutation({
         .first();
 
       if (!existing) {
-        await ctx.db.insert("articles", { ...article, isPublished: true });
+        const articleId = await ctx.db.insert("articles", {
+          ...article,
+          isPublished: true,
+        });
         inserted += 1;
+        if (article.publishedAt >= cutoff) fresh.push(articleId);
         continue;
       }
 
@@ -73,6 +86,16 @@ export const commitArticles = internalMutation({
 
       await ctx.db.patch(existing._id, patch);
       enriched += 1;
+    }
+
+    // Takip listesine uyan okurlara yeni haber bildirimi (kutu + telefon push).
+    // Taze olmayan arşiv kayıtları ve toplu arşiv dolumları sessiz kalır.
+    if (fresh.length > 0 && fresh.length <= MAX_AUTO_NOTIFY) {
+      for (const articleId of fresh) {
+        await ctx.scheduler.runAfter(0, internal.news.notifyFollowers, {
+          articleId,
+        });
+      }
     }
 
     return { inserted, enriched };

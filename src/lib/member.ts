@@ -134,7 +134,7 @@ export interface NotificationItem {
   title: string;
   body: string;
   category: string;
-  kind: "breaking" | "digest" | "system" | "fair";
+  kind: "breaking" | "digest" | "system" | "fair" | "article";
   readAt?: number;
   createdAt: number;
 }

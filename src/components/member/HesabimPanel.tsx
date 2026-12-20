@@ -1598,7 +1598,9 @@ function Notifications({
               ? "Özet"
               : item.kind === "fair"
                 ? "Fuar"
-                : "Sistem";
+                : item.kind === "article"
+                  ? "Haber"
+                  : "Sistem";
         const hrefArticle = slug ? href(`/haberler/${slug}/`) : null;
         const openArticle = () => {
           if (!item.readAt) void markRead({ notificationId: item._id });

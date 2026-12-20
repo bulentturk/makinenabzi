@@ -57,8 +57,9 @@ function PermissionCard({
               Bildirimleri açın
             </p>
             <p className="mt-0.5 text-[0.78rem] leading-relaxed text-muted-foreground">
-              Sektörün nabzını kaçırmamak için sistem bildirimlerine izin verin.
-              Tercihleriniz yalnızca seçtiğiniz kategoriler için geçerli olur.
+              Sektörün nabzını kaçırmamak için cihaz bildirimlerine izin verin.
+              Tercihleriniz yalnızca seçtiğiniz kategoriler ve kaynaklar için
+              geçerli olur.
             </p>
           </div>
         </div>
@@ -82,12 +83,12 @@ function PermissionCard({
       <div>
         <p className="font-display text-[0.9rem] font-semibold">
           {permission === "unsupported"
-            ? "Bu tarayıcı sistem bildirimlerini desteklemiyor"
+            ? "Bu cihazda sistem bildirimleri kapalı"
             : "Bildirim izni kapalı"}
         </p>
         <p className="mt-0.5 text-[0.78rem] leading-relaxed text-muted-foreground">
           {error ??
-            "Bildirimler yine de bu sayfadaki kutuda birikir; izni tarayıcı ayarlarından açabilirsiniz."}
+            "Bildirimler yine de bu sayfadaki kutuda birikir; cihaz ayarlarından bildirim iznini açabilirsiniz."}
         </p>
       </div>
     </div>
@@ -262,7 +263,9 @@ export function NotificationCenter({
                         ? "Özet"
                         : notification.kind === "fair"
                           ? "Fuar"
-                          : "Sistem"}
+                          : notification.kind === "article"
+                            ? "Haber"
+                            : "Sistem"}
                   </span>
                   <span className="ml-auto text-[0.68rem] font-medium text-muted-foreground">
                     {formatRelative(notification.createdAt)}
