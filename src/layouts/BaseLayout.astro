@@ -1,7 +1,6 @@
 ---
 import '../styles/global.css';
-import NotificationBell from '../components/member/NotificationBell';
-import NavAccount from '../components/member/NavAccount';
+import HeaderMember from '../components/member/HeaderMember';
 import { CONVEX_URL as convexUrl } from '../lib/convex-url';
 
 interface Props {
@@ -87,9 +86,7 @@ const fullTitle = title === siteName ? title : `${title} | ${siteName}`;
           {nav.map(([label, path]) => <a href={href(path)}>{label}</a>)}
         </nav>
 
-        <NotificationBell client:only="react" convexUrl={convexUrl} />
-
-        <NavAccount client:load convexUrl={convexUrl} />
+        <HeaderMember client:load convexUrl={convexUrl} />
       </div>
     </header>
 
