@@ -1,0 +1,56 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import data from '../data/contributions.json';
+
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const href = (p: string) => `${base}${p}`;
+const contributions = [...(data.contributions ?? [])].sort(
+  (a, b) => Date.parse(b.approvedAt) - Date.parse(a.approvedAt)
+);
+const dateFormat = new Intl.DateTimeFormat('tr-TR', { day: 'numeric', month: 'long', year: 'numeric' });
+const kindLabels: Record<string, string> = {
+  haber: 'Haber önerisi',
+  kaynak: 'Kaynak önerisi'
+};
+---
+
+<BaseLayout title="Okur Katkıları" description="Makine Nabzı okurlarının önerdiği haber ve kaynaklar. Her katkı editör onayından geçtikten sonra yayınlanır.">
+  <section class="page-head"><div class="container">
+    <span class="eyebrow">Editör onaylı</span>
+    <h1>Okur Katkıları</h1>
+    <p>Üyelerimiz haber veya kaynak önerir; editör onayından geçen katkılar bu sayfada yayınlanır. Her katkıda önerenin yalnızca adı ve önerinin bağlantısı yer alır.</p>
+  </div></section>
+
+  <section class="section"><div class="container">
+    <div class="section-head">
+      <div><span class="eyebrow">Topluluktan gelenler</span><h2>Onaylı öneriler.</h2></div>
+      <p>Haber veya kaynak önermek için <a href={href('/hesabim/?sekme=katkilar')}>Hesabım → Katkılarım</a> bölümünü kullanın.</p>
+    </div>
+
+    {contributions.length === 0 ? (
+      <div class="news-empty">
+        <p>Henüz onaylanmış okur katkısı yok. İlk öneriyi siz gönderin; editör onayından sonra burada yayınlanır.</p>
+        <p><a href={href('/hesabim/?sekme=katkilar')}>Katkı formuna git →</a></p>
+      </div>
+    ) : (
+      <div class="news-grid">
+        {contributions.map((item) => (
+          <article class="news-card">
+            <div class="article-meta">
+              <span class="tag">{kindLabels[item.kind] ?? item.kind}</span>
+              {item.sector && <span class="tag tag-muted">{item.sector}</span>}
+              <time datetime={item.approvedAt}>Yayın: {dateFormat.format(new Date(item.approvedAt))}</time>
+            </div>
+            <h3><a href={item.url} target="_blank" rel="noopener noreferrer">{item.title}</a></h3>
+            {item.note && <p>{item.note}</p>}
+            <p class="contrib-meta">Öneren: {item.contributor} · Kaynak bağlantısı: <a href={item.url} target="_blank" rel="noopener noreferrer">bağlantıyı aç →</a></p>
+          </article>
+        ))}
+      </div>
+    )}
+
+    <p class="member-fine" style="margin-top:24px">
+      Katkılar editör onayıyla yayınlanır. Onaylanan katkılar sitede günlük derlemede görünür. Reddedilen katkıların gerekçesi önerenin bildirim kutusuna yazılır.
+    </p>
+  </div></section>
+</BaseLayout>

@@ -110,7 +110,24 @@ export interface WatchPrefs {
   fairLeadDays?: number;
 }
 
-/** Üyeye gelen bildirim (son dakika, özet veya sistem). */
+/** Okur katkısı: haber veya kaynak önerisi (`contributions.ts`). */
+export interface Contribution {
+  _id: string;
+  kind: "haber" | "kaynak";
+  title: string;
+  url: string;
+  sector?: string;
+  note?: string;
+  status: "pending" | "approved" | "rejected";
+  rejectionReason?: string;
+  createdAt: number;
+  approvedAt?: number;
+  /** Yalnızca editör kuyruğunda dolu gelir. */
+  userName?: string | null;
+  userEmail?: string | null;
+}
+
+/** Üyeye gelen bildirim (son dakika, özet, fuar veya sistem). */
 export interface NotificationItem {
   _id: string;
   articleId?: string;

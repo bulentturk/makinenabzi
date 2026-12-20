@@ -1,5 +1,5 @@
 import { useAction, useMutation, useQuery } from "convex/react";
-import { useEffect, useState } from "react";
+import { useEffect, useState, type FormEvent } from "react";
 import {
   api,
   CATEGORY_LABEL,
@@ -11,6 +11,7 @@ import {
   listingHref,
   loginHref,
   STATUS,
+  type Contribution,
   type ManagedListing,
   type NewsArticle,
   type NotificationItem,
@@ -30,6 +31,7 @@ type PanelTab =
   | "bildirimler"
   | "kaydedilenler"
   | "takip"
+  | "katkilar"
   | "ilanlarim"
   | "moderasyon";
 
@@ -39,6 +41,7 @@ function readInitialTab(): PanelTab {
   if (
     requested === "bildirimler" ||
     requested === "takip" ||
+    requested === "katkilar" ||
     requested === "ilanlarim" ||
     requested === "moderasyon"
   ) {
@@ -91,6 +94,12 @@ function Panel() {
   const notifications = useQuery(api.news.myNotifications, {
     limit: 50,
   }) as NotificationItem[] | undefined;
+  const myContributions = useQuery(api.contributions.myContributions) as
+    | Contribution[]
+    | undefined;
+  const pendingContributions = useQuery(api.contributions.pendingQueue) as
+    | Contribution[]
+    | undefined;
 
   const isEditor = user?.role === "admin";
   const [tab, setTab] = useState<PanelTab>(readInitialTab);
@@ -228,6 +237,15 @@ function Panel() {
         <button
           type="button"
           role="tab"
+          aria-selected={tab === "katkilar"}
+          className="member-tab"
+          onClick={() => setTab("katkilar")}
+        >
+          Katkılarım
+        </button>
+        <button
+          type="button"
+          role="tab"
           aria-selected={tab === "ilanlarim"}
           className="member-tab"
           onClick={() => setTab("ilanlarim")}
@@ -243,7 +261,9 @@ function Panel() {
             onClick={() => setTab("moderasyon")}
           >
             Onay kuyruğu
-            {pending && pending.length > 0 ? ` (${pending.length})` : ""}
+            {(pending?.length ?? 0) + (pendingContributions?.length ?? 0) > 0
+              ? ` (${(pending?.length ?? 0) + (pendingContributions?.length ?? 0)})`
+              : ""}
           </button>
         )}
       </div>
@@ -265,8 +285,18 @@ function Panel() {
           email={user?.email ?? null}
           onFlash={setFlash}
         />
+      ) : tab === "katkilar" ? (
+        <Contributions
+          mine={myContributions}
+          sectors={categoryStats?.categories.map((item) => item.label) ?? []}
+          onFlash={setFlash}
+        />
       ) : tab === "moderasyon" && isEditor ? (
-        <ModerationQueue rows={pending} onFlash={setFlash} />
+        <ModerationQueue
+          rows={pending}
+          contributions={pendingContributions}
+          onFlash={setFlash}
+        />
       ) : (
         <section aria-label="İlanlarım">
           {listings === undefined ? (
@@ -449,14 +479,21 @@ function ListingRow({
 
 function ModerationQueue({
   rows,
+  contributions,
   onFlash,
 }: {
   rows: ManagedListing[] | undefined;
+  contributions: Contribution[] | undefined;
   onFlash: (flash: Flash) => void;
 }) {
   const approve = useMutation(api.listings.approve);
   const reject = useMutation(api.listings.reject);
+  const approveContribution = useMutation(api.contributions.approve);
+  const rejectContribution = useMutation(api.contributions.reject);
   const [reasons, setReasons] = useState<Record<string, string>>({});
+  const [contribReasons, setContribReasons] = useState<
+    Record<string, string>
+  >({});
   const [busy, setBusy] = useState<string | null>(null);
 
   async function handle(listingId: string, approveIt: boolean) {
@@ -483,7 +520,37 @@ function ModerationQueue({
     }
   }
 
-  if (rows === undefined) {
+  async function handleContribution(
+    contributionId: string,
+    approveIt: boolean,
+  ) {
+    setBusy(`k:${contributionId}:${approveIt ? "ok" : "no"}`);
+    try {
+      if (approveIt) {
+        await approveContribution({ contributionId });
+        onFlash({
+          tone: "ok",
+          text: "Katkı onaylandı. Bir sonraki site derlemesinde Okur katkıları sayfasında yayınlanır.",
+        });
+      } else {
+        await rejectContribution({
+          contributionId,
+          reason:
+            contribReasons[contributionId]?.trim() || "Editör uygun görmedi.",
+        });
+        onFlash({ tone: "ok", text: "Katkı reddedildi." });
+      }
+    } catch (error) {
+      onFlash({
+        tone: "err",
+        text: errorMessage(error, "İşlem tamamlanamadı, tekrar deneyin."),
+      });
+    } finally {
+      setBusy(null);
+    }
+  }
+
+  if (rows === undefined || contributions === undefined) {
     return (
       <div className="member-card">
         <p className="member-note">Onay kuyruğu yükleniyor…</p>
@@ -491,21 +558,98 @@ function ModerationQueue({
     );
   }
 
-  if (rows.length === 0) {
+  if (rows.length === 0 && contributions.length === 0) {
     return (
       <div className="member-empty">
-        <h2>Onay bekleyen ilan yok.</h2>
+        <h2>Onay bekleyen ilan veya katkı yok.</h2>
         <p className="member-note">
-          Yeni ilanlar geldiğinde burada listelenir; onayladığınız ilan aynı gün
-          yayına girer.
+          Yeni ilanlar ve okur katkıları geldiğinde burada listelenir;
+          onayladığınız ilan aynı gün, katkı ise bir sonraki site
+          derlemesinde yayına girer.
         </p>
       </div>
     );
   }
 
   return (
-    <div className="member-list">
-      {rows.map((listing) => (
+    <div>
+      <h2>Okur katkıları</h2>
+      {contributions.length === 0 ? (
+        <p className="member-note">Onay bekleyen okur katkısı yok.</p>
+      ) : (
+        <div className="member-list">
+          {contributions.map((item) => (
+            <article key={item._id} className="member-listing">
+              <div className="member-listing-body">
+                <div className="member-listing-top">
+                  <span className="member-badge pending">
+                    <span aria-hidden="true">◷</span> Onay bekliyor
+                  </span>
+                  <span className="member-inline">
+                    {item.kind === "haber" ? "Haber önerisi" : "Kaynak önerisi"}
+                  </span>
+                  {item.sector && (
+                    <span className="member-inline">{item.sector}</span>
+                  )}
+                  <span className="member-inline">
+                    {formatDate(item.createdAt)}
+                  </span>
+                </div>
+                <h3>
+                  <a href={item.url} target="_blank" rel="noopener noreferrer">
+                    {item.title}
+                  </a>
+                </h3>
+                <p className="member-meta">
+                  Öneren: {item.userName || item.userEmail || "Üye"}
+                  {item.userEmail ? ` (${item.userEmail})` : ""}
+                </p>
+                {item.note && <p className="member-description">{item.note}</p>}
+                <div className="member-moderation">
+                  <label className="member-field member-field-inline">
+                    <span>Red gerekçesi (isteğe bağlı)</span>
+                    <input
+                      value={contribReasons[item._id] ?? ""}
+                      onChange={(event) =>
+                        setContribReasons((current) => ({
+                          ...current,
+                          [item._id]: event.target.value,
+                        }))
+                      }
+                      placeholder="Kaynak doğrulanamadı, kapsam dışı…"
+                    />
+                  </label>
+                  <div className="member-actions member-actions-tight">
+                    <button
+                      type="button"
+                      className="member-btn approve"
+                      disabled={busy !== null}
+                      onClick={() => void handleContribution(item._id, true)}
+                    >
+                      {busy === `k:${item._id}:ok` ? "Onaylanıyor…" : "Onayla"}
+                    </button>
+                    <button
+                      type="button"
+                      className="member-btn danger"
+                      disabled={busy !== null}
+                      onClick={() => void handleContribution(item._id, false)}
+                    >
+                      {busy === `k:${item._id}:no` ? "Reddediliyor…" : "Reddet"}
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </article>
+          ))}
+        </div>
+      )}
+
+      <h2>İlanlar</h2>
+      {rows.length === 0 ? (
+        <p className="member-note">Onay bekleyen ilan yok.</p>
+      ) : (
+        <div className="member-list">
+          {rows.map((listing) => (
         <article key={listing._id} className="member-listing moderation">
           {listing.cover ? (
             <img
@@ -571,7 +715,9 @@ function ModerationQueue({
             </div>
           </div>
         </article>
-      ))}
+          ))}
+        </div>
+      )}
     </div>
   );
 }
@@ -1170,6 +1316,188 @@ function WatchList({
           </a>
         </div>
       </div>
+    </div>
+  );
+}
+
+/** Üye katkıları: haber veya kaynak önerisi formu ve kendi katkılarının durumu. */
+function Contributions({
+  mine,
+  sectors,
+  onFlash,
+}: {
+  mine: Contribution[] | undefined;
+  sectors: string[];
+  onFlash: (flash: Flash) => void;
+}) {
+  const submit = useMutation(api.contributions.submit);
+  const [kind, setKind] = useState<"haber" | "kaynak">("haber");
+  const [title, setTitle] = useState("");
+  const [url, setUrl] = useState("");
+  const [sector, setSector] = useState("");
+  const [note, setNote] = useState("");
+  const [busy, setBusy] = useState(false);
+
+  async function handleSubmit(event: FormEvent) {
+    event.preventDefault();
+    setBusy(true);
+    try {
+      await submit({
+        kind,
+        title: title.trim(),
+        url: url.trim(),
+        ...(sector ? { sector } : {}),
+        ...(note.trim() ? { note: note.trim() } : {}),
+      });
+      setTitle("");
+      setUrl("");
+      setSector("");
+      setNote("");
+      onFlash({
+        tone: "ok",
+        text: "Katkınız editör onayına gönderildi. Sonuç bildirim kutunuza yazılır; onaylanan katkı Okur katkıları sayfasında yayınlanır.",
+      });
+    } catch (error) {
+      onFlash({
+        tone: "err",
+        text: errorMessage(error, "Katkı gönderilemedi, tekrar deneyin."),
+      });
+    } finally {
+      setBusy(false);
+    }
+  }
+
+  const statusLabel: Record<Contribution["status"], string> = {
+    pending: "Onay bekliyor",
+    approved: "Yayında",
+    rejected: "Reddedildi",
+  };
+
+  return (
+    <div className="member-card">
+      <h2>Haber veya kaynak öner</h2>
+      <p className="member-note">
+        İlgili bir haber ya da güvenilir bir kaynak mı buldunuz? Bağlantıyı
+        gönderin; editör inceler. Onaylanan katkılar{" "}
+        <a href={href("/katkilar/")}>Okur katkıları</a> sayfasında yayınlanır.
+      </p>
+      <form className="member-form" onSubmit={handleSubmit}>
+        <div className="member-form-grid">
+          <label className="member-field">
+            <span>Katkı türü</span>
+            <select
+              value={kind}
+              onChange={(event) =>
+                setKind(event.target.value as "haber" | "kaynak")
+              }
+            >
+              <option value="haber">Haber önerisi</option>
+              <option value="kaynak">Kaynak önerisi</option>
+            </select>
+          </label>
+          <label className="member-field">
+            <span>Alan (isteğe bağlı)</span>
+            <select
+              value={sector}
+              onChange={(event) => setSector(event.target.value)}
+            >
+              <option value="">Seçiniz</option>
+              {sectors.map((label) => (
+                <option key={label} value={label}>
+                  {label}
+                </option>
+              ))}
+            </select>
+          </label>
+        </div>
+        <label className="member-field">
+          <span>{kind === "haber" ? "Haber başlığı" : "Kaynak adı"}</span>
+          <input
+            value={title}
+            onChange={(event) => setTitle(event.target.value)}
+            minLength={5}
+            maxLength={140}
+            required
+            placeholder={
+              kind === "haber"
+                ? "Örn. XCMG bataryalı kamyonunu tanıttı"
+                : "Örn. Maden Teknolojileri Dergisi"
+            }
+          />
+        </label>
+        <label className="member-field">
+          <span>Bağlantı (http:// veya https://)</span>
+          <input
+            type="url"
+            value={url}
+            onChange={(event) => setUrl(event.target.value)}
+            required
+            placeholder="https://…"
+          />
+        </label>
+        <label className="member-field">
+          <span>Not (isteğe bağlı)</span>
+          <textarea
+            value={note}
+            onChange={(event) => setNote(event.target.value)}
+            rows={4}
+            maxLength={600}
+            placeholder="Neden önermek istiyorsunuz? Kısa bir açıklama yazın."
+          />
+        </label>
+        <button className="button primary" type="submit" disabled={busy}>
+          {busy ? "Gönderiliyor…" : "Katkıyı gönder"}
+        </button>
+      </form>
+
+      <h3 className="watch-subtitle">Katkılarım</h3>
+      {mine === undefined ? (
+        <p className="member-note">Katkılarınız yükleniyor…</p>
+      ) : mine.length === 0 ? (
+        <p className="member-note">Henüz katkı göndermediniz.</p>
+      ) : (
+        <div className="member-list">
+          {mine.map((item) => (
+            <article key={item._id} className="member-listing">
+              <div className="member-listing-body">
+                <div className="member-listing-top">
+                  <span
+                    className={`member-badge ${
+                      item.status === "approved"
+                        ? "approved"
+                        : item.status === "rejected"
+                          ? "rejected"
+                          : "pending"
+                    }`}
+                  >
+                    {statusLabel[item.status]}
+                  </span>
+                  <span className="member-inline">
+                    {item.kind === "haber" ? "Haber önerisi" : "Kaynak önerisi"}
+                  </span>
+                  {item.sector && (
+                    <span className="member-inline">{item.sector}</span>
+                  )}
+                  <span className="member-inline">
+                    {formatDate(item.createdAt)}
+                  </span>
+                </div>
+                <h3>
+                  <a href={item.url} target="_blank" rel="noopener noreferrer">
+                    {item.title}
+                  </a>
+                </h3>
+                {item.note && <p className="member-note">{item.note}</p>}
+                {item.status === "rejected" && item.rejectionReason && (
+                  <p className="member-note">
+                    Gerekçe: {item.rejectionReason}
+                  </p>
+                )}
+              </div>
+            </article>
+          ))}
+        </div>
+      )}
     </div>
   );
 }

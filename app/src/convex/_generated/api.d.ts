@@ -11,6 +11,7 @@
 import type * as auth from "../auth.js";
 import type * as auth_emailOtp from "../auth/emailOtp.js";
 import type * as companies from "../companies.js";
+import type * as contributions from "../contributions.js";
 import type * as crons from "../crons.js";
 import type * as digest from "../digest.js";
 import type * as fairs from "../fairs.js";
@@ -42,6 +43,7 @@ declare const fullApi: ApiFromModules<{
   auth: typeof auth;
   "auth/emailOtp": typeof auth_emailOtp;
   companies: typeof companies;
+  contributions: typeof contributions;
   crons: typeof crons;
   digest: typeof digest;
   fairs: typeof fairs;

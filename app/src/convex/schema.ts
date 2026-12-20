@@ -91,6 +91,27 @@ const schema = defineSchema(
       createdAt: v.number(),
     }).index("by_user_fair", ["userId", "fairKey"]),
 
+    // ---- Okur katkıları (haber / kaynak önerisi, bkz. contributions.ts) ----
+    contributions: defineTable({
+      userId: v.id("users"),
+      kind: v.union(v.literal("haber"), v.literal("kaynak")),
+      title: v.string(),
+      url: v.string(),
+      sector: v.optional(v.string()),
+      note: v.optional(v.string()),
+      status: v.union(
+        v.literal("pending"),
+        v.literal("approved"),
+        v.literal("rejected"),
+      ),
+      rejectionReason: v.optional(v.string()),
+      createdAt: v.number(),
+      updatedAt: v.number(),
+      approvedAt: v.optional(v.number()),
+    })
+      .index("by_user", ["userId"])
+      .index("by_status_createdAt", ["status", "createdAt"]),
+
     // Üye olmadan e-posta haber aboneliği (bkz. newsletter.ts).
     subscribers: defineTable({
       email: v.string(), // küçük harfe çevrilmiş adres

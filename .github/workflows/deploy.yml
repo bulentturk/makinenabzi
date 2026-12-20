@@ -38,6 +38,15 @@ jobs:
           else
             echo "VITE_CONVEX_URL tanımlı değil; mevcut src/data/listings.json kullanılıyor."
           fi
+      - name: Sync contributions from Convex
+        env:
+          VITE_CONVEX_URL: ${{ secrets.VITE_CONVEX_URL }}
+        run: |
+          if [ -n "$VITE_CONVEX_URL" ]; then
+            node scripts/sync-contributions.mjs --strict
+          else
+            echo "VITE_CONVEX_URL tanımlı değil; mevcut src/data/contributions.json kullanılıyor."
+          fi
       - name: Build
         env:
           # Üye paneli istemcisi bu adrese bağlanır; geliştirme dağıtımına
