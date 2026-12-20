@@ -17,6 +17,11 @@ const sectorLabels = {
   'elektrifikasyon':'Elektrifikasyon'
 };
 const sorted = [...news].sort((a,b) => Date.parse(b.site_published_at || b.source_published_at) - Date.parse(a.site_published_at || a.source_published_at));
+const tagCounts = new Map<string, number>();
+for (const item of sorted) {
+  for (const tag of item.tags ?? []) tagCounts.set(tag, (tagCounts.get(tag) ?? 0) + 1);
+}
+const allTags = [...tagCounts.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], 'tr'));
 const streams=[['OEM & Ürün','Yeni ürünler, ürün gamı genişletmeleri ve üretici duyuruları.'],['Yatırım & İş Birliği','Tesis yatırımları, satın almalar, niyet mektupları ve teknoloji ortaklıkları.'],['Regülasyon & Güvenlik','Emisyon, emniyet, saha güvenliği ve sektörel düzenlemeler.'],['Dijitalleşme','Otonomi, telemetri, kestirimci bakım, bağlantılı makine ve yazılım ekosistemi.'],['Pazar & Veri','Üretim, ihracat, satış ve bölgesel pazar hareketleri.'],['Saha','Fuarlar, kullanıcı gözlemleri, birlikler, kooperatifler ve uygulama örnekleri.']];
 ---
 <BaseLayout title="Haberler" description="İş makinaları, madencilik, liman, tarım, GSE, marine ve elektrifikasyon haberleri: OEM duyuruları, yatırım, regülasyon ve saha gelişmeleri kaynak gösterilerek yayımlanır.">
@@ -34,9 +39,18 @@ const streams=[['OEM & Ürün','Yeni ürünler, ürün gamı genişletmeleri ve 
     <div class="section-head">
       <div><span class="eyebrow">Yayındaki haberler</span><h2>Son gelişmeler.</h2><a href={href('/rss.xml')}>Onaylanan haberleri RSS ile takip et →</a></div>
     </div>
+    <div class="news-search" role="search">
+      <input type="search" id="news-search" name="q" placeholder="Başlık, özet veya etiket ara…" aria-label="Haberlerde ara" autocomplete="off" />
+      <select id="news-tag" name="etiket" aria-label="Etikete göre süz">
+        <option value="">Tüm etiketler</option>
+        {allTags.map(([tag, count]) => <option value={tag}>{tag} ({count})</option>)}
+      </select>
+      <button type="button" id="news-clear" class="news-clear" hidden>Filtreleri temizle</button>
+    </div>
+    <p class="news-count" id="news-count" role="status" aria-live="polite"></p>
     <div class="news-grid">
       {sorted.map((item) => (
-        <a class="news-card" data-sector={item.sector} href={href('/haberler/' + item.slug + '/')}>
+        <a class="news-card" data-sector={item.sector} data-tags={(item.tags ?? []).join('|')} data-search={[item.title, item.dek, item.summary, ...(item.tags ?? [])].join(' ')} href={href('/haberler/' + item.slug + '/')}>
           <div class="article-meta">
             <span class="tag">{sectorLabels[item.sector] || item.sector}</span>
             {'format' in item && item.format === 'gorus-analiz' && <span class="tag">Görüş / Analiz</span>}
@@ -44,11 +58,12 @@ const streams=[['OEM & Ürün','Yeni ürünler, ürün gamı genişletmeleri ve 
           </div>
           <h3>{item.title}</h3>
           <p>{item.dek}</p>
+          {(item.tags ?? []).length > 0 && <div class="news-tags">{(item.tags ?? []).slice(0, 4).map(tag => <span class="news-tag">#{tag}</span>)}</div>}
           <strong>{'format' in item && item.format === 'gorus-analiz' ? 'Yazıyı oku →' : 'Haberi oku →'}</strong>
         </a>
       ))}
     </div>
-    <p class="news-empty" hidden>Bu sektörde henüz onaylanmış haber yok. Kaynak taraması sürüyor; yalnız editoryal onaydan geçen içerikler yayımlanır.</p>
+    <p class="news-empty" hidden>Seçtiğiniz süzgeçlerle eşleşen haber bulunamadı. Arama kelimesini kısaltın veya filtreleri temizleyin.</p>
 
     <div class="section-head" style="margin-top:64px">
       <div><span class="eyebrow">Haber akışları</span><h2>Takip ettiğimiz alanlar.</h2></div>
@@ -63,15 +78,88 @@ const streams=[['OEM & Ürün','Yeni ürünler, ürün gamı genişletmeleri ve 
     </div>
   </div></section>
   <script is:inline>
-    const requested = new URLSearchParams(window.location.search).get('sektor');
+    const fold = (value) => String(value || '')
+      .toLocaleLowerCase('tr')
+      .normalize('NFD')
+      .replace(/[\u0300-\u036f]/g, '')
+      .replace(/ı/g, 'i')
+      .replace(/ş/g, 's')
+      .replace(/ğ/g, 'g')
+      .replace(/ç/g, 'c')
+      .replace(/ö/g, 'o')
+      .replace(/ü/g, 'u')
+      .replace(/â/g, 'a')
+      .replace(/î/g, 'i')
+      .replace(/û/g, 'u');
+
+    const params = new URLSearchParams(window.location.search);
     const filters = [...document.querySelectorAll('[data-sector-filter]')];
-    const active = filters.some(link => link.dataset.sectorFilter === requested) ? requested : null;
-    filters.forEach(link => {
-      if (link.dataset.sectorFilter === (active || 'all')) link.setAttribute('aria-current','page');
-    });
-    const cards = [...document.querySelectorAll('.news-card[data-sector]')];
-    cards.forEach(card => card.classList.toggle('is-hidden',Boolean(active && card.dataset.sector !== active)));
+    const requested = params.get('sektor');
+    const activeSector = filters.some(link => link.dataset.sectorFilter === requested) ? requested : null;
+    const searchInput = document.getElementById('news-search');
+    const tagSelect = document.getElementById('news-tag');
+    const clearBtn = document.getElementById('news-clear');
+    const countEl = document.getElementById('news-count');
     const empty = document.querySelector('.news-empty');
-    if (empty) empty.hidden = cards.some(card => !card.classList.contains('is-hidden'));
+    const cards = [...document.querySelectorAll('.news-card[data-sector]')].map(card => ({
+      card,
+      sector: card.dataset.sector,
+      text: fold(card.dataset.search || ''),
+      tags: (card.dataset.tags || '').split('|').filter(Boolean).map(fold)
+    }));
+
+    const requestedTag = [...tagSelect.options].some(option => option.value === params.get('etiket')) ? params.get('etiket') : '';
+    const state = { sector: activeSector, tag: requestedTag, q: params.get('q') || '' };
+    searchInput.value = state.q;
+    tagSelect.value = state.tag;
+
+    const apply = () => {
+      const terms = fold(state.q).split(/\s+/).filter(Boolean);
+      const wantedTag = fold(state.tag);
+      let shown = 0;
+      cards.forEach(entry => {
+        const show =
+          (!state.sector || entry.sector === state.sector) &&
+          (!wantedTag || entry.tags.includes(wantedTag)) &&
+          terms.every(term => entry.text.includes(term));
+        entry.card.classList.toggle('is-hidden', !show);
+        if (show) shown += 1;
+      });
+      if (empty) empty.hidden = shown > 0;
+      if (countEl) {
+        countEl.textContent = shown === cards.length
+          ? `${cards.length} haberin tümü gösteriliyor.`
+          : `${cards.length} haberden ${shown} tanesi gösteriliyor.`;
+      }
+      if (clearBtn) clearBtn.hidden = !(state.sector || state.tag || state.q.trim());
+      filters.forEach(link => {
+        if (link.dataset.sectorFilter === (state.sector || 'all')) link.setAttribute('aria-current', 'page');
+        else link.removeAttribute('aria-current');
+      });
+      const url = new URL(window.location.href);
+      if (state.q.trim()) url.searchParams.set('q', state.q.trim()); else url.searchParams.delete('q');
+      if (state.tag) url.searchParams.set('etiket', state.tag); else url.searchParams.delete('etiket');
+      if (state.sector) url.searchParams.set('sektor', state.sector); else url.searchParams.delete('sektor');
+      window.history.replaceState({}, '', url.pathname + url.search + url.hash);
+    };
+
+    searchInput.addEventListener('input', () => { state.q = searchInput.value; apply(); });
+    tagSelect.addEventListener('change', () => { state.tag = tagSelect.value; apply(); });
+    clearBtn?.addEventListener('click', () => {
+      state.q = '';
+      state.tag = '';
+      state.sector = null;
+      searchInput.value = '';
+      tagSelect.value = '';
+      apply();
+      searchInput.focus();
+    });
+    filters.forEach(link => link.addEventListener('click', (event) => {
+      if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || event.button !== 0) return;
+      event.preventDefault();
+      state.sector = link.dataset.sectorFilter === 'all' ? null : link.dataset.sectorFilter;
+      apply();
+    }));
+    apply();
   </script>
 </BaseLayout>
