@@ -101,7 +101,9 @@ function HesapForm() {
       // Depolama kapalıysa Google dönüşünde hesap kartı gösterilir.
     }
     try {
-      await signIn("google");
+      // Google dönüşü SITE_URL'e (ana sayfa) değil bu sayfaya gelsin;
+      // giriş kodunu yalnızca burada ConvexAuthProvider işler.
+      await signIn("google", { redirectTo: href("/hesap/") });
       setJustSignedIn(true);
     } catch {
       setError("Google ile giriş başlatılamadı. Birazdan tekrar deneyin.");

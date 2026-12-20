@@ -93,8 +93,10 @@ function Auth({ redirectAfterAuth }: AuthProps = {}) {
     setError(null);
     try {
       // Google OAuth: Convex Auth yönlendirmeyi kendisi yapar, geri dönüşte
-      // SITE_URL adresine gelinir.
-      await signIn("google");
+      // SITE_URL adresine gelinir. Giriş kodu bu uygulamanın giriş sayfasında
+      // işlendiği için dönüş adresi açıkça bu sayfa olmalı.
+      const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+      await signIn("google", { redirectTo: `${base}/auth` });
     } catch (googleError) {
       console.error("Google sign-in error:", googleError);
       setError(
