@@ -12,11 +12,20 @@ import {
   loginHref,
   STATUS,
   type ManagedListing,
+  type NewsArticle,
   type Quota,
+  type WatchPrefs,
 } from "../../lib/member";
 import { MemberGate, MemberProvider, useMember } from "./MemberProvider";
 
 type Flash = { tone: "ok" | "err"; text: string } | null;
+
+type CategoryStats = {
+  total: number;
+  categories: { label: string; count: number }[];
+};
+
+type PanelTab = "kaydedilenler" | "takip" | "ilanlarim" | "moderasyon";
 
 /**
  * Sitenin kendi tasarımıyla çalışan üye paneli.
@@ -46,9 +55,19 @@ function Panel() {
   const pending = useQuery(api.listings.pendingQueue) as
     | ManagedListing[]
     | undefined;
+  const bookmarks = useQuery(api.news.myBookmarks) as
+    | NewsArticle[]
+    | undefined;
+  const prefs = useQuery(api.news.myPrefs) as WatchPrefs | undefined;
+  const categoryStats = useQuery(api.news.categoryStats) as
+    | CategoryStats
+    | undefined;
+  const newsFeed = useQuery(api.news.feed, { limit: 100 }) as
+    | NewsArticle[]
+    | undefined;
 
   const isEditor = user?.role === "admin";
-  const [tab, setTab] = useState<"ilanlarim" | "moderasyon">("ilanlarim");
+  const [tab, setTab] = useState<PanelTab>("kaydedilenler");
   const [flash, setFlash] = useState<Flash>(null);
 
   useEffect(() => {
@@ -148,17 +167,36 @@ function Panel() {
         </div>
       </div>
 
-      {isEditor && (
-        <div className="member-tabs" role="tablist" aria-label="Üye paneli">
-          <button
-            type="button"
-            role="tab"
-            aria-selected={tab === "ilanlarim"}
-            className="member-tab"
-            onClick={() => setTab("ilanlarim")}
-          >
-            İlanlarım
-          </button>
+      <div className="member-tabs" role="tablist" aria-label="Üye paneli">
+        <button
+          type="button"
+          role="tab"
+          aria-selected={tab === "kaydedilenler"}
+          className="member-tab"
+          onClick={() => setTab("kaydedilenler")}
+        >
+          Kaydedilen haberler
+          {bookmarks && bookmarks.length > 0 ? ` (${bookmarks.length})` : ""}
+        </button>
+        <button
+          type="button"
+          role="tab"
+          aria-selected={tab === "takip"}
+          className="member-tab"
+          onClick={() => setTab("takip")}
+        >
+          Takip listem
+        </button>
+        <button
+          type="button"
+          role="tab"
+          aria-selected={tab === "ilanlarim"}
+          className="member-tab"
+          onClick={() => setTab("ilanlarim")}
+        >
+          İlanlarım
+        </button>
+        {isEditor && (
           <button
             type="button"
             role="tab"
@@ -169,10 +207,19 @@ function Panel() {
             Onay kuyruğu
             {pending && pending.length > 0 ? ` (${pending.length})` : ""}
           </button>
-        </div>
-      )}
+        )}
+      </div>
 
-      {tab === "moderasyon" && isEditor ? (
+      {tab === "kaydedilenler" ? (
+        <SavedStories bookmarks={bookmarks} onFlash={setFlash} />
+      ) : tab === "takip" ? (
+        <WatchList
+          prefs={prefs}
+          stats={categoryStats}
+          feed={newsFeed}
+          onFlash={setFlash}
+        />
+      ) : tab === "moderasyon" && isEditor ? (
         <ModerationQueue rows={pending} onFlash={setFlash} />
       ) : (
         <section aria-label="İlanlarım">
@@ -479,6 +526,236 @@ function ModerationQueue({
           </div>
         </article>
       ))}
+    </div>
+  );
+}
+
+/** Üyenin haber sayfalarında kaydettiği haberler. */
+function SavedStories({
+  bookmarks,
+  onFlash,
+}: {
+  bookmarks: NewsArticle[] | undefined;
+  onFlash: (flash: Flash) => void;
+}) {
+  const toggleBookmark = useMutation(api.news.toggleBookmark);
+  const [busy, setBusy] = useState<string | null>(null);
+
+  async function remove(article: NewsArticle) {
+    setBusy(article._id);
+    try {
+      await toggleBookmark({ articleId: article._id });
+      onFlash({ tone: "ok", text: "Haber kaydedilenlerden çıkarıldı." });
+    } catch (error) {
+      onFlash({
+        tone: "err",
+        text: errorMessage(error, "İşlem tamamlanamadı, tekrar deneyin."),
+      });
+    } finally {
+      setBusy(null);
+    }
+  }
+
+  if (bookmarks === undefined) {
+    return (
+      <div className="member-card">
+        <p className="member-note">Kaydedilen haberler yükleniyor…</p>
+      </div>
+    );
+  }
+
+  if (bookmarks.length === 0) {
+    return (
+      <div className="member-empty">
+        <h2>Henüz kaydedilmiş haber yok.</h2>
+        <p className="member-note">
+          Haber sayfalarındaki “Kaydet” düğmesiyle ilginizi çeken haberleri
+          burada toplayın. Kaydettiğiniz haberler hesabınıza bağlı kalır.
+        </p>
+        <div className="member-actions member-actions-center">
+          <a className="button primary" href={href("/haberler/")}>
+            Haberleri keşfet
+          </a>
+        </div>
+      </div>
+    );
+  }
+
+  return (
+    <section aria-label="Kaydedilen haberler" className="member-list">
+      {bookmarks.map((article) => (
+        <article key={article._id} className="member-listing saved-story">
+          <div className="member-listing-body">
+            <div className="member-listing-top">
+              <span className="member-badge approved">{article.category}</span>
+              <span className="member-inline">{article.source}</span>
+              <span className="member-inline">
+                {formatDate(article.publishedAt)}
+              </span>
+              <span className="member-inline">
+                {article.readingMinutes} dk okuma
+              </span>
+            </div>
+            <h3>
+              <a href={href(`/haberler/${article.slug}/`)}>
+                {article.title}
+              </a>
+            </h3>
+            <p className="member-note">{article.summary}</p>
+            <div className="member-actions member-actions-tight">
+              <a
+                className="member-btn"
+                href={href(`/haberler/${article.slug}/`)}
+              >
+                Haberi aç
+              </a>
+              <button
+                type="button"
+                className="member-btn danger"
+                disabled={busy !== null}
+                onClick={() => void remove(article)}
+              >
+                {busy === article._id ? "Çıkarılıyor…" : "Kayıttan çıkar"}
+              </button>
+            </div>
+          </div>
+        </article>
+      ))}
+    </section>
+  );
+}
+
+/** Üyenin takip ettiği alanlar ve bu alanlardan son haberler. */
+function WatchList({
+  prefs,
+  stats,
+  feed,
+  onFlash,
+}: {
+  prefs: WatchPrefs | undefined;
+  stats: CategoryStats | undefined;
+  feed: NewsArticle[] | undefined;
+  onFlash: (flash: Flash) => void;
+}) {
+  const savePrefs = useMutation(api.news.savePrefs);
+  const [busy, setBusy] = useState<string | null>(null);
+
+  if (prefs === undefined || stats === undefined) {
+    return (
+      <div className="member-card">
+        <p className="member-note">Takip listesi yükleniyor…</p>
+      </div>
+    );
+  }
+
+  const selected = prefs.categories;
+  const followsAll = selected.length === 0;
+
+  async function toggle(label: string) {
+    if (!prefs) return;
+    const next = selected.includes(label)
+      ? selected.filter((item) => item !== label)
+      : [...selected, label];
+    setBusy(label);
+    try {
+      await savePrefs({
+        pushEnabled: prefs.pushEnabled,
+        breakingOnly: prefs.breakingOnly,
+        digest: prefs.digest,
+        quietStart: prefs.quietStart,
+        quietEnd: prefs.quietEnd,
+        categories: next,
+      });
+      onFlash({
+        tone: "ok",
+        text:
+          next.length === 0
+            ? "Takip listesi boşaltıldı; tüm alanlar takip ediliyor."
+            : next.includes(label)
+              ? `${label} takip listenize eklendi.`
+              : `${label} takip listenizden çıkarıldı.`,
+      });
+    } catch (error) {
+      onFlash({
+        tone: "err",
+        text: errorMessage(error, "Takip listesi güncellenemedi, tekrar deneyin."),
+      });
+    } finally {
+      setBusy(null);
+    }
+  }
+
+  const followed =
+    feed?.filter((article) => followsAll || selected.includes(article.category)) ?? [];
+
+  return (
+    <div className="watch-grid">
+      <div className="member-card">
+        <h2>Takip listem</h2>
+        <p className="member-note">
+          İlgi alanlarınızı seçin. Seçtiğiniz alanların son haberleri yanda
+          listelenir. Hiçbir alan seçili değilse tüm alanlar takip edilir.
+        </p>
+        <div className="watch-options">
+          {stats.categories.map((item) => {
+            const checked = selected.includes(item.label);
+            return (
+              <label
+                key={item.label}
+                className={`watch-option${checked ? " active" : ""}`}
+              >
+                <input
+                  type="checkbox"
+                  checked={checked}
+                  disabled={busy !== null}
+                  onChange={() => void toggle(item.label)}
+                />
+                <span>
+                  {item.label}
+                  <small>{item.count} haber</small>
+                </span>
+              </label>
+            );
+          })}
+        </div>
+        <p className="member-fine">
+          Seçimleriniz hesabınıza kaydedilir; aynı hesap Android uygulamasında
+          da geçerlidir.
+        </p>
+      </div>
+
+      <div className="member-card">
+        <h2>
+          {followsAll
+            ? "Tüm alanlardan son haberler"
+            : "Takip listemden son haberler"}
+        </h2>
+        {followed.length === 0 ? (
+          <p className="member-note">
+            {feed === undefined
+              ? "Haberler yükleniyor…"
+              : "Bu alanlarda henüz haber yok."}
+          </p>
+        ) : (
+          <ul className="watch-feed">
+            {followed.slice(0, 8).map((article) => (
+              <li key={article._id}>
+                <a href={href(`/haberler/${article.slug}/`)}>
+                  {article.title}
+                </a>
+                <span>
+                  {article.category} · {formatDate(article.publishedAt)}
+                </span>
+              </li>
+            ))}
+          </ul>
+        )}
+        <div className="member-actions member-actions-tight">
+          <a className="member-btn" href={href("/haberler/")}>
+            Tüm haberler
+          </a>
+        </div>
+      </div>
     </div>
   );
 }

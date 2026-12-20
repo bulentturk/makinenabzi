@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import catalog from '../../agent/source-catalog.json';
+import { radarGroups } from '../data/takip-radari';
 
 const groups: [string, string[]][] = [
   ['Off-highway & genel', ['iVT International','OEM Off-Highway','Power & Motion','KHL Group','SAE Truck & Off-Highway Engineering','Equipment World','Construction Briefing']],
@@ -43,6 +44,21 @@ const description = (name:string) => {
         return url ? <a class="resource" href={url} target="_blank" rel="noopener noreferrer"><strong>{name} ↗</strong><span>{description(name)}</span></a>
           : <div class="resource"><strong>{name}</strong><span>{description(name)}</span></div>;
       })}</div>
+    </section>)}
+  </div></section>
+
+  <section class="section"><div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Küresel mühendislik ve üretim teknolojileri</span>
+      <h2>Teknoloji Takip Radarı kütüphanesi</h2>
+      <p>İş makinesi üreticileri için hazırlanan takip radarı raporundaki (Rev B, 2 Aralık 2026) teknik yayınlar, OEM'ler, araştırma arşivleri ve fuarlar. Bağlantılar dış kaynaklara gider; içeriklerini yayından önce doğrulayın.</p>
+    </div>
+    {radarGroups.map(group => <section class="resource-group">
+      <h2>{group.title}</h2>
+      {group.intro && <p class="resource-intro">{group.intro}</p>}
+      <div class="resource-list">{group.items.map(item =>
+        <a class="resource" href={item.url} target="_blank" rel="noopener noreferrer"><strong>{item.name} ↗</strong><span>{item.focus}</span></a>
+      )}</div>
     </section>)}
   </div></section>
 </BaseLayout>

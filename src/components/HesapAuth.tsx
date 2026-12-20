@@ -156,8 +156,8 @@ function HesapForm() {
       <div className="hesap-card">
         <h2>Hesabınız açık.</h2>
         <p className="hesap-note">
-          İlan verebilir, ilanlarınızı yönetebilir ve favorilerinizi
-          görebilirsiniz.
+          Haber kaydedebilir, sektörleri takip edebilir ve ilanlarınızı
+          yönetebilirsiniz.
         </p>
         <div className="hesap-actions">
           <a className="button primary" href={href("/hesabim/")}>

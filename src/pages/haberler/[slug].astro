@@ -1,5 +1,7 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import NewsSaveButton from '../../components/member/NewsSaveButton';
+import { CONVEX_URL as convexUrl } from '../../lib/convex-url';
 import news from '../../data/published-news.json';
 
 export function getStaticPaths() {
@@ -30,6 +32,7 @@ const techLabels = {
   'fonksiyonel-guvenlik':'Fonksiyonel Güvenlik',
   'termal-yonetim':'Termal Yönetim'
 };
+const categoryLabel = sectorLabels[item.sector] || item.sector;
 const dateFormat = new Intl.DateTimeFormat('tr-TR',{day:'numeric',month:'long',year:'numeric'});
 const sourceDate = dateFormat.format(new Date(item.source_published_at));
 const siteDate = dateFormat.format(new Date(item.site_published_at));
@@ -103,6 +106,7 @@ const jsonLd = {
         <p class="article-dek">{item.dek}</p>
         {item.update_note && <p class="article-update-note">Güncelleme notu: {item.update_note}</p>}
         {item.hero_image ? <img class="article-hero-image" src={item.hero_image} alt="" /> : null}
+        <NewsSaveButton client:only="react" convexUrl={convexUrl} slug={item.slug} category={categoryLabel} />
       </div>
     </header>
 

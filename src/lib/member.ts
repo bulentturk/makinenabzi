@@ -77,6 +77,31 @@ export interface Quota {
   used: number;
 }
 
+/** Convex `articles` tablosundaki bir haber (üye kaydı ve takip için). */
+export interface NewsArticle {
+  _id: string;
+  slug: string;
+  url: string;
+  title: string;
+  summary: string;
+  category: string;
+  source: string;
+  readingMinutes: number;
+  publishedAt: number;
+  tags?: string[];
+}
+
+/** Üyenin bildirim ve takip tercihleri (`news.myPrefs`). */
+export interface WatchPrefs {
+  pushEnabled: boolean;
+  breakingOnly: boolean;
+  digest: "instant" | "daily" | "weekly" | "off";
+  quietStart: number;
+  quietEnd: number;
+  /** Boş dizi: tüm alanları takip et. */
+  categories: string[];
+}
+
 /** `listings.ts` ile birebir aynı sektör adları. */
 export const SECTORS = [
   "İş Makinaları",

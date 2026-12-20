@@ -9,20 +9,20 @@ const href = (p: string) => `${base}${p}`;
 
 <BaseLayout
   title="Hesabım"
-  description="Makine Nabzı üye paneli: ilanlarınızı yönetin, yeni ilan verin, onay durumlarını görün."
+  description="Makine Nabzı üye paneli: kaydedilen haberler, sektör takip listesi ve ilanlarınız."
   noindex
 >
   <section class="page-head"><div class="container">
     <span class="eyebrow">Üyelik</span>
     <h1>Hesabım</h1>
-    <p>İlanlarınızı yönetin, yeni ilan verin; editörseniz onay kuyruğunu buradan işleyin.</p>
+    <p>Kaydettiğiniz haberleri görün, sektör takip listenizi düzenleyin; ilanlarınızı yönetin, editörseniz onay kuyruğunu buradan işleyin.</p>
   </div></section>
 
   <section class="section member-section"><div class="container">
     <HesabimPanel client:only="react" convexUrl={convexUrl} />
 
     <p class="member-fine member-footnote">
-      İlanlarınız aynı hesap üzerinden Android uygulamasında da görünür.
+      Kaydedilen haberler, takip listeniz ve ilanlarınız aynı hesap üzerinden Android uygulamasında da görünür.
       Sorularınız için <a href={href('/iletisim/')}>iletişim sayfasını</a> kullanabilirsiniz.
     </p>
   </div></section>

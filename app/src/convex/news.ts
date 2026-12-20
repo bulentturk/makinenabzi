@@ -89,6 +89,18 @@ export const getById = query({
   },
 });
 
+/** Looks up a published story by its site slug, for the bookmark button. */
+export const bySlug = query({
+  args: { slug: v.string() },
+  handler: async (ctx, args) => {
+    const article = await ctx.db
+      .query("articles")
+      .withIndex("by_slug", (q) => q.eq("slug", args.slug))
+      .unique();
+    return article && article.isPublished !== false ? article : null;
+  },
+});
+
 /** The story currently flagged as "son dakika", if any. */
 export const latestBreaking = query({
   args: {},
