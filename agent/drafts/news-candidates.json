@@ -2668,7 +2668,7 @@
   },
   {
     "id": "27a657a991b0d6db",
-    "status": "candidate",
+    "status": "drafted",
     "title_original": "Equipmake and Hillcrest target smaller batteries with new 800V inverter",
     "source_name": "electrive",
     "source_url": "https://www.electrive.com/2026/12/19/equipmake-and-hillcrest-target-smaller-batteries-with-new-800v-inverter/",
@@ -2685,14 +2685,44 @@
     "editorial_fit_score": 101,
     "summary_source": "Electric drivetrain specialist Equipmake is partnering with power electronics company Hillcrest Energy Technologies on an 800-volt traction inverter designed to improve the efficiency of heavy-duty electric vehicles and off-highway machinery. The companies say the technology could allow manufacturers to use smaller battery packs for the same operating range.",
     "editorial": {
-      "title_tr": "",
-      "dek_tr": "",
-      "summary_tr": "",
-      "why_it_matters_tr": "",
-      "seo_title": "",
-      "meta_description": "",
+      "title_tr": "Equipmake ve Hillcrest'ten 800 V Tahrik İnvertörü",
+      "dek_tr": "Equipmake ile Hillcrest Energy Technologies, ağır hizmet elektrikli araçları ve off-highway makineler için 800 voltluk çekiş invertörü geliştirmeyi hedefliyor.",
+      "summary_tr": "Equipmake, Hillcrest Energy Technologies ile birlikte ağır hizmet elektrikli araçları ve off-highway makinelerde kullanılabilecek 800 voltluk bir çekiş invertörü üzerinde ortaklık kurdu.\n\nŞirketler, yüksek verimlilik sağlanmasıyla aynı çalışma mesafesi için daha küçük batarya paketi kullanılabileceğini söylüyor. Bu yaklaşım, mobil makinelerde batarya ağırlığı, depolama hacmi ve toplam sistem maliyeti açısından olası tasarım faydaları taşıyabilir.\n\nAncak duyuruda ürünün nihai performans değerleri, prototip durumu veya saha deneyi sonuçları verilmemiş.",
+      "why_it_matters_tr": "Mobil makinelerde batarya boyutu ve enerji kayıpları, faydalı yük, verimlilik ve şarj altyapısını birlikte etkiler; 800 V invertör teknolojisi doğrulanabilir verilerle güç aktarma tasarımına yeni seçenekler sunabilir.",
+      "seo_title": "Equipmake ve Hillcrest: 800 V Çekiş İnvertörü",
+      "meta_description": "Equipmake ile Hillcrest, off-highway makineler ve ağır hizmet elektrikli araçlar için 800 voltluk çekiş invertörü geliştiriyor. Batarya boyutunu azaltmayı hedefliyor.",
       "hero_image": "",
-      "reviewed": false
+      "reviewed": false,
+      "key_facts": [
+        "Equipmake ile Hillcrest Energy Technologies 800 voltluk çekiş invertörü geliştirmeyi hedefliyor",
+        "Teknolojinin ağır hizmet elektrikli araçlar ve off-highway makineler için tasarlandığı belirtiliyor",
+        "Şirketlere göre daha küçük batarya paketiyle aynı çalışma mesafesi elde edilebilir"
+      ],
+      "suggested_tags": [
+        "Equipmake",
+        "Hillcrest",
+        "800 volt",
+        "çekiş invertörü",
+        "elektrikli mobil makineler"
+      ],
+      "suggested_sector": "elektrifikasyon",
+      "editorial_format": "haber",
+      "suggested_technologies": [
+        "elektrifikasyon",
+        "yuruyus-guc-aktarma"
+      ],
+      "source_facts_used": [
+        "Kaynak, Equipmake ve Hillcrest'in 800 voltluk çekiş invertörü için ortaklık kurduğunu belirtiyor.",
+        "Kaynak, çözümü ağır hizmet elektrikli araçlara ve off-highway makinelerine yönelik olarak tanımlıyor.",
+        "Kaynakta, şirketlerin daha küçük batarya paketinin aynı menzil için kullanılabileceğini söylediği aktarılıyor."
+      ],
+      "uncertainty_notes": [
+        "Kaynak metni yalnızca bir RSS özeti niteliğindeki kısa duyuru içeriyor.",
+        "HTTP 403 nedeniyle haber sayfasının tamamı doğrulanamadı.",
+        "Verimlilik artışı, batarya küçültme oranı, prototip durumu ve saha test sonuçları kaynakta bulunmuyor; üretici iddialarının bağımsız doğrulaması gereklidir."
+      ],
+      "generated_at": "2026-12-21T22:29:11.153Z",
+      "generated_by": "github-models"
     }
   },
   {
