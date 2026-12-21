@@ -424,3 +424,36 @@ h1,h2,h3{line-height:1.12;margin:0}.hero h1{font-size:clamp(2.7rem,6vw,5.8rem);m
 .pulse-more:hover{text-decoration:underline}
 @media(max-width:900px){.pulse-grid{grid-template-columns:1fr}.pulse-topics{grid-template-columns:repeat(2,minmax(0,1fr))}.pulse-stats{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:620px){.pulse-topics{grid-template-columns:1fr}.pulse-range{font-size:.8rem}}
+
+/* Firma rehberi, sektör sayfaları, kaynak filtresi, haber detayı */
+.filter-chip{min-height:38px;padding:0 14px;border:1px solid var(--line);border-radius:999px;background:transparent;color:#bed0dd;font:inherit;font-size:.8rem;font-weight:600;cursor:pointer;transition:border-color .2s ease,color .2s ease}
+.filter-chip:hover,.filter-chip.active{border-color:var(--cyan);color:var(--cyan)}
+.resource-filter{margin-bottom:20px}
+.resource-filter .filter-chip{min-height:34px;padding:0 12px;font-size:.76rem}
+.resource[hidden],.resource-group[hidden],.company-card[hidden],.news-empty[hidden]{display:none}
+.company-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.company-card{padding:22px;border:1px solid var(--line);border-radius:16px;background:var(--surface);display:flex;flex-direction:column;gap:8px}
+.company-card h3{font-size:1.2rem;margin:4px 0 0}
+.company-meta{color:var(--cyan);font-size:.8rem;font-weight:700;margin:0}
+.company-desc{color:var(--muted);font-size:.86rem;line-height:1.6;margin:0;flex:1}
+.company-links{display:flex;flex-wrap:wrap;gap:10px;align-items:center;font-size:.8rem;color:var(--muted);margin-top:4px}
+.company-links a{color:var(--cyan);font-weight:700}
+.sector-hub-stats{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.sector-hub-stat{display:flex;align-items:baseline;gap:7px;padding:9px 14px;border:1px solid var(--line);border-radius:999px;background:var(--surface)}
+.sector-hub-stat strong{font-size:.92rem;color:#eef7fc}
+.sector-hub-stat span{font-size:.76rem;color:var(--muted)}
+.read-progress{position:fixed;top:0;left:0;right:0;height:3px;z-index:60;background:transparent;pointer-events:none}
+.read-progress span{display:block;height:100%;width:100%;transform:scaleX(0);transform-origin:0 50%;background:linear-gradient(90deg,var(--cyan),#f5a524)}
+.article-share{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.article-tags{margin-top:32px;padding-top:20px;border-top:1px solid var(--line)}
+.article-tags h2{font-size:1.1rem;margin:0 0 12px}
+.article-tags .news-tag{text-decoration:none}
+.article-tags .news-tag:hover{border-color:var(--cyan);color:var(--cyan)}
+.article-pager{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:32px}
+.article-pager a{display:grid;gap:4px;padding:16px 18px;border:1px solid var(--line);border-radius:14px;background:var(--surface);color:#eef7fc;text-decoration:none;transition:border-color .2s ease}
+.article-pager a:hover{border-color:var(--cyan)}
+.article-pager small{color:var(--muted);font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em}
+.article-pager strong{font-size:.9rem;line-height:1.45;font-weight:700}
+.article-pager .next{text-align:right}
+@media(max-width:900px){.company-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:620px){.company-grid{grid-template-columns:1fr}.article-pager{grid-template-columns:1fr}.article-pager .next{text-align:left}}

@@ -5,8 +5,9 @@ import fs from 'node:fs/promises';
 import os from 'node:os';
 import path from 'node:path';
 import { test } from 'node:test';
+import { fileURLToPath } from 'node:url';
 
-const script = new URL('../scripts/news-agent.mjs', import.meta.url).pathname;
+const script = fileURLToPath(new URL('../scripts/news-agent.mjs', import.meta.url));
 const articleId = url => crypto.createHash('sha1').update(url).digest('hex').slice(0,16);
 
 async function runAgent({ sources, candidates=[], published=[] }) {
@@ -111,7 +112,7 @@ test('approval queue skips a previously drafted passenger EV story', async () =>
       fs.writeFile(path.join(dir,'published.json'),'[]'),
       fs.writeFile(path.join(dir,'sources.json'),JSON.stringify([{name:'electrive',require_mobile_context:true},{name:'iVT International'}]))
     ]);
-    const result = spawnSync(process.execPath,[new URL('../scripts/prepare-review-pr.mjs',import.meta.url).pathname],{
+    const result = spawnSync(process.execPath,[fileURLToPath(new URL('../scripts/prepare-review-pr.mjs',import.meta.url))],{
       encoding:'utf8',
       env:{...process.env,REVIEW_CANDIDATES_FILE:path.join(dir,'candidates.json'),REVIEW_PUBLISHED_FILE:path.join(dir,'published.json'),REVIEW_SOURCES_FILE:path.join(dir,'sources.json'),REVIEW_TMP_DIR:dir}
     });

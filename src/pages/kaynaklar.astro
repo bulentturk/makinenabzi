@@ -55,6 +55,8 @@ const kutuphane: ResourceGroup[] = [
     items: group.items.map(item => ({ name: item.name, url: item.url, note: item.focus }))
   }))
 ];
+const totalResources = kutuphane.reduce((sum, group) => sum + group.items.length, 0);
+const searchText = (group: ResourceGroup, item: ResourceCard) => `${group.title} ${item.name} ${item.note}`;
 ---
 <BaseLayout title="Kaynaklar" description="Makine Nabzı için off-highway, motor ve güç aktarma, GSE, marine, liman, tarım ve madencilik kaynakları.">
   <section class="page-head"><div class="container">
@@ -62,12 +64,95 @@ const kutuphane: ResourceGroup[] = [
     <p>Teknik basın, üretici duyuruları ve resmi etkinlikler birlikte izlenir. RSS ile taranan yazılar otomatik yayımlanmaz; her haber kaynak kontrolü ve insan onayı bekler.</p>
   </div></section>
   <section class="section"><div class="container">
-    {kutuphane.map(group => <section class="resource-group">
+    <div class="news-search" role="search">
+      <input type="search" id="resource-search" placeholder="Kaynak, grup veya konu ara…" aria-label="Kaynaklarda ara" autocomplete="off" />
+      <button type="button" id="resource-clear" class="news-clear" hidden>Filtreleri temizle</button>
+    </div>
+    <nav class="sector-filter resource-filter" aria-label="Kaynak grupları">
+      <button type="button" class="filter-chip active" data-resource-filter="all" aria-pressed="true">Tümü ({totalResources})</button>
+      {kutuphane.map(group => (
+        <button type="button" class="filter-chip" data-resource-filter={group.title} aria-pressed="false">{group.title}</button>
+      ))}
+    </nav>
+    <p class="news-count" id="resource-count" role="status" aria-live="polite">{totalResources} kaynağın tümü gösteriliyor.</p>
+
+    {kutuphane.map(group => <section class="resource-group" data-resource-group={group.title}>
       <h2>{group.title}</h2>
-      <div class="resource-list">{group.items.map(item => item.url
-        ? <a class="resource" href={item.url} target="_blank" rel="noopener noreferrer"><strong>{item.name} ↗</strong><span>{item.note}</span></a>
-        : <div class="resource"><strong>{item.name}</strong><span>{item.note}</span></div>
-      )}</div>
+      <div class="resource-list">{group.items.map(item => {
+        const search = searchText(group, item);
+        return item.url
+          ? <a class="resource" href={item.url} target="_blank" rel="noopener noreferrer" data-resource-search={search}><strong>{item.name} ↗</strong><span>{item.note}</span></a>
+          : <div class="resource" data-resource-search={search}><strong>{item.name}</strong><span>{item.note}</span></div>;
+      })}</div>
     </section>)}
+    <p class="news-empty" id="resource-empty" hidden>Seçtiğiniz grupla ve aramayla eşleşen kaynak bulunamadı. Arama kelimesini kısaltın veya filtreleri temizleyin.</p>
   </div></section>
+
+  <script is:inline>
+    (() => {
+      const fold = (value) => String(value || '')
+        .toLocaleLowerCase('tr')
+        .normalize('NFD')
+        .replace(/[\u0300-\u036f]/g, '')
+        .replace(/ı/g, 'i').replace(/ş/g, 's').replace(/ğ/g, 'g')
+        .replace(/ç/g, 'c').replace(/ö/g, 'o').replace(/ü/g, 'u')
+        .replace(/â/g, 'a').replace(/î/g, 'i').replace(/û/g, 'u');
+
+      const input = document.getElementById('resource-search');
+      const clearBtn = document.getElementById('resource-clear');
+      const countEl = document.getElementById('resource-count');
+      const empty = document.getElementById('resource-empty');
+      const chips = [...document.querySelectorAll('[data-resource-filter]')];
+      const groups = [...document.querySelectorAll('.resource-group[data-resource-group]')].map((group) => ({
+        group,
+        title: group.dataset.resourceGroup || '',
+        cards: [...group.querySelectorAll('.resource')].map((card) => ({
+          card,
+          text: fold(card.dataset.resourceSearch || ''),
+        })),
+      }));
+      const total = groups.reduce((sum, entry) => sum + entry.cards.length, 0);
+      const state = { group: 'all', q: '' };
+
+      const apply = () => {
+        const terms = fold(state.q).split(/\s+/).filter(Boolean);
+        let shown = 0;
+        groups.forEach((entry) => {
+          let groupShown = 0;
+          entry.cards.forEach(({ card, text }) => {
+            const show = (state.group === 'all' || entry.title === state.group) &&
+              terms.every((term) => text.includes(term));
+            card.hidden = !show;
+            if (show) groupShown += 1;
+          });
+          entry.group.hidden = groupShown === 0;
+          shown += groupShown;
+        });
+        if (empty) empty.hidden = shown > 0;
+        if (countEl) {
+          countEl.textContent = shown === total
+            ? `${total} kaynağın tümü gösteriliyor.`
+            : `${total} kaynaktan ${shown} tanesi gösteriliyor.`;
+        }
+        if (clearBtn) clearBtn.hidden = !(state.group !== 'all' || state.q.trim());
+        chips.forEach((chip) => {
+          const active = chip.dataset.resourceFilter === state.group;
+          chip.classList.toggle('active', active);
+          chip.setAttribute('aria-pressed', String(active));
+        });
+      };
+
+      input?.addEventListener('input', () => { state.q = input.value; apply(); });
+      clearBtn?.addEventListener('click', () => {
+        state.group = 'all'; state.q = '';
+        if (input) { input.value = ''; input.focus(); }
+        apply();
+      });
+      chips.forEach((chip) => chip.addEventListener('click', () => {
+        state.group = chip.dataset.resourceFilter || 'all';
+        apply();
+      }));
+      apply();
+    })();
+  </script>
 </BaseLayout>

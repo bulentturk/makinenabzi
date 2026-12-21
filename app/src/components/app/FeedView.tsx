@@ -1,8 +1,9 @@
 import { api } from "@/convex/_generated/api";
-import type { Id } from "@/convex/_generated/dataModel";
+import type { Doc, Id } from "@/convex/_generated/dataModel";
+import { useOfflineQuery } from "@/hooks/use-offline-query";
 import { categoryMeta, isFresh } from "@/lib/news";
+import { readCache } from "@/lib/offline-cache";
 import { cn } from "@/lib/utils";
-import { useQuery } from "convex/react";
 import { Search, SearchX, X } from "lucide-react";
 import { useEffect, useState } from "react";
 import { LeadStoryCard, NewsCard } from "./NewsCard";
@@ -65,12 +66,45 @@ export function FeedView({
   }, [search]);
 
   const query = debouncedSearch.trim();
-  const articles = useQuery(api.news.feed, {
-    category: category === ALL_CATEGORIES ? undefined : category,
-    search: query || undefined,
-  });
-  const stats = useQuery(api.news.categoryStats);
-  const breaking = useQuery(api.news.latestBreaking);
+  type Article = Doc<"articles">;
+  type CategoryStats = {
+    total: number;
+    categories: { label: string; count: number }[];
+  };
+  const feedKey = `feed:${category}:${query.toLocaleLowerCase("tr")}`;
+  const articles = useOfflineQuery<Article[]>(
+    api.news.feed,
+    {
+      category: category === ALL_CATEGORIES ? undefined : category,
+      search: query || undefined,
+    },
+    feedKey,
+    () => {
+      // Çevrimdışı arama/süzme: son kayıtlı tüm akış üzerinden süz.
+      const base = readCache<Article[]>(`feed:${ALL_CATEGORIES}:`)?.value;
+      if (!base) return undefined;
+      const term = query.toLocaleLowerCase("tr");
+      return base.filter((article) => {
+        if (category !== ALL_CATEGORIES && article.category !== category) {
+          return false;
+        }
+        if (!term) return true;
+        return `${article.title} ${article.summary} ${article.facts.join(" ")} ${article.tags.join(" ")}`
+          .toLocaleLowerCase("tr")
+          .includes(term);
+      });
+    },
+  );
+  const stats = useOfflineQuery<CategoryStats>(
+    api.news.categoryStats,
+    {},
+    "category-stats",
+  );
+  const breaking = useOfflineQuery<Article | null>(
+    api.news.latestBreaking,
+    {},
+    "latest-breaking",
+  );
 
   const chips = [
     { label: ALL_CATEGORIES, count: stats?.total },

@@ -10,6 +10,7 @@ import { api } from "@/convex/_generated/api";
 import type { Id } from "@/convex/_generated/dataModel";
 import { useAuth } from "@/hooks/use-auth";
 import { useNativePush } from "@/hooks/use-native-push";
+import { useOfflineQuery } from "@/hooks/use-offline-query";
 import { useNotifyOnNew, useWebPush } from "@/hooks/use-web-push";
 import { isNativeAndroid } from "@/lib/capacitor";
 import { useAction, useMutation, useQuery } from "convex/react";
@@ -32,7 +33,12 @@ export default function Dashboard() {
   const toggleBookmark = useMutation(api.news.toggleBookmark);
   const syncNews = useAction(api.siteSync.syncNews);
 
-  const savedIds = useQuery(api.news.myBookmarkIds) ?? [];
+  const savedIds =
+    useOfflineQuery<Id<"articles">[]>(
+      api.news.myBookmarkIds,
+      {},
+      "bookmark-ids",
+    ) ?? [];
   const notifications = useQuery(api.news.myNotifications, {});
   const prefs = useQuery(api.news.myPrefs);
   const syncState = useQuery(api.news.latestSync);

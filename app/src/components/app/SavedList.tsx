@@ -1,7 +1,8 @@
 import { api } from "@/convex/_generated/api";
 import type { Doc, Id } from "@/convex/_generated/dataModel";
+import { useOfflineQuery } from "@/hooks/use-offline-query";
 import { cn } from "@/lib/utils";
-import { useMutation, useQuery } from "convex/react";
+import { useMutation } from "convex/react";
 import {
   BookmarkX,
   Check,
@@ -33,9 +34,11 @@ export function SavedList({
   onToggleSave: (articleId: Id<"articles">) => void;
   onBrowseFeed: () => void;
 }) {
-  const bookmarks = useQuery(api.news.myBookmarks, {}) as
-    | SavedArticle[]
-    | undefined;
+  const bookmarks = useOfflineQuery<SavedArticle[]>(
+    api.news.myBookmarks,
+    {},
+    "bookmarks",
+  );
   const updateBookmark = useMutation(api.news.updateBookmark);
 
   const [filter, setFilter] = useState<string>(ALL);

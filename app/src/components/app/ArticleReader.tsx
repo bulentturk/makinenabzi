@@ -6,10 +6,11 @@ import {
   DrawerTitle,
 } from "@/components/ui/drawer";
 import { api } from "@/convex/_generated/api";
-import type { Id } from "@/convex/_generated/dataModel";
+import type { Doc, Id } from "@/convex/_generated/dataModel";
+import { useOfflineQuery } from "@/hooks/use-offline-query";
 import { categoryMeta, formatRelative } from "@/lib/news";
+import { findCachedArticle } from "@/lib/offline-cache";
 import { cn } from "@/lib/utils";
-import { useQuery } from "convex/react";
 import {
   ArrowUpRight,
   Bookmark,
@@ -31,9 +32,11 @@ export function ArticleReader({
   savedIds: Id<"articles">[];
   onToggleSave: (articleId: Id<"articles">) => void;
 }) {
-  const article = useQuery(
+  const article = useOfflineQuery<Doc<"articles"> | null>(
     api.news.getById,
     articleId ? { articleId } : "skip",
+    articleId ? `article:${articleId}` : null,
+    () => (articleId ? findCachedArticle<Doc<"articles">>(articleId) : null),
   );
 
   const saved = articleId ? savedIds.includes(articleId) : false;

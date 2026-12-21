@@ -1,0 +1,172 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { sectors } from '../../data/platform';
+import news from '../../data/published-news.json';
+import { events } from '../../data/events';
+
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const href = (p: string) => `${base}${p}`;
+
+const dateOf = (item: { site_published_at?: string; source_published_at?: string }) =>
+  Date.parse(item.site_published_at || item.source_published_at || '');
+const fmt = new Intl.DateTimeFormat('tr-TR', { day: 'numeric', month: 'short', year: 'numeric' });
+const fullFmt = new Intl.DateTimeFormat('tr-TR', { day: 'numeric', month: 'long', year: 'numeric' });
+
+const sectorEventKeywords: Record<string, string[]> = {
+  'is-makinalari': ['İş Makinaları', 'İş Makinaları &'],
+  madencilik: ['Madencilik'],
+  liman: ['Liman'],
+  tarim: ['Tarım'],
+  'arac-ustu-ekipman': ['Araç Üstü', 'Kaldırma', 'Vinç'],
+  'havaalani-gse': ['GSE'],
+  'marine-yatcilik': ['Marine'],
+  elektrifikasyon: ['Elektrifikasyon', 'Off-Highway', 'Elektronik'],
+};
+
+export function getStaticPaths() {
+  return sectors.map((sector) => ({
+    params: { slug: sector.slug },
+    props: { sector },
+  }));
+}
+
+const { sector } = Astro.props;
+const sectorNews = news
+  .filter((item) => item.sector === sector.slug)
+  .sort((a, b) => dateOf(b) - dateOf(a));
+const tags = new Map<string, number>();
+const sources = new Set<string>();
+for (const item of sectorNews) {
+  for (const tag of item.tags ?? []) tags.set(tag, (tags.get(tag) ?? 0) + 1);
+  if (item.source_name) sources.add(item.source_name);
+}
+const topTags = [...tags.entries()]
+  .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], 'tr'))
+  .slice(0, 12);
+
+const now = Date.now();
+const keywords = sectorEventKeywords[sector.slug] ?? [sector.title];
+const upcomingFairs = [...events]
+  .filter((event) => Date.parse(`${event.end || event.start}T23:59:59Z`) >= now)
+  .filter((event) => {
+    const haystack = `${event.sector} ${event.focus}`.toLocaleLowerCase('tr');
+    return keywords.some((keyword) => haystack.includes(keyword.toLocaleLowerCase('tr')));
+  })
+  .sort((a, b) => Date.parse(a.start) - Date.parse(b.start))
+  .slice(0, 4);
+
+const otherSectors = sectors.filter((item) => item.slug !== sector.slug);
+const pageUrl = Astro.site ? new URL(Astro.url.pathname, Astro.site).href : Astro.url.href;
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'CollectionPage',
+  name: `${sector.title} haberleri`,
+  description: sector.description,
+  url: pageUrl,
+  inLanguage: 'tr-TR',
+  about: sector.title,
+  publisher: {
+    '@type': 'Organization',
+    name: 'Makine Nabzı',
+    url: 'https://makinenabzi.com/',
+  },
+};
+---
+
+<BaseLayout title={`${sector.title}`} description={`${sector.title}: son haberler, öne çıkan konular, fuarlar ve sektör kaynakları. ${sector.description}`} jsonLd={jsonLd}>
+  <section class="page-head"><div class="container">
+    <nav class="article-meta" aria-label="Sayfa yolu">
+      <a href={href('/sektorler/')}>Sektörler</a>
+      <span aria-hidden="true">/</span>
+      <span>{sector.title}</span>
+    </nav>
+    <span class="eyebrow">{sector.kicker}</span>
+    <h1>{sector.title}</h1>
+    <p>{sector.description}</p>
+    <div class="sector-hub-stats">
+      <div class="sector-hub-stat"><strong>{sectorNews.length}</strong><span>haber</span></div>
+      <div class="sector-hub-stat"><strong>{sources.size}</strong><span>kaynak</span></div>
+      <div class="sector-hub-stat"><strong>{tags.size}</strong><span>konu etiketi</span></div>
+      {sectorNews[0] && (
+        <div class="sector-hub-stat"><strong>{fmt.format(new Date(dateOf(sectorNews[0])))}</strong><span>son haber</span></div>
+      )}
+    </div>
+  </div></section>
+
+  <section class="section"><div class="container">
+    <div class="section-head">
+      <div>
+        <span class="eyebrow">Son gelişmeler</span>
+        <h2>{sector.title} haberleri.</h2>
+      </div>
+      <a class="link-arrow" href={href(`/haberler/?sektor=${sector.slug}`)}>Haberlerde süz →</a>
+    </div>
+
+    {sectorNews.length === 0 ? (
+      <div class="listing-empty">
+        <h2>Bu sektörde henüz haber yok.</h2>
+        <p>Yeni haberler yayına girdiğinde bu sayfada listelenir.</p>
+        <a class="button primary" href={href('/haberler/')}>Tüm haberler</a>
+      </div>
+    ) : (
+      <div class="news-grid">
+        {sectorNews.slice(0, 12).map((item) => (
+          <a class="news-card" href={href(`/haberler/${item.slug}/`)}>
+            <div class="article-meta">
+              <span class="tag">{sector.title}</span>
+              <time datetime={item.site_published_at}>{fmt.format(new Date(dateOf(item)))}</time>
+            </div>
+            <h3>{item.title}</h3>
+            <p>{item.dek}</p>
+            <strong>Haberi oku →</strong>
+          </a>
+        ))}
+      </div>
+    )}
+
+    {topTags.length > 0 && (
+      <>
+        <div class="section-head" style="margin-top:56px">
+          <div><span class="eyebrow">Konu başlıkları</span><h2>Bu sektörde öne çıkan etiketler.</h2></div>
+        </div>
+        <div class="pulse-tags">
+          {topTags.map(([tag, count]) => (
+            <a class="pulse-tag" href={href(`/haberler/?etiket=${encodeURIComponent(tag)}`)}>#{tag}<small>{count}</small></a>
+          ))}
+        </div>
+      </>
+    )}
+
+    {upcomingFairs.length > 0 && (
+      <>
+        <div class="section-head" style="margin-top:56px">
+          <div><span class="eyebrow">Fuar radarı</span><h2>Yaklaşan fuarlar.</h2></div>
+          <a class="link-arrow" href={href('/fuar-takvimi/')}>Fuar takvimi →</a>
+        </div>
+        <div class="event-grid">
+          {upcomingFairs.map((event) => (
+            <article class="event-card">
+              <div class="event-topline">
+                <span class="event-priority">{event.sector}</span>
+              </div>
+              <h3>{event.name}</h3>
+              <p class="event-date">{fullFmt.format(new Date(event.start))}{event.end && event.end !== event.start ? ` – ${fullFmt.format(new Date(event.end))}` : ''}</p>
+              <p class="event-place">{event.city} · {event.country}</p>
+              <p>{event.focus}</p>
+              <a href={event.url} target="_blank" rel="noopener noreferrer">Resmi etkinlik sayfası →</a>
+            </article>
+          ))}
+        </div>
+      </>
+    )}
+
+    <div class="section-head" style="margin-top:56px">
+      <div><span class="eyebrow">Diğer sektörler</span><h2>Komşu alanlara geçin.</h2></div>
+    </div>
+    <nav class="sector-filter" aria-label="Diğer sektörler">
+      {otherSectors.map((item) => (
+        <a href={href(`/sektorler/${item.slug}/`)}>{item.title}</a>
+      ))}
+    </nav>
+  </div></section>
+</BaseLayout>

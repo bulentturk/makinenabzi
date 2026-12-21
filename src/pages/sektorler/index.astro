@@ -1,0 +1,38 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { sectors } from '../../data/platform';
+import news from '../../data/published-news.json';
+
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const href = (p: string) => `${base}${p}`;
+const counts = new Map<string, number>();
+for (const item of news) counts.set(item.sector, (counts.get(item.sector) ?? 0) + 1);
+---
+
+<BaseLayout
+  title="Sektörler"
+  description="İş makinaları, madencilik, liman, tarım, araç üstü ekipman, havalimanı GSE, marine ve elektrifikasyon sektörlerinin haber ve teknoloji sayfaları."
+>
+  <section class="page-head"><div class="container">
+    <span class="eyebrow">Sektör sayfaları</span>
+    <h1>Sektörler</h1>
+    <p>Her sektörün kendi sayfası: son haberler, öne çıkan konular, sektör fuarları ve ilgili kaynaklar tek yerde.</p>
+  </div></section>
+
+  <section class="section"><div class="container">
+    <div class="sector-grid">
+      {sectors.map((sector, i) => (
+        <article class:list={['sector-card', i === 0 && 'sector-card-featured']}>
+          <img src={sector.image.startsWith('http') ? sector.image : href(sector.image)} alt={sector.title} loading={i === 0 ? 'eager' : 'lazy'} />
+          <div class="sector-overlay"></div>
+          <div class="sector-content">
+            <span lang="en">{sector.kicker}</span>
+            <h3>{sector.title}</h3>
+            <p>{sector.description}</p>
+            <a href={href(`/sektorler/${sector.slug}/`)}>{counts.get(sector.slug) ?? 0} haber · Sektör sayfası →</a>
+          </div>
+        </article>
+      ))}
+    </div>
+  </div></section>
+</BaseLayout>

@@ -3,11 +3,12 @@ import news from '../data/published-news.json';
 import { guides } from '../data/technical-guides';
 import { formatPieces } from '../data/formats';
 import listings from '../data/listings.json';
+import { sectors } from '../data/platform';
 
 type NewsItem = { slug: string; site_published_at?: string; site_updated_at?: string };
 const items = news as NewsItem[];
 
-const staticPages = ['/', '/haberler/', '/sektor-nabzi/', '/ilanlar/', '/ilan-ver/', '/teknik-blog/', '/formatlar/', '/fuar-takvimi/', '/kaynaklar/', '/hakkimizda/', '/katkilar/', '/gizlilik/', '/iletisim/'];
+const staticPages = ['/', '/haberler/', '/sektor-nabzi/', '/sektorler/', '/firmalar/', '/ilanlar/', '/ilan-ver/', '/teknik-blog/', '/formatlar/', '/fuar-takvimi/', '/kaynaklar/', '/hakkimizda/', '/katkilar/', '/gizlilik/', '/iletisim/'];
 type ListingEntry = { slug: string; sectorSlug: string; updatedAt: string };
 const listingItems = (listings.listings ?? []) as ListingEntry[];
 const listingSectors = [...new Set(listingItems.map((item) => item.sectorSlug))];
@@ -34,7 +35,10 @@ export const GET: APIRoute = ({ site }) => {
   const listingUrls = listingItems.map((item) =>
     `  <url><loc>${new URL(`/ilanlar/${item.sectorSlug}/${item.slug}/`, origin).href}</loc><lastmod>${item.updatedAt.slice(0, 10)}</lastmod></url>`,
   );
-  const urls = [...staticUrls, ...newsUrls, ...guideUrls, ...formatUrls, ...sectorUrls, ...listingUrls].join('\n');
+  const sectorHubUrls = sectors.map((sector) =>
+    `  <url><loc>${new URL(`/sektorler/${sector.slug}/`, origin).href}</loc></url>`,
+  );
+  const urls = [...staticUrls, ...newsUrls, ...guideUrls, ...formatUrls, ...sectorHubUrls, ...sectorUrls, ...listingUrls].join('\n');
   const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls}\n</urlset>`;
   return new Response(xml, { headers: { 'Content-Type': 'application/xml; charset=utf-8' } });
 };

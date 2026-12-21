@@ -60,6 +60,15 @@ const related = news
   .slice(0, 3)
   .map((r) => r.other);
 const pageUrl = Astro.site ? new URL(Astro.url.pathname, Astro.site).href : Astro.url.href;
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const href = (p: string) => `${base}${p}`;
+const shareText = encodeURIComponent(`${item.title} ${pageUrl}`);
+const sortedNews = [...news].sort(
+  (a, b) => Date.parse(b.site_published_at || b.source_published_at) - Date.parse(a.site_published_at || a.source_published_at),
+);
+const currentIndex = sortedNews.findIndex((other) => other.slug === item.slug);
+const newerStory = currentIndex > 0 ? sortedNews[currentIndex - 1] : null;
+const olderStory = currentIndex >= 0 && currentIndex < sortedNews.length - 1 ? sortedNews[currentIndex + 1] : null;
 const dateModified = item.site_updated_at || item.site_published_at;
 const jsonLd = {
   '@context': 'https://schema.org',
@@ -90,6 +99,7 @@ const jsonLd = {
   image={item.hero_image}
   jsonLd={jsonLd}
 >
+  <div class="read-progress" aria-hidden="true"><span data-read-progress></span></div>
   <article class="article-page">
     <header class="article-hero">
       <div class="container article-narrow">
@@ -107,6 +117,11 @@ const jsonLd = {
         {item.update_note && <p class="article-update-note">Güncelleme notu: {item.update_note}</p>}
         {item.hero_image ? <img class="article-hero-image" src={item.hero_image} alt="" /> : null}
         <NewsSaveButton client:only="react" convexUrl={convexUrl} slug={item.slug} category={categoryLabel} />
+        <div class="article-share" aria-label="Haberi paylaş">
+          <button type="button" class="story-action" data-share-copy data-share-url={pageUrl}>Bağlantıyı kopyala</button>
+          <a class="story-action" href={`https://wa.me/?text=${shareText}`} target="_blank" rel="noopener noreferrer">WhatsApp</a>
+          <a class="story-action" href={`https://twitter.com/intent/tweet?text=${encodeURIComponent(item.title)}&url=${encodeURIComponent(pageUrl)}`} target="_blank" rel="noopener noreferrer">X'te paylaş</a>
+        </div>
       </div>
     </header>
 
@@ -153,6 +168,17 @@ const jsonLd = {
           <a href={item.source_url} target="_blank" rel="noopener noreferrer">Orijinal kaynağı aç →</a>
         </section>
 
+        {item.tags?.length ? (
+          <section class="article-tags">
+            <h2>Etiketler</h2>
+            <div class="news-tags">
+              {item.tags.map((tag) => (
+                <a class="news-tag" href={href(`/haberler/?etiket=${encodeURIComponent(tag)}`)}>#{tag}</a>
+              ))}
+            </div>
+          </section>
+        ) : null}
+
         {related.length ? (
           <section class="article-related">
             <h2>İlgili haberler</h2>
@@ -166,7 +192,67 @@ const jsonLd = {
             </ul>
           </section>
         ) : null}
+
+        {(newerStory || olderStory) && (
+          <nav class="article-pager" aria-label="Diğer haberler">
+            {newerStory ? (
+              <a href={href(`/haberler/${newerStory.slug}/`)}>
+                <small>← Daha yeni</small>
+                <strong>{newerStory.title}</strong>
+              </a>
+            ) : <span></span>}
+            {olderStory ? (
+              <a class="next" href={href(`/haberler/${olderStory.slug}/`)}>
+                <small>Daha eski →</small>
+                <strong>{olderStory.title}</strong>
+              </a>
+            ) : <span></span>}
+          </nav>
+        )}
       </div>
     </div>
   </article>
+
+  <script is:inline>
+    (() => {
+      const bar = document.querySelector('[data-read-progress]');
+      if (!bar) return;
+      let ticking = false;
+      const update = () => {
+        ticking = false;
+        const max = document.documentElement.scrollHeight - window.innerHeight;
+        const ratio = max > 0 ? Math.min(1, Math.max(0, window.scrollY / max)) : 0;
+        bar.style.transform = `scaleX(${ratio})`;
+      };
+      const onScroll = () => {
+        if (!ticking) {
+          ticking = true;
+          window.requestAnimationFrame(update);
+        }
+      };
+      window.addEventListener('scroll', onScroll, { passive: true });
+      window.addEventListener('resize', onScroll);
+      update();
+    })();
+
+    document.querySelectorAll('[data-share-copy]').forEach((button) => {
+      button.addEventListener('click', async () => {
+        const url = button.getAttribute('data-share-url') || window.location.href;
+        const original = button.textContent;
+        try {
+          if (navigator.share) {
+            await navigator.share({ title: document.title, url });
+            return;
+          }
+          await navigator.clipboard.writeText(url);
+          button.textContent = 'Bağlantı kopyalandı ✓';
+        } catch (error) {
+          if (error && error.name === 'AbortError') return;
+          button.textContent = 'Bağlantıyı kopyalayın';
+          window.prompt('Bağlantıyı kopyalayın:', url);
+        }
+        window.setTimeout(() => { button.textContent = original; }, 2500);
+      });
+    });
+  </script>
 </BaseLayout>

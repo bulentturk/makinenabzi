@@ -4,6 +4,7 @@ import fs from 'node:fs/promises';
 import os from 'node:os';
 import path from 'node:path';
 import { test } from 'node:test';
+import { fileURLToPath } from 'node:url';
 
 const root = new URL('../', import.meta.url);
 const idA = 'aaaaaaaaaaaaaaaa';
@@ -29,7 +30,7 @@ async function fixture() {
 }
 
 function run(script, env) {
-  const result = spawnSync(process.execPath, [new URL(`scripts/${script}`, root).pathname],
+  const result = spawnSync(process.execPath, [fileURLToPath(new URL(`scripts/${script}`, root))],
     { env: { ...process.env, ...env }, encoding: 'utf8' });
   assert.equal(result.status, 0, result.stderr);
   return result.stdout;
@@ -95,7 +96,7 @@ test('merged approval materializes only its article and is safe to retry', async
     await fs.writeFile(path.join(requests, `${idA}.json`), JSON.stringify({ id: idA, title: 'Approved story', site_published_at: '2026-10-18T00:00:00Z' }));
     const env = { REVIEW_CANDIDATES_FILE: f.candidates, REVIEW_PUBLISHED_FILE: f.published, REVIEW_REQUESTS_DIR: requests };
     for (let i = 0; i < 2; i++) {
-      const result = spawnSync(process.execPath, [new URL('scripts/finalize-review.mjs', root).pathname, idA, 'published'],
+      const result = spawnSync(process.execPath, [fileURLToPath(new URL('scripts/finalize-review.mjs', root)), idA, 'published'],
         { env: { ...process.env, ...env }, encoding: 'utf8' });
       assert.equal(result.status, 0, result.stderr);
     }

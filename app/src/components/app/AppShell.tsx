@@ -1,4 +1,5 @@
 import { BrandLockup, BrandMark } from "@/components/Brand";
+import { useOnlineStatus } from "@/hooks/use-online-status";
 import { cn } from "@/lib/utils";
 import {
   Bell,
@@ -7,6 +8,7 @@ import {
   Library,
   Newspaper,
   Store,
+  WifiOff,
   type LucideIcon,
 } from "lucide-react";
 import type { ReactNode } from "react";
@@ -39,6 +41,7 @@ export function AppShell({
   unreadCount: number;
   children: ReactNode;
 }) {
+  const online = useOnlineStatus();
   return (
     <div className="min-h-screen bg-surface-tint">
       <div className="mx-auto flex w-full max-w-6xl gap-8 px-0 lg:px-6">
@@ -112,7 +115,18 @@ export function AppShell({
             </button>
           </header>
 
-          <main className="flex-1 px-4 pt-5 pb-28 lg:pb-10">{children}</main>
+          <main className="flex-1 px-4 pt-5 pb-28 lg:pb-10">
+            {!online && (
+              <div className="mb-3 flex items-start gap-2 rounded-xl border border-pulse/30 bg-pulse/10 px-3 py-2 text-[0.75rem] leading-relaxed text-foreground/85">
+                <WifiOff className="mt-0.5 size-3.5 shrink-0 text-pulse" />
+                <span>
+                  Çevrimdışısınız. Son kayıtlı haberler, kaydedilenler ve
+                  okuduğunuz haberler görünür; bağlantı gelince içerik yenilenir.
+                </span>
+              </div>
+            )}
+            {children}
+          </main>
         </div>
       </div>
 

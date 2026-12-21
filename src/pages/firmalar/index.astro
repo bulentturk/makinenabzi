@@ -1,0 +1,170 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import data from '../../data/companies.json';
+
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const href = (p: string) => `${base}${p}`;
+
+type Company = {
+  id: string;
+  name: string;
+  sector: string;
+  kind: string;
+  kindLabel: string;
+  city: string | null;
+  country: string;
+  description: string | null;
+  website: string | null;
+  phone: string | null;
+  verified: boolean;
+  createdAt: string;
+};
+
+const companies = (data.companies ?? []) as Company[];
+const kinds = [...new Map(companies.map((item) => [item.kind, item.kindLabel])).entries()];
+const sectors = [...new Set(companies.map((item) => item.sector))].sort((a, b) => a.localeCompare(b, 'tr'));
+const searchText = (item: Company) =>
+  [item.name, item.sector, item.kindLabel, item.city ?? '', item.description ?? ''].join(' ');
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'ItemList',
+  name: 'Makine Nabzı firma rehberi',
+  numberOfItems: companies.length,
+  itemListElement: companies.slice(0, 50).map((item, index) => ({
+    '@type': 'ListItem',
+    position: index + 1,
+    item: {
+      '@type': 'Organization',
+      name: item.name,
+      ...(item.website ? { url: item.website } : {}),
+    },
+  })),
+};
+---
+
+<BaseLayout
+  title="Firma Rehberi"
+  description="İş makinaları, madencilik, liman, tarım, araç üstü ekipman, GSE ve marine alanlarında OEM, bayi, servis ve tedarikçi firmaları. Editör onaylı firma rehberi."
+  jsonLd={jsonLd}
+>
+  <section class="page-head"><div class="container">
+    <span class="eyebrow">OEM · Bayi · Servis · Tedarikçi</span>
+    <h1>Firma Rehberi</h1>
+    <p>Mobil makine ekosistemindeki üretici, bayi, servis ve tedarikçi firmaları sektöre göre bulun. Rehbere yalnızca editör onayından geçen firmalar eklenir.</p>
+  </div></section>
+
+  <section class="section"><div class="container">
+    {companies.length === 0 ? (
+      <div class="listing-empty">
+        <h2>Henüz onaylı firma yok.</h2>
+        <p>Firma rehberi, editör onayından geçen gerçek firma kayıtlarıyla dolar. Örnek veya doğrulanmamış kayıtlar gösterilmez.</p>
+        <a class="button primary" href={href('/iletisim/')}>Firma öner / iletişim</a>
+      </div>
+    ) : (
+      <>
+        <div class="news-search" role="search">
+          <input
+            type="search"
+            id="company-search"
+            placeholder="Firma, sektör veya şehir ara…"
+            aria-label="Firmalarda ara"
+            autocomplete="off"
+          />
+          <button type="button" id="company-clear" class="news-clear" hidden>Filtreleri temizle</button>
+        </div>
+        <nav class="sector-filter resource-filter" aria-label="Firma türleri">
+          <button type="button" class="filter-chip active" data-company-filter="all" aria-pressed="true">Tümü ({companies.length})</button>
+          {kinds.map(([kind, label]) => (
+            <button type="button" class="filter-chip" data-company-filter={kind} aria-pressed="false">{label}</button>
+          ))}
+        </nav>
+        {sectors.length > 0 && (
+          <p class="member-fine" style="margin:0 0 20px">Sektörler: {sectors.join(' · ')}</p>
+        )}
+        <p class="news-count" id="company-count" role="status" aria-live="polite"></p>
+        <div class="company-grid" id="company-grid">
+          {companies.map((item) => (
+            <article class="company-card" data-company-kind={item.kind} data-company-search={searchText(item)}>
+              <div class="article-meta">
+                <span class="tag">{item.kindLabel}</span>
+                {item.verified && <span class="tag tag-muted">Doğrulanmış</span>}
+              </div>
+              <h3>{item.name}</h3>
+              <p class="company-meta">{item.sector}{item.city ? ` · ${item.city}` : ''}{item.country ? `, ${item.country}` : ''}</p>
+              {item.description && <p class="company-desc">{item.description}</p>}
+              <div class="company-links">
+                {item.website && (
+                  <a href={item.website} target="_blank" rel="noopener noreferrer">Web sitesi ↗</a>
+                )}
+                {item.phone && <span>{item.phone}</span>}
+              </div>
+            </article>
+          ))}
+        </div>
+        <p class="news-empty" id="company-empty" hidden>Seçtiğiniz filtrelerle firma bulunamadı. Arama kelimesini kısaltın veya filtreleri temizleyin.</p>
+      </>
+    )}
+  </div></section>
+
+  {companies.length > 0 && (
+    <script is:inline>
+      (() => {
+        const fold = (value) => String(value || '')
+          .toLocaleLowerCase('tr')
+          .normalize('NFD')
+          .replace(/[\u0300-\u036f]/g, '')
+          .replace(/ı/g, 'i').replace(/ş/g, 's').replace(/ğ/g, 'g')
+          .replace(/ç/g, 'c').replace(/ö/g, 'o').replace(/ü/g, 'u')
+          .replace(/â/g, 'a').replace(/î/g, 'i').replace(/û/g, 'u');
+
+        const input = document.getElementById('company-search');
+        const clearBtn = document.getElementById('company-clear');
+        const countEl = document.getElementById('company-count');
+        const empty = document.getElementById('company-empty');
+        const chips = [...document.querySelectorAll('[data-company-filter]')];
+        const cards = [...document.querySelectorAll('.company-card')].map((card) => ({
+          card,
+          kind: card.dataset.companyKind || '',
+          text: fold(card.dataset.companySearch || ''),
+        }));
+        const state = { kind: 'all', q: '' };
+
+        const apply = () => {
+          const terms = fold(state.q).split(/\s+/).filter(Boolean);
+          let shown = 0;
+          cards.forEach((entry) => {
+            const show = (state.kind === 'all' || entry.kind === state.kind) &&
+              terms.every((term) => entry.text.includes(term));
+            entry.card.hidden = !show;
+            if (show) shown += 1;
+          });
+          if (empty) empty.hidden = shown > 0;
+          if (countEl) {
+            countEl.textContent = shown === cards.length
+              ? `${cards.length} firmanın tümü gösteriliyor.`
+              : `${cards.length} firmadan ${shown} tanesi gösteriliyor.`;
+          }
+          if (clearBtn) clearBtn.hidden = !(state.kind !== 'all' || state.q.trim());
+          chips.forEach((chip) => {
+            const active = chip.dataset.companyFilter === state.kind;
+            chip.classList.toggle('active', active);
+            chip.setAttribute('aria-pressed', String(active));
+          });
+        };
+
+        input?.addEventListener('input', () => { state.q = input.value; apply(); });
+        clearBtn?.addEventListener('click', () => {
+          state.kind = 'all'; state.q = '';
+          if (input) { input.value = ''; input.focus(); }
+          apply();
+        });
+        chips.forEach((chip) => chip.addEventListener('click', () => {
+          state.kind = chip.dataset.companyFilter || 'all';
+          apply();
+        }));
+        apply();
+      })();
+    </script>
+  )}
+</BaseLayout>
