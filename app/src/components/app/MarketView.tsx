@@ -21,6 +21,7 @@ import { useMutation, useQuery } from "convex/react";
 import {
   ArrowLeft,
   Flag,
+  Heart,
   Loader2,
   MapPin,
   Phone,
@@ -28,7 +29,7 @@ import {
   Search,
   Store,
 } from "lucide-react";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { toast } from "sonner";
 import { ListingForm, SECTORS } from "./ListingForm";
 import { MyListingsView, type ManagedListing } from "./MyListingsView";
@@ -86,9 +87,39 @@ function ListingDetail({
   onClose: () => void;
 }) {
   const report = useMutation(api.listings.report);
+  const recordView = useMutation(api.listings.recordView);
+  const toggleFavorite = useMutation(api.listings.toggleFavorite);
+  const favorites = useQuery(api.listings.myFavorites) as
+    | ManagedListing[]
+    | undefined;
   const [showPhone, setShowPhone] = useState(false);
   const [reason, setReason] = useState(REPORT_REASONS[0]);
   const [isSending, setIsSending] = useState(false);
+  const [isFavBusy, setIsFavBusy] = useState(false);
+
+  useEffect(() => {
+    void recordView({ slug: listing.slug }).catch(() => {});
+  }, [listing.slug, recordView]);
+
+  const isFavorite =
+    favorites?.some((item) => item._id === listing._id) ?? false;
+  const favoriteCount = listing.favoriteCount ?? 0;
+
+  async function handleFavorite() {
+    setIsFavBusy(true);
+    try {
+      const result = await toggleFavorite({ listingId: listing._id });
+      toast.success(
+        result.saved ? "Favorilere eklendi" : "Favorilerden çıkarıldı",
+      );
+    } catch (error) {
+      toast.error("İşlem tamamlanamadı", {
+        description: error instanceof Error ? error.message : undefined,
+      });
+    } finally {
+      setIsFavBusy(false);
+    }
+  }
 
   const specs = [
     ["Marka", listing.brand],
@@ -166,6 +197,23 @@ function ListingDetail({
           currency={listing.currency ?? "TRY"}
           hidden={Boolean(listing.priceHidden)}
         />
+      </div>
+
+      <div className="flex items-center gap-2">
+        <Button
+          size="sm"
+          variant="outline"
+          className="h-7 rounded-lg px-2.5 text-[0.72rem]"
+          disabled={isFavBusy}
+          aria-pressed={isFavorite}
+          onClick={() => void handleFavorite()}
+        >
+          <Heart
+            className={cn("size-3.5", isFavorite && "fill-current text-primary")}
+          />
+          {isFavorite ? "Favoride" : "Favorilere ekle"}
+          {favoriteCount > 0 ? ` · ${favoriteCount}` : ""}
+        </Button>
       </div>
 
       {specs.length > 0 && (
@@ -395,8 +443,95 @@ function BrowseView({
   );
 }
 
+function FavoritesView({
+  onOpen,
+}: {
+  onOpen: (listing: ManagedListing) => void;
+}) {
+  const favorites = useQuery(api.listings.myFavorites) as
+    | ManagedListing[]
+    | undefined;
+
+  return (
+    <div className="flex flex-col gap-4">
+      <div className="px-1">
+        <span className="inline-flex items-center gap-1.5 rounded-full bg-primary/8 px-2 py-0.5 text-[0.68rem] font-semibold text-primary">
+          <Heart className="size-3" />
+          Favorilerim
+        </span>
+        <h1 className="mt-2 font-display text-xl font-semibold tracking-tight">
+          Favori ilanlar
+        </h1>
+        <p className="mt-1 text-[0.82rem] leading-relaxed text-muted-foreground">
+          {favorites
+            ? `${favorites.length} ilan favorilerinizde.`
+            : "Favoriler yükleniyor…"}
+        </p>
+      </div>
+
+      {favorites === undefined ? (
+        <p className="text-[0.8rem] text-muted-foreground">Yükleniyor…</p>
+      ) : favorites.length === 0 ? (
+        <div className="rounded-2xl border border-dashed border-border bg-card/60 p-6 text-center">
+          <p className="text-[0.85rem] font-semibold">
+            Henüz favori ilan yok.
+          </p>
+          <p className="mx-auto mt-1 max-w-sm text-[0.78rem] leading-relaxed text-muted-foreground">
+            İlan detayındaki “Favorilere ekle” düğmesiyle ilgilendiğiniz ilanları
+            burada toplayabilirsiniz.
+          </p>
+        </div>
+      ) : (
+        <div className="grid gap-2.5 sm:grid-cols-2">
+          {favorites.map((listing) => (
+            <button
+              key={listing._id}
+              type="button"
+              onClick={() => onOpen(listing)}
+              className="group overflow-hidden rounded-2xl border border-border/70 bg-card text-left shadow-soft transition-colors hover:border-primary/50"
+            >
+              {listing.cover ? (
+                <img
+                  src={listing.cover}
+                  alt=""
+                  className="h-32 w-full object-cover"
+                  loading="lazy"
+                />
+              ) : (
+                <div className="flex h-32 w-full items-center justify-center bg-secondary text-[0.7rem] text-muted-foreground">
+                  Fotoğraf yok
+                </div>
+              )}
+              <div className="p-3">
+                <div className="flex items-center gap-1.5 text-[0.66rem] font-semibold text-muted-foreground">
+                  <span className="rounded-full bg-secondary px-1.5 py-0.5">
+                    {CATEGORY_LABELS[listing.category] ?? listing.category}
+                  </span>
+                  {listing.city && <span>{listing.city}</span>}
+                </div>
+                <h3 className="mt-1 line-clamp-2 text-[0.82rem] leading-snug font-semibold">
+                  {listing.title}
+                </h3>
+                <div className="mt-1.5">
+                  <PriceTag
+                    price={listing.price ?? null}
+                    currency={listing.currency ?? "TRY"}
+                    hidden={Boolean(listing.priceHidden)}
+                  />
+                </div>
+              </div>
+            </button>
+          ))}
+        </div>
+      )}
+    </div>
+  );
+}
+
 export function MarketView({ isEditor }: { isEditor: boolean }) {
-  const [mode, setMode] = useState<"vitrin" | "form" | "benim">("vitrin");
+  const [mode, setMode] = useState<"vitrin" | "favoriler" | "form" | "benim">(
+    "vitrin",
+  );
   const [detail, setDetail] = useState<ManagedListing | null>(null);
   const [editing, setEditing] = useState<ManagedListing | null>(null);
 
@@ -429,6 +564,14 @@ export function MarketView({ isEditor }: { isEditor: boolean }) {
               size="sm"
               variant="outline"
               className="flex-1 rounded-xl"
+              onClick={() => setMode("favoriler")}
+            >
+              <Heart className="size-4" /> Favoriler
+            </Button>
+            <Button
+              size="sm"
+              variant="outline"
+              className="flex-1 rounded-xl"
               onClick={() => setMode("benim")}
             >
               İlanlarım
@@ -450,6 +593,10 @@ export function MarketView({ isEditor }: { isEditor: boolean }) {
           onNew={openCreate}
           onEdit={openEdit}
         />
+      )}
+
+      {mode === "favoriler" && (
+        <FavoritesView onOpen={(listing) => setDetail(listing)} />
       )}
 
       {mode === "form" && (

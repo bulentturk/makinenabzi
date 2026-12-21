@@ -1,0 +1,207 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import news from '../data/published-news.json';
+
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const href = (p: string) => `${base}${p}`;
+
+const sectorLabels: Record<string, string> = {
+  'is-makinalari': 'İş Makinaları',
+  madencilik: 'Madencilik',
+  liman: 'Liman & Elleçleme',
+  tarim: 'Tarım Makinaları',
+  'arac-ustu-ekipman': 'Araç Üstü Ekipman',
+  'havaalani-gse': 'Havalimanı & GSE',
+  'marine-yatcilik': 'Marine & Yatçılık',
+  elektrifikasyon: 'Elektrifikasyon',
+};
+
+const dateOf = (item: { site_published_at?: string; source_published_at?: string }) =>
+  Date.parse(item.site_published_at || item.source_published_at || '');
+
+const sorted = [...news].sort((a, b) => dateOf(b) - dateOf(a));
+const latest = sorted.length > 0 ? dateOf(sorted[0]) : Date.now();
+const cutoff = latest - 30 * 24 * 60 * 60 * 1000;
+const recent = sorted.filter((item) => {
+  const value = dateOf(item);
+  return Number.isFinite(value) && value >= cutoff;
+});
+
+const tagCounts = new Map<string, number>();
+const sectorCounts = new Map<string, number>();
+const sourceCounts = new Map<string, number>();
+for (const item of recent) {
+  for (const tag of item.tags ?? []) {
+    tagCounts.set(tag, (tagCounts.get(tag) ?? 0) + 1);
+  }
+  sectorCounts.set(item.sector, (sectorCounts.get(item.sector) ?? 0) + 1);
+  if (item.source_name) {
+    sourceCounts.set(item.source_name, (sourceCounts.get(item.source_name) ?? 0) + 1);
+  }
+}
+
+const topTags = [...tagCounts.entries()]
+  .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], 'tr'))
+  .slice(0, 24);
+const topSectors = [...sectorCounts.entries()].sort((a, b) => b[1] - a[1]);
+const topSources = [...sourceCounts.entries()]
+  .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], 'tr'))
+  .slice(0, 10);
+const maxSector = topSectors[0]?.[1] ?? 1;
+const maxSource = topSources[0]?.[1] ?? 1;
+const featured = recent.slice(0, 6);
+const tagHighlights = topTags.slice(0, 6).map(([tag, count]) => ({
+  tag,
+  count,
+  items: sorted.filter((item) => (item.tags ?? []).includes(tag)).slice(0, 3),
+}));
+
+const fmt = new Intl.DateTimeFormat('tr-TR', {
+  day: 'numeric',
+  month: 'short',
+  year: 'numeric',
+});
+const rangeStart = recent.length > 0 ? dateOf(recent[recent.length - 1]) : null;
+const rangeEnd = recent.length > 0 ? dateOf(recent[0]) : null;
+const rangeLabel =
+  rangeStart !== null && rangeEnd !== null
+    ? `${fmt.format(new Date(rangeStart))} – ${fmt.format(new Date(rangeEnd))}`
+    : '';
+---
+
+<BaseLayout
+  title="Sektör Nabzı"
+  description="Son 30 günün sektör gündemi: öne çıkan konular, sektör ve kaynak dağılımı, dikkat çeken haberler. Veriler yayındaki haber arşivinden otomatik hesaplanır."
+>
+  <section class="page-head"><div class="container">
+    <span class="eyebrow">Son 30 günün gündemi</span>
+    <h1>Sektör Nabzı</h1>
+    <p>Haberlerde öne çıkan konuları, sektör ve kaynak dağılımını tek sayfada görün. Veriler yayındaki haber arşivinden otomatik hesaplanır.</p>
+    {rangeLabel && (
+      <p class="pulse-range">{rangeLabel} · {recent.length} haber · {sourceCounts.size} kaynak</p>
+    )}
+  </div></section>
+
+  <section class="section"><div class="container">
+    <div class="pulse-stats">
+      <div class="pulse-stat"><span>Haber</span><strong>{recent.length}</strong></div>
+      <div class="pulse-stat"><span>Konu etiketi</span><strong>{tagCounts.size}</strong></div>
+      <div class="pulse-stat"><span>Sektör</span><strong>{sectorCounts.size}</strong></div>
+      <div class="pulse-stat"><span>Kaynak</span><strong>{sourceCounts.size}</strong></div>
+    </div>
+
+    <div class="section-head">
+      <div><span class="eyebrow">Öne çıkan konular</span><h2>Son 30 günün etiketleri.</h2></div>
+    </div>
+    {topTags.length > 0 ? (
+      <>
+        <div class="pulse-tags">
+          {topTags.map(([tag, count]) => (
+            <a class="pulse-tag" href={href(`/haberler/?etiket=${encodeURIComponent(tag)}`)}>
+              #{tag}<small>{count}</small>
+            </a>
+          ))}
+        </div>
+        <p class="member-fine">Etikete tıklayın; haberler sayfası o konuya göre süzülür.</p>
+      </>
+    ) : (
+      <p class="member-note">Son 30 günde etiketli haber bulunamadı.</p>
+    )}
+
+    <div class="pulse-grid">
+      <div class="pulse-card">
+        <h2>Sektör dağılımı</h2>
+        <p class="pulse-note">Son 30 günde yayınlanan haberlerin sektörlere göre dağılımı.</p>
+        {topSectors.length === 0 ? (
+          <p class="member-note">Veri yok.</p>
+        ) : (
+          <ul class="pulse-bars">
+            {topSectors.map(([sector, count]) => (
+              <li>
+                <div class="pulse-bar-head">
+                  <a href={href(`/haberler/?sektor=${sector}`)}>{sectorLabels[sector] || sector}</a>
+                  <strong>{count}</strong>
+                </div>
+                <div class="pulse-bar">
+                  <span style={`width:${Math.max(6, Math.round((count / maxSector) * 100))}%`}></span>
+                </div>
+              </li>
+            ))}
+          </ul>
+        )}
+      </div>
+      <div class="pulse-card">
+        <h2>Kaynak dağılımı</h2>
+        <p class="pulse-note">Son 30 günde en çok haber alınan kaynaklar.</p>
+        {topSources.length === 0 ? (
+          <p class="member-note">Veri yok.</p>
+        ) : (
+          <ul class="pulse-bars">
+            {topSources.map(([source, count]) => (
+              <li>
+                <div class="pulse-bar-head">
+                  <span>{source}</span>
+                  <strong>{count}</strong>
+                </div>
+                <div class="pulse-bar">
+                  <span style={`width:${Math.max(6, Math.round((count / maxSource) * 100))}%`}></span>
+                </div>
+              </li>
+            ))}
+          </ul>
+        )}
+      </div>
+    </div>
+
+    {featured.length > 0 && (
+      <>
+        <div class="section-head" style="margin-top:56px">
+          <div><span class="eyebrow">Gündemin başlıkları</span><h2>Son 30 günün öne çıkan haberleri.</h2></div>
+        </div>
+        <div class="news-grid">
+          {featured.map((item) => (
+            <a class="news-card" href={href(`/haberler/${item.slug}/`)}>
+              <div class="article-meta">
+                <span class="tag">{sectorLabels[item.sector] || item.sector}</span>
+                <time datetime={item.site_published_at}>
+                  {fmt.format(new Date(dateOf(item)))}
+                </time>
+              </div>
+              <h3>{item.title}</h3>
+              <p>{item.dek}</p>
+              <strong>Haberi oku →</strong>
+            </a>
+          ))}
+        </div>
+      </>
+    )}
+
+    {tagHighlights.length > 0 && (
+      <>
+        <div class="section-head" style="margin-top:56px">
+          <div><span class="eyebrow">Konu başlıkları</span><h2>Etiketlere göre haberler.</h2></div>
+        </div>
+        <div class="pulse-topics">
+          {tagHighlights.map(({ tag, count, items }) => (
+            <article class="pulse-topic">
+              <h3>#{tag} <small>{count} haber</small></h3>
+              <ul>
+                {items.map((item) => (
+                  <li><a href={href(`/haberler/${item.slug}/`)}>{item.title}</a></li>
+                ))}
+              </ul>
+              <a class="pulse-more" href={href(`/haberler/?etiket=${encodeURIComponent(tag)}`)}>Tümünü gör →</a>
+            </article>
+          ))}
+        </div>
+      </>
+    )}
+
+    {recent.length === 0 && (
+      <div class="event-note">
+        <strong>Uyarı</strong>
+        <span>Son 30 günde yayınlanmış haber bulunamadı.</span>
+      </div>
+    )}
+  </div></section>
+</BaseLayout>

@@ -19,6 +19,8 @@ interface Listing {
   currency: string;
   priceHidden: boolean;
   cover: string | null;
+  views?: number;
+  favoriteCount?: number;
 }
 
 interface Props {
@@ -70,6 +72,9 @@ const priceLabel = listing.priceHidden || listing.price === null
       <span class="tag">{listing.categoryLabel}</span>
       {showSector && <span class="tag tag-muted">{listing.sector}</span>}
       {listing.city && <span>{listing.city}</span>}
+      {(listing.favoriteCount ?? 0) > 0 && (
+        <span>♥ {new Intl.NumberFormat('tr-TR').format(listing.favoriteCount ?? 0)} favori</span>
+      )}
     </div>
     <h3>{listing.title}</h3>
     {specs.length > 0 && <p class="listing-specs">{specs.join(' · ')}</p>}

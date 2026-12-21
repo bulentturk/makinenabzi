@@ -30,6 +30,7 @@ type CategoryStats = {
 type PanelTab =
   | "bildirimler"
   | "kaydedilenler"
+  | "favoriler"
   | "takip"
   | "katkilar"
   | "ilanlarim"
@@ -40,6 +41,7 @@ function readInitialTab(): PanelTab {
   const requested = new URLSearchParams(window.location.search).get("sekme");
   if (
     requested === "bildirimler" ||
+    requested === "favoriler" ||
     requested === "takip" ||
     requested === "katkilar" ||
     requested === "ilanlarim" ||
@@ -80,6 +82,9 @@ function Panel({ convexUrl }: { convexUrl: string }) {
     | undefined;
   const bookmarks = useQuery(api.news.myBookmarks) as
     | NewsArticle[]
+    | undefined;
+  const favorites = useQuery(api.listings.myFavorites) as
+    | ManagedListing[]
     | undefined;
   const prefs = useQuery(api.news.myPrefs) as WatchPrefs | undefined;
   const categoryStats = useQuery(api.news.categoryStats) as
@@ -135,6 +140,10 @@ function Panel({ convexUrl }: { convexUrl: string }) {
   const approved = rows.filter((row) => row.status === "approved").length;
   const waiting = rows.filter((row) => row.status === "pending").length;
   const views = rows.reduce((total, row) => total + (row.views ?? 0), 0);
+  const favoritesCount = rows.reduce(
+    (total, row) => total + (row.favoriteCount ?? 0),
+    0,
+  );
   const displayName = user?.name?.trim() || user?.email?.split("@")[0];
   const firstName = displayName?.split(/\s+/)[0];
 
@@ -194,6 +203,10 @@ function Panel({ convexUrl }: { convexUrl: string }) {
           <strong>{formatNumber(views)}</strong>
         </div>
         <div className="member-stat">
+          <span>Favori</span>
+          <strong>{formatNumber(favoritesCount)}</strong>
+        </div>
+        <div className="member-stat">
           <span>Aktif ilan hakkı</span>
           <strong>
             {quota ? `${quota.used}/${quota.quota}` : "—"}
@@ -224,6 +237,16 @@ function Panel({ convexUrl }: { convexUrl: string }) {
         >
           Kaydedilen haberler
           {bookmarks && bookmarks.length > 0 ? ` (${bookmarks.length})` : ""}
+        </button>
+        <button
+          type="button"
+          role="tab"
+          aria-selected={tab === "favoriler"}
+          className="member-tab"
+          onClick={() => setTab("favoriler")}
+        >
+          Favori ilanlar
+          {favorites && favorites.length > 0 ? ` (${favorites.length})` : ""}
         </button>
         <button
           type="button"
@@ -276,6 +299,8 @@ function Panel({ convexUrl }: { convexUrl: string }) {
         />
       ) : tab === "kaydedilenler" ? (
         <SavedStories bookmarks={bookmarks} onFlash={setFlash} />
+      ) : tab === "favoriler" ? (
+        <Favorites rows={favorites} />
       ) : tab === "takip" ? (
         <WatchList
           prefs={prefs}
@@ -390,6 +415,9 @@ function ListingRow({
           </span>
           <span className="member-inline">
             {formatNumber(listing.views ?? 0)} görüntülenme
+          </span>
+          <span className="member-inline">
+            {formatNumber(listing.favoriteCount ?? 0)} favori
           </span>
           <span className="member-inline">
             {CATEGORY_LABEL[listing.category] ?? listing.category}
@@ -732,7 +760,30 @@ function SavedStories({
   onFlash: (flash: Flash) => void;
 }) {
   const toggleBookmark = useMutation(api.news.toggleBookmark);
+  const updateBookmark = useMutation(api.news.updateBookmark);
   const [busy, setBusy] = useState<string | null>(null);
+  const [filter, setFilter] = useState("all");
+  const [editing, setEditing] = useState<string | null>(null);
+  const [folder, setFolder] = useState("");
+  const [note, setNote] = useState("");
+
+  const folders = [
+    ...new Set(
+      (bookmarks ?? [])
+        .map((article) => article.folder)
+        .filter((value): value is string => Boolean(value)),
+    ),
+  ].sort((a, b) => a.localeCompare(b, "tr"));
+  const folderCounts = new Map<string, number>();
+  for (const article of bookmarks ?? []) {
+    if (article.folder) {
+      folderCounts.set(
+        article.folder,
+        (folderCounts.get(article.folder) ?? 0) + 1,
+      );
+    }
+  }
+  const unfiled = (bookmarks ?? []).filter((article) => !article.folder).length;
 
   async function remove(article: NewsArticle) {
     setBusy(article._id);
@@ -743,6 +794,37 @@ function SavedStories({
       onFlash({
         tone: "err",
         text: errorMessage(error, "İşlem tamamlanamadı, tekrar deneyin."),
+      });
+    } finally {
+      setBusy(null);
+    }
+  }
+
+  function startEdit(article: NewsArticle) {
+    setEditing(article._id);
+    setFolder(article.folder ?? "");
+    setNote(article.note ?? "");
+  }
+
+  async function save(article: NewsArticle) {
+    setBusy(article._id);
+    try {
+      await updateBookmark({
+        articleId: article._id,
+        folder,
+        note,
+      });
+      onFlash({
+        tone: "ok",
+        text: folder.trim()
+          ? `Haber “${folder.trim()}” klasörüne kaydedildi.`
+          : "Haber klasörsüz olarak güncellendi.",
+      });
+      setEditing(null);
+    } catch (error) {
+      onFlash({
+        tone: "err",
+        text: errorMessage(error, "Kayıt güncellenemedi, tekrar deneyin."),
       });
     } finally {
       setBusy(null);
@@ -774,42 +856,225 @@ function SavedStories({
     );
   }
 
+  const visible = bookmarks.filter((article) =>
+    filter === "all"
+      ? true
+      : filter === "__none__"
+        ? !article.folder
+        : article.folder === filter,
+  );
+
   return (
-    <section aria-label="Kaydedilen haberler" className="member-list">
-      {bookmarks.map((article) => (
-        <article key={article._id} className="member-listing saved-story">
+    <>
+      <div className="saved-folders" role="group" aria-label="Klasörler">
+        <button
+          type="button"
+          className={`saved-folder-chip${filter === "all" ? " active" : ""}`}
+          aria-pressed={filter === "all"}
+          onClick={() => setFilter("all")}
+        >
+          Tümü · {bookmarks.length}
+        </button>
+        {folders.map((name) => (
+          <button
+            key={name}
+            type="button"
+            className={`saved-folder-chip${filter === name ? " active" : ""}`}
+            aria-pressed={filter === name}
+            onClick={() => setFilter(name)}
+          >
+            {name} · {folderCounts.get(name) ?? 0}
+          </button>
+        ))}
+        {unfiled > 0 && (
+          <button
+            type="button"
+            className={`saved-folder-chip${filter === "__none__" ? " active" : ""}`}
+            aria-pressed={filter === "__none__"}
+            onClick={() => setFilter("__none__")}
+          >
+            Klasörsüz · {unfiled}
+          </button>
+        )}
+      </div>
+      <datalist id="saved-folders-site">
+        {folders.map((name) => (
+          <option key={name} value={name} />
+        ))}
+      </datalist>
+      {visible.length === 0 ? (
+        <div className="member-empty">
+          <p className="member-note">Bu klasörde kayıtlı haber yok.</p>
+        </div>
+      ) : (
+        <section aria-label="Kaydedilen haberler" className="member-list">
+          {visible.map((article) => (
+            <article key={article._id} className="member-listing saved-story">
+              <div className="member-listing-body">
+                <div className="member-listing-top">
+                  <span className="member-badge approved">
+                    {article.category}
+                  </span>
+                  {article.folder && (
+                    <span className="member-badge saved-folder">
+                      {article.folder}
+                    </span>
+                  )}
+                  <span className="member-inline">{article.source}</span>
+                  <span className="member-inline">
+                    {formatDate(article.publishedAt)}
+                  </span>
+                  <span className="member-inline">
+                    {article.readingMinutes} dk okuma
+                  </span>
+                </div>
+                <h3>
+                  <a href={href(`/haberler/${article.slug}/`)}>
+                    {article.title}
+                  </a>
+                </h3>
+                <p className="member-note">{article.summary}</p>
+                {article.note && (
+                  <p className="saved-note-text">Not: {article.note}</p>
+                )}
+                <div className="member-actions member-actions-tight">
+                  <a
+                    className="member-btn"
+                    href={href(`/haberler/${article.slug}/`)}
+                  >
+                    Haberi aç
+                  </a>
+                  <button
+                    type="button"
+                    className="member-btn"
+                    onClick={() =>
+                      editing === article._id
+                        ? setEditing(null)
+                        : startEdit(article)
+                    }
+                  >
+                    {editing === article._id ? "Kapat" : "Klasör / not"}
+                  </button>
+                  <button
+                    type="button"
+                    className="member-btn danger"
+                    disabled={busy !== null}
+                    onClick={() => void remove(article)}
+                  >
+                    {busy === article._id ? "Çıkarılıyor…" : "Kayıttan çıkar"}
+                  </button>
+                </div>
+                {editing === article._id && (
+                  <div className="saved-edit">
+                    <label className="member-field">
+                      <span>Klasör</span>
+                      <input
+                        list="saved-folders-site"
+                        value={folder}
+                        maxLength={40}
+                        placeholder="ör. Takip ettiklerim"
+                        onChange={(event) => setFolder(event.target.value)}
+                      />
+                    </label>
+                    <label className="member-field">
+                      <span>Not</span>
+                      <input
+                        value={note}
+                        maxLength={500}
+                        placeholder="Kısa not (isteğe bağlı)"
+                        onChange={(event) => setNote(event.target.value)}
+                      />
+                    </label>
+                    <div className="member-actions member-actions-tight">
+                      <button
+                        type="button"
+                        className="member-btn approve"
+                        disabled={busy !== null}
+                        onClick={() => void save(article)}
+                      >
+                        {busy === article._id ? "Kaydediliyor…" : "Kaydet"}
+                      </button>
+                      <button
+                        type="button"
+                        className="member-btn"
+                        onClick={() => setEditing(null)}
+                      >
+                        Vazgeç
+                      </button>
+                    </div>
+                  </div>
+                )}
+              </div>
+            </article>
+          ))}
+        </section>
+      )}
+    </>
+  );
+}
+
+/** Üyenin favorilediği ilanlar. */
+function Favorites({ rows }: { rows: ManagedListing[] | undefined }) {
+  if (rows === undefined) {
+    return (
+      <div className="member-card">
+        <p className="member-note">Favori ilanlar yükleniyor…</p>
+      </div>
+    );
+  }
+
+  if (rows.length === 0) {
+    return (
+      <div className="member-empty">
+        <h2>Henüz favori ilan yok.</h2>
+        <p className="member-note">
+          İlan sayfalarındaki “Favorilere ekle” düğmesiyle ilgilendiğiniz
+          ilanları burada toplayın.
+        </p>
+        <div className="member-actions member-actions-center">
+          <a className="button primary" href={href("/ilanlar/")}>
+            İlanlara göz at
+          </a>
+        </div>
+      </div>
+    );
+  }
+
+  return (
+    <section aria-label="Favori ilanlar" className="member-list">
+      {rows.map((listing) => (
+        <article key={listing._id} className="member-listing">
+          {listing.cover ? (
+            <img
+              src={listing.cover}
+              alt={`${listing.title} kapak fotoğrafı`}
+              loading="lazy"
+            />
+          ) : (
+            <div className="member-thumb member-thumb-empty">Foto yok</div>
+          )}
           <div className="member-listing-body">
             <div className="member-listing-top">
-              <span className="member-badge approved">{article.category}</span>
-              <span className="member-inline">{article.source}</span>
-              <span className="member-inline">
-                {formatDate(article.publishedAt)}
+              <span className="member-badge approved">
+                {CATEGORY_LABEL[listing.category] ?? listing.category}
               </span>
               <span className="member-inline">
-                {article.readingMinutes} dk okuma
+                {formatNumber(listing.favoriteCount ?? 0)} favori
+              </span>
+              <span className="member-inline">
+                {formatDate(listing.createdAt)}
               </span>
             </div>
-            <h3>
-              <a href={href(`/haberler/${article.slug}/`)}>
-                {article.title}
-              </a>
-            </h3>
-            <p className="member-note">{article.summary}</p>
+            <h3>{listing.title}</h3>
+            <p className="member-meta">
+              {listing.sector}
+              {listing.city ? ` · ${listing.city}` : ""}
+            </p>
+            <p className="member-price">{formatPrice(listing)}</p>
             <div className="member-actions member-actions-tight">
-              <a
-                className="member-btn"
-                href={href(`/haberler/${article.slug}/`)}
-              >
-                Haberi aç
+              <a className="member-btn" href={listingHref(listing)}>
+                İlanı gör
               </a>
-              <button
-                type="button"
-                className="member-btn danger"
-                disabled={busy !== null}
-                onClick={() => void remove(article)}
-              >
-                {busy === article._id ? "Çıkarılıyor…" : "Kayıttan çıkar"}
-              </button>
             </div>
           </div>
         </article>

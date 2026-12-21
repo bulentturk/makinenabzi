@@ -10,6 +10,7 @@ import {
   Check,
   Clock,
   Eye,
+  Heart,
   Loader2,
   Pencil,
   Plus,
@@ -23,6 +24,7 @@ import { toast } from "sonner";
 export type ManagedListing = Doc<"listings"> & {
   cover: string | null;
   gallery: { id: Id<"_storage">; url: string | null }[];
+  favoriteCount?: number;
 };
 
 const STATUS: Record<
@@ -126,6 +128,10 @@ function ListingRow({
             <Eye className="size-3" />
             {listing.views}
           </span>
+          <span className="inline-flex items-center gap-1 text-[0.68rem] text-muted-foreground">
+            <Heart className="size-3" />
+            {listing.favoriteCount ?? 0}
+          </span>
         </div>
         <h3 className="mt-1 truncate text-[0.85rem] font-semibold">
           {listing.title}
@@ -226,6 +232,13 @@ export function MyListingsView({
   const pending = useQuery(api.listings.pendingQueue) as ManagedListing[] | undefined;
 
   const [segment, setSegment] = useState<"ilanlarim" | "moderasyon">("ilanlarim");
+  const totals = (listings ?? []).reduce(
+    (sum, row) => ({
+      views: sum.views + (row.views ?? 0),
+      favorites: sum.favorites + (row.favoriteCount ?? 0),
+    }),
+    { views: 0, favorites: 0 },
+  );
 
   return (
     <div className="flex flex-col gap-4">
@@ -238,6 +251,9 @@ export function MyListingsView({
             {quota
               ? `${quota.used}/${quota.quota} aktif ilan hakkı kullanılıyor.`
               : "İlanlarınız burada listelenir."}
+            {listings && listings.length > 0
+              ? ` · ${totals.views} görüntülenme · ${totals.favorites} favori`
+              : ""}
           </p>
         </div>
         <Button size="sm" className="rounded-xl" onClick={onNew}>

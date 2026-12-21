@@ -7,7 +7,7 @@ import listings from '../data/listings.json';
 type NewsItem = { slug: string; site_published_at?: string; site_updated_at?: string };
 const items = news as NewsItem[];
 
-const staticPages = ['/', '/haberler/', '/ilanlar/', '/ilan-ver/', '/teknik-blog/', '/formatlar/', '/fuar-takvimi/', '/kaynaklar/', '/hakkimizda/', '/katkilar/', '/gizlilik/', '/iletisim/'];
+const staticPages = ['/', '/haberler/', '/sektor-nabzi/', '/ilanlar/', '/ilan-ver/', '/teknik-blog/', '/formatlar/', '/fuar-takvimi/', '/kaynaklar/', '/hakkimizda/', '/katkilar/', '/gizlilik/', '/iletisim/'];
 type ListingEntry = { slug: string; sectorSlug: string; updatedAt: string };
 const listingItems = (listings.listings ?? []) as ListingEntry[];
 const listingSectors = [...new Set(listingItems.map((item) => item.sectorSlug))];

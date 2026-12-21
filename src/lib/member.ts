@@ -66,6 +66,7 @@ export interface ManagedListing {
   contactEmail?: string | null;
   status: ListingStatus;
   views?: number | null;
+  favoriteCount?: number | null;
   rejectionReason?: string | null;
   createdAt: number;
   cover: string | null;
@@ -89,6 +90,10 @@ export interface NewsArticle {
   readingMinutes: number;
   publishedAt: number;
   tags?: string[];
+  /** Üyenin kendi klasörü (`news.myBookmarks`). */
+  folder?: string | null;
+  /** Üyenin kayda eklediği not. */
+  note?: string | null;
 }
 
 /** Üyenin bildirim ve takip tercihleri (`news.myPrefs`). */

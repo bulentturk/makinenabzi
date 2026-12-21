@@ -213,6 +213,9 @@ const schema = defineSchema(
       userId: v.id("users"),
       articleId: v.id("articles"),
       createdAt: v.number(),
+      // Okurun kendi klasörü (ör. "Takip ettiğim makineler") ve notu.
+      folder: v.optional(v.string()),
+      note: v.optional(v.string()),
     })
       .index("by_user", ["userId"])
       .index("by_user_article", ["userId", "articleId"]),
@@ -362,6 +365,7 @@ const schema = defineSchema(
       createdAt: v.number(),
     })
       .index("by_user", ["userId"])
+      .index("by_listing", ["listingId"])
       .index("by_user_listing", ["userId", "listingId"]),
 
     // ---- Moderasyon günlüğü (kim ne zaman onayladı) ----

@@ -1,6 +1,13 @@
 import { v } from "convex/values";
+import { internal } from "./_generated/api";
 import type { Doc } from "./_generated/dataModel";
-import { mutation, query } from "./_generated/server";
+import {
+  internalAction,
+  internalQuery,
+  mutation,
+  query,
+} from "./_generated/server";
+import { escapeHtml, sendEmail } from "./digest";
 import {
   canManageListing,
   currentUser,
@@ -31,6 +38,18 @@ export const SECTORS = [
 ] as const;
 
 const SECTOR_SET = new Set<string>(SECTORS);
+
+/** Site adreslerindeki sektör kısa adları (`src/data/listing-sectors.json`). */
+const SECTOR_SLUGS: Record<string, string> = {
+  "İş Makinaları": "is-makinalari",
+  Madencilik: "madencilik",
+  "Liman & Malzeme Elleçleme": "liman",
+  "Tarım Makinaları": "tarim",
+  "Araç Üstü Ekipman": "arac-ustu-ekipman",
+  "Elektrifikasyon & Dönüşüm": "elektrifikasyon",
+  "Marine & Yatçılık": "marine-yatcilik",
+  "Havalimanı & GSE": "havaalani-gse",
+};
 
 export const LISTING_DAYS = 60;
 const MAX_IMAGES = 8;
@@ -131,7 +150,16 @@ async function withMedia(ctx: any, listing: Doc<"listings">) {
         ?.url) ||
     images[0]?.url ||
     null;
-  return { ...listing, cover, gallery: images };
+  const favoriteRows = await ctx.db
+    .query("listingFavorites")
+    .withIndex("by_listing", (q: any) => q.eq("listingId", listing._id))
+    .collect();
+  return {
+    ...listing,
+    cover,
+    gallery: images,
+    favoriteCount: favoriteRows.length,
+  };
 }
 
 // ---------------------------------------------------------------------------
@@ -493,11 +521,14 @@ export const approve = mutation({
   args: { listingId: v.id("listings") },
   handler: async (ctx, args) => {
     const admin = await requireAdmin(ctx);
+    const listing = await ctx.db.get(args.listingId);
+    if (!listing) throw new Error("İlan bulunamadı.");
     const now = Date.now();
     await ctx.db.patch(args.listingId, {
       status: "approved",
       expiresAt: now + LISTING_DAYS * 24 * 60 * 60 * 1000,
       updatedAt: now,
+      rejectionReason: undefined,
     });
     await ctx.db.insert("moderationLog", {
       kind: "listing",
@@ -506,6 +537,28 @@ export const approve = mutation({
       adminId: admin._id,
       createdAt: now,
     });
+
+    // Sahibine bildirim kutusu, telefon push'u ve e-posta gönder.
+    const title = "İlanınız yayında";
+    const body = `"${listing.title}" ilanınız editör onayından geçti ve yayına alındı.`;
+    await ctx.db.insert("notifications", {
+      userId: listing.ownerId,
+      title,
+      body,
+      category: "İlan",
+      kind: "system",
+      createdAt: now,
+    });
+    await ctx.scheduler.runAfter(0, internal.push.sendToUsers, {
+      userIds: [listing.ownerId],
+      title,
+      body,
+      data: { kind: "listing", tab: "pazar" },
+    });
+    await ctx.scheduler.runAfter(0, internal.listings.sendApprovedEmail, {
+      listingId: args.listingId,
+    });
+
     return args.listingId;
   },
 });
@@ -592,9 +645,85 @@ export const myFavorites = query({
     const listings = await Promise.all(
       rows.map((row) => ctx.db.get(row.listingId)),
     );
-    return listings.filter(
+    const approved = listings.filter(
       (row): row is Doc<"listings"> =>
         row !== null && row.status === "approved",
     );
+    return await Promise.all(approved.map((row) => withMedia(ctx, row)));
+  },
+});
+
+// ---------------------------------------------------------------------------
+// Onay e-postası
+// ---------------------------------------------------------------------------
+
+/** Onay e-postası için ilan ve sahip bilgisi (iç kullanım). */
+export const approvedEmailInfo = internalQuery({
+  args: { listingId: v.id("listings") },
+  handler: async (ctx, args) => {
+    const listing = await ctx.db.get(args.listingId);
+    if (!listing) return null;
+    const owner = await ctx.db.get(listing.ownerId);
+    if (!owner?.email) return null;
+    return {
+      email: owner.email,
+      name: owner.name ?? null,
+      title: listing.title,
+      slug: listing.slug,
+      sector: listing.sector,
+    };
+  },
+});
+
+/** İlan onaylandığında sahibine e-posta gönderir (Resend). */
+export const sendApprovedEmail = internalAction({
+  args: { listingId: v.id("listings") },
+  handler: async (ctx, args): Promise<{ sent: boolean }> => {
+    const info = await ctx.runQuery(internal.listings.approvedEmailInfo, {
+      listingId: args.listingId,
+    });
+    if (!info) return { sent: false };
+
+    const sectorSlug = SECTOR_SLUGS[info.sector] ?? "diger";
+    const listingUrl = `https://makinenabzi.com/ilanlar/${sectorSlug}/${info.slug}/`;
+    const manageUrl = "https://makinenabzi.com/hesabim/?sekme=ilanlarim";
+    const firstName = info.name?.trim().split(/\s+/)[0] || "Merhaba";
+    const subject = `İlanınız yayında: ${info.title}`;
+    const text = [
+      `${firstName}, ilanınız editör onayından geçti ve yayına alındı:`,
+      "",
+      info.title,
+      `${info.sector}`,
+      "",
+      `İlanınızı görün: ${listingUrl}`,
+      `İlanlarınızı yönetin: ${manageUrl}`,
+      "",
+      "İlanınız 60 gün boyunca yayında kalır. Satıldığında Hesabım sayfasından işaretleyebilirsiniz.",
+    ].join("\n");
+    const html = `<!doctype html>
+<html lang="tr"><body style="margin:0;padding:24px;background:#f1f5f9;font-family:Arial,Helvetica,sans-serif;color:#0f172a">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:620px;margin:0 auto;background:#ffffff;border-radius:14px;padding:28px">
+<tr><td>
+<div style="font-size:12px;font-weight:800;letter-spacing:.08em;color:#0b7285;text-transform:uppercase">Makine Nabzı</div>
+<h1 style="margin:10px 0 4px;font-size:22px;line-height:1.3">İlanınız yayında</h1>
+<p style="margin:0 0 20px;font-size:13px;color:#64748b">${escapeHtml(firstName)}, ilanınız editör onayından geçti.</p>
+<h2 style="margin:0 0 6px;font-size:18px;line-height:1.35">${escapeHtml(info.title)}</h2>
+<p style="margin:0 0 18px;font-size:14px;color:#475569">${escapeHtml(info.sector)}</p>
+<p style="margin:0 0 18px"><a href="${escapeHtml(listingUrl)}" style="display:inline-block;padding:10px 16px;border-radius:10px;background:#0b7285;color:#ffffff;font-size:14px;font-weight:700;text-decoration:none">İlanı görüntüle</a></p>
+<p style="margin:0;font-size:12px;line-height:1.6;color:#64748b">İlanınız 60 gün boyunca yayında kalır. <a href="${escapeHtml(manageUrl)}" style="color:#0b7285">İlanlarınızı yönetin</a>.</p>
+</td></tr></table>
+</body></html>`;
+
+    try {
+      await sendEmail(info.email, subject, text, html);
+      return { sent: true };
+    } catch (error) {
+      console.error(
+        `[ilan] onay e-postası: ${
+          error instanceof Error ? error.message : "bilinmeyen hata"
+        }`,
+      );
+      return { sent: false };
+    }
   },
 });

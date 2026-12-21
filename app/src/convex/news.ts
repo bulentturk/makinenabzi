@@ -161,12 +161,19 @@ export const myBookmarks = query({
       .order("desc")
       .take(100);
 
-    const articles = await Promise.all(
-      rows.map((row) => ctx.db.get(row.articleId)),
+    const items = await Promise.all(
+      rows.map(async (row) => {
+        const article = await ctx.db.get(row.articleId);
+        if (article === null || article.isPublished === false) return null;
+        return {
+          ...article,
+          folder: row.folder ?? null,
+          note: row.note ?? null,
+        };
+      }),
     );
-    return articles.filter(
-      (article): article is NonNullable<typeof article> =>
-        article !== null && article.isPublished !== false,
+    return items.filter(
+      (item): item is NonNullable<typeof item> => item !== null,
     );
   },
 });
@@ -200,6 +207,33 @@ export const toggleBookmark = mutation({
       createdAt: Date.now(),
     });
     return { saved: true };
+  },
+});
+
+/** Kaydedilen haberin klasörünü ve notunu günceller. */
+export const updateBookmark = mutation({
+  args: {
+    articleId: v.id("articles"),
+    folder: v.optional(v.string()),
+    note: v.optional(v.string()),
+  },
+  handler: async (ctx, args) => {
+    const userId = await getAuthUserId(ctx);
+    if (!userId) {
+      throw new Error("Kaydı düzenlemek için giriş yapmalısınız.");
+    }
+    const existing = await ctx.db
+      .query("bookmarks")
+      .withIndex("by_user_article", (q) =>
+        q.eq("userId", userId).eq("articleId", args.articleId),
+      )
+      .unique();
+    if (!existing) throw new Error("Bu haber kaydedilmiş değil.");
+
+    const folder = args.folder?.trim().slice(0, 40) || undefined;
+    const note = args.note?.trim().slice(0, 500) || undefined;
+    await ctx.db.patch(existing._id, { folder, note });
+    return { folder: folder ?? null, note: note ?? null };
   },
 });
 

@@ -196,7 +196,7 @@ h1,h2,h3{line-height:1.12;margin:0}.hero h1{font-size:clamp(2.7rem,6vw,5.8rem);m
 .member-actions-tight{gap:8px;margin-top:12px}
 .member-actions-center{justify-content:center}
 .member-signout{color:#c7d6e2}
-.member-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.member-stats{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
 .member-stat{padding:18px 20px;border:1px solid var(--line);border-radius:14px;background:var(--surface)}
 .member-stat span{display:block;color:var(--muted);font-size:.74rem;text-transform:uppercase;letter-spacing:.09em}
 .member-stat strong{display:flex;align-items:baseline;gap:6px;font-size:1.75rem;margin-top:7px;letter-spacing:-.03em}
@@ -381,3 +381,46 @@ h1,h2,h3{line-height:1.12;margin:0}.hero h1{font-size:clamp(2.7rem,6vw,5.8rem);m
 .rss-msg.ok{border-color:rgba(95,208,255,.38);background:rgba(95,208,255,.09);color:#d8f2ff}
 .rss-msg.err{border-color:rgba(255,123,123,.4);background:rgba(255,123,123,.09);color:#ffd3d3}
 @media(max-width:620px){.nav-bell{width:36px;height:36px}}
+
+/* Kaydedilenler: klasör ve not */
+.member-badge.saved-folder{background:rgba(95,208,255,.1);color:var(--cyan-2)}
+.saved-folders{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
+.saved-folder-chip{min-height:34px;padding:0 12px;border-radius:999px;border:1px solid var(--line);background:rgba(8,17,26,.5);color:#bed0dd;font:inherit;font-size:.78rem;font-weight:700;cursor:pointer;transition:border-color .2s ease,color .2s ease}
+.saved-folder-chip:hover,.saved-folder-chip.active{border-color:var(--cyan);color:var(--cyan)}
+.saved-note-text{margin:8px 0 0;padding:8px 10px;border-left:2px solid rgba(95,208,255,.45);border-radius:0 8px 8px 0;background:rgba(95,208,255,.06);color:#cfe3f0;font-size:.82rem;line-height:1.6}
+.saved-edit{display:grid;gap:10px;margin-top:12px;padding:14px;border:1px solid var(--line);border-radius:12px;background:rgba(8,17,26,.45)}
+.saved-edit input{width:100%;padding:9px 11px;border:1px solid var(--line);border-radius:9px;background:#08111a;color:#eef7fc;font:inherit;font-size:.86rem}
+.saved-edit input:focus{outline:2px solid rgba(95,208,255,.5);outline-offset:1px}
+
+/* Sektör Nabzı */
+.pulse-range{color:var(--muted);font-size:.84rem;margin:10px 0 0}
+.pulse-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:42px}
+.pulse-stat{padding:18px 20px;border:1px solid var(--line);border-radius:16px;background:var(--surface);display:grid;gap:4px}
+.pulse-stat span{color:var(--muted);font-size:.78rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em}
+.pulse-stat strong{font-size:1.9rem;font-weight:800;line-height:1}
+.pulse-tags{display:flex;flex-wrap:wrap;gap:8px}
+.pulse-tag{display:inline-flex;align-items:center;gap:7px;padding:8px 12px;border:1px solid rgba(95,208,255,.24);border-radius:999px;background:rgba(8,17,26,.5);color:#d7e8f4;font-size:.82rem;font-weight:700;text-decoration:none;transition:border-color .2s ease,color .2s ease}
+.pulse-tag:hover{border-color:var(--cyan);color:var(--cyan)}
+.pulse-tag small{color:var(--cyan-2);font-size:.7rem;font-weight:800;background:rgba(95,208,255,.12);border-radius:999px;padding:2px 7px}
+.pulse-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:42px}
+.pulse-card{padding:24px;border:1px solid var(--line);border-radius:18px;background:linear-gradient(180deg,var(--surface),rgba(8,17,26,.82))}
+.pulse-card h2{font-size:1.3rem;margin:0}
+.pulse-note{color:var(--muted);font-size:.82rem;line-height:1.6;margin:8px 0 18px}
+.pulse-bars{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.pulse-bar-head{display:flex;justify-content:space-between;align-items:baseline;gap:10px;font-size:.84rem;color:#dbe8f2;margin-bottom:5px}
+.pulse-bar-head a{color:inherit;text-decoration:none}
+.pulse-bar-head a:hover{color:var(--cyan)}
+.pulse-bar-head strong{color:var(--cyan-2)}
+.pulse-bar{height:7px;border-radius:999px;background:rgba(255,255,255,.06);overflow:hidden}
+.pulse-bar span{display:block;height:100%;border-radius:inherit;background:linear-gradient(90deg,rgba(95,208,255,.45),var(--cyan))}
+.pulse-topics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.pulse-topic{padding:20px;border:1px solid var(--line);border-radius:16px;background:var(--surface);display:flex;flex-direction:column;gap:12px}
+.pulse-topic h3{font-size:1.05rem;margin:0;color:#eef7fc}
+.pulse-topic h3 small{display:inline-block;margin-left:6px;color:var(--muted);font-size:.72rem;font-weight:700}
+.pulse-topic ul{list-style:none;margin:0;padding:0;display:grid;gap:9px;flex:1}
+.pulse-topic li a{color:#c9dbe8;font-size:.84rem;line-height:1.5;text-decoration:none}
+.pulse-topic li a:hover{color:var(--cyan)}
+.pulse-more{color:var(--cyan);font-size:.78rem;font-weight:800;text-decoration:none}
+.pulse-more:hover{text-decoration:underline}
+@media(max-width:900px){.pulse-grid{grid-template-columns:1fr}.pulse-topics{grid-template-columns:repeat(2,minmax(0,1fr))}.pulse-stats{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:620px){.pulse-topics{grid-template-columns:1fr}.pulse-range{font-size:.8rem}}

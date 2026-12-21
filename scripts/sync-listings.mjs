@@ -75,6 +75,7 @@ function toView(item) {
     // Tam numara HTML'e gömülmez; sayfada "Göster" ile açılır.
     contactPhone: item.contactPhone,
     views: item.views ?? 0,
+    favoriteCount: item.favoriteCount ?? 0,
     createdAt: new Date(item.createdAt).toISOString(),
     updatedAt: new Date(item.updatedAt).toISOString(),
   };

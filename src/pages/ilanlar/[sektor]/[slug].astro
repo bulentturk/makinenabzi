@@ -1,6 +1,8 @@
 ---
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import ListingCard from '../../../components/ListingCard.astro';
+import ListingFavoriteButton from '../../../components/member/ListingFavoriteButton';
+import { CONVEX_URL as convexUrl } from '../../../lib/convex-url';
 import data from '../../../data/listings.json';
 
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
@@ -116,8 +118,19 @@ const jsonLd = {
     <div class="article-meta" style="margin-top:14px">
       <time datetime={listing.updatedAt}>Güncelleme: {new Intl.DateTimeFormat('tr-TR', { day: 'numeric', month: 'long', year: 'numeric' }).format(new Date(listing.updatedAt))}</time>
       <span>·</span>
-      <span>{listing.views} görüntülenme</span>
+      <span data-listing-views>
+        {new Intl.NumberFormat('tr-TR').format(listing.views ?? 0)} görüntülenme
+      </span>
+      {((listing as { favoriteCount?: number }).favoriteCount ?? 0) > 0 && (
+        <>
+          <span>·</span>
+          <span>
+            ♥ {new Intl.NumberFormat('tr-TR').format((listing as { favoriteCount?: number }).favoriteCount ?? 0)} favori
+          </span>
+        </>
+      )}
     </div>
+    <ListingFavoriteButton client:load convexUrl={convexUrl} slug={listing.slug} />
   </div></section>
 
   <section class="section" style="padding-top:0"><div class="container">
@@ -199,6 +212,42 @@ const jsonLd = {
       </>
     )}
   </div></section>
+
+  <script is:inline define:vars={{ convexUrl, slug: listing.slug, initialViews: listing.views ?? 0 }}>
+    (function () {
+      const key = 'mn:ilan-goruntuleme:' + slug;
+      let seen = false;
+      try {
+        seen = sessionStorage.getItem(key) === '1';
+      } catch (error) {}
+      if (seen) return;
+      const viewsEl = document.querySelector('[data-listing-views]');
+      const url = String(convexUrl || '').replace(/\/$/, '');
+      if (!url) return;
+      fetch(url + '/api/mutation', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          path: 'listings:recordView',
+          args: { slug },
+          format: 'json',
+        }),
+      })
+        .then((res) => res.json())
+        .then((json) => {
+          if (json.status !== 'success' || !json.value) return;
+          try {
+            sessionStorage.setItem(key, '1');
+          } catch (error) {}
+          if (viewsEl) {
+            viewsEl.textContent =
+              new Intl.NumberFormat('tr-TR').format((Number(initialViews) || 0) + 1) +
+              ' görüntülenme';
+          }
+        })
+        .catch(() => {});
+    })();
+  </script>
 
   <script is:inline>
     document.querySelectorAll('[data-phone-reveal]').forEach((button) => {
