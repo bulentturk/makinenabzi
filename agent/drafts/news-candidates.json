@@ -2667,6 +2667,35 @@
     }
   },
   {
+    "id": "27a657a991b0d6db",
+    "status": "candidate",
+    "title_original": "Equipmake and Hillcrest target smaller batteries with new 800V inverter",
+    "source_name": "electrive",
+    "source_url": "https://www.electrive.com/2026/12/19/equipmake-and-hillcrest-target-smaller-batteries-with-new-800v-inverter/",
+    "source_feed": "https://www.electrive.com/feed/",
+    "published_at": "2026-12-19T10:00:00.000Z",
+    "discovered_at": "2026-12-21T22:28:12.693Z",
+    "sector": "elektrifikasyon",
+    "subsector": null,
+    "technologies": [
+      "elektrifikasyon",
+      "yuruyus-guc-aktarma"
+    ],
+    "relevance_score": 156,
+    "editorial_fit_score": 101,
+    "summary_source": "Electric drivetrain specialist Equipmake is partnering with power electronics company Hillcrest Energy Technologies on an 800-volt traction inverter designed to improve the efficiency of heavy-duty electric vehicles and off-highway machinery. The companies say the technology could allow manufacturers to use smaller battery packs for the same operating range.",
+    "editorial": {
+      "title_tr": "",
+      "dek_tr": "",
+      "summary_tr": "",
+      "why_it_matters_tr": "",
+      "seo_title": "",
+      "meta_description": "",
+      "hero_image": "",
+      "reviewed": false
+    }
+  },
+  {
     "id": "a4a3c44b9e464571",
     "status": "drafted",
     "title_original": "Prevost unveils battery-electric coach for North America",
@@ -11565,69 +11594,6 @@
       ],
       "generated_at": "2026-10-27T10:09:14.886Z",
       "generated_by": "github-models"
-    }
-  },
-  {
-    "id": "31e71740c42b4d67",
-    "status": "published",
-    "title_original": "Bauma China 2026, yeni nesil platform ve ekipmanları buluşturdu",
-    "source_name": "LHT",
-    "source_url": "https://www.lht.com.tr/bauma-china-2026-yeni-nesil-platform-ve-ekipmanlari-bulusturdu/",
-    "source_feed": "https://www.lht.com.tr/feed/",
-    "published_at": "2026-12-09T07:57:05.000Z",
-    "discovered_at": "2026-12-09T18:36:06.066Z",
-    "sector": "arac-ustu-ekipman",
-    "subsector": null,
-    "technologies": [
-      "elektrifikasyon"
-    ],
-    "relevance_score": 123,
-    "editorial_fit_score": 77,
-    "summary_source": "Şanghay’da düzenlenen Bauma China 2026, personel yükseltici platform ve kiralama ekipmanlarındaki yeni teknolojilere ev sahipliği yaptı. Elektrikli ve hibrit makineler, yüksek erişimli platformlar ve özel çalışma alanlarına yönelik robotik çözümler, fuarın öne çıkan yenilikleri arasında yer aldı. Dünyanın önemli iş ve inşaat makineleri fuarlarından Bauma China 2026, 23-27 Kasım tarihleri arasında Çin’in Şanghay kentinde gerçekleştirildi. […]",
-    "editorial": {
-      "title_tr": "Bauma China 2026’da elektrikli platformlar ve robotik çözümler öne çıktı",
-      "dek_tr": "Şanghay’daki fuarda üreticiler yüksek erişimli elektrikli platformlardan tünel delme ve tersane robotlarına uzanan ürünler sergiledi. LHT’nin aktardığı teknik özellikler üretici beyanlarına dayanıyor.",
-      "summary_tr": "Bauma China 2026, 23-27 Kasım’da Şanghay’da düzenlendi. LHT’nin fuar haberine göre personel yükseltici platformlarda elektrikli ve hibrit tahrik, yüksek çalışma erişimi ve özel uygulamalara yönelik çözümler öne çıktı.\n\nDingli, 60 metre çalışma yüksekliğine sahip dizel BT60RT ve elektrikli BT60ERT teleskopik bomlu platform serisini tanıttı. Şirketin sergilediği DH1025RR-E robotu ise görsel takip ve lazer konumlandırmayla tünel delme işlemlerini otomatikleştirmek üzere tasarlandı; entegre toz toplama sistemi bulunuyor.\n\nSinoboom’un sergilediği çarpışma önleme sistemi LiDAR ve ultrasonik sensörlerle üst bölümdeki engelleri algılayıp platformun yukarı hareketini durduruyor. XCMG ise tersane kullanımı için elektrikli, C5 sınıfı korozyon korumalı ve değiştirilebilir bataryalı bir bomlu platform tanıttı.",
-      "why_it_matters_tr": "Elektrikli platformların yüksek erişim ve özel çalışma alanlarına taşınması, iç mekân, tersane ve tünel gibi farklı iş sahalarında ekipman seçimini etkileyebilir. Sensör tabanlı hareket sınırlama da operatör güvenliği açısından incelenmeye değer; ancak sahadaki etkinliği bu kaynakla doğrulanamıyor.",
-      "seo_title": "Bauma China 2026’da elektrikli platform ve robotlar",
-      "meta_description": "Bauma China 2026’da elektrikli yüksek erişimli platformlar, tünel delme robotu ve sensör tabanlı çarpışma önleme sistemleri sergilendi.",
-      "hero_image": "",
-      "reviewed": false,
-      "key_facts": [
-        "Bauma China 2026, kaynakta 23-27 Kasım tarihlerinde Şanghay’da düzenlenen bir fuar olarak aktarılıyor.",
-        "Dingli, 60 metre çalışma yüksekliğine sahip BT60RT dizel ve BT60ERT elektrikli platform serisini tanıttı.",
-        "DH1025RR-E, görsel takip ve lazer konumlandırma kullanan bir tünel delme robotu olarak tanıtıldı.",
-        "Sinoboom’un çarpışma önleme sistemi LiDAR ve ultrasonik sensörlerle engel algılayıp yukarı yönlü hareketi durduruyor.",
-        "XCMG, tersane uygulamalarına yönelik C5 sınıfı korozyon korumalı elektrikli platform sergiledi."
-      ],
-      "suggested_tags": [
-        "Bauma China 2026",
-        "personel yükseltici platform",
-        "elektrikli platform",
-        "tünel robotu",
-        "iş güvenliği"
-      ],
-      "suggested_sector": "is-makinalari",
-      "editorial_format": "haber",
-      "suggested_technologies": [
-        "elektrifikasyon",
-        "otonomi-ai",
-        "fonksiyonel-guvenlik"
-      ],
-      "source_facts_used": [
-        "LHT haberinde fuarın tarihleri ve Şanghay’daki iki fuar merkezinde düzenlendiği belirtiliyor.",
-        "Haberde Dingli’nin 60 metre erişimli BT60RT ve BT60ERT serisi ile DH1025RR-E robotu aktarılıyor.",
-        "Sinoboom’un LiDAR ve ultrasonik sensörlü çarpışma önleme sistemi haberin ürün örnekleri arasında.",
-        "XCMG’nin tersane kullanımı için korozyon korumalı elektrikli platform tanıttığı aktarılıyor."
-      ],
-      "uncertainty_notes": [
-        "Kaynak sektör yayını LHT’dir; ürün özellikleri ve üretici beyanları birincil üretici açıklamalarıyla doğrulanmamıştır.",
-        "Sensör sisteminin güvenlik performansı veya robotların saha sonuçları hakkında bağımsız test bilgisi kaynakta yer almıyor."
-      ],
-      "generated_at": "2026-12-10T05:37:19.750Z",
-      "generated_by": "github-models",
-      "review_result": "auto_published",
-      "reviewed_at": "2026-12-21T15:04:29.117Z"
     }
   },
   {
