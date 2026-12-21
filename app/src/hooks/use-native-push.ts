@@ -22,11 +22,12 @@ export function useNativePush(
   enabled: boolean,
   tick: number,
   onOpen: (data: Record<string, string>) => void,
-): NativePushStatus {
+): { status: NativePushStatus; token: string | null } {
   const saveToken = useMutation(api.push.saveToken);
   const [status, setStatus] = useState<NativePushStatus>(
     isNativeAndroid() ? "idle" : "unsupported",
   );
+  const [token, setToken] = useState<string | null>(null);
 
   useEffect(() => {
     if (!isNativeAndroid()) return;
@@ -51,14 +52,16 @@ export function useNativePush(
 
         const registration = await PushNotifications.addListener(
           "registration",
-          (token) => {
+          (registration) => {
             if (disposed) return;
             setStatus("granted");
-            void saveToken({ token: token.value, platform: "android" }).catch(
-              () => {
-                if (!disposed) setStatus("error");
-              },
-            );
+            setToken(registration.value);
+            void saveToken({
+              token: registration.value,
+              platform: "android",
+            }).catch(() => {
+              if (!disposed) setStatus("error");
+            });
           },
         );
         cleanups.push(() => void registration.remove());
@@ -95,5 +98,5 @@ export function useNativePush(
     };
   }, [enabled, tick, saveToken, onOpen]);
 
-  return status;
+  return { status, token };
 }

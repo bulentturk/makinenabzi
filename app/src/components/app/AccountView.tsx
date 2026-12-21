@@ -39,7 +39,7 @@ function initials(name?: string) {
     .join("");
 }
 
-const APP_VERSION = "1.1";
+const APP_VERSION = "1.2";
 
 function AboutCard() {
   return (
@@ -231,9 +231,8 @@ export function AccountView({
               </p>
               <p className="mt-1 text-[0.78rem] leading-relaxed text-muted-foreground">
                 Bildirimler önce bu uygulamadaki Bildirimler sekmesine düşer.
-                Uygulama açıkken yeni haberler cihazın bildirim alanına da
-                iletilir. Uygulama tamamen kapalıyken bildirim için sunucu
-                taraflı gönderim (FCM) kurulmalıdır.
+                Yeni haberler cihazın bildirim alanına da iletilir. Uygulama
+                tamamen kapalıyken de bildirimler gelir.
               </p>
             </div>
           </div>

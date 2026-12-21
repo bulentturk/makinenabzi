@@ -9,7 +9,9 @@ import { SourcesView } from "@/components/app/SourcesView";
 import { api } from "@/convex/_generated/api";
 import type { Id } from "@/convex/_generated/dataModel";
 import { useAuth } from "@/hooks/use-auth";
+import { useNativePush } from "@/hooks/use-native-push";
 import { useNotifyOnNew, useWebPush } from "@/hooks/use-web-push";
+import { isNativeAndroid } from "@/lib/capacitor";
 import { useAction, useMutation, useQuery } from "convex/react";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { useNavigate } from "react-router";
@@ -37,6 +39,34 @@ export default function Dashboard() {
 
   const push = useWebPush();
   const { permission, error: permissionError, request, show } = push;
+
+  // Android'de FCM tokenı kaydedilir; bildirime dokununca ilgili haber/sekme açılır.
+  const handleNativePushOpen = useCallback(
+    (data: Record<string, string>) => {
+      const target = data.tab;
+      if (
+        target === "akis" ||
+        target === "kesfet" ||
+        target === "kaynaklar" ||
+        target === "pazar" ||
+        target === "bildirimler" ||
+        target === "hesap"
+      ) {
+        setTab(target);
+      }
+      if (data.articleId) {
+        setOpenArticleId(data.articleId as Id<"articles">);
+      }
+    },
+    [],
+  );
+
+  const removePushToken = useMutation(api.push.removeToken);
+  const { token: nativePushToken } = useNativePush(
+    isNativeAndroid() && (prefs?.pushEnabled ?? true),
+    0,
+    handleNativePushOpen,
+  );
 
   // Pull the newsroom in on open, unless the scheduled sync just ran.
   const syncRequested = useRef(false);
@@ -104,6 +134,10 @@ export default function Dashboard() {
   };
 
   const handleSignOut = async () => {
+    // Bu cihazın push tokenı çıkış yapan hesaptan ayrılsın.
+    if (nativePushToken) {
+      await removePushToken({ token: nativePushToken }).catch(() => {});
+    }
     await signOut();
     navigate("/");
   };
