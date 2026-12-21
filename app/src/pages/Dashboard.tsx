@@ -1,16 +1,14 @@
 import { AppShell, type AppTab } from "@/components/app/AppShell";
+import { AccountView, type AccountSection } from "@/components/app/AccountView";
 import { ArticleReader } from "@/components/app/ArticleReader";
 import { ExploreView } from "@/components/app/ExploreView";
 import { FeedView } from "@/components/app/FeedView";
 import { MarketView } from "@/components/app/MarketView";
 import { NotificationCenter } from "@/components/app/NotificationCenter";
-import { SavedList } from "@/components/app/SavedList";
-import { SettingsPanel } from "@/components/app/SettingsPanel";
+import { SourcesView } from "@/components/app/SourcesView";
 import { api } from "@/convex/_generated/api";
 import type { Id } from "@/convex/_generated/dataModel";
 import { useAuth } from "@/hooks/use-auth";
-import { isNativeAndroid } from "@/lib/capacitor";
-import { useNativePush } from "@/hooks/use-native-push";
 import { useNotifyOnNew, useWebPush } from "@/hooks/use-web-push";
 import { useAction, useMutation, useQuery } from "convex/react";
 import { useCallback, useEffect, useRef, useState } from "react";
@@ -23,6 +21,8 @@ export default function Dashboard() {
 
   const [tab, setTab] = useState<AppTab>("akis");
   const [feedSearch, setFeedSearch] = useState("");
+  const [accountSection, setAccountSection] =
+    useState<AccountSection>("kaydedilenler");
   const [openArticleId, setOpenArticleId] = useState<Id<"articles"> | null>(
     null,
   );
@@ -38,39 +38,6 @@ export default function Dashboard() {
   const push = useWebPush();
   const { permission, error: permissionError, request, show } = push;
 
-  // Android: FCM tokenı hesaba yazılır; bildirime dokununca haber veya
-  // bildirim kutusu açılır. Öncelik tercihi Ayarlar'dan gelir.
-  const [nativePushTick, setNativePushTick] = useState(0);
-  const handlePushOpen = useCallback((data: Record<string, string>) => {
-    if (data.articleId) setOpenArticleId(data.articleId as Id<"articles">);
-    if (data.tab === "bildirimler") setTab("bildirimler");
-  }, []);
-  const native = isNativeAndroid();
-  const nativePush = useNativePush(
-    prefs?.pushEnabled ?? true,
-    nativePushTick,
-    handlePushOpen,
-  );
-  const effectivePermission: "unsupported" | "default" | "granted" | "denied" =
-    native
-      ? nativePush === "granted"
-        ? "granted"
-        : nativePush === "denied"
-          ? "denied"
-          : "default"
-      : permission;
-  const effectiveError = native
-    ? nativePush === "denied"
-      ? "Telefon bildirim izni verilmedi. Telefon ayarlarından Makine Nabzı bildirimlerine izin verin."
-      : nativePush === "error"
-        ? "Telefon bildirimi kaydı yapılamadı. Uygulamayı yeniden açmayı deneyin."
-        : null
-    : permissionError;
-  const requestPermission = () => {
-    if (native) setNativePushTick((value) => value + 1);
-    else void request();
-  };
-
   // Pull the newsroom in on open, unless the scheduled sync just ran.
   const syncRequested = useRef(false);
   useEffect(() => {
@@ -85,7 +52,7 @@ export default function Dashboard() {
   const deliver = useCallback(
     (payload: { title: string; body: string; tag?: string }) => {
       if (show(payload)) return true;
-      // Without browser permission the in-app inbox still works; surface the
+      // Without system permission the in-app inbox still works; surface the
       // story as a toast so the delivery pipeline stays visible.
       toast(payload.title, { description: payload.body });
       return false;
@@ -118,7 +85,7 @@ export default function Dashboard() {
       .then((result) => {
         toast.success(result.saved ? "Haber kaydedildi" : "Kayıt kaldırıldı", {
           description: result.saved
-            ? "Kaydedilenler sekmesinden ulaşabilirsiniz."
+            ? "Hesabım > Kaydedilenler bölümünden ulaşabilirsiniz."
             : undefined,
         });
       })
@@ -162,35 +129,53 @@ export default function Dashboard() {
           <ExploreView onSearchArticles={handleSearchArticles} />
         )}
 
+        {tab === "kaynaklar" && (
+          <SourcesView onSearchArticles={handleSearchArticles} />
+        )}
+
         {tab === "pazar" && <MarketView isEditor={user?.role === "admin"} />}
 
         {tab === "bildirimler" && (
           <NotificationCenter
-            permission={effectivePermission}
-            permissionError={effectiveError}
-            onRequestPermission={requestPermission}
+            permission={permission}
+            permissionError={permissionError}
+            onRequestPermission={() => void request()}
             onOpenArticle={setOpenArticleId}
-            onEditPrefs={() => setTab("ayarlar")}
+            onEditPrefs={() => {
+              setAccountSection("ayarlar");
+              setTab("hesap");
+            }}
             isEditor={user?.role === "admin"}
           />
         )}
 
-        {tab === "kaydedilenler" && (
-          <SavedList
+        {tab === "hesap" && (
+          <AccountView
+            key={accountSection}
+            initialSection={accountSection}
+            name={user?.name ?? undefined}
+            email={user?.email ?? undefined}
+            role={user?.role ?? undefined}
             savedIds={savedIds}
+            unreadCount={unreadCount}
+            permission={permission}
+            permissionError={permissionError}
+            onRequestPermission={() => void request()}
+            onTestNotification={() => {
+              const delivered = show({
+                title: "Makine Nabzı",
+                body: "Bildirimler çalışıyor. Yeni haberler burada görünecek.",
+                tag: "test",
+              });
+              if (!delivered) {
+                toast("Bildirimler çalışıyor", {
+                  description: "Cihaz izni açılınca bildirim alanına da düşer.",
+                });
+              }
+            }}
             onOpenArticle={setOpenArticleId}
             onToggleSave={handleToggleSave}
             onBrowseFeed={() => setTab("akis")}
-          />
-        )}
-
-        {tab === "ayarlar" && (
-          <SettingsPanel
-            name={user?.name ?? undefined}
-            email={user?.email ?? undefined}
-            permission={effectivePermission}
-            permissionError={effectiveError}
-            onRequestPermission={requestPermission}
             onSignOut={handleSignOut}
           />
         )}

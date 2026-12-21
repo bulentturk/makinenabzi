@@ -2,10 +2,10 @@ import { BrandLockup, BrandMark } from "@/components/Brand";
 import { cn } from "@/lib/utils";
 import {
   Bell,
-  Bookmark,
+  CircleUserRound,
   Compass,
+  Library,
   Newspaper,
-  Settings,
   Store,
   type LucideIcon,
 } from "lucide-react";
@@ -14,18 +14,18 @@ import type { ReactNode } from "react";
 export type AppTab =
   | "akis"
   | "kesfet"
+  | "kaynaklar"
   | "pazar"
   | "bildirimler"
-  | "kaydedilenler"
-  | "ayarlar";
+  | "hesap";
 
 const TABS: ReadonlyArray<{ id: AppTab; label: string; icon: LucideIcon }> = [
   { id: "akis", label: "Akış", icon: Newspaper },
   { id: "kesfet", label: "Keşfet", icon: Compass },
+  { id: "kaynaklar", label: "Kaynaklar", icon: Library },
   { id: "pazar", label: "Pazar", icon: Store },
   { id: "bildirimler", label: "Bildirimler", icon: Bell },
-  { id: "kaydedilenler", label: "Kaydedilen", icon: Bookmark },
-  { id: "ayarlar", label: "Ayarlar", icon: Settings },
+  { id: "hesap", label: "Hesabım", icon: CircleUserRound },
 ];
 
 export function AppShell({

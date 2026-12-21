@@ -15,13 +15,13 @@ import {
   formatRelative,
   type DigestValue,
 } from "@/lib/news";
+import { isNative } from "@/lib/capacitor";
 import { cn } from "@/lib/utils";
 import { useAction, useMutation, useQuery } from "convex/react";
 import {
   BellRing,
   Check,
   Loader2,
-  LogOut,
   RefreshCw,
   Rss,
   Save,
@@ -37,6 +37,8 @@ interface PrefsDraft {
   quietStart: number;
   quietEnd: number;
   categories: string[];
+  sources: string[];
+  fairReminders: boolean;
 }
 
 function toDraft(prefs: {
@@ -46,6 +48,8 @@ function toDraft(prefs: {
   quietStart: number;
   quietEnd: number;
   categories: string[];
+  sources?: string[];
+  fairReminders?: boolean;
 }): PrefsDraft {
   return {
     pushEnabled: prefs.pushEnabled,
@@ -54,17 +58,9 @@ function toDraft(prefs: {
     quietStart: prefs.quietStart,
     quietEnd: prefs.quietEnd,
     categories: [...prefs.categories],
+    sources: [...(prefs.sources ?? [])],
+    fairReminders: prefs.fairReminders ?? false,
   };
-}
-
-function initials(name?: string) {
-  if (!name) return "MN";
-  return name
-    .split(" ")
-    .filter(Boolean)
-    .slice(0, 2)
-    .map((part) => part[0]?.toLocaleUpperCase("tr") ?? "")
-    .join("");
 }
 
 function SettingRow({
@@ -90,25 +86,34 @@ function SettingRow({
 }
 
 export function SettingsPanel({
-  name,
-  email,
   permission,
   permissionError,
   onRequestPermission,
-  onSignOut,
+  onTestNotification,
 }: {
-  name?: string;
-  email?: string;
   permission: "unsupported" | "default" | "granted" | "denied";
   permissionError: string | null;
   onRequestPermission: () => void;
-  onSignOut: () => void | Promise<void>;
+  onTestNotification?: () => void;
 }) {
   const prefs = useQuery(api.news.myPrefs);
   const stats = useQuery(api.news.categoryStats);
+  const outlets = useQuery(api.sources.outletStats);
   const syncState = useQuery(api.news.latestSync);
   const savePrefs = useMutation(api.news.savePrefs);
   const syncNews = useAction(api.siteSync.syncNews);
+
+  const sourceOptions = (outlets ?? []).slice(0, 12).map((row) => row.name);
+
+  const toggleSource = (name: string) => {
+    if (!draft) return;
+    const has = draft.sources.includes(name);
+    update({
+      sources: has
+        ? draft.sources.filter((item) => item !== name)
+        : [...draft.sources, name],
+    });
+  };
 
   // Edits live in local state; until the reader touches a control the values
   // come straight from the server document, so there is no syncing effect.
@@ -197,37 +202,6 @@ export function SettingsPanel({
 
   return (
     <div className="flex flex-col gap-4">
-      <div className="px-1">
-        <h1 className="font-display text-xl font-semibold tracking-tight">
-          Ayarlar
-        </h1>
-        <p className="mt-1 text-[0.82rem] text-muted-foreground">
-          Bildirim kurallarını hesabınıza göre yönetin
-        </p>
-      </div>
-
-      <div className="flex items-center gap-3 rounded-2xl border border-border/70 bg-card p-4 shadow-soft">
-        <span className="flex size-11 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-[oklch(0.42_0.055_225)] to-[oklch(0.26_0.04_230)] font-display text-sm font-semibold text-primary-foreground">
-          {initials(name)}
-        </span>
-        <div className="min-w-0">
-          <p className="truncate font-display text-[0.92rem] font-semibold">
-            {name ?? "Makine Nabzı okuyucusu"}
-          </p>
-          <p className="truncate text-[0.76rem] text-muted-foreground">
-            {email ?? "Misafir oturumu"}
-          </p>
-        </div>
-        <button
-          type="button"
-          onClick={() => void onSignOut()}
-          className="ml-auto inline-flex shrink-0 items-center gap-1.5 rounded-lg border border-border/80 px-2.5 py-1.5 text-[0.75rem] font-medium text-muted-foreground transition-colors hover:text-destructive"
-        >
-          <LogOut className="size-3.5" />
-          Çıkış
-        </button>
-      </div>
-
       <section className="rounded-2xl border border-border/70 bg-card p-4 shadow-soft">
         <div className="flex items-center gap-3">
           <span className="flex size-9 shrink-0 items-center justify-center rounded-full bg-primary/10 text-primary">
@@ -392,19 +366,83 @@ export function SettingsPanel({
           </div>
 
           <div className="py-3">
-            <div className="flex items-center gap-3">
+            <div className="flex items-start justify-between gap-3">
+              <div className="min-w-0">
+                <p className="text-[0.85rem]">
+                  <span className="font-semibold">Fuar hatırlatmaları</span>
+                </p>
+                <p className="mt-0.5 text-[0.76rem] leading-relaxed text-muted-foreground">
+                  Takip ettiğiniz sektörlerin fuarları başlamadan önce haber
+                  verilir.
+                </p>
+              </div>
+              <div className="shrink-0 pt-0.5">
+                <Switch
+                  checked={draft.fairReminders}
+                  onCheckedChange={(checked) =>
+                    update({ fairReminders: checked })
+                  }
+                  aria-label="Fuar hatırlatmalarını aç"
+                />
+              </div>
+            </div>
+          </div>
+
+          <div className="py-3">
+            <div className="flex items-baseline justify-between gap-3">
+              <p className="text-[0.85rem] font-semibold">
+                Takip edilen kaynaklar
+              </p>
+              <span className="text-[0.72rem] text-muted-foreground">
+                {draft.sources.length === 0
+                  ? "Tümü"
+                  : `${draft.sources.length} seçili`}
+              </span>
+            </div>
+            <p className="mt-0.5 text-[0.76rem] leading-relaxed text-muted-foreground">
+              Yalnızca seçtiğiniz yayınların haberleri için bildirim alırsınız.
+            </p>
+            <div className="mt-3 flex flex-wrap gap-2">
+              {sourceOptions.map((name) => {
+                const active = draft.sources.includes(name);
+                return (
+                  <button
+                    key={name}
+                    type="button"
+                    aria-pressed={active}
+                    onClick={() => toggleSource(name)}
+                    className={cn(
+                      "inline-flex items-center gap-1.5 rounded-full border px-3 py-1.5 text-[0.76rem] font-medium transition-colors",
+                      active
+                        ? "border-primary/20 bg-primary/10 text-primary"
+                        : "border-border/80 bg-card text-muted-foreground hover:text-foreground",
+                    )}
+                  >
+                    {name}
+                  </button>
+                );
+              })}
+            </div>
+          </div>
+
+          <div className="py-3">
+            <div className="flex items-start justify-between gap-3">
               <div className="min-w-0">
                 <p className="text-[0.85rem] font-semibold">
                   Sistem bildirim izni
                 </p>
                 <p className="mt-0.5 text-[0.76rem] leading-relaxed text-muted-foreground">
                   {permission === "granted"
-                    ? "Bu cihazda açık."
+                    ? isNative()
+                      ? "Bu cihazda açık."
+                      : "Bu cihazda açık."
                     : (permissionError ??
-                      "Cihaz bildirimleri için tarayıcı izni gerekiyor.")}
+                      (isNative()
+                        ? "Cihaz bildirimlerine izin vermek için İzin ver'e dokunun."
+                        : "Cihaz bildirimleri için tarayıcı izni gerekiyor."))}
                 </p>
               </div>
-              {permission !== "granted" && (
+              {permission !== "granted" ? (
                 <button
                   type="button"
                   onClick={onRequestPermission}
@@ -413,6 +451,17 @@ export function SettingsPanel({
                   <BellRing className="size-3.5" />
                   İzin ver
                 </button>
+              ) : (
+                onTestNotification && (
+                  <button
+                    type="button"
+                    onClick={onTestNotification}
+                    className="ml-auto inline-flex shrink-0 items-center gap-1.5 rounded-lg bg-secondary px-2.5 py-1.5 text-[0.75rem] font-semibold text-secondary-foreground transition-colors hover:bg-secondary/80"
+                  >
+                    <BellRing className="size-3.5" />
+                    Test bildirimi
+                  </button>
+                )
               )}
             </div>
           </div>
@@ -437,7 +486,7 @@ export function SettingsPanel({
         </section>
       )}
 
-      <InstallGuide />
+      {!isNative() && <InstallGuide />}
 
       <p className="px-1 pb-2 text-[0.72rem] leading-relaxed text-muted-foreground">
         Bu uygulama makinenabzi.com haber akışını yansıtır. Yeni bir haber
