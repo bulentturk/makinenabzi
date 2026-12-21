@@ -158,7 +158,7 @@ async function getAccessToken(account: ServiceAccount): Promise<string> {
     }),
   );
   const unsigned = `${header}.${claims}`;
-  const pem = account.private_key.replace(/\n/g, "\n");
+  const pem = account.private_key.replace(/\\n/g, "\n");
   const body = pem
     .replace(/-----BEGIN PRIVATE KEY-----/, "")
     .replace(/-----END PRIVATE KEY-----/, "")
