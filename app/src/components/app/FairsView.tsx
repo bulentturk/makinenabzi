@@ -1,4 +1,5 @@
 import { api } from "@/convex/_generated/api";
+import { addToNativeCalendar } from "@/lib/calendar";
 import {
   countdownLabel,
   fairIcsFile,
@@ -38,6 +39,19 @@ function downloadIcs(fair: Fair) {
   anchor.remove();
   URL.revokeObjectURL(url);
   toast.success("Takvime eklendi", { description: fair.name });
+}
+
+async function addToCalendar(fair: Fair, googleHref: string | null) {
+  try {
+    if (await addToNativeCalendar(fair)) return;
+  } catch {
+    // Eski APK'da native köprü yoksa Google Takvim'e düş.
+    if (googleHref) {
+      window.open(googleHref, "_blank", "noopener,noreferrer");
+      return;
+    }
+  }
+  downloadIcs(fair);
 }
 
 function FairCard({
@@ -113,7 +127,7 @@ function FairCard({
         {confirmed ? (
           <button
             type="button"
-            onClick={() => downloadIcs(fair)}
+            onClick={() => addToCalendar(fair, gcal)}
             className="inline-flex h-8 items-center gap-1.5 rounded-lg border border-border/80 bg-card px-3 text-[0.75rem] font-medium text-foreground transition-colors hover:border-border hover:bg-secondary"
           >
             <CalendarPlus className="size-3.5" />

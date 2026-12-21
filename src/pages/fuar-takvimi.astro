@@ -9,6 +9,62 @@ const upcoming = [...events]
   .sort((a,b) => Date.parse(a.start)-Date.parse(b.start));
 
 const years = [...new Set(upcoming.map(e => new Date(e.start).getFullYear()))];
+
+type CalendarEvent = {
+  name: string;
+  start: string;
+  end?: string | null;
+  city: string;
+  country: string;
+  focus: string;
+  url: string;
+};
+
+function addDay(iso: string): string {
+  const date = new Date(`${iso}T00:00:00Z`);
+  date.setUTCDate(date.getUTCDate() + 1);
+  return date.toISOString().slice(0, 10);
+}
+
+function escapeIcs(value: string): string {
+  return value.replace(/\\/g, '\\\\').replace(/([,;])/g, '\\$1');
+}
+
+function eventIcs(event: CalendarEvent): { filename: string; content: string } | null {
+  if (!event.end) return null;
+  const slug = `${event.start}-${event.name}`.replace(/[^a-z0-9]+/gi, '-').replace(/^-+|-+$/g, '').toLowerCase();
+  const stamp = new Date().toISOString().replace(/[-:]/g, '').split('.')[0] + 'Z';
+  const lines = [
+    'BEGIN:VCALENDAR',
+    'VERSION:2.0',
+    'PRODID:-//Makine Nabzi//Fuar Takvimi//TR',
+    'CALSCALE:GREGORIAN',
+    'BEGIN:VEVENT',
+    `UID:${slug}@makinenabzi.com`,
+    `DTSTAMP:${stamp}`,
+    `DTSTART;VALUE=DATE:${event.start.replace(/-/g, '')}`,
+    `DTEND;VALUE=DATE:${addDay(event.end).replace(/-/g, '')}`,
+    `SUMMARY:${escapeIcs(event.name)}`,
+    `LOCATION:${escapeIcs(`${event.city}, ${event.country}`)}`,
+    `DESCRIPTION:${escapeIcs(`${event.focus} — ${event.url}`)}`,
+    `URL:${event.url}`,
+    'END:VEVENT',
+    'END:VCALENDAR',
+  ];
+  return { filename: `${slug}.ics`, content: lines.join('\r\n') };
+}
+
+function googleCalendarUrl(event: CalendarEvent): string | null {
+  if (!event.end) return null;
+  const params = new URLSearchParams({
+    action: 'TEMPLATE',
+    text: event.name,
+    dates: `${event.start.replace(/-/g, '')}/${addDay(event.end).replace(/-/g, '')}`,
+    details: `${event.focus} — ${event.url}`,
+    location: `${event.city}, ${event.country}`,
+  });
+  return `https://calendar.google.com/calendar/render?${params.toString()}`;
+}
 const jsonLd = {
   '@context': 'https://schema.org',
   '@type': 'ItemList',
@@ -54,21 +110,35 @@ const jsonLd = {
             <p>{upcoming.filter(e => new Date(e.start).getFullYear() === year).length} doğrulanmış / izlenen etkinlik</p>
           </div>
           <div class="event-grid">
-            {upcoming.filter(e => new Date(e.start).getFullYear() === year).map(event => (
-              <article class:list={['event-card',event.importance === 'high' && 'event-card-priority']}>
-                <div class="event-topline">
-                  <span class="tag">{event.sector}</span>
-                  {event.importance === 'high' && <span class="event-priority">Öncelikli</span>}
-                </div>
-                <h3>{event.name}</h3>
-                <div class="event-date">
-                  {('date_label' in event && event.date_label) ? event.date_label : (event.end ? `${fmt.format(new Date(event.start))} – ${fmt.format(new Date(event.end))}` : fmt.format(new Date(event.start)))}
-                </div>
-                <div class="event-place">{event.city} · {event.country}</div>
-                <p>{event.focus}</p>
-                <a href={event.url} target="_blank" rel="noopener noreferrer">Resmi etkinlik sayfası →</a>
-              </article>
-            ))}
+            {upcoming.filter(e => new Date(e.start).getFullYear() === year).map(event => {
+              const ics = eventIcs(event);
+              const gcal = googleCalendarUrl(event);
+              return (
+                <article class:list={['event-card',event.importance === 'high' && 'event-card-priority']}>
+                  <div class="event-topline">
+                    <span class="tag">{event.sector}</span>
+                    {event.importance === 'high' && <span class="event-priority">Öncelikli</span>}
+                  </div>
+                  <h3>{event.name}</h3>
+                  <div class="event-date">
+                    {('date_label' in event && event.date_label) ? event.date_label : (event.end ? `${fmt.format(new Date(event.start))} – ${fmt.format(new Date(event.end))}` : fmt.format(new Date(event.start)))}
+                  </div>
+                  <div class="event-place">{event.city} · {event.country}</div>
+                  <p>{event.focus}</p>
+                  <div class="event-actions">
+                    <a href={event.url} target="_blank" rel="noopener noreferrer">Resmi etkinlik sayfası →</a>
+                    {ics && (
+                      <button type="button" class="event-add-btn" data-ics={ics.content} data-file={ics.filename}>
+                        Takvime ekle
+                      </button>
+                    )}
+                    {gcal && (
+                      <a class="event-gcal" href={gcal} target="_blank" rel="noopener noreferrer">Google Takvim</a>
+                    )}
+                  </div>
+                </article>
+              );
+            })}
           </div>
         </section>
       ))}
@@ -79,4 +149,25 @@ const jsonLd = {
       </div>
     </div>
   </section>
+
+  <script is:inline>
+    document.addEventListener('click', (event) => {
+      const button = event.target.closest('[data-ics]');
+      if (!button) return;
+      const content = button.getAttribute('data-ics');
+      if (!content) return;
+      const blob = new Blob([content], { type: 'text/calendar;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const anchor = document.createElement('a');
+      anchor.href = url;
+      anchor.download = button.getAttribute('data-file') || 'fuar.ics';
+      document.body.appendChild(anchor);
+      anchor.click();
+      anchor.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+      const label = button.textContent;
+      button.textContent = 'Takvim dosyası indirildi';
+      setTimeout(() => { button.textContent = label; }, 2200);
+    });
+  </script>
 </BaseLayout>
