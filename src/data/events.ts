@@ -99,6 +99,15 @@ export const events = [
     importance: 'high'
   },
   {
+    name: 'World of Concrete 2027',
+    start: '2027-01-19', end: '2027-01-21',
+    city: 'Las Vegas', country: 'ABD',
+    sector: 'İş Makinaları & Beton',
+    focus: 'Beton ve duvar inşaatı ekipmanları, kompakt makineler ve saha teknolojileri',
+    url: 'https://www.worldofconcrete.com/',
+    importance: 'medium'
+  },
+  {
     name: 'HAFTEK 2027',
     start: '2027-03-17', end: '2027-03-20',
     city: 'İstanbul', country: 'Türkiye',
@@ -135,6 +144,42 @@ export const events = [
     importance: 'high'
   },
   {
+    name: 'Singapore Yachting Festival 2027',
+    start: '2027-04-22', end: '2027-04-25',
+    city: 'Singapur', country: 'Singapur',
+    sector: 'Marine & Yatçılık',
+    focus: 'Asya-Pasifik yat ve tekne pazarı, marine ekipmanları ve yeni modeller',
+    url: 'https://singaporeyachtingfestival.com/',
+    importance: 'medium'
+  },
+  {
+    name: 'bauma SAUDI ARABIA 2027',
+    start: '2027-05-08', end: '2027-05-11',
+    city: 'Riyad', country: 'Suudi Arabistan',
+    sector: 'İş Makinaları',
+    focus: 'İnşaat makineleri, yapı malzemeleri makineleri ve kentleşme projeleri',
+    url: 'https://bauma-saudiarabia.com/',
+    importance: 'medium'
+  },
+  {
+    name: 'Breakbulk Europe 2027',
+    start: '2027-05-11', end: '2027-05-13',
+    city: 'Rotterdam', country: 'Hollanda',
+    sector: 'Liman & Malzeme Elleçleme',
+    focus: 'Proje kargosu, ağır taşıma, liman ve terminal ekipmanları',
+    url: 'https://europe.breakbulk.com/',
+    importance: 'medium'
+  },
+  {
+    name: 'TOC Europe 2027',
+    start: '2027-05-25', end: '2027-05-27',
+    city: 'Hamburg', country: 'Almanya',
+    sector: 'Liman & Malzeme Elleçleme',
+    focus: 'Konteyner elleçleme, terminal otomasyonu ve liman teknolojileri',
+    url: 'https://www.tocevents-europe.com/',
+    importance: 'high'
+  },
+  {
     name: 'KOMATEK Diyarbakır 2027',
     start: '2027-05-04', end: '2027-05-08',
     city: 'Diyarbakır', country: 'Türkiye',
@@ -153,6 +198,33 @@ export const events = [
     importance: 'high'
   },
   {
+    name: 'Seawork 2027',
+    start: '2027-06-15', end: '2027-06-17',
+    city: 'Southampton', country: 'Birleşik Krallık',
+    sector: 'Marine & Yatçılık',
+    focus: 'Ticari tekne, iş gemisi ve deniz ekipmanları',
+    url: 'https://seawork.com/',
+    importance: 'medium'
+  },
+  {
+    name: 'PlantWorx 2027',
+    start: '2027-06-22', end: '2027-06-24',
+    city: 'Birmingham', country: 'Birleşik Krallık',
+    sector: 'İş Makinaları',
+    focus: 'İngiltere\'nin canlı iş makinesi fuarı; saha demoları, ataşman ve teknolojiler',
+    url: 'https://plantworx.co.uk/',
+    importance: 'medium'
+  },
+  {
+    name: 'CSPI Expo 2027',
+    start: '2027-06-23', end: '2027-06-26',
+    city: 'Chiba', country: 'Japonya',
+    sector: 'İş Makinaları',
+    focus: 'Japonya\'nın inşaat ve ölçüm makineleri fuarı; i-Construction, otomasyon ve saha ekipmanları (Proemion katılımcı)',
+    url: 'https://cspi-expo.com/',
+    importance: 'high'
+  },
+  {
     name: 'Monaco Energy Boat Challenge 2027',
     start: '2027-06-29', end: '2027-07-03',
     city: 'Monako', country: 'Monako',
@@ -162,12 +234,57 @@ export const events = [
     importance: 'medium'
   },
   {
+    name: 'iVT Expo USA 2027',
+    start: '2027-08-25', end: '2027-08-26',
+    city: 'Chicago', country: 'ABD',
+    sector: 'Off-Highway Teknolojileri',
+    focus: 'Off-highway araç teknolojileri: elektrikli tahrik, hidrolik, kontrol, sensör ve otonomi (Proemion katılımcı)',
+    url: 'https://ivtexpo-usa.com/',
+    importance: 'high'
+  },
+  {
+    name: 'MAXPO 2027',
+    start: '2027-09-02', end: '2027-09-04',
+    city: 'Hyvinkää', country: 'Finlandiya',
+    sector: 'İş Makinaları',
+    focus: 'Hafriyat ve çevre bakım makineleri; canlı demolar',
+    url: 'https://maxpo.messukeskus.com/en/',
+    importance: 'medium'
+  },
+  {
+    name: 'Cannes Yachting Festival 2027',
+    start: '2027-09-07', end: '2027-09-12',
+    city: 'Cannes', country: 'Fransa',
+    sector: 'Marine & Yatçılık',
+    focus: 'Yat, tekne, ekipman ve marine yenilikleri',
+    url: 'https://www.cannesyachtingfestival.com/',
+    importance: 'high'
+  },
+  {
+    name: 'Monaco Yacht Show 2027',
+    start: '2027-09-22', end: '2027-09-25',
+    city: 'Monako', country: 'Monako',
+    sector: 'Marine & Yatçılık',
+    focus: 'Süperyat, tersane, marine ekipman ve teknoloji',
+    url: 'https://www.monacoyachtshow.com/',
+    importance: 'high'
+  },
+  {
     name: 'AGRITECHNICA 2027',
     start: '2027-11-14', end: '2027-11-20',
     city: 'Hannover', country: 'Almanya',
     sector: 'Tarım Makinaları',
     focus: 'Tarım makineleri, powertrain, hidrolik, elektronik, sensör, yazılım ve otomasyon',
     url: 'https://www.agritechnica.com/',
+    importance: 'high'
+  },
+  {
+    name: 'The Utility Expo 2027',
+    start: '2027-10-05', end: '2027-10-07',
+    city: 'Louisville', country: 'ABD',
+    sector: 'İş Makinaları & Altyapı',
+    focus: 'Altyapı ve kamu hizmetleri makineleri, kazı ve saha demoları (Proemion katılımcı)',
+    url: 'https://theutilityexpo.com/',
     importance: 'high'
   },
   {
@@ -214,6 +331,15 @@ export const events = [
     sector: 'İş Makinaları',
     focus: 'İş ve inşaat makineleri, teknoloji ve ekipman',
     url: 'https://komatekfuar.com/',
+    importance: 'high'
+  },
+  {
+    name: 'Hillhead 2028',
+    start: '2028-06-27', end: '2028-06-29',
+    city: 'Buxton', country: 'Birleşik Krallık',
+    sector: 'İş Makinaları & Madencilik',
+    focus: 'Kariyer, inşaat ve geri dönüşüm ekipmanları; saha demoları',
+    url: 'https://www.hillhead.com/',
     importance: 'high'
   },
   {

@@ -57,6 +57,17 @@ export const ekKaynaklar: Record<string, KaynakItem[]> = {
     { name: 'H2MAC / Horizon Europe', url: 'https://cordis.europa.eu/project/id/101137786', focus: 'Modüler FC ekskavatör araştırma projesi' },
     { name: 'Sumitomo H₂-ICE', url: 'https://www.shi.co.jp/english/info/2025/6kgpsq0000003s64.html', focus: '20 tonluk ekskavatör tabanlı hidrojen motoru' },
   ],
+  'İş Makinaları OEM basın odaları': [
+    { name: 'BOMAG', url: 'https://www.bomag.com/', focus: 'Sıkıştırma ve asfalt; global telematik uyumluluğu' },
+    { name: 'Tesmec', url: 'https://www.tesmec.com/en', focus: 'Enerji hatları ve kazı makineleri; telematik ile servis' },
+    { name: 'Dieci', url: 'https://www.dieci.com/', focus: 'Telehandler ve damper; uzaktan izleme ile servis' },
+    { name: 'CIFA', url: 'https://www.cifa.com/', focus: 'Beton pompası ve taşıma makineleri; uzaktan izleme' },
+    { name: 'Terex Fuchs', url: 'https://www.terex.com/fuchs/en/home', focus: 'Malzeme elleçleme; telematik portal gereksinimleri' },
+    { name: 'Hydrema', url: 'https://www.hydrema.com/', focus: 'Damper ve kazıcı yükleyici; bulut bakım planlaması' },
+    { name: 'Doppstadt', url: 'https://doppstadt.de/', focus: 'Geri dönüşüm makineleri; dijital servis hizmetleri' },
+    { name: 'KAESER', url: 'https://kaeser.de/', focus: 'Kompresör; telematik ile müşteri desteği' },
+    { name: 'Bucher Municipal', url: 'https://www.buchermunicipal.com/', focus: 'Belediye araçları; satış sonrası ve sürdürülebilir servis' },
+  ],
 };
 
 /** Kütüphaneye aynı kart düzeniyle eklenen yeni gruplar. */
@@ -179,6 +190,34 @@ export const ekGruplar: { title: string; items: KaynakItem[] }[] = [
       { name: 'Control', url: 'https://www.control-messe.de/', focus: 'Kalite kontrol ve ölçüm' },
       { name: 'VDMA', url: 'https://www.vdma.eu/en/construction-equipment', focus: 'Avrupa makine imalatı ve teknoloji' },
       { name: 'CECE', url: 'https://www.cece.eu/', focus: 'Avrupa iş makineleri ve regülasyonlar' },
+    ],
+  },
+  {
+    title: 'Telematik, ECU & bağlantılı makine',
+    items: [
+      { name: 'Proemion', url: 'https://www.proemion.com/en/', focus: 'Mobil makine telematiği, CAN verisi ve OEM bulut platformu' },
+      { name: 'Proemion vaka çalışmaları', url: 'https://www.proemion.com/en/success-stories/case-studies.html', focus: 'OEM telematik kurulumları: BOMAG, Dieci, CIFA, Hydrema, Tesmec' },
+      { name: 'AEMP', url: 'https://aemp.org/', focus: 'Filo yönetimi ve telematik veri standardı (ISO 15143-3)' },
+      { name: 'ISO/TS 15143-3:2020', url: 'https://www.iso.org/standard/76394.html', focus: 'İş makinesi telematik veri değişimi; karma filo API\'si' },
+      { name: 'AEM ISO 15143 standartları', url: 'https://www.aem.org/standards/iso15143', focus: 'Telematik ve iş sahası veri değişimi standartları (bölüm 3-4)' },
+    ],
+  },
+  {
+    title: 'Siber güvenlik: ECU & telematik mevzuatı',
+    items: [
+      { name: 'ISO/FDIS 24882', url: 'https://www.iso.org/standard/88353.html', focus: 'Tarım, hafriyat ve iş makineleri için ürün siber güvenliği (taslak)' },
+      { name: 'AB Makine Tüzüğü (EU) 2023/1230', url: 'https://eur-lex.europa.eu/eli/reg/2023/1230/en', focus: 'Ek III 1.1.9: yazılım bütünlüğü, yetkisiz müdahale ve güvenli kontrol' },
+      { name: 'AB Siber Dayanıklılık Yasası (CRA) 2024/2847', url: 'https://eur-lex.europa.eu/eli/reg/2024/2847/oj', focus: 'Dijital unsurlu ürünlerde güvenlik güncellemeleri ve SBOM' },
+      { name: 'UNECE R155', url: 'https://unece.org/transport/documents/2021/03/standards/un-regulation-no-155-cyber-security-and-cyber-security', focus: 'Siber güvenlik yönetim sistemi (CSMS)' },
+      { name: 'UNECE R156', url: 'https://unece.org/transport/documents/2021/03/standards/un-regulation-no-156-software-update-and-software-update', focus: 'Yazılım güncelleme yönetim sistemi (SUMS)' },
+      { name: 'ISO/SAE 21434:2021', url: 'https://www.iso.org/standard/70918.html', focus: 'Araç siber güvenlik mühendisliği (TARA dahil)' },
+      { name: 'ISO 24089:2023', url: 'https://www.iso.org/standard/77796.html', focus: 'Yazılım güncelleme mühendisliği' },
+      { name: 'ISA/IEC 62443', url: 'https://www.isa.org/standards-and-publications/isa-standards/isa-iec-62443-series-of-standards', focus: 'Endüstriyel kontrol ve OT sistemleri siber güvenliği' },
+      { name: 'NIST SP 800-82r3', url: 'https://csrc.nist.gov/pubs/sp/800/82/r3/final', focus: 'Operasyonel teknoloji (OT) güvenlik rehberi' },
+      { name: 'NIST CSF 2.0', url: 'https://www.nist.gov/cyberframework', focus: 'Siber güvenlik risk yönetimi çerçevesi' },
+      { name: 'AEM Cybersecurity Rehberi', url: 'https://aem.org/guidance-documents', focus: 'İş makinelerinde makine verisi siber güvenliği rehberi' },
+      { name: 'VDMA Cybersecurity', url: 'https://vdma.eu/en/cybersecurity', focus: 'Makine imalatı için CRA, IEC 62443 ve tedarik zinciri güvenliği' },
+      { name: 'ENISA CAM Güvenliği', url: 'https://enisa.europa.eu/publications/recommendations-for-the-security-of-cam/', focus: 'Bağlantılı ve otomatik hareketlilikte siber güvenlik önerileri' },
     ],
   },
 ];
