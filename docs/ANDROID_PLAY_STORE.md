@@ -79,5 +79,6 @@ Android Studio ile: `app/android` klasörünü aç → Gradle sync → `Run` (em
 ## Fazlar
 - Faz 1 (hazır): haber/teknik blog/fuar/kaynak okuma, favoriler, web bildirim,
   ilan + firma rehberi + dergi backend'i (bkz. `docs/BACKEND_SETUP.md`).
-- Faz 2: FCM push (`google-services.json` → `android/app/`), offline service worker,
-  mağaza içi satın alma yok.
+- Sürüm 1.2'de kuruldu: FCM push (`google-services.json` → `android/app/`).
+  Uygulama tamamen kapalıyken de bildirim gelir (bkz. `docs/BACKEND_SETUP.md`).
+- Faz 2 (planlanan): offline service worker, mağaza içi satın alma yok.
