@@ -11569,7 +11569,7 @@
   },
   {
     "id": "31e71740c42b4d67",
-    "status": "drafted",
+    "status": "published",
     "title_original": "Bauma China 2026, yeni nesil platform ve ekipmanları buluşturdu",
     "source_name": "LHT",
     "source_url": "https://www.lht.com.tr/bauma-china-2026-yeni-nesil-platform-ve-ekipmanlari-bulusturdu/",
@@ -11625,7 +11625,9 @@
         "Sensör sisteminin güvenlik performansı veya robotların saha sonuçları hakkında bağımsız test bilgisi kaynakta yer almıyor."
       ],
       "generated_at": "2026-12-10T05:37:19.750Z",
-      "generated_by": "github-models"
+      "generated_by": "github-models",
+      "review_result": "auto_published",
+      "reviewed_at": "2026-12-21T15:04:29.117Z"
     }
   },
   {

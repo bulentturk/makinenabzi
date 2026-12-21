@@ -1,5 +1,41 @@
 [
   {
+    "id": "31e71740c42b4d67",
+    "slug": "bauma-china-2026-da-elektrikli-platformlar-ve-robotik-cozumler-one-cikti",
+    "title": "Bauma China 2026’da elektrikli platformlar ve robotik çözümler öne çıktı",
+    "dek": "Şanghay’daki fuarda üreticiler yüksek erişimli elektrikli platformlardan tünel delme ve tersane robotlarına uzanan ürünler sergiledi. LHT’nin aktardığı teknik özellikler üretici beyanlarına dayanıyor.",
+    "summary": "Bauma China 2026, 23-27 Kasım’da Şanghay’da düzenlendi. LHT’nin fuar haberine göre personel yükseltici platformlarda elektrikli ve hibrit tahrik, yüksek çalışma erişimi ve özel uygulamalara yönelik çözümler öne çıktı.\n\nDingli, 60 metre çalışma yüksekliğine sahip dizel BT60RT ve elektrikli BT60ERT teleskopik bomlu platform serisini tanıttı. Şirketin sergilediği DH1025RR-E robotu ise görsel takip ve lazer konumlandırmayla tünel delme işlemlerini otomatikleştirmek üzere tasarlandı; entegre toz toplama sistemi bulunuyor.\n\nSinoboom’un sergilediği çarpışma önleme sistemi LiDAR ve ultrasonik sensörlerle üst bölümdeki engelleri algılayıp platformun yukarı hareketini durduruyor. XCMG ise tersane kullanımı için elektrikli, C5 sınıfı korozyon korumalı ve değiştirilebilir bataryalı bir bomlu platform tanıttı.",
+    "why_it_matters": "Elektrikli platformların yüksek erişim ve özel çalışma alanlarına taşınması, iç mekân, tersane ve tünel gibi farklı iş sahalarında ekipman seçimini etkileyebilir. Sensör tabanlı hareket sınırlama da operatör güvenliği açısından incelenmeye değer; ancak sahadaki etkinliği bu kaynakla doğrulanamıyor.",
+    "key_facts": [
+      "Bauma China 2026, kaynakta 23-27 Kasım tarihlerinde Şanghay’da düzenlenen bir fuar olarak aktarılıyor.",
+      "Dingli, 60 metre çalışma yüksekliğine sahip BT60RT dizel ve BT60ERT elektrikli platform serisini tanıttı.",
+      "DH1025RR-E, görsel takip ve lazer konumlandırma kullanan bir tünel delme robotu olarak tanıtıldı.",
+      "Sinoboom’un çarpışma önleme sistemi LiDAR ve ultrasonik sensörlerle engel algılayıp yukarı yönlü hareketi durduruyor.",
+      "XCMG, tersane uygulamalarına yönelik C5 sınıfı korozyon korumalı elektrikli platform sergiledi."
+    ],
+    "format": "haber",
+    "sector": "is-makinalari",
+    "subsector": null,
+    "technologies": [
+      "elektrifikasyon",
+      "otonomi-ai",
+      "fonksiyonel-guvenlik"
+    ],
+    "tags": [
+      "Bauma China 2026",
+      "personel yükseltici platform",
+      "elektrikli platform",
+      "tünel robotu",
+      "iş güvenliği"
+    ],
+    "source_name": "LHT",
+    "source_url": "https://www.lht.com.tr/bauma-china-2026-yeni-nesil-platform-ve-ekipmanlari-bulusturdu/",
+    "source_published_at": "2026-12-09T07:57:05.000Z",
+    "site_published_at": "2026-12-21T15:04:29.117Z",
+    "hero_image": "",
+    "publish_mode": "automatic"
+  },
+  {
     "id": "fc911a9f4fc162ef",
     "slug": "xcmg-bataryali-xde260e-ultraclass-kamyonu-bauma-china-da-tanitti",
     "title": "XCMG, Bataryalı XDE260E Ultraclass Kamyonu bauma CHINA'da Tanıttı",
