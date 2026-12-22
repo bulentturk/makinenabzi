@@ -873,7 +873,7 @@
   },
   {
     "id": "cf32eb011944696b",
-    "status": "candidate",
+    "status": "drafted",
     "title_original": "Stratum AI boosts crusher, processing performance at Coeur Mining",
     "source_name": "International Mining",
     "source_url": "https://im-mining.com/2026/12/21/stratum-ai-boosts-crusher-processing-performance-at-coeur-mining/",
@@ -889,14 +889,43 @@
     "editorial_fit_score": 67,
     "summary_source": "Stratum AI says its artificial intelligence models have helped US-based Coeur Mining Inc improve the miner’s crusher and processing operations at one of its assets. The news marks the latest announcement in 2026 that showcases the deep tech company’s expanding presence in the global mining industry since its launch in 2020, it says. Stratum’s technology The post Stratum AI boosts crusher, processing performance at Coeur Mining appeared first on International Mining.",
     "editorial": {
-      "title_tr": "",
-      "dek_tr": "",
-      "summary_tr": "",
-      "why_it_matters_tr": "",
-      "seo_title": "",
-      "meta_description": "",
+      "title_tr": "Stratum AI, Coeur Mining’de kırma ve proses performansını iyileştirdiğini bildirdi",
+      "dek_tr": "Stratum AI, yapay zekâ modellerinin Coeur Mining’in varlıklarından birindeki kırma ve cevher işleme operasyonlarına katkı sağladığını söylüyor. Duyuruda ölçülebilir sonuçlar veya uygulamanın teknik ayrıntıları paylaşılmıyor.",
+      "summary_tr": "International Mining’in haber özetine göre Stratum AI, yapay zekâ modellerinin ABD merkezli Coeur Mining’in bir varlığında kırma ve proses operasyonlarının iyileştirilmesine yardımcı olduğunu açıkladı.\n\nKaynak metin; uygulanan model, tesis veya ekipman, performans ölçütleri ve elde edilen sonuçların büyüklüğü hakkında ayrıntı vermiyor. Haberin tam metnine erişim de 403 hatası nedeniyle mümkün olmadığından, açıklama şirket beyanı olarak ele alınmalı.",
+      "why_it_matters_tr": "Kırma ve proses hatlarında yapay zekâ uygulamaları, maden işletmelerinde ekipman ve tesis performansını iyileştirme potansiyeli taşıyor. Ancak bu örnekte etkinin hangi ölçütlerle değerlendirildiği bilinmediğinden operasyonel faydayı veya başka sahalara aktarılabilirliğini yorumlamak için ek teknik bilgi gerekiyor.",
+      "seo_title": "Stratum AI’dan Coeur Mining’de yapay zekâ uygulaması",
+      "meta_description": "Stratum AI, Coeur Mining’in bir varlığında yapay zekâ modellerinin kırma ve proses operasyonlarını iyileştirdiğini bildirdi; ölçülebilir sonuçlar açıklanmadı.",
       "hero_image": "",
-      "reviewed": false
+      "reviewed": false,
+      "key_facts": [
+        "Stratum AI, yapay zekâ modellerinin Coeur Mining’in bir varlığındaki kırma ve proses operasyonlarına katkı sağladığını bildiriyor.",
+        "Kaynak özetinde uygulama ayrıntıları ve nicel performans sonuçları yer almıyor.",
+        "International Mining haberinin tam metnine erişim 403 hatasıyla engellenmiş."
+      ],
+      "suggested_tags": [
+        "Stratum AI",
+        "Coeur Mining",
+        "maden prosesleri",
+        "kırma",
+        "yapay zekâ"
+      ],
+      "suggested_sector": "madencilik",
+      "editorial_format": "haber",
+      "suggested_technologies": [
+        "otonomi-ai"
+      ],
+      "source_facts_used": [
+        "International Mining’in özetinde Stratum AI’nın modellerinin Coeur Mining’in bir varlığındaki kırma ve proses operasyonlarının iyileştirilmesine katkı sağladığı aktarılıyor.",
+        "Kaynak özeti, Stratum AI’nın 2020’de kurulduğunu belirtiyor; haber taslağında bu bilgi gerekli görülmediğinden kullanılmadı.",
+        "Kaynağın tam metni için erişim uyarısı HTTP 403 olarak verilmiş."
+      ],
+      "uncertainty_notes": [
+        "Açıklama şirket beyanına dayanıyor; bağımsız saha doğrulaması kaynakta sunulmuyor.",
+        "Uygulanan yapay zekâ modelleri, tesis ve ekipman, başlangıç koşulları ile performans ölçütleri ve sonuçların büyüklüğü belirtilmemiş.",
+        "Önemli teknik iddialar için Stratum AI veya Coeur Mining’in birincil açıklaması ve nicel sonuçları doğrulanmalı."
+      ],
+      "generated_at": "2026-12-22T20:45:58.054Z",
+      "generated_by": "github-models"
     }
   },
   {
