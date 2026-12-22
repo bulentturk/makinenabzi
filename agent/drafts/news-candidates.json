@@ -11628,7 +11628,7 @@
   },
   {
     "id": "0abff1b31bd2cbae",
-    "status": "drafted",
+    "status": "published",
     "title_original": "Sinoboom, yeni platform ve teleskopik yükleyici modellerini tanıttı",
     "source_name": "LHT",
     "source_url": "https://www.lht.com.tr/sinoboom-yeni-platform-ve-teleskopik-yukleyici-modellerini-tanitti/",
@@ -11684,7 +11684,9 @@
         "AB42RJP için belirtilen zemin seviyesinin 15,1 metre altına erişim ifadesinin uygulama koşulları kaynakta açıklanmıyor."
       ],
       "generated_at": "2026-11-23T15:34:30.184Z",
-      "generated_by": "github-models"
+      "generated_by": "github-models",
+      "review_result": "auto_published",
+      "reviewed_at": "2026-12-22T13:54:51.834Z"
     }
   },
   {

@@ -1,5 +1,41 @@
 [
   {
+    "id": "0abff1b31bd2cbae",
+    "slug": "sinoboom-yeni-platform-ve-th25-06-teleskopik-yukleyiciyi-tanitti",
+    "title": "Sinoboom, yeni platform ve TH25-06 teleskopik yükleyiciyi tanıttı",
+    "dek": "Şirketin Changsha’daki müşteri etkinliğinde elektrikli makaslı platformlar, yüksek erişimli eklemli platformlar ve yeni bir kompakt teleskopik yükleyici sergilendi. TH25-06 için 2,5 ton kapasite ve 5,85 metre kaldırma yüksekliği açıklandı.",
+    "summary": "LHT’nin haberine göre Sinoboom, 21 Kasım’da Çin’in Changsha kentindeki üretim tesisinde düzenlediği etkinlikte farklı erişim platformlarını ve teleskopik yükleyicileri tanıttı. Elektrikli makaslı platform S Serisi altı modelle sergilendi; çalışma yükseklikleri 7,8–13,9 metre, platform kapasiteleri 230–320 kilogram aralığında verildi. Seri elektrikli ve hidrolik tahrikli seçenekler içeriyor.\n\nTanıtılan TH25-06 kompakt teleskopik yükleyicinin kaldırma kapasitesi 2,5 ton, azami kaldırma yüksekliği 5,85 metre ve genişliği 1,85 metre olarak aktarıldı. Haberde model için 55,4 kW Kubota motor, hidrostatik şanzıman, üç direksiyon modu, hidrolik hızlı ataşman değiştirme sistemi ve standart telematik bilgileri yer alıyor.\n\nEtkinlikte AB18(E)J Plus ve AB42(E)RJ Plus eklemli platformları da sergilendi. Habere göre AB42RJP’nin çalışma yüksekliği 43,6 metre, yatay erişimi 23 metre; model zemin seviyesinin 15,1 metre altına erişim kapasitesiyle tanıtıldı.",
+    "why_it_matters": "Ürün gamı, kiralama filolarının farklı erişim ve saha ihtiyaçlarını karşılamaya yönelik elektrikli platformları ve kompakt bir teleskopik yükleyiciyi bir araya getiriyor. TH25-06’nın motor, şanzıman ve ataşman arayüzü gibi ayrıntıları, makinenin saha kullanımını ve bakım gereksinimlerini değerlendirmek açısından anlamlı; ancak gerçek performans için saha verisi bulunmuyor.",
+    "key_facts": [
+      "S Serisi için 7,8–13,9 metre çalışma yüksekliği ve 230–320 kg platform kapasitesi bildirildi.",
+      "TH25-06 için 2,5 ton kaldırma kapasitesi ve 5,85 metre azami kaldırma yüksekliği açıklandı.",
+      "TH25-06’nın motor gücü haberde 55,4 kW olarak verildi.",
+      "AB42RJP için 43,6 metre çalışma yüksekliği ve 23 metre yatay erişim belirtildi."
+    ],
+    "format": "haber",
+    "sector": "is-makinalari",
+    "subsector": null,
+    "technologies": [
+      "elektrifikasyon",
+      "hidrolik",
+      "yuruyus-guc-aktarma",
+      "elektronik-telematik"
+    ],
+    "tags": [
+      "Sinoboom",
+      "TH25-06",
+      "teleskopik yükleyici",
+      "personel yükseltici platform",
+      "elektrikli platform"
+    ],
+    "source_name": "LHT",
+    "source_url": "https://www.lht.com.tr/sinoboom-yeni-platform-ve-teleskopik-yukleyici-modellerini-tanitti/",
+    "source_published_at": "2026-11-23T10:59:40.000Z",
+    "site_published_at": "2026-12-22T13:54:51.834Z",
+    "hero_image": "",
+    "publish_mode": "automatic"
+  },
+  {
     "id": "31e71740c42b4d67",
     "slug": "bauma-china-2026-da-elektrikli-platformlar-ve-robotik-cozumler-one-cikti",
     "title": "Bauma China 2026’da elektrikli platformlar ve robotik çözümler öne çıktı",
