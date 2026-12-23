@@ -637,72 +637,6 @@
     }
   },
   {
-    "id": "5c8a76ca3a443b0d",
-    "status": "published",
-    "title_original": "DEUTZ @ bauma China 2026: TCD 11.5 L6",
-    "source_name": "Powertrain International Off-Highway",
-    "source_url": "https://www.powertraininternationalweb.com/events/deutz-tcd-11-5-l6-bauma-china/",
-    "source_feed": "https://www.powertraininternationalweb.com/category/off-highway/feed/",
-    "published_at": "2026-12-01T08:13:53.000Z",
-    "discovered_at": "2026-12-01T23:21:01.145Z",
-    "sector": "is-makinalari",
-    "subsector": null,
-    "technologies": [
-      "yuruyus-guc-aktarma"
-    ],
-    "relevance_score": 161,
-    "editorial_fit_score": 67,
-    "summary_source": "In world premiere DEUTZ unveiled at bauma China 2026 the new TCD 11.5 L6 for demanding off-highway applications The post DEUTZ @ bauma China 2026: TCD 11.5 L6 appeared first on Powertrain International.",
-    "editorial": {
-      "title_tr": "DEUTZ TCD 11.5 L6: Ağır Off-Highway Motorları İçin Yeni Üst Segment",
-      "dek_tr": "DEUTZ, bauma China 2026'da 11,5 litrelik TCD 11.5 L6 motorunu dünya prömiyeriyle tanıttı. Motor dört güç seviyesiyle 250-410 kW arasında sunuluyor.",
-      "summary_tr": "DEUTZ, bauma China 2026 kapsamında su soğutmalı, 11,5 litrelik altı silindirli TCD 11.5 L6 motorunun dünya prömiyerini gerçekleştirdi. DEUTZ'e göre motor yüksek güç yoğunluğu ve çekme kuvveti hedefliyor; 250-410 kW arasında dört güç seviyesine ve 2.400 Nm maksimum torka sahip.\n\nŞirket, motorun kompakt tasarım ve esnek güç aktarımı noktalarıyla farklı iş makinesi konseptlerine entegre edilebileceğini söylüyor. Motor Stage V, US Tier 4 ve China V emisyon gerekliliklerini karşılıyor; Stage IIIA yapılandırması ayrıca talep üzerine sunulabiliyor.\n\nDEUTZ ayrıca Çin pazarına yönelik 2,9-12,8 litrelik motor portföyünü ve HJS akışlı egzoz arıtma sistemlerini sergiliyor. 264 kW/330 kVA maksimum standby çıkışına sahip DPS 300S jeneratör seti de fuar duyurusundaki diğer gelişmeler arasında.",
-      "why_it_matters_tr": "11,5 litrelik motor segmenti, yüksek çekiş gücü ve emisyon uyumu gerektiren iş makineleri, madencilik ekipmanları, liman araçları ve tarımsal uygulamalar için güç aktarma seçeneği sunabilir. Güç, tork ve kompakt entegrasyon verileri, bu motorun farklı mobil makine sınıflarındaki potansiyelini gösterirken gerçek saha performansı bağımsız testlerle doğrulanmalıdır.",
-      "seo_title": "DEUTZ TCD 11.5 L6 Off-Highway Motorunu Duyurdu",
-      "meta_description": "DEUTZ, bauma China 2026'da 250-410 kW gücündeki TCD 11.5 L6 motorunu ve emisyon uyumlu güç aktarma seçeneklerini tanıttı.",
-      "hero_image": "",
-      "reviewed": false,
-      "key_facts": [
-        "DEUTZ, bauma China 2026'da TCD 11.5 L6 dünya prömiyerini yaptı.",
-        "Su soğutmalı 11,5 litrelik altı silindirli motor 250-410 kW arasında dört güç seviyesinde sunuluyor.",
-        "Maksimum tork 2.400 Nm olarak belirtiliyor.",
-        "Motor Stage V, US Tier 4 ve China V emisyon gerekliliklerini karşılıyor.",
-        "DEUTZ DPS 300S jeneratör seti standby modda 264 kW/330 kVA çıkış verebiliyor."
-      ],
-      "suggested_tags": [
-        "DEUTZ",
-        "TCD 11.5 L6",
-        "off-highway",
-        "iş makineleri",
-        "emisyon",
-        "güç aktarma"
-      ],
-      "suggested_sector": "is-makinalari",
-      "editorial_format": "haber",
-      "suggested_technologies": [
-        "yuruyus-guc-aktarma",
-        "emisyon-stage-v",
-        "termal-yonetim"
-      ],
-      "source_facts_used": [
-        "DEUTZ'in bauma China 2026'da TCD 11.5 L6 motorunu dünya prömiyeriyle sunduğu",
-        "11,5 litrelik su soğutmalı altı silindirli motorun 250-410 kW ve 2.400 Nm verilerine sahip olduğu",
-        "Motorun Stage V, US Tier 4 ve China V gerekliliklerini karşıladığı",
-        "DPS 300S jeneratörün standby ve sürekli çalışma çıkışlarının açıklanan değerleri",
-        "TCD 5.2 ve TCD 12.8 modellerinin sürdürülebilir yakıt ve HVO/GTL uyumluluk bilgileri"
-      ],
-      "uncertainty_notes": [
-        "Güç, tork, emisyon uyumu ve saha performansına ilişkin değerler üretici duyurusuna dayanmaktadır; bağımsız saha testi verilmemiştir.",
-        "Motorun HVO ve GTL yakıt uyumluluk kapsamı model konfigürasyonlarına göre değişebilir.",
-        "HJS egzoz arıtma sistemlerinin gerçek uygulama uyumluluğu ilgili OEM entegrasyonuna bağlıdır."
-      ],
-      "generated_at": "2026-12-01T23:22:16.874Z",
-      "generated_by": "github-models",
-      "review_result": "auto_published",
-      "reviewed_at": "2026-12-23T13:40:47.415Z"
-    }
-  },
-  {
     "id": "d7efc2176ed80985",
     "status": "drafted",
     "title_original": "Cummins F4.5 for the CLAAS ARION 4 CMATIC TotY 2027",
@@ -3246,6 +3180,34 @@
       ],
       "generated_at": "2026-11-11T12:20:05.475Z",
       "generated_by": "github-models"
+    }
+  },
+  {
+    "id": "a1306c2e67c3512e",
+    "status": "candidate",
+    "title_original": "Convert Heavy Trucks to Tracks for Snow, Mud, Soft Soil With New Mattracks",
+    "source_name": "Equipment World",
+    "source_url": "https://www.equipmentworld.com/trucks/article/16581454/mattracks-800m1a1-track-system-for-80000pound-trucks",
+    "source_feed": "https://www.equipmentworld.com/feed/",
+    "published_at": "2026-12-21T17:05:00.000Z",
+    "discovered_at": "2026-12-23T20:31:45.873Z",
+    "sector": "is-makinalari",
+    "subsector": null,
+    "technologies": [
+      "yuruyus-guc-aktarma"
+    ],
+    "relevance_score": 153,
+    "editorial_fit_score": 77,
+    "summary_source": "The 800M1A1 system spreads out a fully loaded tandem-axle truck’s weight, reducing ground pressure to 6.9 psi for traversing soft...",
+    "editorial": {
+      "title_tr": "",
+      "dek_tr": "",
+      "summary_tr": "",
+      "why_it_matters_tr": "",
+      "seo_title": "",
+      "meta_description": "",
+      "hero_image": "",
+      "reviewed": false
     }
   },
   {
