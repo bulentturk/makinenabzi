@@ -638,7 +638,7 @@
   },
   {
     "id": "5c8a76ca3a443b0d",
-    "status": "drafted",
+    "status": "published",
     "title_original": "DEUTZ @ bauma China 2026: TCD 11.5 L6",
     "source_name": "Powertrain International Off-Highway",
     "source_url": "https://www.powertraininternationalweb.com/events/deutz-tcd-11-5-l6-bauma-china/",
@@ -697,7 +697,9 @@
         "HJS egzoz arıtma sistemlerinin gerçek uygulama uyumluluğu ilgili OEM entegrasyonuna bağlıdır."
       ],
       "generated_at": "2026-12-01T23:22:16.874Z",
-      "generated_by": "github-models"
+      "generated_by": "github-models",
+      "review_result": "auto_published",
+      "reviewed_at": "2026-12-23T13:40:47.415Z"
     }
   },
   {

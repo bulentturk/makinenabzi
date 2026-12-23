@@ -1,5 +1,42 @@
 [
   {
+    "id": "5c8a76ca3a443b0d",
+    "slug": "deutz-tcd-11-5-l6-agir-off-highway-motorlari-icin-yeni-ust-segment",
+    "title": "DEUTZ TCD 11.5 L6: Ağır Off-Highway Motorları İçin Yeni Üst Segment",
+    "dek": "DEUTZ, bauma China 2026'da 11,5 litrelik TCD 11.5 L6 motorunu dünya prömiyeriyle tanıttı. Motor dört güç seviyesiyle 250-410 kW arasında sunuluyor.",
+    "summary": "DEUTZ, bauma China 2026 kapsamında su soğutmalı, 11,5 litrelik altı silindirli TCD 11.5 L6 motorunun dünya prömiyerini gerçekleştirdi. DEUTZ'e göre motor yüksek güç yoğunluğu ve çekme kuvveti hedefliyor; 250-410 kW arasında dört güç seviyesine ve 2.400 Nm maksimum torka sahip.\n\nŞirket, motorun kompakt tasarım ve esnek güç aktarımı noktalarıyla farklı iş makinesi konseptlerine entegre edilebileceğini söylüyor. Motor Stage V, US Tier 4 ve China V emisyon gerekliliklerini karşılıyor; Stage IIIA yapılandırması ayrıca talep üzerine sunulabiliyor.\n\nDEUTZ ayrıca Çin pazarına yönelik 2,9-12,8 litrelik motor portföyünü ve HJS akışlı egzoz arıtma sistemlerini sergiliyor. 264 kW/330 kVA maksimum standby çıkışına sahip DPS 300S jeneratör seti de fuar duyurusundaki diğer gelişmeler arasında.",
+    "why_it_matters": "11,5 litrelik motor segmenti, yüksek çekiş gücü ve emisyon uyumu gerektiren iş makineleri, madencilik ekipmanları, liman araçları ve tarımsal uygulamalar için güç aktarma seçeneği sunabilir. Güç, tork ve kompakt entegrasyon verileri, bu motorun farklı mobil makine sınıflarındaki potansiyelini gösterirken gerçek saha performansı bağımsız testlerle doğrulanmalıdır.",
+    "key_facts": [
+      "DEUTZ, bauma China 2026'da TCD 11.5 L6 dünya prömiyerini yaptı.",
+      "Su soğutmalı 11,5 litrelik altı silindirli motor 250-410 kW arasında dört güç seviyesinde sunuluyor.",
+      "Maksimum tork 2.400 Nm olarak belirtiliyor.",
+      "Motor Stage V, US Tier 4 ve China V emisyon gerekliliklerini karşılıyor.",
+      "DEUTZ DPS 300S jeneratör seti standby modda 264 kW/330 kVA çıkış verebiliyor."
+    ],
+    "format": "haber",
+    "sector": "is-makinalari",
+    "subsector": null,
+    "technologies": [
+      "yuruyus-guc-aktarma",
+      "emisyon-stage-v",
+      "termal-yonetim"
+    ],
+    "tags": [
+      "DEUTZ",
+      "TCD 11.5 L6",
+      "off-highway",
+      "iş makineleri",
+      "emisyon",
+      "güç aktarma"
+    ],
+    "source_name": "Powertrain International Off-Highway",
+    "source_url": "https://www.powertraininternationalweb.com/events/deutz-tcd-11-5-l6-bauma-china/",
+    "source_published_at": "2026-12-01T08:13:53.000Z",
+    "site_published_at": "2026-12-23T13:40:47.415Z",
+    "hero_image": "",
+    "publish_mode": "automatic"
+  },
+  {
     "id": "0abff1b31bd2cbae",
     "slug": "sinoboom-yeni-platform-ve-th25-06-teleskopik-yukleyiciyi-tanitti",
     "title": "Sinoboom, yeni platform ve TH25-06 teleskopik yükleyiciyi tanıttı",
