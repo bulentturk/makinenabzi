@@ -1,5 +1,320 @@
 [
   {
+    "id": "4a35868c61926e98",
+    "slug": "komatsu-ota-3d-sinir-kontrolu",
+    "title": "Komatsu, mevcut ekskavatörlere OTA ile yeni 3D sınır ayarları getiriyor",
+    "dek": "PC158USi-12 ve PC220i-12 modellerinde ilk yeni işlev, çalışma sınırlarının uzaktan yapılandırılması olacak.",
+    "summary": "Komatsu, müşterilerin satın almış olduğu yeni nesil ICT hidrolik ekskavatörlere kablosuz yazılım güncellemeleriyle düzenli olarak yeni özellikler eklemeye başlayacağını duyurdu. İlk işlev, Smart Construction Dashboard üzerinden 3D çalışma sınırlarının uzaktan belirlenmesi ve değiştirilmesi.",
+    "why_it_matters": "Mevcut makine parkında yeni özellikler sunabilmek yazılım sürümü ve konfigürasyon takibini önemli hale getiriyor. Söz konusu duyuru uzaktan sürüş işlevi değil, sınır ayarı üzerine.",
+    "key_facts": [
+      "Mevcut modeller: PC158USi-12 (13 ton sınıfı), PC220i-12 (20 ton sınıfı).",
+      "İlk yeni işlev, 3D çalışma sınırlarını uzaktan düzenleyebilmek."
+    ],
+    "format": "haber",
+    "sector": "is-makinalari",
+    "subsector": null,
+    "technologies": [
+      "elektronik-telematik",
+      "otonomi-ai"
+    ],
+    "tags": [
+      "Komatsu",
+      "OTA",
+      "ekskavatör",
+      "3D sınır kontrolü"
+    ],
+    "source_name": "Komatsu News",
+    "source_url": "https://ir.komatsu.com/en-jp/newsroom/pressrelease/20261222.html",
+    "source_published_at": "2026-12-22T00:00:00.000Z",
+    "site_published_at": "2026-12-23T20:51:10.625Z",
+    "hero_image": "",
+    "publish_mode": "approved"
+  },
+  {
+    "id": "820588e723b53fcc",
+    "slug": "ab-makine-tuzugu-uyumlastirilmis-standartlar",
+    "title": "AB Komisyonu makine üreticileri için yaklaşık 800 uyumlaştırılmış standardı kabul etti",
+    "dek": "Yeni makine düzenlemesi için hazırlanan standart referanslarının 31 Aralık'ta AB Resmî Gazetesi'nde yayımlanması öngörülüyor.",
+    "summary": "Avrupa Komisyonu 17 Aralık'ta, yeni Makine Tüzüğü altında uygunluğu göstermeye yardımcı olacak yaklaşık 800 uyumlaştırılmış standarttan oluşan listeyi kabul ettiğini açıkladı. Listede, emniyet işlevlerini etkileyebilecek istenmeyen ya da kasıtlı yazılım ve veri değişikliklerine karşı koruma konulu yeni bir siber güvenlik standardı da bulunuyor.",
+    "why_it_matters": "Uyumlaştırılmış standarda uygunluk, yalnızca standardın kapsadığı emniyet ve sağlık gerekleri için uygunluk varsayımı sağlar. Nihai referansları ve varsa kısıtları Resmî Gazete yayımlandığında kontrol etmek önemli.",
+    "key_facts": [
+      "Liste yaklaşık 800 standart içeriyor.",
+      "Resmî Gazete yayını 31 Aralık 2026 için öngörülüyor; Tüzüğün genel uygulanma tarihi 20 Ocak 2027."
+    ],
+    "format": "haber",
+    "sector": "is-makinalari",
+    "subsector": null,
+    "technologies": [
+      "fonksiyonel-guvenlik",
+      "elektronik-telematik"
+    ],
+    "tags": [
+      "AB",
+      "Makine Tüzüğü",
+      "uyumlaştırılmış standart",
+      "siber güvenlik"
+    ],
+    "source_name": "Avrupa Komisyonu",
+    "source_url": "https://single-market-economy.ec.europa.eu/news/commission-adopts-list-harmonised-standards-simplify-compliance-and-reduce-costs-machinery-2026-12-17_en",
+    "source_published_at": "2026-12-17T00:00:00.000Z",
+    "site_published_at": "2026-12-23T20:51:10.625Z",
+    "hero_image": "",
+    "publish_mode": "approved"
+  },
+  {
+    "id": "538fa93772f3f567",
+    "slug": "skf-luberr-otomatik-yaglama-satin-alma",
+    "title": "SKF, Hindistanlı otomatik yağlama üreticisi Luberr'i satın aldı",
+    "dek": "Tamamlanan işlem SKF'nin otomatik yağlama ürünlerini ve Hindistan'daki üretim yetkinliğini genişletiyor.",
+    "summary": "SKF'nin 22 Aralık açıklamasına göre Hindistan merkezli Luberr'in satın alınması tamamlandı. Luberr, OEM ve satış sonrası pazarlarına otomatik yağlama sistemleri sağlıyor. İşlem aynı zamanda yerel mühendislik, üretim ve tedarik yetkinliklerini SKF bünyesine katıyor.",
+    "why_it_matters": "Merkezi ve otomatik yağlama sistemleri, ağır ekipmanın bakım planlamasında ve erişimi zor noktalarda önem taşıyor. Satın alma duyurusu yeni bir ürünün sahadaki performansını doğrulayan bir test değil.",
+    "key_facts": [
+      "Satın alma tamamlandı.",
+      "Luberr otomatik yağlama sistemleri üretiyor."
+    ],
+    "format": "haber",
+    "sector": "is-makinalari",
+    "subsector": null,
+    "technologies": [],
+    "tags": [
+      "SKF",
+      "Luberr",
+      "otomatik yağlama",
+      "bakım"
+    ],
+    "source_name": "SKF Newsroom",
+    "source_url": "https://news.cision.com/skf/r/skf-strengthens-its-lubrication-business-through-acquisition-in-india,c4439896",
+    "source_published_at": "2026-12-22T00:00:00.000Z",
+    "site_published_at": "2026-12-23T20:51:10.625Z",
+    "hero_image": "",
+    "publish_mode": "approved"
+  },
+  {
+    "id": "27c683a4bb37418c",
+    "slug": "kobelco-hi-kort-mes-iot",
+    "title": "Kobelco Systems, HI-KORT MES çözümünü kullanıma sundu",
+    "dek": "Japon şirketin MES ve IoT verilerini buluşturan çözümü SAP S/4HANA entegrasyonunu destekliyor.",
+    "summary": "Kobelco Systems, 22 Aralık itibarıyla HI-KORT MES hizmetini sunmaya başladığını duyurdu. Çözüm, üretim gerçekleşme verilerini tesis ve sensör ölçümleriyle bir araya getirerek neden analizi, erken anomali tespiti ve üretim koşullarını iyileştirmeyi hedefliyor. Müşteri ihtiyacına göre modüller birleştiriliyor; bulut tabanlı yapı standart işlevlerle başlanıp daha sonra genişletilebiliyor.",
+    "why_it_matters": "Üretim planları, iş emirleri ve makine verilerinin birlikte ele alınması, montaj hattında duruşların veya kalite sapmalarının hangi koşullarda oluştuğunu anlamaya yardımcı olabilir. Duyuruda gerçekleşmiş müşteri kazanımları paylaşılmıyor.",
+    "key_facts": [
+      "HI-KORT MES 22 Aralık'ta sunulmaya başlandı.",
+      "SAP S/4HANA ve ekipman/sensör verileriyle bağlantıyı destekliyor."
+    ],
+    "format": "haber",
+    "sector": "is-makinalari",
+    "subsector": null,
+    "technologies": [
+      "elektronik-telematik"
+    ],
+    "tags": [
+      "Kobelco Systems",
+      "MES",
+      "IoT",
+      "SAP",
+      "dijital fabrika"
+    ],
+    "source_name": "Kobelco Systems",
+    "source_url": "https://www.kobelcosys.co.jp/news/detail/20261222/",
+    "source_published_at": "2026-12-22T00:00:00.000Z",
+    "site_published_at": "2026-12-23T20:51:10.625Z",
+    "hero_image": "",
+    "publish_mode": "approved"
+  },
+  {
+    "id": "c7e916f2c9918bd4",
+    "slug": "caterpillar-cs7-cp7-silindir-avrupa",
+    "title": "Caterpillar Avrupa'da CS7 ve CP7 zemin silindirlerini tanıttı",
+    "dek": "7 ton sınıfındaki iki model 74,4 kW motor ve 1.676 mm sıkıştırma genişliğiyle geliyor.",
+    "summary": "Caterpillar, Avrupa pazarı için CS7 düz tamburlu ve CP7 keçi ayaklı titreşimli zemin silindirlerini duyurdu. Her iki model Cat C3.6 motor kullanıyor; çift yürüyüş pompası hidrolik akışın dengelenmesine yönelik bir tasarım unsuru. CS7 granüler, CP7 ise kohezyonlu ve yarı kohezyonlu zeminler için konumlandırılıyor.",
+    "why_it_matters": "Farklı tambur geometrilerinin aynı güç sınıfında sunulması zemin ve iş tipine göre ekipman seçimini belirginleştiriyor. Yakıt ve sıkıştırma verimi için kullanıcı koşullarında ölçüm gerekir.",
+    "key_facts": [
+      "Motor gücü 74,4 kW; sıkıştırma genişliği 1.676 mm.",
+      "CS7 düz, CP7 keçi ayaklı tamburlu."
+    ],
+    "format": "haber",
+    "sector": "is-makinalari",
+    "subsector": null,
+    "technologies": [
+      "hidrolik",
+      "emisyon-stage-v",
+      "yuruyus-guc-aktarma"
+    ],
+    "tags": [
+      "Caterpillar",
+      "CS7",
+      "CP7",
+      "silindir",
+      "sıkıştırma"
+    ],
+    "source_name": "Caterpillar Newsroom",
+    "source_url": "https://www.cat.com/en_GB/news/machine-press-releases/caterpillar-expands-product-line-in-europe-introducing-the-cat-cs7-and-cp7-soil-compactors.html",
+    "source_published_at": "2026-12-21T00:00:00.000Z",
+    "site_published_at": "2026-12-23T20:51:10.625Z",
+    "hero_image": "",
+    "publish_mode": "approved"
+  },
+  {
+    "id": "d6b544d9969a9b1a",
+    "slug": "man-etgl-ilk-musteri-teslimati",
+    "title": "MAN ilk 12 tonluk elektrikli eTGL kamyonunu teslim etti",
+    "dek": "Berlin'de çalışacak araçta kullanılabilir 160 kWh batarya kapasitesi bulunuyor.",
+    "summary": "MAN, 12 tonluk elektrikli eTGL'nin ilk müşterisi W. & L. Jordan'a teslim edildiğini duyurdu. Kamyon Berlin çevresinde bölgesel dağıtımda kullanılacak. Üretimi Ekim 2026'da Polonya'nın Kraków tesisinde başlayan eTGL iki batarya paketiyle sunuluyor. Aynı tesiste 16 tonluk eTGM'nin seri üretiminin Ocak 2027'de başlaması planlanıyor.",
+    "why_it_matters": "Ağır elektrikli kamyon serisindeki bileşenlerin daha küçük bir platformda kullanılması, ürün ailesi ve üretim standardizasyonu açısından dikkat çekiyor. Gerçek menzil ve enerji tüketimi yük ve kullanım koşullarına bağlı.",
+    "key_facts": [
+      "İlk müşteri teslimatı Almanya'da yapıldı.",
+      "Kullanılabilir batarya kapasitesi 160 kWh.",
+      "eTGM seri üretim başlangıcı Ocak 2027 için planlanıyor."
+    ],
+    "format": "haber",
+    "sector": "elektrifikasyon",
+    "subsector": null,
+    "technologies": [
+      "elektrifikasyon",
+      "yuruyus-guc-aktarma"
+    ],
+    "tags": [
+      "MAN",
+      "eTGL",
+      "eTGM",
+      "elektrikli kamyon",
+      "batarya"
+    ],
+    "source_name": "MAN Truck & Bus Press",
+    "source_url": "https://press.mantruckandbus.com/corporate/man-delivers-first-etgl-to-a-customer/",
+    "source_published_at": "2026-12-21T00:00:00.000Z",
+    "site_published_at": "2026-12-23T20:51:10.625Z",
+    "hero_image": "",
+    "publish_mode": "approved"
+  },
+  {
+    "id": "32a9601f3d964f39",
+    "slug": "abb-hindistan-153-lokomotif-cer-sistemi",
+    "title": "ABB Hindistan'da 153 elektrikli lokomotif için cer sistemi siparişi aldı",
+    "dek": "Yaklaşık 31,7 milyon dolarlık sipariş konvertörler, araç kontrolü ve uzaktan izleme sistemlerini içeriyor.",
+    "summary": "ABB, Hindistan Demiryolları'nın iki üretim biriminden (PLW ve CLW) 153 elektrikli lokomotif için IGBT tabanlı üç fazlı tahrik donanımı siparişi aldığını açıkladı. Her lokomotif için çekiş konvertörü, yardımcı konvertörler ve uzaktan izleme bağlantılı araç kontrol sistemi tedarik kapsamına giriyor.",
+    "why_it_matters": "Demiryolu uygulaması olsa da elektrikli ağır araçlarda tahrik ve yardımcı yüklerin ayrı konvertörlerle yönetilmesi, araç kontrol mimarisinin nasıl paketlenebildiğine bir örnek oluşturuyor. Sipariş, teslim edilmiş sistem sayısı anlamına gelmiyor.",
+    "key_facts": [
+      "Sipariş 153 elektrikli lokomotifi kapsıyor.",
+      "Yaklaşık 271 crore rupi (31,7 milyon ABD doları)."
+    ],
+    "format": "haber",
+    "sector": "elektrifikasyon",
+    "subsector": null,
+    "technologies": [
+      "elektrifikasyon",
+      "elektronik-telematik",
+      "yuruyus-guc-aktarma"
+    ],
+    "tags": [
+      "ABB",
+      "cer sistemi",
+      "IGBT",
+      "elektrikli lokomotif",
+      "Hindistan"
+    ],
+    "source_name": "ABB News",
+    "source_url": "https://www.abb.com/global/en/news/141396/abb-wins-271-crore-order-to-supply-advanced-traction-technologies-for-indian-railways",
+    "source_published_at": "2026-12-21T00:00:00.000Z",
+    "site_published_at": "2026-12-23T20:51:10.625Z",
+    "hero_image": "",
+    "publish_mode": "approved"
+  },
+  {
+    "id": "f0938d9ede6aee5e",
+    "slug": "aeolus-aeromatrix-50-80r57-maden-lastigi",
+    "title": "Aeolus, nanolif takviyeli 50/80R57 maden lastiği prototipini tanıttı",
+    "dek": "Üreticinin tezgâh testinde yüzde 40 dayanıklılık artışı bildiriliyor; maden sahası denemeleri 2027'ye planlandı.",
+    "summary": "18 Aralık tarihli kendi açıklamasına göre Aeolus, 17 Aralık'ta Çin'in Jiaozuo kentinde AeroMatrix malzeme platformunu ve 50/80R57 radyal maden lastiği prototipini sergiledi. Üretici, Filfort nanoliflerinin oluşturduğu üç boyutlu takviye ağının farklı deformasyon seviyelerinde yük taşıma ve darbe enerjisini sönümleme amacıyla tasarlandığını belirtiyor. Tezgâh dayanıklılığı için yüzde 40 artış bildirilirken saha denemeleri gelecek yıl planlanıyor.",
+    "why_it_matters": "Kesilme, ısı birikimi ve dayanıklılık maden lastiklerinin toplam işletme maliyetini etkiler. Tezgâh testi sonucu, gerçek saha lastik ömrü veya garanti olarak okunmamalı.",
+    "key_facts": [
+      "Prototip 17 Aralık'ta tanıtıldı.",
+      "Tezgâh dayanıklılık artışı %40 olarak aktarıldı.",
+      "2027'de saha testi planlanıyor."
+    ],
+    "format": "haber",
+    "sector": "madencilik",
+    "subsector": null,
+    "technologies": [
+      "yuruyus-guc-aktarma"
+    ],
+    "tags": [
+      "Aeolus",
+      "AeroMatrix",
+      "50/80R57",
+      "maden lastiği",
+      "nanolif"
+    ],
+    "source_name": "Aeolus Tyre",
+    "source_url": "https://www.aeolustyre.com/aeolus/xwmt/gsxw/2026/12/I1583505163136532480.html",
+    "source_published_at": "2026-12-18T00:00:00.000Z",
+    "site_published_at": "2026-12-23T20:51:10.625Z",
+    "hero_image": "",
+    "publish_mode": "approved"
+  },
+  {
+    "id": "d23fb723ad6ce1bf",
+    "slug": "metso-pilgangoora-p2000-ekipman-siparisi",
+    "title": "Metso, Avustralya lityum tesisi için yaklaşık 50 milyon avroluk sipariş aldı",
+    "dek": "Pilgangoora P2000 projesinin ekipmanları arasında 65 metre çapında iki modüler yoğunlaştırıcı bulunuyor.",
+    "summary": "Metso, Batı Avustralya'nın Pilbara bölgesindeki Pilgangoora P2000 genişleme projesine kırma, öğütme, flotasyon, susuzlaştırma ve proses otomasyonu ekipmanı sağlayacağını duyurdu. Siparişe iki adet 65 metre çaplı yüksek hızlı yoğunlaştırıcı dahil. Cıvatalı modüler tank tasarımında deneme montajı yaklaşımı ve yerel servis merkezinde ön montaj ile kalite doğrulaması öngörülüyor. Ekipman teslimatlarının 2027'de başlaması bekleniyor.",
+    "why_it_matters": "Büyük tankların modüler tasarlanması ve saha öncesinde montaj doğrulaması yapılması, nakliye ve kurulum risklerini azaltmayı hedefleyen bir mühendislik yaklaşımı. Mevcut açıklama bu proje tanklarının çoktan montajdan geçtiğini kanıtlamıyor.",
+    "key_facts": [
+      "Toplam sipariş değeri yaklaşık 50 milyon avro.",
+      "İki yoğunlaştırıcının çapı 65 metre.",
+      "Teslimatların 2027'de başlaması bekleniyor."
+    ],
+    "format": "haber",
+    "sector": "madencilik",
+    "subsector": null,
+    "technologies": [],
+    "tags": [
+      "Metso",
+      "Pilgangoora",
+      "P2000",
+      "lityum",
+      "modüler montaj"
+    ],
+    "source_name": "Metso News",
+    "source_url": "https://www.metso.com/corporate/media/news/2026/12/pls-selects-metso-for-comprehensive-technology-supply-for-its-pilgangoora-p2000-expansion-project-in-australia/",
+    "source_published_at": "2026-12-18T00:00:00.000Z",
+    "site_published_at": "2026-12-23T20:51:10.625Z",
+    "hero_image": "",
+    "publish_mode": "approved"
+  },
+  {
+    "id": "a794b7c5cb64476d",
+    "slug": "revisionz-tagiq-muhendislik-etiketleri",
+    "title": "ReVisionz, mühendislik ekipmanı etiketleri için TagIQ yazılımını tanıttı",
+    "dek": "Web tabanlı etiket kaydı P&ID ve 3D model bağlantıları ile SAP PM entegrasyonunu destekliyor.",
+    "summary": "ReVisionz, 21 Aralık'ta EPC ve proses tesislerine yönelik ortak ekipman etiket kaydı TagIQ'yu duyurdu. Sistem; etiket isimlendirme kuralları, tipli özellikler, revizyon geçmişi ve bağlı çizim/model görüntüleyicileri sunuyor. Yapay zekâ değişiklik önerebiliyor ancak şirketin açıklamasına göre kayda yazma işlemleri kişi onayı gerektiriyor. Mevcut tanıtımda tek proje üzerinde pilot seçeneği sunuluyor.",
+    "why_it_matters": "Çizim, ekipman listesi ve bakım sisteminin aynı kimlikler üzerinden ilişkilendirilmesi, devir teslim ve değişiklik izlenebilirliğini iyileştirebilir. Duyuru, herhangi bir müşteri tesisinde başarıyla tamamlanmış uygulama bildirmiyor.",
+    "key_facts": [
+      "Ortak web tabanlı ekipman etiket kaydı tanıtıldı.",
+      "Değişikliklerin kaydedilmesi insan onayı gerektiriyor.",
+      "SAP PM entegrasyonu ve REST API sunuluyor."
+    ],
+    "format": "haber",
+    "sector": "is-makinalari",
+    "subsector": null,
+    "technologies": [
+      "elektronik-telematik",
+      "otonomi-ai"
+    ],
+    "tags": [
+      "ReVisionz",
+      "TagIQ",
+      "P&ID",
+      "SAP PM",
+      "dijital mühendislik"
+    ],
+    "source_name": "ReVisionz",
+    "source_url": "https://www.globenewswire.com/news-release/2026/12/21/3425435/0/en/revisionz-launches-tagiq-to-move-engineering-tag-data-out-of-spreadsheets.html",
+    "source_published_at": "2026-12-21T00:00:00.000Z",
+    "site_published_at": "2026-12-23T20:51:10.625Z",
+    "hero_image": "",
+    "publish_mode": "approved"
+  },
+  {
     "id": "5c8a76ca3a443b0d",
     "slug": "deutz-tcd-11-5-l6-agir-off-highway-motorlari-icin-yeni-ust-segment",
     "title": "DEUTZ TCD 11.5 L6: Ağır Off-Highway Motorları İçin Yeni Üst Segment",
