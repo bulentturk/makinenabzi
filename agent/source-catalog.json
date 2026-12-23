@@ -1705,5 +1705,117 @@
     "origin": "turkiye-deep-research-2026-10",
     "region": "TR",
     "editorial_role": "sector-foundation"
+  },
+  {
+    "name": "SKF Newsroom",
+    "url": "https://www.skf.com/group/news-and-events/news",
+    "kind": "manufacturer_pressroom",
+    "focus": [
+      "rulman",
+      "yaglama",
+      "komponent",
+      "bakim"
+    ],
+    "status": "watchlist-web",
+    "priority": 92,
+    "origin": "rev-b-radar-2026-12-23"
+  },
+  {
+    "name": "Avrupa Komisyonu — Makine uyumlaştırılmış standartları",
+    "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/machinery-mr_en",
+    "kind": "institution",
+    "focus": [
+      "makine-emniyeti",
+      "standartlar",
+      "mevzuat",
+      "cybersecurity"
+    ],
+    "status": "watchlist-web",
+    "priority": 95,
+    "origin": "rev-b-radar-2026-12-23"
+  },
+  {
+    "name": "Kobelco Systems News",
+    "url": "https://www.kobelcosys.co.jp/news/",
+    "kind": "manufacturer_pressroom",
+    "focus": [
+      "mes",
+      "erp",
+      "iot",
+      "uretim"
+    ],
+    "status": "watchlist-web",
+    "priority": 88,
+    "origin": "rev-b-radar-2026-12-23"
+  },
+  {
+    "name": "ReVisionz Press Releases",
+    "url": "https://revisionz.com/press-releases/",
+    "kind": "manufacturer_pressroom",
+    "focus": [
+      "digital-twin",
+      "plm",
+      "veri-yonetimi",
+      "bakim"
+    ],
+    "status": "watchlist-web",
+    "priority": 85,
+    "origin": "rev-b-radar-2026-12-23"
+  },
+  {
+    "name": "MAN Truck & Bus Newsroom",
+    "url": "https://press.mantruckandbus.com/corporate/",
+    "kind": "manufacturer_pressroom",
+    "focus": [
+      "elektrifikasyon",
+      "ticari-arac",
+      "batarya",
+      "guc-aktarma"
+    ],
+    "status": "watchlist-web",
+    "priority": 88,
+    "origin": "rev-b-radar-2026-12-23"
+  },
+  {
+    "name": "ABB Motors & Drives News",
+    "url": "https://www.abb.com/global/en/areas/motion/about-us/news",
+    "kind": "manufacturer_pressroom",
+    "focus": [
+      "e-motor",
+      "inverter",
+      "traction-motor",
+      "elektrifikasyon"
+    ],
+    "status": "watchlist-web",
+    "priority": 92,
+    "origin": "rev-b-radar-2026-12-23"
+  },
+  {
+    "name": "Metso News",
+    "url": "https://www.metso.com/corporate/media/news/",
+    "kind": "manufacturer_pressroom",
+    "focus": [
+      "madencilik",
+      "ekipman",
+      "otomasyon",
+      "imalat"
+    ],
+    "status": "watchlist-web",
+    "priority": 90,
+    "origin": "rev-b-radar-2026-12-23"
+  },
+  {
+    "name": "Aeolus Tyre Company News",
+    "url": "https://www.aeolustyre.com/aeolus/xwmt/gsxw/A090002001Gone1.html",
+    "kind": "manufacturer_pressroom",
+    "focus": [
+      "madencilik",
+      "lastik",
+      "yuruyus-grubu",
+      "komponent"
+    ],
+    "status": "watchlist-web",
+    "priority": 85,
+    "origin": "rev-b-radar-2026-12-23"
   }
 ]

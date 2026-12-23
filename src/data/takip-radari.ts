@@ -21,6 +21,7 @@ export const ekKaynaklar: Record<string, KaynakItem[]> = {
     { name: 'Aggregates Business', url: 'https://www.aggbusiness.com/', focus: 'Ağır makine üreticileri ve fabrika yatırımları' },
   ],
   'Motor & güç aktarma': [
+    { name: 'ABB Motors & Drives News', url: 'https://www.abb.com/global/en/areas/motion/about-us/news', focus: 'Elektrik motorları, sürücüler, çekiş sistemleri ve enerji verimliliği' },
     { name: 'DieselNet', url: 'https://dieselnet.com/', focus: 'Motor teknolojileri ve emisyon sistemleri' },
   ],
   'Bileşen & hidrolik': [
@@ -40,6 +41,8 @@ export const ekKaynaklar: Record<string, KaynakItem[]> = {
     { name: 'Berco', url: 'https://www.berco.com/group/process-production/', focus: 'Dövme, ısıl işlem, palet sistemleri ve robotik imalat' },
   ],
   'Madencilik': [
+    { name: 'Aeolus Tyre Company News', url: 'https://www.aeolustyre.com/aeolus/xwmt/gsxw/A090002001Gone1.html', focus: 'Maden ve ağır iş makinesi lastikleri, malzeme teknolojisi; Çince' },
+    { name: 'Metso News', url: 'https://www.metso.com/corporate/media/news/', focus: 'Maden ekipmanı, mineral işleme, otomasyon ve tesis projeleri' },
     { name: 'MacLean', url: 'https://macleanengineering.com/', focus: 'Tekil üretim, ön montaj ve EV Series' },
     { name: 'Paus', url: 'https://www.paus.de/', focus: 'Yeraltı taşıma ve özel makineler' },
     { name: 'Kovatera', url: 'https://kovatera.com/', focus: 'Yeraltı utility araçları, VCU ve telemetri' },
@@ -47,6 +50,7 @@ export const ekKaynaklar: Record<string, KaynakItem[]> = {
     { name: 'GHH', url: 'https://www.ghhmm.com/', focus: 'Yeraltı yükleyici ve kamyon platformları' },
   ],
   'Elektrifikasyon & batarya': [
+    { name: 'MAN Truck & Bus Newsroom', url: 'https://press.mantruckandbus.com/corporate/', focus: 'Ticari araç elektrifikasyonu, batarya, şarj ve güç aktarma' },
     { name: 'Normet SmartDrive', url: 'https://www.normet.com/en/normet-smartdrive-equipment-offering', focus: 'Modüler BEV portföyü; püskürtme, taşıyıcı, servis ve mikser' },
     { name: 'MacLean EV Series', url: 'https://macleanengineering.com/ev-series/', focus: 'Bataryalı yeraltı aracı, saha duty cycle ve şarj' },
     { name: 'Sandvik AutoSwap', url: 'https://www.mining.sandvik/en/products/technology/electrification/charging-station/', focus: 'Değiştirilebilir batarya ve şarj istasyonu' },
@@ -90,6 +94,7 @@ export const ekGruplar: { title: string; items: KaynakItem[] }[] = [
   {
     title: 'Mekanik, rulman & güç aktarma',
     items: [
+      { name: 'SKF Newsroom', url: 'https://www.skf.com/group/news-and-events/news', focus: 'Rulman, otomatik yağlama ve endüstriyel güvenilirlik duyuruları' },
       { name: 'SKF Evolution', url: 'https://evolution.skf.com/', focus: 'Rulman mühendisliği ve gerçek uygulamalar' },
       { name: 'Schaeffler Medias', url: 'https://medias.schaeffler.com/', focus: 'Rulman seçimi ve yataklama tasarımı' },
       { name: 'Machine Design', url: 'https://www.machinedesign.com/', focus: 'Makine mühendisliği ve tasarım' },
@@ -101,6 +106,7 @@ export const ekGruplar: { title: string; items: KaynakItem[] }[] = [
   {
     title: 'Elektrik, elektronik, otomasyon & emniyet',
     items: [
+      { name: 'Avrupa Komisyonu — Makine uyumlaştırılmış standartları', url: 'https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/machinery-mr_en', focus: 'AB Makine Tüzüğü kapsamındaki standart referansları ve mevzuat güncellemeleri' },
       { name: 'CAN in Automation', url: 'https://www.can-cia.org/services/publications', focus: 'CAN, CANopen, J1939 ve CAN FD yayınları' },
       { name: 'Control Engineering', url: 'https://www.controleng.com/', focus: 'Kontrol sistemleri ve otomasyon' },
       { name: 'Automation World', url: 'https://www.automationworld.com/', focus: 'Endüstriyel otomasyon' },
@@ -120,6 +126,8 @@ export const ekGruplar: { title: string; items: KaynakItem[] }[] = [
   {
     title: 'Dijital fabrika & mühendislik yönetimi',
     items: [
+      { name: 'ReVisionz Press Releases', url: 'https://revisionz.com/press-releases/', focus: 'Dijital ikiz, ekipman etiketleri ve varlık verisi yönetimi' },
+      { name: 'Kobelco Systems News', url: 'https://www.kobelcosys.co.jp/news/', focus: 'MES, ERP, SAP ve fabrika IoT entegrasyonu; Japonca' },
       { name: 'Siemens Teamcenter Blog', url: 'https://blogs.sw.siemens.com/teamcenter/', focus: 'PLM, BOM, ürün konfigürasyonu ve değişiklikler' },
       { name: 'Siemens Resources', url: 'https://resources.sw.siemens.com/', focus: 'Fabrika dönüşüm projeleri' },
       { name: 'SAP Learning', url: 'https://learning.sap.com/', focus: 'ERP, PP, QM ve Digital Manufacturing' },
