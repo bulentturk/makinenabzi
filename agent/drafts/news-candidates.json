@@ -809,7 +809,7 @@
   },
   {
     "id": "cf5a0a0514f90149",
-    "status": "candidate",
+    "status": "drafted",
     "title_original": "CiDi delivers first autonomous underground drill jumbo units",
     "source_name": "International Mining",
     "source_url": "https://im-mining.com/2026/12/24/cidi-delivers-first-autonomous-underground-drill-jumbo-units/",
@@ -825,14 +825,42 @@
     "editorial_fit_score": 89,
     "summary_source": "Recently, the first units of CiDi’s CT17-1S unmanned drill jumbo were delivered to customers. This is a key step for CiDi in extending its mine intelligence capabilities from open-pit transportation to underground tunnelling operations, and also marks it says a shift from manual close-range manual operation to unmanned operations in the underground rock drilling processes. The post CiDi delivers first autonomous underground drill jumbo units appeared first on International Mining.",
     "editorial": {
-      "title_tr": "",
-      "dek_tr": "",
-      "summary_tr": "",
-      "why_it_matters_tr": "",
-      "seo_title": "",
-      "meta_description": "",
+      "title_tr": "CiDi CT17-1S otonom jumbo delici ilk müşterilere teslim edildi",
+      "dek_tr": "International Mining’in aktardığına göre CiDi’nin CT17-1S insansız jumbo delici ünitelerinin ilk partisi müşterilere teslim edildi. Duyuru, şirketin açık ocak taşımacılığındaki otonomi çalışmalarını yeraltı tünel açma operasyonlarına taşıma girişimine işaret ediyor.",
+      "summary_tr": "International Mining, CiDi’nin CT17-1S insansız jumbo delici makinelerinin ilk ünitelerinin müşterilere teslim edildiğini bildiriyor. Haberde makinenin yeraltı kaya delme süreçlerinde operatörün makineye yakın mesafeden manuel çalışması yerine insansız operasyonu hedeflediği belirtiliyor.\n\nKaynak, bu teslimatı CiDi’nin açık ocak taşımacılığındaki maden zekâsı ve otonomi çalışmalarını yeraltı tünel açma operasyonlarına genişletmesinin bir adımı olarak nitelendiriyor. Makinenin teknik özellikleri, otonomi sisteminin çalışma biçimi ve sahadaki kullanım koşulları hakkında ayrıntı paylaşılmıyor.",
+      "why_it_matters_tr": "Jumbo delicilerin otonom çalışması, yeraltında delme operasyonlarının nasıl yürütüleceği ve operatörlerin makineye yakın çalışma gereksinimi açısından takip edilmeye değer. Ancak uygulamanın iş akışına veya emniyete etkisini değerlendirmek için saha verisi ve sistemin çalışma sınırları gerekir.",
+      "seo_title": "CiDi CT17-1S otonom jumbo deliciler teslim edildi",
+      "meta_description": "International Mining’e göre CiDi’nin CT17-1S insansız jumbo delici ünitelerinin ilk partisi müşterilere ulaştı. Teknik ve saha ayrıntıları açıklanmadı.",
       "hero_image": "",
-      "reviewed": false
+      "reviewed": false,
+      "key_facts": [
+        "Habere göre CiDi CT17-1S insansız jumbo delici makinelerinin ilk üniteleri müşterilere teslim edildi.",
+        "Kaynak, makinenin yeraltı kaya delme süreçlerinde insansız operasyon için tasarlandığını aktarıyor.",
+        "Duyuru, CiDi’nin otonomi çalışmalarını açık ocak taşımacılığından yeraltı tünel açmaya genişletmesiyle ilişkilendiriliyor."
+      ],
+      "suggested_tags": [
+        "CiDi",
+        "CT17-1S",
+        "jumbo delici",
+        "yeraltı madenciliği",
+        "otonom makine"
+      ],
+      "suggested_sector": "madencilik",
+      "editorial_format": "haber",
+      "suggested_technologies": [
+        "otonomi-ai"
+      ],
+      "source_facts_used": [
+        "International Mining, CT17-1S insansız jumbo delicilerin ilk ünitelerinin müşterilere teslim edildiğini bildiriyor.",
+        "Kaynak, yeraltı kaya delme operasyonlarında insansız çalışmayı ve CiDi’nin açık ocaktan yeraltı tünel açmaya genişleme hedefini aktarıyor."
+      ],
+      "uncertainty_notes": [
+        "Verilen kaynak metni kısa bir haber özetiyle sınırlı; sayfaya erişim HTTP 403 uyarısıyla başarısız olmuş.",
+        "Üretici duyurusu veya teknik doküman girdide bulunmuyor. Teslimat, makine özellikleri ve otonomi kabiliyetleri için birincil kaynak doğrulaması gerekli.",
+        "Saha uygulaması, operasyonel performans, çalışma sınırları ve emniyet etkileri hakkında doğrulanabilir ayrıntı yok."
+      ],
+      "generated_at": "2026-12-24T20:32:11.780Z",
+      "generated_by": "github-models"
     }
   },
   {
