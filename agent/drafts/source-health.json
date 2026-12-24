@@ -3,444 +3,444 @@
     "source": "International Mining",
     "url": "https://im-mining.com/feed/",
     "ok": true,
-    "duration_ms": 1201,
+    "duration_ms": 1061,
     "feed_items_seen": 12,
     "items_in_window": 12,
-    "relevant_items": 1,
-    "candidates_found": 0,
+    "relevant_items": 2,
+    "candidates_found": 1,
     "error": null,
-    "checked_at": "2026-12-23T20:31:52.914Z"
+    "checked_at": "2026-12-24T12:01:28.010Z"
   },
   {
     "source": "Port Strategy",
     "url": "https://www.portstrategy.com/feed",
     "ok": false,
-    "duration_ms": 154,
+    "duration_ms": 111,
     "feed_items_seen": 0,
     "items_in_window": 0,
     "relevant_items": 0,
     "candidates_found": 0,
     "error": "HTTP 403",
-    "checked_at": "2026-12-23T20:31:52.914Z"
+    "checked_at": "2026-12-24T12:01:28.010Z"
   },
   {
     "source": "Construction Equipment Guide",
     "url": "https://feeds.feedburner.com/ceg",
     "ok": true,
-    "duration_ms": 230,
+    "duration_ms": 279,
     "feed_items_seen": 15,
     "items_in_window": 15,
     "relevant_items": 3,
     "candidates_found": 3,
     "error": null,
-    "checked_at": "2026-12-23T20:31:52.914Z"
+    "checked_at": "2026-12-24T12:01:28.010Z"
   },
   {
     "source": "Tunnels & Tunnelling",
     "url": "https://www.tunnelsandtunnelling.com/feed/",
     "ok": true,
-    "duration_ms": 186,
+    "duration_ms": 332,
     "feed_items_seen": 10,
-    "items_in_window": 6,
-    "relevant_items": 3,
-    "candidates_found": 3,
+    "items_in_window": 7,
+    "relevant_items": 4,
+    "candidates_found": 4,
     "error": null,
-    "checked_at": "2026-12-23T20:31:52.914Z"
+    "checked_at": "2026-12-24T12:01:28.010Z"
   },
   {
     "source": "electrive",
     "url": "https://www.electrive.com/feed/",
     "ok": true,
-    "duration_ms": 254,
+    "duration_ms": 859,
     "feed_items_seen": 15,
     "items_in_window": 15,
     "relevant_items": 0,
     "candidates_found": 0,
     "error": null,
-    "checked_at": "2026-12-23T20:31:52.914Z"
+    "checked_at": "2026-12-24T12:01:28.010Z"
   },
   {
     "source": "iVT International",
     "url": "https://www.ivtinternational.com/feed",
     "ok": true,
-    "duration_ms": 633,
+    "duration_ms": 789,
     "feed_items_seen": 10,
     "items_in_window": 5,
     "relevant_items": 1,
     "candidates_found": 1,
     "error": null,
-    "checked_at": "2026-12-23T20:31:52.914Z"
+    "checked_at": "2026-12-24T12:01:28.010Z"
   },
   {
     "source": "Charged EVs",
     "url": "https://chargedevs.com/feed/",
     "ok": true,
-    "duration_ms": 264,
+    "duration_ms": 287,
     "feed_items_seen": 10,
     "items_in_window": 10,
     "relevant_items": 0,
     "candidates_found": 0,
     "error": null,
-    "checked_at": "2026-12-23T20:31:52.914Z"
+    "checked_at": "2026-12-24T12:01:28.010Z"
   },
   {
     "source": "Teknikport",
     "url": "https://www.teknikport.com/feed/",
     "ok": true,
-    "duration_ms": 1621,
+    "duration_ms": 1652,
     "feed_items_seen": 10,
     "items_in_window": 0,
     "relevant_items": 0,
     "candidates_found": 0,
     "error": null,
-    "checked_at": "2026-12-23T20:31:52.914Z"
+    "checked_at": "2026-12-24T12:01:28.010Z"
   },
   {
     "source": "Marine Industry News",
     "url": "https://marineindustrynews.co.uk/feed/",
     "ok": true,
-    "duration_ms": 744,
+    "duration_ms": 837,
     "feed_items_seen": 10,
     "items_in_window": 10,
     "relevant_items": 0,
     "candidates_found": 0,
     "error": null,
-    "checked_at": "2026-12-23T20:31:52.914Z"
+    "checked_at": "2026-12-24T12:01:28.010Z"
   },
   {
     "source": "Marine Industry News Electric Boats",
     "url": "https://marineindustrynews.co.uk/tag/electric-boats/feed/",
     "ok": true,
-    "duration_ms": 1394,
+    "duration_ms": 1763,
     "feed_items_seen": 10,
     "items_in_window": 0,
     "relevant_items": 0,
     "candidates_found": 0,
     "error": null,
-    "checked_at": "2026-12-23T20:31:52.914Z"
+    "checked_at": "2026-12-24T12:01:28.010Z"
   },
   {
     "source": "Passenger Terminal Today",
     "url": "https://www.passengerterminaltoday.com/feed/",
     "ok": true,
-    "duration_ms": 4837,
+    "duration_ms": 3818,
     "feed_items_seen": 10,
     "items_in_window": 5,
     "relevant_items": 0,
     "candidates_found": 0,
     "error": null,
-    "checked_at": "2026-12-23T20:31:52.914Z"
+    "checked_at": "2026-12-24T12:01:28.010Z"
   },
   {
     "source": "Powertrain International Off-Highway",
     "url": "https://www.powertraininternationalweb.com/category/off-highway/feed/",
     "ok": true,
-    "duration_ms": 1147,
+    "duration_ms": 1872,
     "feed_items_seen": 10,
     "items_in_window": 1,
     "relevant_items": 1,
     "candidates_found": 1,
     "error": null,
-    "checked_at": "2026-12-23T20:31:52.914Z"
+    "checked_at": "2026-12-24T12:01:28.010Z"
   },
   {
     "source": "Powertrain International Marine",
     "url": "https://www.powertraininternationalweb.com/category/marine/feed/",
     "ok": true,
-    "duration_ms": 1163,
+    "duration_ms": 1314,
     "feed_items_seen": 10,
     "items_in_window": 0,
     "relevant_items": 0,
     "candidates_found": 0,
     "error": null,
-    "checked_at": "2026-12-23T20:31:52.914Z"
+    "checked_at": "2026-12-24T12:01:28.010Z"
   },
   {
     "source": "Equipment World",
     "url": "https://www.equipmentworld.com/feed/",
     "ok": true,
-    "duration_ms": 1021,
+    "duration_ms": 1086,
     "feed_items_seen": 10,
     "items_in_window": 10,
     "relevant_items": 3,
-    "candidates_found": 3,
+    "candidates_found": 2,
     "error": null,
-    "checked_at": "2026-12-23T20:31:52.914Z"
+    "checked_at": "2026-12-24T12:01:28.010Z"
   },
   {
     "source": "Global Mining Review",
     "url": "https://www.globalminingreview.com/rss/globalminingreview.xml",
     "ok": false,
-    "duration_ms": 958,
+    "duration_ms": 1159,
     "feed_items_seen": 0,
     "items_in_window": 0,
     "relevant_items": 0,
     "candidates_found": 0,
     "error": "HTTP 404",
-    "checked_at": "2026-12-23T20:31:52.914Z"
+    "checked_at": "2026-12-24T12:01:28.010Z"
   },
   {
     "source": "MINING.COM",
     "url": "https://mining.com/feed/",
     "ok": false,
-    "duration_ms": 816,
+    "duration_ms": 1064,
     "feed_items_seen": 0,
     "items_in_window": 0,
     "relevant_items": 0,
     "candidates_found": 0,
     "error": "HTTP 403",
-    "checked_at": "2026-12-23T20:31:52.914Z"
+    "checked_at": "2026-12-24T12:01:28.010Z"
   },
   {
     "source": "Container News",
     "url": "https://container-news.com/feed/",
     "ok": true,
-    "duration_ms": 943,
+    "duration_ms": 1239,
     "feed_items_seen": 10,
     "items_in_window": 10,
     "relevant_items": 0,
     "candidates_found": 0,
     "error": null,
-    "checked_at": "2026-12-23T20:31:52.914Z"
+    "checked_at": "2026-12-24T12:01:28.010Z"
   },
   {
     "source": "Future Farming",
     "url": "https://www.futurefarming.com/feed/",
     "ok": true,
-    "duration_ms": 1996,
+    "duration_ms": 2606,
     "feed_items_seen": 15,
     "items_in_window": 6,
     "relevant_items": 1,
     "candidates_found": 1,
     "error": null,
-    "checked_at": "2026-12-23T20:31:52.914Z"
+    "checked_at": "2026-12-24T12:01:28.010Z"
   },
   {
     "source": "profi",
     "url": "https://www.profi.co.uk/feed/",
     "ok": true,
-    "duration_ms": 1845,
+    "duration_ms": 1861,
     "feed_items_seen": 10,
-    "items_in_window": 7,
-    "relevant_items": 2,
-    "candidates_found": 2,
+    "items_in_window": 10,
+    "relevant_items": 0,
+    "candidates_found": 0,
     "error": null,
-    "checked_at": "2026-12-23T20:31:52.914Z"
+    "checked_at": "2026-12-24T12:01:28.010Z"
   },
   {
     "source": "The Maritime Executive",
     "url": "https://maritime-executive.com/articles.rss",
     "ok": true,
-    "duration_ms": 1001,
+    "duration_ms": 1197,
     "feed_items_seen": 15,
     "items_in_window": 15,
     "relevant_items": 0,
     "candidates_found": 0,
     "error": null,
-    "checked_at": "2026-12-23T20:31:52.914Z"
+    "checked_at": "2026-12-24T12:01:28.010Z"
   },
   {
     "source": "Marine Insight",
     "url": "https://www.marineinsight.com/feed/",
     "ok": true,
-    "duration_ms": 1051,
+    "duration_ms": 1163,
     "feed_items_seen": 15,
     "items_in_window": 15,
     "relevant_items": 0,
     "candidates_found": 0,
     "error": null,
-    "checked_at": "2026-12-23T20:31:52.914Z"
+    "checked_at": "2026-12-24T12:01:28.010Z"
   },
   {
     "source": "Airport Suppliers",
     "url": "https://www.airport-suppliers.com/feed/",
     "ok": true,
-    "duration_ms": 1116,
+    "duration_ms": 1290,
     "feed_items_seen": 10,
     "items_in_window": 0,
     "relevant_items": 0,
     "candidates_found": 0,
     "error": null,
-    "checked_at": "2026-12-23T20:31:52.914Z"
+    "checked_at": "2026-12-24T12:01:28.010Z"
   },
   {
     "source": "Fluid Power Journal",
     "url": "https://www.fluidpowerjournal.com/feed/",
     "ok": false,
-    "duration_ms": 1081,
+    "duration_ms": 1238,
     "feed_items_seen": 0,
     "items_in_window": 0,
     "relevant_items": 0,
     "candidates_found": 0,
     "error": "HTTP 403",
-    "checked_at": "2026-12-23T20:31:52.914Z"
+    "checked_at": "2026-12-24T12:01:28.010Z"
   },
   {
     "source": "Sanayi Gazetesi",
     "url": "https://sanayigazetesi.com.tr/feed/",
     "ok": true,
-    "duration_ms": 4792,
+    "duration_ms": 3684,
     "feed_items_seen": 15,
     "items_in_window": 15,
     "relevant_items": 0,
     "candidates_found": 0,
     "error": null,
-    "checked_at": "2026-12-23T20:31:52.914Z"
+    "checked_at": "2026-12-24T12:01:28.010Z"
   },
   {
     "source": "İMDER",
     "url": "https://imder.org.tr/feed/",
     "ok": true,
-    "duration_ms": 7090,
+    "duration_ms": 2116,
     "feed_items_seen": 10,
     "items_in_window": 0,
     "relevant_items": 0,
     "candidates_found": 0,
     "error": null,
-    "checked_at": "2026-12-23T20:31:52.914Z"
+    "checked_at": "2026-12-24T12:01:28.010Z"
   },
   {
     "source": "Makina Market",
     "url": "https://makina-market.com.tr/feed/",
     "ok": true,
-    "duration_ms": 3008,
+    "duration_ms": 3167,
     "feed_items_seen": 10,
-    "items_in_window": 3,
+    "items_in_window": 4,
     "relevant_items": 0,
     "candidates_found": 0,
     "error": null,
-    "checked_at": "2026-12-23T20:31:52.914Z"
+    "checked_at": "2026-12-24T12:01:28.010Z"
   },
   {
     "source": "LHT",
     "url": "https://www.lht.com.tr/feed/",
     "ok": true,
-    "duration_ms": 2797,
+    "duration_ms": 3705,
     "feed_items_seen": 10,
     "items_in_window": 2,
     "relevant_items": 0,
     "candidates_found": 0,
     "error": null,
-    "checked_at": "2026-12-23T20:31:52.914Z"
+    "checked_at": "2026-12-24T12:01:28.010Z"
   },
   {
     "source": "PLATFORMDER",
     "url": "https://www.platformder.org.tr/feed/",
     "ok": true,
-    "duration_ms": 3098,
+    "duration_ms": 3364,
     "feed_items_seen": 10,
     "items_in_window": 1,
     "relevant_items": 0,
     "candidates_found": 0,
     "error": null,
-    "checked_at": "2026-12-23T20:31:52.914Z"
+    "checked_at": "2026-12-24T12:01:28.010Z"
   },
   {
     "source": "Getman",
     "url": "https://getman.com/category/news-announcements/feed/",
     "ok": true,
-    "duration_ms": 5779,
+    "duration_ms": 2230,
     "feed_items_seen": 5,
     "items_in_window": 0,
     "relevant_items": 0,
     "candidates_found": 0,
     "error": null,
-    "checked_at": "2026-12-23T20:31:52.914Z"
+    "checked_at": "2026-12-24T12:01:28.010Z"
   },
   {
     "source": "Madencilik Türkiye",
     "url": "https://madencilikturkiye.com/feed/",
     "ok": true,
-    "duration_ms": 2418,
+    "duration_ms": 2394,
     "feed_items_seen": 10,
-    "items_in_window": 3,
+    "items_in_window": 6,
     "relevant_items": 1,
     "candidates_found": 1,
     "error": null,
-    "checked_at": "2026-12-23T20:31:52.914Z"
+    "checked_at": "2026-12-24T12:01:28.010Z"
   },
   {
     "source": "Türkiye Madenciler Derneği",
     "url": "https://turkiyemadencilerdernegi.org.tr/feed/",
     "ok": true,
-    "duration_ms": 4991,
+    "duration_ms": 4196,
     "feed_items_seen": 15,
     "items_in_window": 0,
     "relevant_items": 0,
     "candidates_found": 0,
     "error": null,
-    "checked_at": "2026-12-23T20:31:52.914Z"
+    "checked_at": "2026-12-24T12:01:28.010Z"
   },
   {
     "source": "Vinç & Platform",
     "url": "https://vincveplatform.com/feed/",
     "ok": true,
-    "duration_ms": 2798,
+    "duration_ms": 2830,
     "feed_items_seen": 10,
-    "items_in_window": 0,
+    "items_in_window": 1,
     "relevant_items": 0,
     "candidates_found": 0,
     "error": null,
-    "checked_at": "2026-12-23T20:31:52.914Z"
+    "checked_at": "2026-12-24T12:01:28.010Z"
   },
   {
     "source": "TARMAKBİR",
     "url": "https://tarmakbir.org/feed/",
     "ok": true,
-    "duration_ms": 3654,
+    "duration_ms": 3714,
     "feed_items_seen": 10,
     "items_in_window": 0,
     "relevant_items": 0,
     "candidates_found": 0,
     "error": null,
-    "checked_at": "2026-12-23T20:31:52.914Z"
+    "checked_at": "2026-12-24T12:01:28.010Z"
   },
   {
     "source": "TARMAKDER",
     "url": "https://tarmakder.org.tr/feed/",
     "ok": true,
-    "duration_ms": 3806,
+    "duration_ms": 3706,
     "feed_items_seen": 10,
     "items_in_window": 0,
     "relevant_items": 0,
     "candidates_found": 0,
     "error": null,
-    "checked_at": "2026-12-23T20:31:52.914Z"
+    "checked_at": "2026-12-24T12:01:28.010Z"
   },
   {
     "source": "YATED",
     "url": "https://yated.org.tr/feed/",
     "ok": true,
-    "duration_ms": 4182,
+    "duration_ms": 4447,
     "feed_items_seen": 10,
     "items_in_window": 0,
     "relevant_items": 0,
     "candidates_found": 0,
     "error": null,
-    "checked_at": "2026-12-23T20:31:52.914Z"
+    "checked_at": "2026-12-24T12:01:28.010Z"
   },
   {
     "source": "ARÜSDER",
     "url": "https://www.arusder.org.tr/feed/",
     "ok": true,
-    "duration_ms": 5835,
+    "duration_ms": 5097,
     "feed_items_seen": 10,
     "items_in_window": 0,
     "relevant_items": 0,
     "candidates_found": 0,
     "error": null,
-    "checked_at": "2026-12-23T20:31:52.914Z"
+    "checked_at": "2026-12-24T12:01:28.010Z"
   },
   {
     "source": "Boom Makina",
     "url": "https://boom.com.tr/feed/",
     "ok": true,
-    "duration_ms": 8048,
+    "duration_ms": 4694,
     "feed_items_seen": 7,
     "items_in_window": 1,
     "relevant_items": 1,
     "candidates_found": 1,
     "error": null,
-    "checked_at": "2026-12-23T20:31:52.914Z"
+    "checked_at": "2026-12-24T12:01:28.010Z"
   }
 ]
