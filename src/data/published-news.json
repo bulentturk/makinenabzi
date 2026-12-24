@@ -1,5 +1,327 @@
 [
   {
+    "id": "2ed870e1551880ba",
+    "slug": "liebherr-lr13000-spmt-karsi-agirlik",
+    "title": "Liebherr LR 13000'de SPMT karşı ağırlık çözümü seri üretime hazır",
+    "dek": "3.000 ton sınıfındaki paletli vinçte, kendinden tahrikli modüler taşıyıcılar doğrudan vinç kontrol sisteminden yönetiliyor.",
+    "summary": "Liebherr, LR 13000 için SPMT (kendinden tahrikli modüler taşıyıcı) modüllerinden oluşan bir hareketli balast çözümünü duyurdu. Modüller vincin hareketlerini kontrol sistemi üzerinden takip ediyor. Üretici, testlerin başarıyla tamamlandığını ve çözümün seri üretime hazır olduğunu bildirdi.",
+    "why_it_matters": "Hareketli balastın vinçle koordinasyonu operatörler arasındaki ek kumanda ihtiyacını azaltabilir. Bildirilen kapasite avantajı her kaldırışta geçerli değildir; seçilen konfigürasyon ve yük çizelgesi belirleyicidir.",
+    "key_facts": [
+      "LR 13000: 3.000 ton sınıfı paletli vinç.",
+      "SPMT modülleri vinç kumandası üzerinden kontrol ediliyor.",
+      "Belirli konfigürasyonlarda geleneksel balast paletine göre %30'dan fazla kapasite artışı mümkün."
+    ],
+    "format": "haber",
+    "sector": "is-makinalari",
+    "subsector": null,
+    "technologies": [
+      "elektronik-telematik"
+    ],
+    "tags": [
+      "Liebherr",
+      "LR 13000",
+      "SPMT",
+      "vinç",
+      "balast"
+    ],
+    "source_name": "Liebherr Newsroom",
+    "source_url": "https://www.liebherr.com/en-int/n/liebherr-lr-13000-spmt-solution-as-a-ballast-wagon-makes-heavy-lift-operations-even-more-efficient-308353-3935641",
+    "source_published_at": "2026-12-22T00:00:00.000Z",
+    "site_published_at": "2026-12-24T21:32:21.256Z",
+    "hero_image": "",
+    "publish_mode": "approved"
+  },
+  {
+    "id": "05ce487e8bc803f4",
+    "slug": "epiroc-dm75-sp-tek-gecisli-sondaj",
+    "title": "Epiroc, DM75 SP tek geçişli döner sondaj makinesini tanıttı",
+    "dek": "Mevcut DM75 platformuna dayanan yeni model, Ocak 2027'den itibaren dizel veya elektrikli güç seçenekleriyle sunulacak.",
+    "summary": "Epiroc, açık ocak madenciliğinde patlatma deliği açmaya yönelik DM75 SP modelini duyurdu. Tek geçişli döner sondaj konfigürasyonu, farklı delik ihtiyaçlarına göre DM75 ailesindeki seçenekleri genişletiyor. Üretici 270 mm'ye kadar delik çapı ve 18,5 metreye kadar sondaj derinliği bildiriyor.",
+    "why_it_matters": "Uygun delik geometrisinde tek geçiş, çubuk ekleme ihtiyacını azaltarak çevrim süresini etkileyebilir. Uygulamadaki verim kaya yapısı, delik derinliği ve çalışma koşullarına göre değerlendirilmelidir.",
+    "key_facts": [
+      "Ocak 2027'den itibaren satışa sunulması planlanıyor.",
+      "Dizel veya elektrikli güç seçeneği.",
+      "Üretici verisine göre azami 270 mm çap ve 18,5 m derinlik."
+    ],
+    "format": "haber",
+    "sector": "madencilik",
+    "subsector": null,
+    "technologies": [
+      "elektrifikasyon",
+      "elektronik-telematik"
+    ],
+    "tags": [
+      "Epiroc",
+      "DM75 SP",
+      "açık ocak",
+      "sondaj"
+    ],
+    "source_name": "Epiroc Newsroom",
+    "source_url": "https://www.epiroc.com/en-tz/newsroom/2026/epiroc-releases-dm75-sp-single-pass-dm75",
+    "source_published_at": "2026-12-22T00:00:00.000Z",
+    "site_published_at": "2026-12-24T21:32:21.256Z",
+    "hero_image": "",
+    "publish_mode": "approved"
+  },
+  {
+    "id": "8e99287c94d0afdc",
+    "slug": "robosense-safety-airy-3d-emniyet-lidar",
+    "title": "RoboSense, Safety Airy 3D emniyet LiDAR'ını piyasaya sundu",
+    "dek": "Üretici, tek sensörde üç boyutlu koruma alanı izleme ve navigasyon sağladığını, teslimatların başladığını bildirdi.",
+    "summary": "RoboSense, Safety Airy ürününün lansmanını 22 Aralık'ta duyurdu; basın açıklaması 23 Aralık'ta yayımlandı. Üreticiye göre sensör TÜV Rheinland fonksiyonel güvenlik sertifikasyonu kapsamında Type 3, PL d/Kategori 3 ve SIL 2 gereklerini karşılıyor. Özellikle hareketli endüstriyel robotlarda farklı yüksekliklerdeki engelleri izlemek üzere geliştirildi.",
+    "why_it_matters": "Üç boyutlu koruma alanı, tek düzlemli algılamanın kaçırabileceği çıkıntıları değerlendirmeye yardımcı olabilir. Sensörün sertifikasyonu tüm makinenin güvenlik fonksiyonunu otomatik olarak sertifikalandırmaz; alan, duruş mesafesi ve entegrasyon ayrıca doğrulanmalıdır.",
+    "key_facts": [
+      "Üretici, müşteri teslimatlarının başladığını bildiriyor.",
+      "PL d/Kategori 3 ve SIL 2 bileşen sertifikasyonu üreticinin beyanıdır.",
+      "Navigasyon algılama menzili ile emniyet koruma alanı farklıdır."
+    ],
+    "format": "haber",
+    "sector": "is-makinalari",
+    "subsector": null,
+    "technologies": [
+      "fonksiyonel-guvenlik",
+      "otonomi-ai",
+      "elektronik-telematik"
+    ],
+    "tags": [
+      "RoboSense",
+      "Safety Airy",
+      "LiDAR",
+      "fonksiyonel güvenlik",
+      "mobil robot"
+    ],
+    "source_name": "RoboSense (basın açıklaması)",
+    "source_url": "https://www.prnewswire.com/news-releases/robosense-launches-safety-airy-the-worlds-first-3d-safety-lidar-certified-by-tuv-rheinland-302974308.html",
+    "source_published_at": "2026-12-23T00:00:00.000Z",
+    "site_published_at": "2026-12-24T21:32:21.256Z",
+    "hero_image": "",
+    "publish_mode": "approved"
+  },
+  {
+    "id": "e12b38add945bc8d",
+    "slug": "nishimatsu-donut-robotics-ekskavator-humanoid",
+    "title": "Nishimatsu ve Donut Robotics, ekskavatör kumanda eden humanoid geliştirecek",
+    "dek": "Japonya'daki iş birliği, mevcut makineleri değiştirmeden robotla kumanda etme yaklaşımını araştırıyor.",
+    "summary": "Nishimatsu Construction, Donut Robotics ile sermaye ve iş ortaklığı anlaşması imzaladığını açıkladı. İlk hedeflerden biri humanoid robotlar için mevcut ekskavatörlerin kazı ve yükleme işlerinde kullanılabilecek bir yapay zekâ modeli geliştirmek. Sınırlı koşullardaki doğrulamalar ve gerçek makine testlerinden sonra 2027 mali yılında saha uygulaması hedefleniyor.",
+    "why_it_matters": "Mevcut ekipmanın mekanik kumandalarını kullanabilen robot yaklaşımı, eski makine parkını otomasyona dahil etme potansiyeli taşıyor. Bu aşamada proje geliştirme planıdır; güvenli ticari kullanımın gösterildiği anlamına gelmez.",
+    "key_facts": [
+      "Anlaşma 21 Aralık 2026'da duyuruldu.",
+      "Mevcut ekskavatörler hedefleniyor.",
+      "Saha uygulaması için hedef 2027 mali yılı; henüz devreye alındığı bildirilmedi."
+    ],
+    "format": "haber",
+    "sector": "is-makinalari",
+    "subsector": null,
+    "technologies": [
+      "otonomi-ai"
+    ],
+    "tags": [
+      "Nishimatsu",
+      "Donut Robotics",
+      "humanoid",
+      "ekskavatör",
+      "otomasyon"
+    ],
+    "source_name": "Nishimatsu Construction",
+    "source_url": "https://www.nishimatsu.co.jp/news/2026/ai_2.html",
+    "source_published_at": "2026-12-21T00:00:00.000Z",
+    "site_published_at": "2026-12-24T21:32:21.256Z",
+    "hero_image": "",
+    "publish_mode": "approved"
+  },
+  {
+    "id": "0d62cabaada914bd",
+    "slug": "sigma-lithium-sany-maden-filosu",
+    "title": "Sigma Lithium, Brezilya'daki maden filosunu SANY ile büyütüyor",
+    "dek": "Grota do Cirilo için 15 adet 75 ton taşıma kapasiteli kamyon ve üç adet 100 ton sınıfı ekskavatör planlandı.",
+    "summary": "Sigma Lithium, 2027 üretim artışına hazırlık amacıyla Grota do Cirilo tesisinde SANY filosunu yenileyeceğini duyurdu. SKT110S kamyonlar önceki 60 tonluk kamyonların yerine 75 ton taşıma kapasitesi sunuyor. Üç SY980H ekskavatör de 100 ton sınıfına geçişi sağlıyor. İşletme, tüm filonun Ocak 2027'de hizmete başlamasını bekliyor.",
+    "why_it_matters": "Bir kamyonun nominal taşıma kapasitesindeki artış, çevrim başına taşınan malzeme potansiyelini yükseltir. Gerçek maliyet ve üretim etkisi yükleme-boşaltma sürelerine, yol koşullarına ve bakım planına bağlıdır.",
+    "key_facts": [
+      "15 SANY SKT110S kamyon: her biri 75 ton taşıma kapasitesi (önceki 60 ton).",
+      "Üç SANY SY980H: 100 ton sınıfı ekskavatör.",
+      "Tam filonun Ocak 2027'de hizmete girmesi hedefleniyor."
+    ],
+    "format": "haber",
+    "sector": "madencilik",
+    "subsector": null,
+    "technologies": [
+      "elektronik-telematik"
+    ],
+    "tags": [
+      "Sigma Lithium",
+      "SANY",
+      "SKT110S",
+      "SY980H",
+      "maden filosu"
+    ],
+    "source_name": "Sigma Lithium",
+    "source_url": "https://sigmalithiumcorp.com/sigma-lithium-upgrades-mining-fleet-with-sany-to-support-2027-production-ramp-up/",
+    "source_published_at": "2026-12-17T00:00:00.000Z",
+    "site_published_at": "2026-12-24T21:32:21.256Z",
+    "hero_image": "",
+    "publish_mode": "approved"
+  },
+  {
+    "id": "090c79d97b127cbe",
+    "slug": "flux-power-moduler-forklift-sarj-cihazi",
+    "title": "Flux Power, 5–16 kW modüler forklift şarj cihazlarını satışa sundu",
+    "dek": "24, 36, 48 ve 80 V batarya uygulamalarına yönelik altı model, isteğe bağlı lityum CAN entegrasyonu sunuyor.",
+    "summary": "Flux Power, forklift filoları için yüksek frekanslı şarj cihazı ailesini tanıttı ve satışa hazır olduğunu bildirdi. Altı model 480 V üç fazlı girişte 5–16 kW güç seçenekleri sunuyor; ürün, değişen filo ihtiyaçlarına göre sahada güç modülü eklenebilecek şekilde tasarlanmış.",
+    "why_it_matters": "Modüler tasarım, filo büyüdüğünde tüm şarj cihazını değiştirmeden kapasiteyi artırmayı mümkün kılabilir. Her batarya için BMS iletişimi, şarj profili ve tesisin elektrik altyapısı ayrı doğrulanmalı.",
+    "key_facts": [
+      "24/36/48/80 V forklift bataryaları için.",
+      "480 V üç fazlı girişte 5–16 kW, 320 A'e kadar çıkış.",
+      "Lityum batarya ile CAN iletişimi opsiyonel."
+    ],
+    "format": "haber",
+    "sector": "elektrifikasyon",
+    "subsector": null,
+    "technologies": [
+      "elektrifikasyon",
+      "elektronik-telematik"
+    ],
+    "tags": [
+      "Flux Power",
+      "forklift",
+      "batarya",
+      "şarj cihazı",
+      "CAN"
+    ],
+    "source_name": "Flux Power",
+    "source_url": "https://ir.fluxpower.com/news-events/press-releases/detail/251/flux-power-expands-its-energy-ecosystem-with-launch-of",
+    "source_published_at": "2026-12-21T00:00:00.000Z",
+    "site_published_at": "2026-12-24T21:32:21.256Z",
+    "hero_image": "",
+    "publish_mode": "approved"
+  },
+  {
+    "id": "fff08d9c02d35130",
+    "slug": "hai-robotics-transsystem-polonya-depo-otomasyonu",
+    "title": "Hai Robotics ve Transsystem, Polonya'da 60 robotlu depo projesi üstlendi",
+    "dek": "Otomotiv yedek parça dağıtım merkezinde raflara tırmanan HaiClimber robotlar kullanılacak.",
+    "summary": "Hai Robotics ve Transsystem, Polonyalı bir teknik parça ve otomotiv yedek parça dağıtıcısı için ilk ortak depo otomasyonu projesini duyurdu. Projede çift derinlikli depolama düzenine sahip HaiPick Climb çözümüyle 60 robot kullanılması öngörülüyor. Teslimat 2027'nin ikinci yarısına planlanıyor.",
+    "why_it_matters": "Yedek parça depolarında yoğun depolama ile farklı sipariş kalemlerine erişim arasındaki denge önemlidir. Çözümün gerçek toplama hızı ve kapasite performansı tesis devreye alındığında ölçülmelidir.",
+    "key_facts": [
+      "60 adet HaiClimber robot planlanıyor.",
+      "Çift derinlikli yüksek yoğunluklu depolama.",
+      "Teslimat hedefi: 2027'nin ikinci yarısı."
+    ],
+    "format": "haber",
+    "sector": "is-makinalari",
+    "subsector": null,
+    "technologies": [
+      "otonomi-ai",
+      "elektronik-telematik"
+    ],
+    "tags": [
+      "Hai Robotics",
+      "Transsystem",
+      "depo otomasyonu",
+      "yedek parça",
+      "robot"
+    ],
+    "source_name": "Hai Robotics",
+    "source_url": "https://www.hairobotics.com/news/transsystem-and-hai-robotics-announce-first-joint-warehouse-automation-project-poland",
+    "source_published_at": "2026-12-23T00:00:00.000Z",
+    "site_published_at": "2026-12-24T21:32:21.256Z",
+    "hero_image": "",
+    "publish_mode": "approved"
+  },
+  {
+    "id": "807a5a584b6f8fdb",
+    "slug": "kawasaki-pw1100g-sivil-ucak-motoru-bakim",
+    "title": "Kawasaki, PW1100G-JM sivil uçak motoru bakım faaliyetini başlattı",
+    "dek": "Japonya'da söküm, onarım ve montaj Kobe'de; teslimat öncesi motor testleri Akashi'de gerçekleştirilecek.",
+    "summary": "Kawasaki Heavy Industries, Airbus A320neo ailesinde kullanılan PW1100G-JM sivil uçak motoruna yönelik bakım, onarım ve revizyon (MRO) hizmetinin Aralık ayında başladığını bildirdi. Şirket 2031 mali yılı itibarıyla yılda en az 50 motorun bakımını hedefliyor.",
+    "why_it_matters": "Endüstriyel bakım ve montaj yönetimi açısından dikkat çeken konu, söküm ve yeniden montaj süreçlerinin ayrı test altyapısıyla tamamlanması. Bu haber yer destek ekipmanı değil, sivil havacılıkta bakım ve üretim süreçlerine ilişkin bir örnektir.",
+    "key_facts": [
+      "Faaliyetin Aralık 2026'da başladığı bildirildi.",
+      "Motor söküm, inceleme, onarım ve yeniden montaj: Seishin Works, Kobe.",
+      "2031 mali yılı hedefi yılda en az 50 motor."
+    ],
+    "format": "haber",
+    "sector": "is-makinalari",
+    "subsector": null,
+    "technologies": [],
+    "tags": [
+      "Kawasaki",
+      "PW1100G-JM",
+      "sivil havacılık",
+      "MRO",
+      "bakım",
+      "montaj"
+    ],
+    "source_name": "Kawasaki Heavy Industries",
+    "source_url": "https://global.kawasaki.com/en/corp/newsroom/news/detail/?f=20261221_7526",
+    "source_published_at": "2026-12-21T00:00:00.000Z",
+    "site_published_at": "2026-12-24T21:32:21.256Z",
+    "hero_image": "",
+    "publish_mode": "approved"
+  },
+  {
+    "id": "cfb164b384c6b105",
+    "slug": "amns-india-hazira-otomotiv-celik-kompleksi",
+    "title": "AM/NS India, Hazira otomotiv çeliği kompleksini devreye aldı",
+    "dek": "Hindistan'daki özel otomotiv çeliği üretim altyapısında 2024–2026 dönemindeki kademeli yatırımlar tamamlandı.",
+    "summary": "ArcelorMittal Nippon Steel India, Gucerat eyaletindeki Hazira tesisinde gelişmiş otomotiv çeliği kompleksinin devreye alındığını 21 Aralık'ta duyurdu. Kompleks, otomotiv sektörüne yönelik özel kalite sac üretimini genişletiyor. Şirketin Temmuz 2025'te devreye aldığı galvaniz hattında 1.180 MPa'ya kadar ileri yüksek dayanımlı çelik üretim kabiliyeti zaten duyurulmuştu.",
+    "why_it_matters": "Yüksek dayanımlı çeliklerde yalnızca çekme dayanımı değil, şekillendirme, birleştirme, korozyon koruması ve tedarik edilebilir kaliteler de tasarım kararını belirler. Yatırım, malzeme tedariğinde yerel üretim seçeneğini artırmayı hedefliyor.",
+    "key_facts": [
+      "Hazira otomotiv çeliği kompleksi, 21 Aralık 2026 duyurusu.",
+      "İleri yüksek dayanımlı çelik için 1.180 MPa kabiliyeti, Temmuz 2025 galvaniz hattı duyurusuna dayanıyor.",
+      "Kompleks otomotiv odaklı; iş makineleri için belirli bir ürün onayı anlamına gelmiyor."
+    ],
+    "format": "haber",
+    "sector": "is-makinalari",
+    "subsector": null,
+    "technologies": [],
+    "tags": [
+      "AM/NS India",
+      "Hazira",
+      "AHSS",
+      "çelik",
+      "otomotiv",
+      "malzeme"
+    ],
+    "source_name": "AM/NS India",
+    "source_url": "https://www.amns.in/press-releases?press-release=amns-india-commissions-advanced-automotive-steel-complex-at-hazira",
+    "source_published_at": "2026-12-21T00:00:00.000Z",
+    "site_published_at": "2026-12-24T21:32:21.256Z",
+    "hero_image": "",
+    "publish_mode": "approved"
+  },
+  {
+    "id": "709c8e9daf3f2f62",
+    "slug": "eurazeo-secomea-endustriyel-uzaktan-erisim",
+    "title": "Eurazeo, endüstriyel uzaktan erişim sağlayıcısı Secomea için çoğunluk hissesi anlaşması imzaladı",
+    "dek": "Danimarkalı şirket, makine üreticileri ve sanayi tesisleri için güvenli uzaktan erişim çözümleri geliştiriyor.",
+    "summary": "Secomea, yatırım şirketi Eurazeo'nun çoğunluk hissesi edinmesi için bir anlaşma imzalandığını 22 Aralık'ta duyurdu. Secomea'nın kurucu ortağı ve CEO'su da yatırımda yer alacak. Duyuru imzalanan anlaşmaya ilişkin; işlemin tamamlandığı belirtilmiyor.",
+    "why_it_matters": "Uzaktan servis, saha erişimini kolaylaştırırken cihaz kimliği, yetki sınırları, kayıt ve müşteri ağından ayrıştırma gibi güvenlik gereksinimlerini beraberinde getirir. Yatırım, bu endüstriyel yazılım alanına yönelik ilgiyi gösteriyor.",
+    "key_facts": [
+      "Çoğunluk hissesi edinimi için anlaşma imzalandı.",
+      "Secomea Danimarka merkezli endüstriyel uzaktan erişim sağlayıcısı.",
+      "İşlemin tamamlanması duyurudan doğrulanmadı."
+    ],
+    "format": "haber",
+    "sector": "is-makinalari",
+    "subsector": null,
+    "technologies": [
+      "elektronik-telematik"
+    ],
+    "tags": [
+      "Secomea",
+      "Eurazeo",
+      "OT güvenliği",
+      "uzaktan servis",
+      "telematik"
+    ],
+    "source_name": "Secomea",
+    "source_url": "https://secomea.com/blog/product-updates/eurazeo-investment-secomea/",
+    "source_published_at": "2026-12-22T00:00:00.000Z",
+    "site_published_at": "2026-12-24T21:32:21.256Z",
+    "hero_image": "",
+    "publish_mode": "approved"
+  },
+  {
     "id": "a1306c2e67c3512e",
     "slug": "mattracks-tan-80-000-librelik-kamyonlar-icin-800m1a1-palet-sistemi",
     "title": "Mattracks'tan 80.000 Librelik Kamyonlar İçin 800M1A1 Palet Sistemi",
