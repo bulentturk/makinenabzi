@@ -1,5 +1,39 @@
 [
   {
+    "id": "a1306c2e67c3512e",
+    "slug": "mattracks-tan-80-000-librelik-kamyonlar-icin-800m1a1-palet-sistemi",
+    "title": "Mattracks'tan 80.000 Librelik Kamyonlar İçin 800M1A1 Palet Sistemi",
+    "dek": "Mattracks'ın yeni 800M1A1 sistemi, kar, çamur ve yumuşak zeminlerde ağır kamyonlara paletli geçiş kabiliyeti sunmayı hedefliyor.",
+    "summary": "Equipment World'ın aktardığı bilgilere göre Mattracks, tandem akslı kamyonlar için 800M1A1 adlı palet sistemi duyurdu. Sistemin, tam yüklü kamyonun ağırlığını daha geniş bir zemine dağıtarak kar, çamur ve yumuşak zemin koşullarında çalışma olanağı sağlaması hedefleniyor.\n\nKaynak metninde belirtilen ilk teknik veri, 800M1A1'in ağırlığı 80.000 libreye kadar olabilen tam yüklü tandem akslı kamyonlar üzerinde zemin basıncını 6,9 psi seviyesine indirmesidir.",
+    "why_it_matters": "Zemin basıncının düşürülmesi, ağır kamyonların yumuşak yüzeylerde gömülme ve çekiş kaybı riskini azaltabilecek bir yürüyüş grubu farkıdır. Bununla birlikte ürünün farklı tonaj, hız, zemin ve çalışma koşullarında doğrulanmış performansı konusunda daha fazla teknik veri gerekir.",
+    "key_facts": [
+      "Mattracks 800M1A1 palet sistemi ağır kamyonlara yönelik olarak duyuruldu.",
+      "Tam yüklü tandem akslı kamyonun ağırlığının 80.000 libre olduğu belirtiliyor.",
+      "Kaynak, zemin basıncının 6,9 psi olarak aktarılıyor.",
+      "Sistem kar, çamur ve yumuşak zeminlerde kullanım için sunuluyor."
+    ],
+    "format": "haber",
+    "sector": "is-makinalari",
+    "subsector": null,
+    "technologies": [
+      "yuruyus-guc-aktarma"
+    ],
+    "tags": [
+      "Mattracks",
+      "800M1A1",
+      "palet sistemi",
+      "yürüyüş grubu",
+      "yumuşak zemin",
+      "kamyon"
+    ],
+    "source_name": "Equipment World",
+    "source_url": "https://www.equipmentworld.com/trucks/article/16581454/mattracks-800m1a1-track-system-for-80000pound-trucks",
+    "source_published_at": "2026-12-21T17:05:00.000Z",
+    "site_published_at": "2026-12-24T13:45:52.780Z",
+    "hero_image": "",
+    "publish_mode": "automatic"
+  },
+  {
     "id": "4a35868c61926e98",
     "slug": "komatsu-ota-3d-sinir-kontrolu",
     "title": "Komatsu, mevcut ekskavatörlere OTA ile yeni 3D sınır ayarları getiriyor",

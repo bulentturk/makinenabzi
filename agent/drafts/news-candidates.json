@@ -3184,7 +3184,7 @@
   },
   {
     "id": "a1306c2e67c3512e",
-    "status": "drafted",
+    "status": "published",
     "title_original": "Convert Heavy Trucks to Tracks for Snow, Mud, Soft Soil With New Mattracks",
     "source_name": "Equipment World",
     "source_url": "https://www.equipmentworld.com/trucks/article/16581454/mattracks-800m1a1-track-system-for-80000pound-trucks",
@@ -3238,7 +3238,9 @@
         "6,9 psi değeri bağımsız saha testi olarak değil, kaynakta aktarılan sistem performansı iddiası olarak değerlendirilmelidir."
       ],
       "generated_at": "2026-12-23T20:32:43.060Z",
-      "generated_by": "github-models"
+      "generated_by": "github-models",
+      "review_result": "auto_published",
+      "reviewed_at": "2026-12-24T13:45:52.780Z"
     }
   },
   {
