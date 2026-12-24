@@ -808,6 +808,34 @@
     }
   },
   {
+    "id": "cf5a0a0514f90149",
+    "status": "candidate",
+    "title_original": "CiDi delivers first autonomous underground drill jumbo units",
+    "source_name": "International Mining",
+    "source_url": "https://im-mining.com/2026/12/24/cidi-delivers-first-autonomous-underground-drill-jumbo-units/",
+    "source_feed": "https://im-mining.com/feed/",
+    "published_at": "2026-12-24T19:57:00.000Z",
+    "discovered_at": "2026-12-24T20:31:21.070Z",
+    "sector": "madencilik",
+    "subsector": "yeraltı-madenciliği",
+    "technologies": [
+      "otonomi-ai"
+    ],
+    "relevance_score": 158,
+    "editorial_fit_score": 89,
+    "summary_source": "Recently, the first units of CiDi’s CT17-1S unmanned drill jumbo were delivered to customers. This is a key step for CiDi in extending its mine intelligence capabilities from open-pit transportation to underground tunnelling operations, and also marks it says a shift from manual close-range manual operation to unmanned operations in the underground rock drilling processes. The post CiDi delivers first autonomous underground drill jumbo units appeared first on International Mining.",
+    "editorial": {
+      "title_tr": "",
+      "dek_tr": "",
+      "summary_tr": "",
+      "why_it_matters_tr": "",
+      "seo_title": "",
+      "meta_description": "",
+      "hero_image": "",
+      "reviewed": false
+    }
+  },
+  {
     "id": "cf32eb011944696b",
     "status": "drafted",
     "title_original": "Stratum AI boosts crusher, processing performance at Coeur Mining",
@@ -3180,67 +3208,6 @@
       ],
       "generated_at": "2026-11-11T12:20:05.475Z",
       "generated_by": "github-models"
-    }
-  },
-  {
-    "id": "a1306c2e67c3512e",
-    "status": "published",
-    "title_original": "Convert Heavy Trucks to Tracks for Snow, Mud, Soft Soil With New Mattracks",
-    "source_name": "Equipment World",
-    "source_url": "https://www.equipmentworld.com/trucks/article/16581454/mattracks-800m1a1-track-system-for-80000pound-trucks",
-    "source_feed": "https://www.equipmentworld.com/feed/",
-    "published_at": "2026-12-21T17:05:00.000Z",
-    "discovered_at": "2026-12-23T20:31:45.873Z",
-    "sector": "is-makinalari",
-    "subsector": null,
-    "technologies": [
-      "yuruyus-guc-aktarma"
-    ],
-    "relevance_score": 153,
-    "editorial_fit_score": 77,
-    "summary_source": "The 800M1A1 system spreads out a fully loaded tandem-axle truck’s weight, reducing ground pressure to 6.9 psi for traversing soft...",
-    "editorial": {
-      "title_tr": "Mattracks'tan 80.000 Librelik Kamyonlar İçin 800M1A1 Palet Sistemi",
-      "dek_tr": "Mattracks'ın yeni 800M1A1 sistemi, kar, çamur ve yumuşak zeminlerde ağır kamyonlara paletli geçiş kabiliyeti sunmayı hedefliyor.",
-      "summary_tr": "Equipment World'ın aktardığı bilgilere göre Mattracks, tandem akslı kamyonlar için 800M1A1 adlı palet sistemi duyurdu. Sistemin, tam yüklü kamyonun ağırlığını daha geniş bir zemine dağıtarak kar, çamur ve yumuşak zemin koşullarında çalışma olanağı sağlaması hedefleniyor.\n\nKaynak metninde belirtilen ilk teknik veri, 800M1A1'in ağırlığı 80.000 libreye kadar olabilen tam yüklü tandem akslı kamyonlar üzerinde zemin basıncını 6,9 psi seviyesine indirmesidir.",
-      "why_it_matters_tr": "Zemin basıncının düşürülmesi, ağır kamyonların yumuşak yüzeylerde gömülme ve çekiş kaybı riskini azaltabilecek bir yürüyüş grubu farkıdır. Bununla birlikte ürünün farklı tonaj, hız, zemin ve çalışma koşullarında doğrulanmış performansı konusunda daha fazla teknik veri gerekir.",
-      "seo_title": "Mattracks 800M1A1: Ağır Kamyonlar İçin Yeni Palet Sistemi",
-      "meta_description": "Mattracks 800M1A1 palet sistemi, ağır kamyonlarda zemin basıncını 6,9 psi'ye indirerek yumuşak zeminlerde kullanım hedefliyor.",
-      "hero_image": "",
-      "reviewed": false,
-      "key_facts": [
-        "Mattracks 800M1A1 palet sistemi ağır kamyonlara yönelik olarak duyuruldu.",
-        "Tam yüklü tandem akslı kamyonun ağırlığının 80.000 libre olduğu belirtiliyor.",
-        "Kaynak, zemin basıncının 6,9 psi olarak aktarılıyor.",
-        "Sistem kar, çamur ve yumuşak zeminlerde kullanım için sunuluyor."
-      ],
-      "suggested_tags": [
-        "Mattracks",
-        "800M1A1",
-        "palet sistemi",
-        "yürüyüş grubu",
-        "yumuşak zemin",
-        "kamyon"
-      ],
-      "suggested_sector": "is-makinalari",
-      "editorial_format": "haber",
-      "suggested_technologies": [
-        "yuruyus-guc-aktarma"
-      ],
-      "source_facts_used": [
-        "Kaynak, 800M1A1 palet sistemini ağır kamyonlara yönelik yeni bir çözüm olarak özetliyor.",
-        "Kaynak, tam yüklü tandem akslı kamyonlar için 6,9 psi zemin basıncı değerini veriyor.",
-        "Kaynak metni, sistemin kar, çamur ve yumuşak zeminlerde kullanımına değiniyor."
-      ],
-      "uncertainty_notes": [
-        "Kaynağın erişilemeyen tam sayfası nedeniyle 80.000 librelik sınırın ürünü tamamını mı yoksa örnek yük durumunu mı ilgilendirdiği doğrulanamadı.",
-        "Nominal palet ölçüsü, ağırlık, hız sınırı, donanım gereksinimleri ve saha performansı için birincil Mattracks bilgisi doğrulanmalı.",
-        "6,9 psi değeri bağımsız saha testi olarak değil, kaynakta aktarılan sistem performansı iddiası olarak değerlendirilmelidir."
-      ],
-      "generated_at": "2026-12-23T20:32:43.060Z",
-      "generated_by": "github-models",
-      "review_result": "auto_published",
-      "reviewed_at": "2026-12-24T13:45:52.780Z"
     }
   },
   {
