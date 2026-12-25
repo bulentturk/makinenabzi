@@ -638,7 +638,7 @@
   },
   {
     "id": "d7efc2176ed80985",
-    "status": "drafted",
+    "status": "published",
     "title_original": "Cummins F4.5 for the CLAAS ARION 4 CMATIC TotY 2027",
     "source_name": "Powertrain International Off-Highway",
     "source_url": "https://www.powertraininternationalweb.com/off-highway/cummins-f4-5-claas/",
@@ -690,7 +690,9 @@
         "Saha testi ve performans sonuçları bağımsız olarak doğrulanmış veri şeklinde sunulmamalı."
       ],
       "generated_at": "2026-11-25T23:32:53.143Z",
-      "generated_by": "github-models"
+      "generated_by": "github-models",
+      "review_result": "auto_published",
+      "reviewed_at": "2026-12-25T13:39:27.710Z"
     }
   },
   {

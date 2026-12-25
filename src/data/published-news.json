@@ -1,5 +1,39 @@
 [
   {
+    "id": "d7efc2176ed80985",
+    "slug": "cummins-f4-5-structural-claas-arion-4-cmatic-te",
+    "title": "Cummins F4.5 Structural, CLAAS ARION 4 CMATIC’te",
+    "dek": "CLAAS ARION 4 CMATIC’e entegre edilen Cummins F4.5 Structural, motor bloğu, yağ karteri ve dişli muhafazasını traktörün taşıyıcı yapısının parçası olarak kullanıyor. Kaynakta motor için 96–118 kW güç aralığı ve Stage V sertifikası bildiriliyor.",
+    "summary": "Powertrain International’ın haberine göre F4.5 Structural motor, yeni CLAAS ARION 4 CMATIC traktörde tanıtıldı. Motorun dökme demir bloğu, yağ karteri ve dişli muhafazası şasi yapısına entegre ediliyor; kaynak bu düzenin ağırlığı ve parça karmaşıklığını azaltmaya yardımcı olduğunu aktarıyor.\n\nDört silindirli motorun güç aralığı traktör konfigürasyonuna bağlı olarak 96–118 kW, tepe torku ise 646 Nm olarak veriliyor. Kaynakta ayrıca Stage V sertifikası, ortak hatlı yakıt sistemi ve 600 saate kadar yağ değişim aralığı belirtiliyor; bakım aralığı için koşulların geçerli olduğu not ediliyor.",
+    "why_it_matters": "Taşıyıcı yapıya entegre motor tasarımı, traktör üreticilerine yerleşim, ağırlık ve ön tekerlek hareket alanı üzerinde farklı tasarım seçenekleri sunabilir. Bu örnekteki güç ve bakım verileri üretici kaynaklı iddialar olarak değerlendirilmeli; saha performansı hakkında bağımsız sonuç sunulmuyor.",
+    "key_facts": [
+      "Cummins F4.5 Structural motor, CLAAS ARION 4 CMATIC traktörde kullanılıyor.",
+      "Motor bloğu, yağ karteri ve dişli muhafazası traktörün taşıyıcı yapısına entegre ediliyor.",
+      "Kaynakta konfigürasyona bağlı 96–118 kW güç ve 646 Nm tepe torku bildiriliyor.",
+      "Motor Stage V sertifikalı olarak tanımlanıyor."
+    ],
+    "format": "haber",
+    "sector": "tarim",
+    "subsector": null,
+    "technologies": [
+      "yuruyus-guc-aktarma",
+      "emisyon-stage-v"
+    ],
+    "tags": [
+      "Cummins",
+      "CLAAS",
+      "ARION 4 CMATIC",
+      "tarım traktörü",
+      "Stage V motor"
+    ],
+    "source_name": "Powertrain International Off-Highway",
+    "source_url": "https://www.powertraininternationalweb.com/off-highway/cummins-f4-5-claas/",
+    "source_published_at": "2026-11-25T17:10:11.000Z",
+    "site_published_at": "2026-12-25T13:39:27.710Z",
+    "hero_image": "",
+    "publish_mode": "automatic"
+  },
+  {
     "id": "2ed870e1551880ba",
     "slug": "liebherr-lr13000-spmt-karsi-agirlik",
     "title": "Liebherr LR 13000'de SPMT karşı ağırlık çözümü seri üretime hazır",
