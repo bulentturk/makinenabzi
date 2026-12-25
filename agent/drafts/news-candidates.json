@@ -808,7 +808,7 @@
   },
   {
     "id": "212d59f26fc26365",
-    "status": "candidate",
+    "status": "drafted",
     "title_original": "XCMG’s battery electric XDE150ES water truck in focus in the Pilbara",
     "source_name": "International Mining",
     "source_url": "https://im-mining.com/2026/12/23/xcmgs-battery-electric-xde150es-water-truck-in-focus-in-the-pilbara/",
@@ -824,14 +824,42 @@
     "editorial_fit_score": 77,
     "summary_source": "On December 3, in the Pilbara mining area of Australia, the Liebherr T 264 Battery Electric truck was the centrepiece of a zero-emissions mining equipment showcase at Fortescue’s Eliwana iron ore mine. But alongside it was XCMG’s newly developed battery-electric wheel loader (XC9260BEWL), wheel dozer (XC9260BEWD), water cart (XDE150ES) and grader (GR350EP). These will be The post XCMG’s battery electric XDE150ES water truck in focus in the Pilbara appeared first on International Mining.",
     "editorial": {
-      "title_tr": "",
-      "dek_tr": "",
-      "summary_tr": "",
-      "why_it_matters_tr": "",
-      "seo_title": "",
-      "meta_description": "",
+      "title_tr": "XCMG’nin elektrikli XDE150ES su kamyonu Pilbara’da sergilendi",
+      "dek_tr": "XDE150ES, Fortescue’nun Eliwana demir cevheri madenindeki sıfır emisyonlu ekipman gösteriminde tanıtılan XCMG araçları arasındaydı. Kaynakta aracın teknik özellikleri ve sahadaki çalışma sonuçları yer almıyor.",
+      "summary_tr": "International Mining’in haberine göre 3 Aralık’ta Avustralya’nın Pilbara madencilik bölgesindeki Eliwana madeninde sıfır emisyonlu ekipman gösterimi düzenlendi. XCMG’nin bataryalı elektrikli XDE150ES su kamyonu da etkinlikte sergilendi.\n\nKaynak, XDE150ES’in yanı sıra XCMG’nin elektrikli tekerlekli yükleyici, dozer ve greyder modellerini de sıralıyor. Su kamyonunun kapasitesi, batarya sistemi, çalışma süresi veya maden sahasındaki kullanım sonuçları hakkında bilgi paylaşılmıyor.",
+      "why_it_matters_tr": "Elektrikli su kamyonunun maden ekipmanı gösteriminde yer alması, elektrifikasyonun yalnızca yük taşıma makineleriyle sınırlı kalmayıp saha destek araçlarına da uzanabileceğine işaret ediyor. Ancak bu aracın operasyonel katkısı, mevcut kaynakla değerlendirilemiyor.",
+      "seo_title": "XCMG XDE150ES elektrikli su kamyonu Pilbara’da",
+      "meta_description": "XCMG’nin bataryalı elektrikli XDE150ES su kamyonu, Pilbara’daki Eliwana madeninde düzenlenen ekipman gösteriminde sergilendi.",
       "hero_image": "",
-      "reviewed": false
+      "reviewed": false,
+      "key_facts": [
+        "Gösterim, 3 Aralık’ta Avustralya’nın Pilbara bölgesindeki Eliwana madeninde yapıldı.",
+        "XCMG’nin bataryalı elektrikli XDE150ES su kamyonu etkinlikte sergilendi.",
+        "Kaynak, XDE150ES’in teknik özelliklerini veya saha performansını vermiyor."
+      ],
+      "suggested_tags": [
+        "XCMG",
+        "XDE150ES",
+        "elektrikli su kamyonu",
+        "madencilik",
+        "Pilbara"
+      ],
+      "suggested_sector": "madencilik",
+      "editorial_format": "haber",
+      "suggested_technologies": [
+        "elektrifikasyon"
+      ],
+      "source_facts_used": [
+        "International Mining’in kaynak metni gösterimin 3 Aralık’ta Eliwana madeninde yapıldığını belirtiyor.",
+        "Kaynak metni, XDE150ES’i XCMG’nin bataryalı elektrikli su kamyonu olarak tanımlıyor."
+      ],
+      "uncertainty_notes": [
+        "Kaynak sayfaya erişim 403 hatası verdi; taslak yalnızca sağlanan haber özetine dayanıyor.",
+        "Üretici veya maden işletmecisinin birincil açıklaması girdide bulunmuyor; ürün tanımı ve etkinlik bilgisi birincil kaynakla doğrulanmalı.",
+        "Kapasite, batarya ve şarj özellikleri, çalışma süresi ve saha performansı hakkında kaynakta bilgi yok."
+      ],
+      "generated_at": "2026-12-25T20:29:25.484Z",
+      "generated_by": "github-models"
     }
   },
   {
