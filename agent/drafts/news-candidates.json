@@ -637,65 +637,6 @@
     }
   },
   {
-    "id": "d7efc2176ed80985",
-    "status": "published",
-    "title_original": "Cummins F4.5 for the CLAAS ARION 4 CMATIC TotY 2027",
-    "source_name": "Powertrain International Off-Highway",
-    "source_url": "https://www.powertraininternationalweb.com/off-highway/cummins-f4-5-claas/",
-    "source_feed": "https://www.powertraininternationalweb.com/category/off-highway/feed/",
-    "published_at": "2026-11-25T17:10:11.000Z",
-    "discovered_at": "2026-11-25T23:31:54.895Z",
-    "sector": "tarim",
-    "subsector": null,
-    "technologies": [
-      "yuruyus-guc-aktarma"
-    ],
-    "relevance_score": 161,
-    "editorial_fit_score": 67,
-    "summary_source": "Cummins F4.5 engine integrated into new CLAAS ARION 4 CMATIC tractor following five-year development program The post Cummins F4.5 for the CLAAS ARION 4 CMATIC TotY 2027 appeared first on Powertrain International.",
-    "editorial": {
-      "title_tr": "Cummins F4.5 Structural, CLAAS ARION 4 CMATIC’te",
-      "dek_tr": "CLAAS ARION 4 CMATIC’e entegre edilen Cummins F4.5 Structural, motor bloğu, yağ karteri ve dişli muhafazasını traktörün taşıyıcı yapısının parçası olarak kullanıyor. Kaynakta motor için 96–118 kW güç aralığı ve Stage V sertifikası bildiriliyor.",
-      "summary_tr": "Powertrain International’ın haberine göre F4.5 Structural motor, yeni CLAAS ARION 4 CMATIC traktörde tanıtıldı. Motorun dökme demir bloğu, yağ karteri ve dişli muhafazası şasi yapısına entegre ediliyor; kaynak bu düzenin ağırlığı ve parça karmaşıklığını azaltmaya yardımcı olduğunu aktarıyor.\n\nDört silindirli motorun güç aralığı traktör konfigürasyonuna bağlı olarak 96–118 kW, tepe torku ise 646 Nm olarak veriliyor. Kaynakta ayrıca Stage V sertifikası, ortak hatlı yakıt sistemi ve 600 saate kadar yağ değişim aralığı belirtiliyor; bakım aralığı için koşulların geçerli olduğu not ediliyor.",
-      "why_it_matters_tr": "Taşıyıcı yapıya entegre motor tasarımı, traktör üreticilerine yerleşim, ağırlık ve ön tekerlek hareket alanı üzerinde farklı tasarım seçenekleri sunabilir. Bu örnekteki güç ve bakım verileri üretici kaynaklı iddialar olarak değerlendirilmeli; saha performansı hakkında bağımsız sonuç sunulmuyor.",
-      "seo_title": "Cummins F4.5 Structural, CLAAS ARION 4 CMATIC’te",
-      "meta_description": "CLAAS ARION 4 CMATIC, yapısal entegrasyonlu Cummins F4.5 motoru kullanıyor. Kaynakta motorun güç, tork ve Stage V bilgileri aktarılıyor.",
-      "hero_image": "",
-      "reviewed": false,
-      "key_facts": [
-        "Cummins F4.5 Structural motor, CLAAS ARION 4 CMATIC traktörde kullanılıyor.",
-        "Motor bloğu, yağ karteri ve dişli muhafazası traktörün taşıyıcı yapısına entegre ediliyor.",
-        "Kaynakta konfigürasyona bağlı 96–118 kW güç ve 646 Nm tepe torku bildiriliyor.",
-        "Motor Stage V sertifikalı olarak tanımlanıyor."
-      ],
-      "suggested_tags": [
-        "Cummins",
-        "CLAAS",
-        "ARION 4 CMATIC",
-        "tarım traktörü",
-        "Stage V motor"
-      ],
-      "suggested_sector": "tarim",
-      "editorial_format": "haber",
-      "suggested_technologies": [
-        "yuruyus-guc-aktarma",
-        "emisyon-stage-v"
-      ],
-      "source_facts_used": [
-        "Powertrain International’ın F4.5 Structural motorun CLAAS ARION 4 CMATIC’te kullanıldığına ilişkin haberi.",
-        "Kaynakta verilen motorun yapısal entegrasyonu, güç, tork, emisyon sertifikası ve bakım aralığı bilgileri."
-      ],
-      "uncertainty_notes": [
-        "Girdi, Cummins’in birincil duyurusunu içermiyor; teknik özellikler ve motorun üretici tarafından bildirilen faydaları birincil kaynakla doğrulanmalı.",
-        "Saha testi ve performans sonuçları bağımsız olarak doğrulanmış veri şeklinde sunulmamalı."
-      ],
-      "generated_at": "2026-11-25T23:32:53.143Z",
-      "generated_by": "github-models",
-      "review_result": "auto_published",
-      "reviewed_at": "2026-12-25T13:39:27.710Z"
-    }
-  },
-  {
     "id": "8b14af87f9f4ec80",
     "status": "drafted",
     "title_original": "Plus Pumps, PlusSmart Technology partner to enable global remote monitoring of pumps",
@@ -863,6 +804,34 @@
       ],
       "generated_at": "2026-12-24T20:32:11.780Z",
       "generated_by": "github-models"
+    }
+  },
+  {
+    "id": "212d59f26fc26365",
+    "status": "candidate",
+    "title_original": "XCMG’s battery electric XDE150ES water truck in focus in the Pilbara",
+    "source_name": "International Mining",
+    "source_url": "https://im-mining.com/2026/12/23/xcmgs-battery-electric-xde150es-water-truck-in-focus-in-the-pilbara/",
+    "source_feed": "https://im-mining.com/feed/",
+    "published_at": "2026-12-23T20:51:57.000Z",
+    "discovered_at": "2026-12-25T20:28:41.644Z",
+    "sector": "madencilik",
+    "subsector": null,
+    "technologies": [
+      "elektrifikasyon"
+    ],
+    "relevance_score": 158,
+    "editorial_fit_score": 77,
+    "summary_source": "On December 3, in the Pilbara mining area of Australia, the Liebherr T 264 Battery Electric truck was the centrepiece of a zero-emissions mining equipment showcase at Fortescue’s Eliwana iron ore mine. But alongside it was XCMG’s newly developed battery-electric wheel loader (XC9260BEWL), wheel dozer (XC9260BEWD), water cart (XDE150ES) and grader (GR350EP). These will be The post XCMG’s battery electric XDE150ES water truck in focus in the Pilbara appeared first on International Mining.",
+    "editorial": {
+      "title_tr": "",
+      "dek_tr": "",
+      "summary_tr": "",
+      "why_it_matters_tr": "",
+      "seo_title": "",
+      "meta_description": "",
+      "hero_image": "",
+      "reviewed": false
     }
   },
   {
