@@ -1,5 +1,57 @@
 [
   {
+    "id": "caaf78131980f56f",
+    "source_name": "Maeda Construction – Teknik Duyurular",
+    "source_url": "https://www.maeda.co.jp/news/2026/12/25/5844.html",
+    "title_original": "令和8年度 建設施工と建設機械シンポジウムにて優秀賞を受賞 ～ダムコンクリート打設における生産性向上及び品質高度化への取組～",
+    "sector": "madencilik",
+    "subsector": null,
+    "status": "lead",
+    "source_type": "official_manufacturer",
+    "verified_publication_date": false,
+    "publication_date_hint": "2026-12-25",
+    "first_seen_at": "2026-12-27T09:32:04.008Z"
+  },
+  {
+    "id": "c94745875f138999",
+    "source_name": "Maeda Construction – Teknik Duyurular",
+    "source_url": "https://www.maeda.co.jp/news/2026/12/24/5842.html",
+    "title_original": "国内初！トンネル工事用重ダンプのフル電動化モデル「MeDT30」を開発 ～走行速度や積載重量など、ディーゼル式従来機と同等の性能を確認～",
+    "sector": "madencilik",
+    "subsector": "yeraltı-madenciliği",
+    "status": "lead",
+    "source_type": "official_manufacturer",
+    "verified_publication_date": false,
+    "publication_date_hint": "2026-12-24",
+    "first_seen_at": "2026-12-27T09:32:04.008Z"
+  },
+  {
+    "id": "8dd316435fa54e81",
+    "source_name": "YILPORT Newsroom",
+    "source_url": "https://yilport.corexportsandterminals.com/en/media/yilport-oslo-marks-a-year-of-cleaner-cargo-handling-and-extends-season-s-greetings",
+    "title_original": "YILPORT Oslo Marks a Year of Cleaner Cargo Handling and Extends Season&#x27;s Greetings",
+    "sector": "liman",
+    "subsector": null,
+    "status": "lead",
+    "source_type": "official_operator",
+    "verified_publication_date": false,
+    "publication_date_hint": "2026-12-25",
+    "first_seen_at": "2026-12-27T09:32:03.746Z"
+  },
+  {
+    "id": "f5bf81d0310a01db",
+    "source_name": "YILPORT Newsroom",
+    "source_url": "https://yilport.corexportsandterminals.com/en/media/la-union-terminal-receives-two-new-mhc-cranes",
+    "title_original": "La Unión Terminal Receives Two New MHC Cranes",
+    "sector": "liman",
+    "subsector": null,
+    "status": "lead",
+    "source_type": "official_operator",
+    "verified_publication_date": false,
+    "publication_date_hint": "2026-12-16",
+    "first_seen_at": "2026-12-27T09:32:03.746Z"
+  },
+  {
     "id": "7ced90cfb5799c2b",
     "source_name": "Sandvik Mining",
     "source_url": "https://www.mining.sandvik/en/news-and-media/news-archive/2026/12/sandvik-to-supply-38-unit-underground-fleet-for-first-majestics-jerritt-canyon-restart/",
