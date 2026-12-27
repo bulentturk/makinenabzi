@@ -1817,5 +1817,57 @@
     "status": "watchlist-web",
     "priority": 85,
     "origin": "rev-b-radar-2026-12-23"
+  },
+  {
+    "name": "Maeda Construction – Teknik Duyurular",
+    "url": "https://www.maeda.co.jp/news/category/15.html",
+    "news_url": "https://www.maeda.co.jp/news/category/15.html",
+    "kind": "official_manufacturer",
+    "focus": [
+      "madencilik",
+      "tunel",
+      "elektrifikasyon",
+      "otomasyon"
+    ],
+    "status": "watchlist-web-primary",
+    "priority": 96,
+    "origin": "approved-source-review-2026-12-27",
+    "region": "JP",
+    "editorial_role": "primary-manufacturer"
+  },
+  {
+    "name": "YILPORT Newsroom",
+    "url": "https://yilport.corexportsandterminals.com/en/media",
+    "news_url": "https://yilport.corexportsandterminals.com/en/media",
+    "kind": "official_operator",
+    "focus": [
+      "liman",
+      "ellecleme",
+      "terminal",
+      "elektrifikasyon",
+      "otomasyon"
+    ],
+    "status": "watchlist-web-primary",
+    "priority": 94,
+    "origin": "approved-source-review-2026-12-27",
+    "region": "TR/GLOBAL",
+    "editorial_role": "primary-operator"
+  },
+  {
+    "name": "Emirates Media Centre",
+    "url": "https://www.emirates.com/media-centre/",
+    "news_url": "https://www.emirates.com/media-centre/?h=1",
+    "kind": "official_operator",
+    "focus": [
+      "havaalani-gse",
+      "yer-destek-ekipmani",
+      "elektrifikasyon",
+      "sarj"
+    ],
+    "status": "watchlist-web-primary",
+    "priority": 90,
+    "origin": "approved-source-review-2026-12-27",
+    "region": "AE/GLOBAL",
+    "editorial_role": "primary-operator"
   }
 ]
