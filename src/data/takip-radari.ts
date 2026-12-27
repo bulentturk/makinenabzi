@@ -41,6 +41,7 @@ export const ekKaynaklar: Record<string, KaynakItem[]> = {
     { name: 'Berco', url: 'https://www.berco.com/group/process-production/', focus: 'Dövme, ısıl işlem, palet sistemleri ve robotik imalat' },
   ],
   'Madencilik': [
+    { name: 'Maeda Construction – Teknik Duyurular', url: 'https://www.maeda.co.jp/news/category/15.html', focus: 'Tünel ekipmanı, elektrifikasyon ve yeraltı otomasyonu; Japonca' },
     { name: 'Aeolus Tyre Company News', url: 'https://www.aeolustyre.com/aeolus/xwmt/gsxw/A090002001Gone1.html', focus: 'Maden ve ağır iş makinesi lastikleri, malzeme teknolojisi; Çince' },
     { name: 'Metso News', url: 'https://www.metso.com/corporate/media/news/', focus: 'Maden ekipmanı, mineral işleme, otomasyon ve tesis projeleri' },
     { name: 'MacLean', url: 'https://macleanengineering.com/', focus: 'Tekil üretim, ön montaj ve EV Series' },
@@ -48,6 +49,12 @@ export const ekKaynaklar: Record<string, KaynakItem[]> = {
     { name: 'Kovatera', url: 'https://kovatera.com/', focus: 'Yeraltı utility araçları, VCU ve telemetri' },
     { name: 'Jama', url: 'https://www.jama.se/', focus: 'Yeraltı yardımcı makineler ve güvenlik' },
     { name: 'GHH', url: 'https://www.ghhmm.com/', focus: 'Yeraltı yükleyici ve kamyon platformları' },
+  ],
+  'Liman & malzeme elleçleme': [
+    { name: 'YILPORT Newsroom', url: 'https://yilport.corexportsandterminals.com/en/media', focus: 'Liman makineleri, elektrikli filo, şarj ve terminal otomasyonu; işletmeci duyuruları' },
+  ],
+  'Havalimanı & GSE': [
+    { name: 'Emirates Media Centre', url: 'https://www.emirates.com/media-centre/', focus: 'Yer hizmetleri ekipmanı ve şarj pilotları; GSE odaklı editoryal takip' },
   ],
   'Elektrifikasyon & batarya': [
     { name: 'MAN Truck & Bus Newsroom', url: 'https://press.mantruckandbus.com/corporate/', focus: 'Ticari araç elektrifikasyonu, batarya, şarj ve güç aktarma' },
