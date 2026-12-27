@@ -42,5 +42,34 @@
     "kind": "official_manufacturer",
     "sector": "madencilik",
     "priority": 94
+  },
+  {
+    "name": "Maeda Construction – Teknik Duyurular",
+    "url": "https://www.maeda.co.jp/news/category/15.html",
+    "kind": "official_manufacturer",
+    "sector": "madencilik",
+    "priority": 96,
+    "article_path": "^/news/20\\d{2}/\\d{2}/\\d{2}/\\d+\\.html$",
+    "title_pattern": "ダンプ|吹付|掘削機|建機|建設機械|油圧|自動搬送|ロボット|電動|トンネル",
+    "date_strategy": "url_ymd"
+  },
+  {
+    "name": "YILPORT Newsroom",
+    "url": "https://yilport.corexportsandterminals.com/en/media",
+    "kind": "official_operator",
+    "sector": "liman",
+    "priority": 94,
+    "article_path": "^/en/media/[a-z0-9-]+/?$",
+    "title_pattern": "\\b(?:cranes?|reach[ -]?stackers?|terminal tractors?|electric equipment|automated rubber|a-rtg|automation|port equipment|charging)\\b",
+    "date_strategy": "yilport_card"
+  },
+  {
+    "name": "Emirates Media Centre",
+    "url": "https://www.emirates.com/media-centre/?h=1",
+    "kind": "official_operator",
+    "sector": "havaalani-gse",
+    "priority": 90,
+    "article_path": "^/media-centre/[a-z0-9-]+/?$",
+    "title_pattern": "\\b(?:ground support equipment|ground handling equipment|gse|aircraft tugs?|pushback tractors?|baggage tractors?|baggage tugs?|belt loaders?|cargo loaders?|ground power units?|de-ic(?:ing|ers?)|airside vehicles?|apron vehicles?|catering high[ -]loaders?|airport ground vehicles?)\\b"
   }
 ]
