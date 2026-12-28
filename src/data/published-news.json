@@ -1,5 +1,37 @@
 [
   {
+    "id": "cf32eb011944696b",
+    "slug": "stratum-ai-coeur-mining-de-kirma-ve-proses-performansini-iyilestirdigini-bildirdi",
+    "title": "Stratum AI, Coeur Mining’de kırma ve proses performansını iyileştirdiğini bildirdi",
+    "dek": "Stratum AI, yapay zekâ modellerinin Coeur Mining’in varlıklarından birindeki kırma ve cevher işleme operasyonlarına katkı sağladığını söylüyor. Duyuruda ölçülebilir sonuçlar veya uygulamanın teknik ayrıntıları paylaşılmıyor.",
+    "summary": "International Mining’in haber özetine göre Stratum AI, yapay zekâ modellerinin ABD merkezli Coeur Mining’in bir varlığında kırma ve proses operasyonlarının iyileştirilmesine yardımcı olduğunu açıkladı.\n\nKaynak metin; uygulanan model, tesis veya ekipman, performans ölçütleri ve elde edilen sonuçların büyüklüğü hakkında ayrıntı vermiyor. Haberin tam metnine erişim de 403 hatası nedeniyle mümkün olmadığından, açıklama şirket beyanı olarak ele alınmalı.",
+    "why_it_matters": "Kırma ve proses hatlarında yapay zekâ uygulamaları, maden işletmelerinde ekipman ve tesis performansını iyileştirme potansiyeli taşıyor. Ancak bu örnekte etkinin hangi ölçütlerle değerlendirildiği bilinmediğinden operasyonel faydayı veya başka sahalara aktarılabilirliğini yorumlamak için ek teknik bilgi gerekiyor.",
+    "key_facts": [
+      "Stratum AI, yapay zekâ modellerinin Coeur Mining’in bir varlığındaki kırma ve proses operasyonlarına katkı sağladığını bildiriyor.",
+      "Kaynak özetinde uygulama ayrıntıları ve nicel performans sonuçları yer almıyor.",
+      "International Mining haberinin tam metnine erişim 403 hatasıyla engellenmiş."
+    ],
+    "format": "haber",
+    "sector": "madencilik",
+    "subsector": null,
+    "technologies": [
+      "otonomi-ai"
+    ],
+    "tags": [
+      "Stratum AI",
+      "Coeur Mining",
+      "maden prosesleri",
+      "kırma",
+      "yapay zekâ"
+    ],
+    "source_name": "International Mining",
+    "source_url": "https://im-mining.com/2026/12/21/stratum-ai-boosts-crusher-processing-performance-at-coeur-mining/",
+    "source_published_at": "2026-12-21T07:10:32.000Z",
+    "site_published_at": "2026-12-28T16:29:28.148Z",
+    "hero_image": "",
+    "publish_mode": "automatic"
+  },
+  {
     "id": "d7efc2176ed80985",
     "slug": "cummins-f4-5-structural-claas-arion-4-cmatic-te",
     "title": "Cummins F4.5 Structural, CLAAS ARION 4 CMATIC’te",

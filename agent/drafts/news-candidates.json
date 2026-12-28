@@ -864,7 +864,7 @@
   },
   {
     "id": "cf32eb011944696b",
-    "status": "drafted",
+    "status": "published",
     "title_original": "Stratum AI boosts crusher, processing performance at Coeur Mining",
     "source_name": "International Mining",
     "source_url": "https://im-mining.com/2026/12/21/stratum-ai-boosts-crusher-processing-performance-at-coeur-mining/",
@@ -916,7 +916,9 @@
         "Önemli teknik iddialar için Stratum AI veya Coeur Mining’in birincil açıklaması ve nicel sonuçları doğrulanmalı."
       ],
       "generated_at": "2026-12-22T20:45:58.054Z",
-      "generated_by": "github-models"
+      "generated_by": "github-models",
+      "review_result": "auto_published",
+      "reviewed_at": "2026-12-28T16:29:28.148Z"
     }
   },
   {
