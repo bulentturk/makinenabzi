@@ -63,7 +63,7 @@
   },
   {
     "id": "33681c68ebba75b2",
-    "status": "candidate",
+    "status": "drafted",
     "title_original": "FEATURE: Navigating the path from assisted operation to genuine autonomy",
     "source_name": "iVT International",
     "source_url": "https://www.ivtinternational.com/features/feature-navigating-the-path-from-assisted-operation-to-genuine-autonomy.html",
@@ -80,14 +80,46 @@
     "editorial_fit_score": 79,
     "summary_source": "At iVT Expo Chicago, an expert panel of suppliers set out why sensor fusion, functional safety and shared data will decide how quickly off-highway machines move from assisted operation to [...] The post FEATURE: Navigating the path from assisted operation to genuine autonomy appeared first on Industrial Vehicle Technology International.",
     "editorial": {
-      "title_tr": "",
-      "dek_tr": "",
-      "summary_tr": "",
-      "why_it_matters_tr": "",
-      "seo_title": "",
-      "meta_description": "",
+      "title_tr": "Off-Highway'de Yardımcı İşletmeden Gerçek Otonomiye Geçiş",
+      "dek_tr": "iVT International'ın Chicago buluşmasında aktardığı uzman görüşlerine göre sensör füzyonu, fonksiyonel güvenlik ve veri paylaşımı, arazi araçlarının otonomi yolculuğunu belirleyebilir.",
+      "summary_tr": "iVT Expo Chicago'da düzenlenen uzman paneli, off-highway makinelerde yardımcı işletmeden gerçek otonomiye geçişi ele aldı. Paylaşılan bilgilere göre teknolojik yol haritası yalnız sensör performansına değil, sensörlerden gelen verilerin güvenilir biçimde bütünleştirilmesine bağlı.\n\nFonksiyonel güvenlik ve farklı tedarikçilerin kullandığı verilerin paylaşımı da tartışmanın odağında yer aldı. Bu unsurların, sahada güvenilir ve doğrulanabilir otonom işletimin ölçütlerini belirlemesi bekleniyor.\n\nKaynak metni yalnız özeti içerdiği için paneldeki bireysel teknolojiler, şirketler, uygulamalar ve somut kilometre taşları doğrulanamıyor.",
+      "why_it_matters_tr": "Otonom işletimin değeri, tek sensör veya yazılımı birleştirmekten ziyade sensör füzyonu, güvenlik kanıtı ve veri uyumluluğunu birlikte çözebilmekte yatıyor.",
+      "seo_title": "Off-Highway'de Gerçek Otonomiye Geçiş Nasıl Sağlanır?",
+      "meta_description": "Sensör füzyonu, fonksiyonel güvenlik ve veri paylaşımının off-highway makinelerde yardımcı işletmeden otonomiye geçişe etkileri.",
       "hero_image": "",
-      "reviewed": false
+      "reviewed": false,
+      "key_facts": [
+        "iVT Expo Chicago'da off-highway makinelerde otonomi konulu uzman paneli gerçekleştirildi.",
+        "Kaynak, sensör füzyonunu geçişte belirleyici unsur olarak öne çıkarıyor.",
+        "Fonksiyonel güvenlik ve veri paylaşımı diğer tartışılan unsurlar olarak belirtiliyor.",
+        "Kaynak metninde somut makine modeli veya saha uygulaması bulunmuyor."
+      ],
+      "suggested_tags": [
+        "off-highway",
+        "otonomi",
+        "sensör füzyonu",
+        "fonksiyonel güvenlik",
+        "iVT Expo Chicago"
+      ],
+      "suggested_sector": "is-makinalari",
+      "editorial_format": "haber",
+      "suggested_technologies": [
+        "otonomi-ai",
+        "fonksiyonel-guvenlik",
+        "elektronik-telematik"
+      ],
+      "source_facts_used": [
+        "iVT International özeti, Chicago'daki uzman panelinin off-highway makinelerde otonomiye geçişi tartıştığını söylüyor.",
+        "Kaynak, sensör füzyonu, fonksiyonel güvenlik ve ortak veri kullanımının belirleyici unsurlar olduğuna işaret ediyor.",
+        "Kaynak metni, 2026 yılına ait bir dijital sürüm haber metniyle sınırlı."
+      ],
+      "uncertainty_notes": [
+        "Sağlanan metin, haberin ayrıntılı içeriğini değil yalnızca bir yayın tanıtımı ve kısa RSS özetini içeriyor.",
+        "Teknoloji açıklamaları, paneldeki şirketlere veya sunulan somut ürünlere bağlı olarak doğrulanmalıdır.",
+        "Bağımsız saha testleri veya ölçülebilir otonom işletim sonuçları kaynakta bulunmuyor."
+      ],
+      "generated_at": "2026-12-29T00:09:25.418Z",
+      "generated_by": "github-models"
     }
   },
   {
