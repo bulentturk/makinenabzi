@@ -1,5 +1,40 @@
 [
   {
+    "id": "33681c68ebba75b2",
+    "slug": "off-highway-de-yardimci-isletmeden-gercek-otonomiye-gecis",
+    "title": "Off-Highway'de Yardımcı İşletmeden Gerçek Otonomiye Geçiş",
+    "dek": "iVT International'ın Chicago buluşmasında aktardığı uzman görüşlerine göre sensör füzyonu, fonksiyonel güvenlik ve veri paylaşımı, arazi araçlarının otonomi yolculuğunu belirleyebilir.",
+    "summary": "iVT Expo Chicago'da düzenlenen uzman paneli, off-highway makinelerde yardımcı işletmeden gerçek otonomiye geçişi ele aldı. Paylaşılan bilgilere göre teknolojik yol haritası yalnız sensör performansına değil, sensörlerden gelen verilerin güvenilir biçimde bütünleştirilmesine bağlı.\n\nFonksiyonel güvenlik ve farklı tedarikçilerin kullandığı verilerin paylaşımı da tartışmanın odağında yer aldı. Bu unsurların, sahada güvenilir ve doğrulanabilir otonom işletimin ölçütlerini belirlemesi bekleniyor.\n\nKaynak metni yalnız özeti içerdiği için paneldeki bireysel teknolojiler, şirketler, uygulamalar ve somut kilometre taşları doğrulanamıyor.",
+    "why_it_matters": "Otonom işletimin değeri, tek sensör veya yazılımı birleştirmekten ziyade sensör füzyonu, güvenlik kanıtı ve veri uyumluluğunu birlikte çözebilmekte yatıyor.",
+    "key_facts": [
+      "iVT Expo Chicago'da off-highway makinelerde otonomi konulu uzman paneli gerçekleştirildi.",
+      "Kaynak, sensör füzyonunu geçişte belirleyici unsur olarak öne çıkarıyor.",
+      "Fonksiyonel güvenlik ve veri paylaşımı diğer tartışılan unsurlar olarak belirtiliyor.",
+      "Kaynak metninde somut makine modeli veya saha uygulaması bulunmuyor."
+    ],
+    "format": "haber",
+    "sector": "is-makinalari",
+    "subsector": null,
+    "technologies": [
+      "otonomi-ai",
+      "fonksiyonel-guvenlik",
+      "elektronik-telematik"
+    ],
+    "tags": [
+      "off-highway",
+      "otonomi",
+      "sensör füzyonu",
+      "fonksiyonel güvenlik",
+      "iVT Expo Chicago"
+    ],
+    "source_name": "iVT International",
+    "source_url": "https://www.ivtinternational.com/features/feature-navigating-the-path-from-assisted-operation-to-genuine-autonomy.html",
+    "source_published_at": "2026-12-28T09:13:09.000Z",
+    "site_published_at": "2026-12-29T14:56:48.798Z",
+    "hero_image": "",
+    "publish_mode": "automatic"
+  },
+  {
     "id": "cf32eb011944696b",
     "slug": "stratum-ai-coeur-mining-de-kirma-ve-proses-performansini-iyilestirdigini-bildirdi",
     "title": "Stratum AI, Coeur Mining’de kırma ve proses performansını iyileştirdiğini bildirdi",

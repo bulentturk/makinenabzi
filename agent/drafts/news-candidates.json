@@ -63,7 +63,7 @@
   },
   {
     "id": "33681c68ebba75b2",
-    "status": "drafted",
+    "status": "published",
     "title_original": "FEATURE: Navigating the path from assisted operation to genuine autonomy",
     "source_name": "iVT International",
     "source_url": "https://www.ivtinternational.com/features/feature-navigating-the-path-from-assisted-operation-to-genuine-autonomy.html",
@@ -119,7 +119,9 @@
         "Bağımsız saha testleri veya ölçülebilir otonom işletim sonuçları kaynakta bulunmuyor."
       ],
       "generated_at": "2026-12-29T00:09:25.418Z",
-      "generated_by": "github-models"
+      "generated_by": "github-models",
+      "review_result": "auto_published",
+      "reviewed_at": "2026-12-29T14:56:48.798Z"
     }
   },
   {
