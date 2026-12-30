@@ -927,7 +927,7 @@
   },
   {
     "id": "d7a74b6dc00da8f3",
-    "status": "drafted",
+    "status": "published",
     "title_original": "TOMRA Mining’s sensor-based ore sorting tech heading to Metso",
     "source_name": "International Mining",
     "source_url": "https://im-mining.com/2026/12/17/tomra-minings-sensor-based-ore-sorting-tech-heading-to-metso/",
@@ -978,7 +978,9 @@
         "Anlaşmanın kapanış koşulları ve tamamlanma takvimi verilen kaynak metninde belirtilmiyor."
       ],
       "generated_at": "2026-12-18T19:38:39.165Z",
-      "generated_by": "github-models"
+      "generated_by": "github-models",
+      "review_result": "auto_published",
+      "reviewed_at": "2026-12-30T14:13:22.573Z"
     }
   },
   {
