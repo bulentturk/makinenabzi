@@ -701,7 +701,7 @@
   },
   {
     "id": "810b056d23d56c5d",
-    "status": "candidate",
+    "status": "drafted",
     "title_original": "2027 Construction Tech Predictions: Less Downtime, Safer Jobsites, Smarter Machines",
     "source_name": "Equipment World",
     "source_url": "https://www.equipmentworld.com/technology/article/16542222/2027-construction-technology-predictions-ai-autonomy-and-more",
@@ -718,14 +718,42 @@
     "editorial_fit_score": 79,
     "summary_source": "From AI-powered fleet management to autonomous equipment, industry executives share the technologies and trends they expect to...",
     "editorial": {
-      "title_tr": "",
-      "dek_tr": "",
-      "summary_tr": "",
-      "why_it_matters_tr": "",
-      "seo_title": "",
-      "meta_description": "",
+      "title_tr": "2027 iş makinesi teknolojisi öngörüleri: daha az duruş, daha güvenli saha",
+      "dek_tr": "Equipment World’ün haber özeti, sektör yöneticilerinin 2027 için yapay zekâ destekli filo yönetimi ve otonom ekipman beklentilerini aktarıyor. Kaynağın tam metnine erişilemediği için öngörülerin ayrıntıları doğrulanamıyor.",
+      "summary_tr": "Equipment World’ün başlık ve kısa özetine göre haber, sektör yöneticilerinin 2027’de inşaat teknolojilerinde beklediği eğilimleri ele alıyor. Öne çıkan başlıklar yapay zekâ destekli filo yönetimi ve otonom ekipmanlar.\n\nBaşlıkta daha az duruş ve daha güvenli şantiyeler de beklenti olarak sunuluyor. Ancak tam metin erişilebilir olmadığından bu hedeflerin hangi teknolojilere, uygulamalara veya ölçümlere dayandırıldığı bilinmiyor.",
+      "why_it_matters_tr": "Filo yönetimi ve otonomi, iş makinelerinde kullanım sürekliliği ve saha güvenliği açısından önemli uygulama alanlarıdır. Ancak bu haber özeti, öngörülerin gerçek saha sonuçlarıyla desteklenip desteklenmediğini göstermiyor.",
+      "seo_title": "2027 iş makinelerinde yapay zekâ ve otonomi öngörüleri",
+      "meta_description": "Equipment World’ün kısa özeti, sektör yöneticilerinin 2027 için yapay zekâ destekli filo yönetimi ve otonom ekipman beklentilerini aktarıyor.",
       "hero_image": "",
-      "reviewed": false
+      "reviewed": false,
+      "key_facts": [
+        "Haberde 2027 için sektör yöneticilerinin teknoloji öngörüleri ele alınıyor.",
+        "Kısa özette yapay zekâ destekli filo yönetimi ve otonom ekipmanlar anılıyor.",
+        "Tam kaynak metnine erişim 403 hatası nedeniyle sağlanamamış."
+      ],
+      "suggested_tags": [
+        "iş makineleri",
+        "inşaat teknolojileri",
+        "filo yönetimi",
+        "otonomi",
+        "yapay zekâ"
+      ],
+      "suggested_sector": "is-makinalari",
+      "editorial_format": "haber",
+      "suggested_technologies": [
+        "otonomi-ai",
+        "elektronik-telematik"
+      ],
+      "source_facts_used": [
+        "Başlıkta 2027 inşaat teknolojisi öngörüleri, daha az duruş ve daha güvenli şantiyeler vurgulanıyor.",
+        "RSS özetinde yöneticilerin yapay zekâ destekli filo yönetimi ve otonom ekipman beklentilerinden söz ediliyor."
+      ],
+      "uncertainty_notes": [
+        "Kaynak sayfası HTTP 403 nedeniyle alınamadı; değerlendirme yalnızca başlık ve kısa RSS özetine dayanıyor.",
+        "Öngörüleri paylaşan yöneticiler, teknik ayrıntılar, uygulama örnekleri ve ölçülebilir performans verileri doğrulanamadı."
+      ],
+      "generated_at": "2026-12-30T21:11:10.266Z",
+      "generated_by": "github-models"
     }
   },
   {
