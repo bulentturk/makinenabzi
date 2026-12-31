@@ -5913,7 +5913,7 @@
   },
   {
     "id": "2112f446bea4bb2f",
-    "status": "candidate",
+    "status": "drafted",
     "title_original": "Most-Viewed Construction Equipment — Our Top 10 Videos of 2026",
     "source_name": "Equipment World",
     "source_url": "https://www.equipmentworld.com/videos/article/16581641/top-10-construction-equipment-videos-of-2026-by-equipment-world",
@@ -5927,14 +5927,39 @@
     "editorial_fit_score": 55,
     "summary_source": "The list includes new excavators from Cat and Kioti, scrapers from MTS and K-Tec, wheel loader from Hitachi, tractors from Kubota...",
     "editorial": {
-      "title_tr": "",
-      "dek_tr": "",
-      "summary_tr": "",
-      "why_it_matters_tr": "",
-      "seo_title": "",
-      "meta_description": "",
+      "title_tr": "Equipment World’ün 2026’da en çok izlenen 10 iş makinesi videosu",
+      "dek_tr": "Equipment World, 2026’da en çok izlenen iş makinesi videolarını bir listede topluyor. Paylaşılan özette Cat ve Kioti ekskavatörleri ile MTS ve K-Tec sıyırıcıları da yer alıyor.",
+      "summary_tr": "Equipment World’ün yıl sonu listesi, yayın organının 2026’da en çok izlenen 10 iş makinesi videosunu derliyor. Erişilebilen özette Cat ve Kioti ekskavatörleri, MTS ve K-Tec sıyırıcıları, Hitachi tekerlekli yükleyici ve Kubota traktörleri anılıyor.\n\nBu içerik bir izlenme listesi; makinelerin teknik özellikleri, kullanım koşulları veya performansları hakkında doğrulanabilir ayrıntı sunmuyor.",
+      "why_it_matters_tr": "Liste, sektörde ilgi gören makine içeriklerine dair sınırlı bir görünüm sunabilir; ancak izlenme sıralaması tek başına teknik yenilik veya saha performansı göstergesi değildir.",
+      "seo_title": "Equipment World’ün 2026’da en çok izlenen iş makinesi videoları",
+      "meta_description": "Equipment World’ün 2026’da en çok izlenen iş makinesi videoları listesinde ekskavatörler, sıyırıcılar, tekerlekli yükleyici ve traktörler yer alıyor.",
       "hero_image": "",
-      "reviewed": false
+      "reviewed": false,
+      "key_facts": [
+        "Equipment World içeriği 2026’da en çok izlenen 10 iş makinesi videosunu listeliyor.",
+        "Erişilebilen özette Cat ve Kioti ekskavatörleri, MTS ve K-Tec sıyırıcıları, Hitachi tekerlekli yükleyici ve Kubota traktörleri sayılıyor."
+      ],
+      "suggested_tags": [
+        "Equipment World",
+        "iş makineleri",
+        "ekskavatör",
+        "sıyırıcı",
+        "tekerlekli yükleyici",
+        "traktör"
+      ],
+      "suggested_sector": "is-makinalari",
+      "editorial_format": "haber",
+      "suggested_technologies": [],
+      "source_facts_used": [
+        "Kaynak özeti içeriği 2026’nın en çok izlenen 10 iş makinesi videosu olarak tanımlıyor.",
+        "Kaynak özetinde adı geçen makine türleri ve markalar kullanıldı."
+      ],
+      "uncertainty_notes": [
+        "Kaynak sayfasına erişim 403 hatasıyla başarısız; değerlendirme yalnızca sağlanan kısa özete dayanıyor.",
+        "Videoların içeriği, makinelerin model adları ve teknik özellikleri doğrulanamıyor. İzlenme listesi bağımsız teknik değerlendirme olarak sunulmamalı."
+      ],
+      "generated_at": "2026-12-31T21:17:58.471Z",
+      "generated_by": "github-models"
     }
   },
   {
