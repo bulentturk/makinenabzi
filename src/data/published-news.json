@@ -1,5 +1,38 @@
 [
   {
+    "id": "3a214dbe87e1b802",
+    "slug": "oxa-nexsys-terminal-traktoru-tuv-sud-sertifikasini-aldi",
+    "title": "Oxa NexSys Terminal Traktörü TÜV SÜD Sertifikasını Aldı",
+    "dek": "Oxa'nın NexSys Physical AI platformu kullanan terminal traktörünün, EU Regulation 2023/1230 kapsamında Autonomous Mobile Machinery olarak sertifikalandığı bildirildi.",
+    "summary": "Oxa, endüstriyel mobil otonomi platformu NexSys'i tanıttı ve ilk terminal traktör modelinin TÜV SÜD tarafından Autonomous Mobile Machinery olarak sertifikalandığını açıkladı. Kaynağa göre geliştirme, Avrupa Birliği'nin 2023/1230 sayılı Makine Yönetmeliği çerçevesine yönelik olarak nitelendiriliyor.\n\nTerminal traktörlerin liman ve lojistik sahalarında elleçleme trafiği içinde kullanılması, otonom çalışma için iş güvenliği fonksiyonlarını ve sertifika kapsamında işlenen riskleri ön plana çıkarıyor.",
+    "why_it_matters": "Limanda terminal traktörü otomasyonunun sertifikalı bir otonom mobil makine olarak duyurulması, bağımsız saha doğrulaması yayınlanmadıkça ticari hazırlıktan çok düzenleyici ve güvenlik odaklı bir ilerlemeye işaret ediyor.",
+    "key_facts": [
+      "Oxa, NexSys'i endüstriyel mobil otonomi için Physical AI platformu olarak tanımlıyor.",
+      "İlk NexSys terminal traktör modelinin TÜV SÜD tarafından Autonomous Mobile Machinery olarak sertifikalandığı bildirildi.",
+      "Sertifika, EU Regulation 2023/1230 kapsamında verilmiş olarak kaynakta belirtiliyor."
+    ],
+    "format": "haber",
+    "sector": "liman",
+    "subsector": null,
+    "technologies": [
+      "otonomi-ai",
+      "fonksiyonel-guvenlik"
+    ],
+    "tags": [
+      "Oxa",
+      "NexSys",
+      "Terminal traktörü",
+      "Liman otomasyonu",
+      "Otonom mobil makine"
+    ],
+    "source_name": "iVT International",
+    "source_url": "https://www.ivtinternational.com/news/autonomous-vehicles/oxas-nexsys-terminal-tractor-is-certified-as-autonomous-mobile-machinery.html",
+    "source_published_at": "2026-12-10T13:40:59.000Z",
+    "site_published_at": "2026-12-31T14:26:28.589Z",
+    "hero_image": "",
+    "publish_mode": "automatic"
+  },
+  {
     "id": "d7a74b6dc00da8f3",
     "slug": "metso-tomra-mining-in-cevher-ayiklama-isini-devralmak-icin-anlasma-imzaladi",
     "title": "Metso, TOMRA Mining’in cevher ayıklama işini devralmak için anlaşma imzaladı",

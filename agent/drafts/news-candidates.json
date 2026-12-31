@@ -984,7 +984,7 @@
   },
   {
     "id": "3a214dbe87e1b802",
-    "status": "drafted",
+    "status": "published",
     "title_original": "VIDEO: Oxa’s NexSys terminal tractor is certified as autonomous mobile machinery",
     "source_name": "iVT International",
     "source_url": "https://www.ivtinternational.com/news/autonomous-vehicles/oxas-nexsys-terminal-tractor-is-certified-as-autonomous-mobile-machinery.html",
@@ -1037,7 +1037,9 @@
         "Verilen metin sayfası yalnız arşiv/edisyon bilgisini içeriyor; teknik ayrıntılar RSS özetinde aktarılmıştır."
       ],
       "generated_at": "2026-12-10T20:28:27.805Z",
-      "generated_by": "github-models"
+      "generated_by": "github-models",
+      "review_result": "auto_published",
+      "reviewed_at": "2026-12-31T14:26:28.589Z"
     }
   },
   {
