@@ -695,7 +695,7 @@
   },
   {
     "id": "2462b147efa9daa6",
-    "status": "candidate",
+    "status": "drafted",
     "title_original": "RocketDNA signs autonomous drone-in-a-box pact with BHP Mitsubishi Alliance",
     "source_name": "International Mining",
     "source_url": "https://im-mining.com/2027/01/01/rocketdna-signs-autonomous-drone-in-a-box-pact-with-bhp-mitsubishi-alliance/",
@@ -712,14 +712,43 @@
     "editorial_fit_score": 34,
     "summary_source": "RocketDNA Ltd has signed a three-year framework agreement with BHP Mitsubishi Alliance Coal Operations Pty Ltd (BMA) under which BMA may order the company’s autonomous drone-in-a-box hardware, managed remote operations, SkyLink® and SiteTube® software and support services. This work has previously been delivered under a series of ad-hoc purchase orders, as announced on September 29, The post RocketDNA signs autonomous drone-in-a-box pact with BHP Mitsubishi Alliance appeared first on International Mining.",
     "editorial": {
-      "title_tr": "",
-      "dek_tr": "",
-      "summary_tr": "",
-      "why_it_matters_tr": "",
-      "seo_title": "",
-      "meta_description": "",
+      "title_tr": "RocketDNA, BHP Mitsubishi Alliance ile üç yıllık çerçeve anlaşması imzaladı",
+      "dek_tr": "Anlaşma, BHP Mitsubishi Alliance Coal Operations’a RocketDNA’nın otonom drone-in-a-box sistemini, uzaktan operasyon hizmetlerini ve yazılımlarını sipariş etme imkânı tanıyor. Önceki çalışmaların münferit satın alma siparişleriyle yürütüldüğü bildiriliyor.",
+      "summary_tr": "International Mining’in aktardığına göre RocketDNA, BHP Mitsubishi Alliance Coal Operations (BMA) ile üç yıllık bir çerçeve anlaşması imzaladı. Anlaşma kapsamında BMA; otonom drone-in-a-box donanımı, yönetilen uzaktan operasyon, SkyLink ve SiteTube yazılımları ile destek hizmetlerini sipariş edebilecek.\n\nKaynak, bu çalışmaların daha önce münferit satın alma siparişleri üzerinden yürütüldüğünü belirtiyor. Çerçeve anlaşması tek başına belirli bir sipariş miktarı veya kullanım kapsamı doğrulamıyor.",
+      "why_it_matters_tr": "Maden sahalarında drone ve uzaktan operasyon sistemleri, saha izleme ve veri toplama süreçlerinde kullanılabilir. Ancak bu anlaşmanın BMA sahalarındaki somut uygulama alanı ve elde edilen operasyonel sonuçlar verilen kaynakta açıklanmıyor.",
+      "seo_title": "RocketDNA ve BMA’dan üç yıllık drone anlaşması",
+      "meta_description": "RocketDNA ile BHP Mitsubishi Alliance Coal Operations, otonom drone sistemleri, uzaktan operasyon ve yazılım hizmetleri için üç yıllık çerçeve anlaşması imzaladı.",
       "hero_image": "",
-      "reviewed": false
+      "reviewed": false,
+      "key_facts": [
+        "RocketDNA ile BHP Mitsubishi Alliance Coal Operations arasında üç yıllık çerçeve anlaşması imzalandı.",
+        "BMA, anlaşma kapsamında donanım, uzaktan operasyon, SkyLink ve SiteTube yazılımları ile destek hizmetlerini sipariş edebilir.",
+        "Önceki çalışmalar münferit satın alma siparişleriyle yürütüldü."
+      ],
+      "suggested_tags": [
+        "RocketDNA",
+        "BHP Mitsubishi Alliance",
+        "otonom drone",
+        "uzaktan operasyon",
+        "kömür madenciliği"
+      ],
+      "suggested_sector": "madencilik",
+      "editorial_format": "haber",
+      "suggested_technologies": [
+        "otonomi-ai",
+        "elektronik-telematik"
+      ],
+      "source_facts_used": [
+        "International Mining’in haber özeti, RocketDNA ile BMA Coal Operations arasında üç yıllık bir çerçeve anlaşması yapıldığını bildiriyor.",
+        "Özette anlaşmanın drone donanımı, uzaktan operasyon, iki yazılım ürünü ve destek hizmetleri için sipariş olanağı sağladığı belirtiliyor.",
+        "Özette önceki çalışmaların münferit satın alma siparişleriyle yürütüldüğü aktarılıyor."
+      ],
+      "uncertainty_notes": [
+        "Kaynak sayfasına erişim HTTP 403 hatası verdi; taslak yalnızca sağlanan haber özeti ve kaynak metnine dayanıyor.",
+        "Anlaşma kapsamında gerçekleşmiş sipariş miktarı, saha uygulaması ve performans sonucu belirtilmiyor; önemli iddialar için RocketDNA veya BMA’nın birincil açıklaması doğrulanmalı."
+      ],
+      "generated_at": "2027-01-01T21:39:35.283Z",
+      "generated_by": "github-models"
     }
   },
   {
