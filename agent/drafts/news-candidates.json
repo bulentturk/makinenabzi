@@ -7080,7 +7080,7 @@
   },
   {
     "id": "0784ab962473a51e",
-    "status": "candidate",
+    "status": "drafted",
     "title_original": "YILPORT advances electrification and automation across Nordic terminals",
     "source_name": "Container News",
     "source_url": "https://container-news.com/yilport-advances-electrification-and-automation-across-nordic-terminals/",
@@ -7097,14 +7097,43 @@
     "editorial_fit_score": 34,
     "summary_source": "YILPORT has reported operational improvements across its Nordic container terminals in Oslo and Gävle during 2026, highlighting investments in electric cargo handling equipment, automation and growing container volumes. Oslo advances terminal electrification At the Sjursøya container terminal in Oslo, YILPORT has invested in three electric Kalmar reach stackers, complementing its existing fleet of 12 electric […] The post YILPORT advances electrification and automation across Nordic terminals appeared first on Container News.",
     "editorial": {
-      "title_tr": "",
-      "dek_tr": "",
-      "summary_tr": "",
-      "why_it_matters_tr": "",
-      "seo_title": "",
-      "meta_description": "",
+      "title_tr": "YILPORT İskandinav Terminallerinde Elektrifikasyonu Artırıyor",
+      "dek_tr": "YILPORT, Oslo ve Gävle'deki Nordik konteyner terminallerinde elektrikli ekipman ve otomasyon yatırımlarını 2026 boyunca sürdürebilird.",
+      "summary_tr": "YILPORT, Oslo ve Gävle'deki Nordik konteyner terminallerinde operasyonel iyileştirme hedefiyle elektrikli yükleme ekipmanı ve otomasyon uygulamalarına yatırım yaptığını bildirdi.\n\nOslo'daki Sjursøya konteyner terminalinde üç yeni elektrikli Kalmar reach stacker devreye alındı. Bu makineler, terminalde mevcut bulunan 12 elektrikli ek ekipmana tamamlayıcı olarak değerlendiriliyor.",
+      "why_it_matters_tr": "Reach stacker filosunun elektriklendirilmesi, limanlarda batarya altyapısı, vardiya planlaması ve araç kuyruk yönetimi gibi operasyonel konularda doğrudan teknik karar gerektirir.",
+      "seo_title": "YILPORT Nordik Terminallerde Elektrifikasyonunu Artırıyor",
+      "meta_description": "YILPORT Oslo ve Gävle'deki terminal yatırımlarında elektrikli reach stacker'ları ve otomasyonun rolünü açıklıyor.",
       "hero_image": "",
-      "reviewed": false
+      "reviewed": false,
+      "key_facts": [
+        "YILPORT, Oslo ve Gävle'deki Nordik terminal operasyonlarında 2026 yılında elektrikli ekipman ve otomasyon yatırımlarına odaklanıldığını bildirdi.",
+        "Oslo Sjursøya terminaline üç elektrikli Kalmar reach stacker getirildi.",
+        "Üç yeni reach stacker, terminaldeki mevcut 12 elektrikli ekipmanı tamamlıyor."
+      ],
+      "suggested_tags": [
+        "YILPORT",
+        "Kalmar",
+        "reach stacker",
+        "liman elektrifikasyonu",
+        "terminal otomasyonu"
+      ],
+      "suggested_sector": "liman",
+      "editorial_format": "haber",
+      "suggested_technologies": [
+        "elektrifikasyon",
+        "otonomi-ai"
+      ],
+      "source_facts_used": [
+        "Kaynak, YILPORT'un 2026'da Oslo ve Gävle terminallerinde operasyonel iyileşme bildirdiğini aktardı.",
+        "Kaynak, Oslo Sjursøya terminaline üç elektrikli Kalmar reach stacker yatırıldığını ve mevcut elektrikli filo ile tamamlandığını söyledi.",
+        "Kaynak metninin ve erişilen sayfanın tamamı HTTP 403 nedeniyle erişilemedi."
+      ],
+      "uncertainty_notes": [
+        "Kaynak metni bağlantı özetinden ibaret olduğu için Gävle ve Oslo'daki otomasyon uygulamalarının teknik kapsamı doğrulanmamıştır.",
+        "Operasyonel iyileşme ölçütleri, ekipman sayıları ve üretici/terminal birincil açıklaması bağımsız olarak kontrol edilmelidir."
+      ],
+      "generated_at": "2027-01-01T13:20:21.252Z",
+      "generated_by": "github-models"
     }
   },
   {
