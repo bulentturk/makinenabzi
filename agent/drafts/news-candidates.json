@@ -694,6 +694,35 @@
     }
   },
   {
+    "id": "2462b147efa9daa6",
+    "status": "candidate",
+    "title_original": "RocketDNA signs autonomous drone-in-a-box pact with BHP Mitsubishi Alliance",
+    "source_name": "International Mining",
+    "source_url": "https://im-mining.com/2027/01/01/rocketdna-signs-autonomous-drone-in-a-box-pact-with-bhp-mitsubishi-alliance/",
+    "source_feed": "https://im-mining.com/feed/",
+    "published_at": "2027-01-01T07:38:52.000Z",
+    "discovered_at": "2027-01-01T21:38:53.606Z",
+    "sector": "madencilik",
+    "subsector": null,
+    "technologies": [
+      "otonomi-ai",
+      "elektronik-telematik"
+    ],
+    "relevance_score": 160,
+    "editorial_fit_score": 34,
+    "summary_source": "RocketDNA Ltd has signed a three-year framework agreement with BHP Mitsubishi Alliance Coal Operations Pty Ltd (BMA) under which BMA may order the company’s autonomous drone-in-a-box hardware, managed remote operations, SkyLink® and SiteTube® software and support services. This work has previously been delivered under a series of ad-hoc purchase orders, as announced on September 29, The post RocketDNA signs autonomous drone-in-a-box pact with BHP Mitsubishi Alliance appeared first on International Mining.",
+    "editorial": {
+      "title_tr": "",
+      "dek_tr": "",
+      "summary_tr": "",
+      "why_it_matters_tr": "",
+      "seo_title": "",
+      "meta_description": "",
+      "hero_image": "",
+      "reviewed": false
+    }
+  },
+  {
     "id": "8b14af87f9f4ec80",
     "status": "drafted",
     "title_original": "Plus Pumps, PlusSmart Technology partner to enable global remote monitoring of pumps",
@@ -5494,69 +5523,6 @@
       ],
       "generated_at": "2026-10-23T19:03:05.099Z",
       "generated_by": "github-models"
-    }
-  },
-  {
-    "id": "3cab51564462e606",
-    "status": "published",
-    "title_original": "Perkins 3200 Series at bauma CHINA",
-    "source_name": "Powertrain International Off-Highway",
-    "source_url": "https://www.powertraininternationalweb.com/events/perkins-series-3200-bauma-china/",
-    "source_feed": "https://www.powertraininternationalweb.com/category/off-highway/feed/",
-    "published_at": "2026-12-03T16:42:52.000Z",
-    "discovered_at": "2026-12-03T17:08:04.168Z",
-    "sector": "madencilik",
-    "subsector": null,
-    "technologies": [
-      "yuruyus-guc-aktarma"
-    ],
-    "relevance_score": 146,
-    "editorial_fit_score": 67,
-    "summary_source": "Perkins lands in China with two big guns for construction and mining: the new 27- and 32-liter 3200 Series engines deliver the high-power performance required by heavy-duty machinery The post Perkins 3200 Series at bauma CHINA appeared first on Powertrain International.",
-    "editorial": {
-      "title_tr": "Perkins 3200 Serisi: 27 ve 32 Litrelik V12 Motorlar",
-      "dek_tr": "Perkins, bauma CHINA 2026'da yüksek güç yoğunluğu ve geniş OEM entegrasyon seçenekleri sunan 27 ve 32 litrelik 3200 Serisi V12 motorlarını tanıttı.",
-      "summary_tr": "Perkins, 3200 Serisi kapsamında 27 litrelik ve 32 litrelik V12 motorları tanıtıyor. 27 litrelik model 597-858 kW güç ve 5.255 Nm maksimum tork sunuyor; 32 litrelik model 709-1.007 kW güç ve 6.166 Nm maksimum tork veriyor.\n\nPerkins, motorların ağır hizmet iş makineleri, madencilik ve endüstriyel ekipmanlara entegrasyon için geliştirildiğini belirtiyor. Seri, güçlendirilmiş silindir kafaları, blok, krank mili, piston, biyel ve ana yataklara dayanıyor; yükseltilmiş bakım aralıkları ve sağlam yapı sayesinde daha uzun motor ömrü ile plansız duruş riskinin azalmasını hedefliyor.\n\nMotorlarda yüksek tork yükselişi ve güçlü geçici tepki, yük altında sürekli güç aktarımını destekliyor. Gelişmiş hava yönetimi ve soğutma, yüksek sıcaklık, tozlu ortam, soğuk ve yüksek rakım koşullarında performansı korumayı amaçlıyor. 3200 Serisi, China Nonroad Stage III emisyon standardını karşılamak üzere tasarlandı.",
-      "why_it_matters_tr": "Büyük iş makineleri ve madencilik ekipmanları için yüksek tork ve akışkan transferini aynı mimaride sunan bu motor ailesi, OEM'lerin platform entegrasyonu, vardiya sürekliliği ve yaşam döngüsü maliyetleri açısından önem taşıyor.",
-      "seo_title": "Perkins 3200 Serisi V12 motorlarını tanıttı",
-      "meta_description": "Perkins'ın 27 ve 32 litrelik 3200 Serisi V12 motorları; madencilik ve iş makineleri için yüksek güç, tork ve ağır hizmet performansı sunuyor.",
-      "hero_image": "",
-      "reviewed": false,
-      "key_facts": [
-        "27 litrelik 3200 Series modeli 597-858 kW güç ve 5.255 Nm maksimum tork üretiyor.",
-        "32 litrelik 3200 Series modeli 709-1.007 kW güç ve 6.166 Nm maksimum tork üretiyor.",
-        "İki motor da V12 mimariye sahip.",
-        "Seri, China Nonroad Stage III emisyon standardını karşılamak üzere tasarlanmış.",
-        "Güçlendirilmiş iç parçalar ve uzatılmış servis aralıkları ömrü ve kullanılabilirliği artırmayı hedefliyor."
-      ],
-      "suggested_tags": [
-        "Perkins",
-        "3200 Series",
-        "V12 motor",
-        "madencilik",
-        "güç aktarma",
-        "bauma CHINA"
-      ],
-      "suggested_sector": "madencilik",
-      "editorial_format": "haber",
-      "suggested_technologies": [
-        "yuruyus-guc-aktarma"
-      ],
-      "source_facts_used": [
-        "Perkins'ın bauma CHINA 2026'da 27 ve 32 litrelik V12 3200 Serisini tanıttığı",
-        "İki motor için yayılanan güç ve maksimum tork değerleri",
-        "Motorların China Nonroad Stage III standardına uygun tasarlandığı",
-        "Güçlendirilmiş yapılar, servis aralıkları ve çalışma koşullarına ilişkin açıklamalar"
-      ],
-      "uncertainty_notes": [
-        "Kaynak metni üretici duyurusunu ve kaynak dergisinin özetini esas alıyor; bağımsız saha performans verisi bulunmuyor.",
-        "Motor ömrü, plansız duruş azalması, tork yükselişi ve toprak işleme faydaları kaynağın üreticiye ait iddialarıdır.",
-        "Yeni motor ailelerinin OEM uygulamaları ve güncel ticari kullanılabilirlik ayrıntıları birincil Perkins veya onaylı OEM duyurularıyla doğrulanmalıdır."
-      ],
-      "generated_at": "2026-12-03T17:10:01.671Z",
-      "generated_by": "github-models",
-      "review_result": "auto_published",
-      "reviewed_at": "2027-01-01T14:54:01.286Z"
     }
   },
   {
