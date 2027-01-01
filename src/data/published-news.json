@@ -1,5 +1,40 @@
 [
   {
+    "id": "3cab51564462e606",
+    "slug": "perkins-3200-serisi-27-ve-32-litrelik-v12-motorlar",
+    "title": "Perkins 3200 Serisi: 27 ve 32 Litrelik V12 Motorlar",
+    "dek": "Perkins, bauma CHINA 2026'da yüksek güç yoğunluğu ve geniş OEM entegrasyon seçenekleri sunan 27 ve 32 litrelik 3200 Serisi V12 motorlarını tanıttı.",
+    "summary": "Perkins, 3200 Serisi kapsamında 27 litrelik ve 32 litrelik V12 motorları tanıtıyor. 27 litrelik model 597-858 kW güç ve 5.255 Nm maksimum tork sunuyor; 32 litrelik model 709-1.007 kW güç ve 6.166 Nm maksimum tork veriyor.\n\nPerkins, motorların ağır hizmet iş makineleri, madencilik ve endüstriyel ekipmanlara entegrasyon için geliştirildiğini belirtiyor. Seri, güçlendirilmiş silindir kafaları, blok, krank mili, piston, biyel ve ana yataklara dayanıyor; yükseltilmiş bakım aralıkları ve sağlam yapı sayesinde daha uzun motor ömrü ile plansız duruş riskinin azalmasını hedefliyor.\n\nMotorlarda yüksek tork yükselişi ve güçlü geçici tepki, yük altında sürekli güç aktarımını destekliyor. Gelişmiş hava yönetimi ve soğutma, yüksek sıcaklık, tozlu ortam, soğuk ve yüksek rakım koşullarında performansı korumayı amaçlıyor. 3200 Serisi, China Nonroad Stage III emisyon standardını karşılamak üzere tasarlandı.",
+    "why_it_matters": "Büyük iş makineleri ve madencilik ekipmanları için yüksek tork ve akışkan transferini aynı mimaride sunan bu motor ailesi, OEM'lerin platform entegrasyonu, vardiya sürekliliği ve yaşam döngüsü maliyetleri açısından önem taşıyor.",
+    "key_facts": [
+      "27 litrelik 3200 Series modeli 597-858 kW güç ve 5.255 Nm maksimum tork üretiyor.",
+      "32 litrelik 3200 Series modeli 709-1.007 kW güç ve 6.166 Nm maksimum tork üretiyor.",
+      "İki motor da V12 mimariye sahip.",
+      "Seri, China Nonroad Stage III emisyon standardını karşılamak üzere tasarlanmış.",
+      "Güçlendirilmiş iç parçalar ve uzatılmış servis aralıkları ömrü ve kullanılabilirliği artırmayı hedefliyor."
+    ],
+    "format": "haber",
+    "sector": "madencilik",
+    "subsector": null,
+    "technologies": [
+      "yuruyus-guc-aktarma"
+    ],
+    "tags": [
+      "Perkins",
+      "3200 Series",
+      "V12 motor",
+      "madencilik",
+      "güç aktarma",
+      "bauma CHINA"
+    ],
+    "source_name": "Powertrain International Off-Highway",
+    "source_url": "https://www.powertraininternationalweb.com/events/perkins-series-3200-bauma-china/",
+    "source_published_at": "2026-12-03T16:42:52.000Z",
+    "site_published_at": "2027-01-01T14:54:01.286Z",
+    "hero_image": "",
+    "publish_mode": "automatic"
+  },
+  {
     "id": "3a214dbe87e1b802",
     "slug": "oxa-nexsys-terminal-traktoru-tuv-sud-sertifikasini-aldi",
     "title": "Oxa NexSys Terminal Traktörü TÜV SÜD Sertifikasını Aldı",

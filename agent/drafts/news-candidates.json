@@ -5498,7 +5498,7 @@
   },
   {
     "id": "3cab51564462e606",
-    "status": "drafted",
+    "status": "published",
     "title_original": "Perkins 3200 Series at bauma CHINA",
     "source_name": "Powertrain International Off-Highway",
     "source_url": "https://www.powertraininternationalweb.com/events/perkins-series-3200-bauma-china/",
@@ -5554,7 +5554,9 @@
         "Yeni motor ailelerinin OEM uygulamaları ve güncel ticari kullanılabilirlik ayrıntıları birincil Perkins veya onaylı OEM duyurularıyla doğrulanmalıdır."
       ],
       "generated_at": "2026-12-03T17:10:01.671Z",
-      "generated_by": "github-models"
+      "generated_by": "github-models",
+      "review_result": "auto_published",
+      "reviewed_at": "2027-01-01T14:54:01.286Z"
     }
   },
   {
